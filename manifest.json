@@ -6,16 +6,16 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.23.0",
+   "version": "0.24.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.23.0.zip",
-   "size": 1381986,
-   "sha256": "d2700964dd0a9c50e4485d7178d394189f82800ed6d98b6c974331622246f6fb"
+   "file": "EvinciaUI-0.24.0.zip",
+   "size": 1388537,
+   "sha256": "700bfd8f53bdf19417d4e6e97f58dd7e554d284ccddd7c1066c271641dbbaee6"
   },
   {
    "folder": "Evincia",
@@ -40,16 +40,16 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.20.5",
+   "version": "2.20.6",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.20.5.zip",
-   "size": 2305363,
-   "sha256": "01d3d8987d9ad8ae9136126f46bd5bd0d88e7358e35b949c16efe30c8a349c9e"
+   "file": "DuoQuest-2.20.6.zip",
+   "size": 2305645,
+   "sha256": "ce3bdcc46a9d076ab94e9bf94b1c8249a6cec3eec70e562f0c33ff7243eb59a7"
   },
   {
    "folder": "CarnetAventure",
@@ -245,5 +245,5 @@
   "BonnePeche",
   "FilRouge"
  ],
- "published": "19/12/2026"
+ "published": "20/12/2026"
 }
