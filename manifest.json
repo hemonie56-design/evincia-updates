@@ -6,16 +6,16 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.26.0",
+   "version": "0.26.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.26.0.zip",
-   "size": 1399378,
-   "sha256": "aa50c33ff5263e8f4cfb0ef87848997f27ec7605013e6e16eb818c731cb048c6"
+   "file": "EvinciaUI-0.26.1.zip",
+   "size": 1399681,
+   "sha256": "e4e1623f69c41c41e501c2faed8a50f19e94ccf7cab471e5ebc15ca56184e614"
   },
   {
    "folder": "Evincia",
@@ -75,16 +75,16 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.4.4",
+   "version": "4.5.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.4.4.zip",
-   "size": 1462688,
-   "sha256": "f2faa901184bac59ac36f0454c7aa310adcc5233fa0da8bd8c6747dcd4151e07"
+   "file": "FarmCoach-4.5.0.zip",
+   "size": 1467890,
+   "sha256": "d8bc3ad134501b808088fb046780a9351996e32812a067c655d7a8c4e0b31bdc"
   },
   {
    "folder": "TightLines",
