@@ -6,16 +6,16 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.1.0",
-   "icon": "evincia_s.png",
+   "version": "0.2.0",
+   "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.1.0.zip",
-   "size": 92947,
-   "sha256": "b9cf7d959e91198bb4ddb0d264a6ac233f2dd4c974b031a3e1141529ffb69585"
+   "file": "EvinciaUI-0.2.0.zip",
+   "size": 757185,
+   "sha256": "a69eab1a27c2a6d6ca3efe6ca40e6b2264af4821eccaa6a665f19da782faaf28"
   },
   {
    "folder": "Evincia",
@@ -23,16 +23,16 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.4.0",
+   "version": "2.4.1",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.4.0.zip",
-   "size": 501628,
-   "sha256": "68a82564656585ffebe7b1b1312e750727f8694a2e82207a02584caa43c30a97"
+   "file": "Evincia-2.4.1.zip",
+   "size": 502439,
+   "sha256": "73547519a1269eae73bd744be512dfc66bc41ad92a97dd72ea85e21cd4938db2"
   },
   {
    "folder": "DuoQuest",
