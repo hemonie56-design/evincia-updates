@@ -6,16 +6,16 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.15.0",
+   "version": "0.16.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.15.0.zip",
-   "size": 1342967,
-   "sha256": "84b91e07d541e61fa4f38f1fb26bbcc153516e776382c27e145581a0e815066b"
+   "file": "EvinciaUI-0.16.0.zip",
+   "size": 1346585,
+   "sha256": "166157d21f9efa4150f270cf4e71ea5c9f83ca0e54a96774911ee43156abcfd8"
   },
   {
    "folder": "Evincia",
@@ -40,16 +40,16 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.20.4",
+   "version": "2.20.5",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.20.4.zip",
-   "size": 2305050,
-   "sha256": "36e7e4edb12b01d0c1ce57310015f48703441310cf2b567b6738a82a38a17ee2"
+   "file": "DuoQuest-2.20.5.zip",
+   "size": 2305363,
+   "sha256": "01d3d8987d9ad8ae9136126f46bd5bd0d88e7358e35b949c16efe30c8a349c9e"
   },
   {
    "folder": "CarnetAventure",
