@@ -6,16 +6,16 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.18.1",
+   "version": "0.19.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.18.1.zip",
-   "size": 1357059,
-   "sha256": "30d0a191b2c168183f7db279706f801d56530d16e270cef7de460fcace91b70d"
+   "file": "EvinciaUI-0.19.0.zip",
+   "size": 1359141,
+   "sha256": "58898bbea7e946d00a1bb1c1f324dd20040ccd017d96ab6ae92e8b5de5196c11"
   },
   {
    "folder": "Evincia",
@@ -58,16 +58,16 @@
     "CarnetAventure_Cartes"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.31.1",
+   "version": "12.31.2",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.31.1.zip",
-   "size": 37512751,
-   "sha256": "65f1858a00f4639aff801e21d0a00f84a7c274befa0374c5c49e81ad2eea174d"
+   "file": "CarnetAventure-12.31.2.zip",
+   "size": 37513758,
+   "sha256": "e43f012e2a12d752a90f72b17db25aa8d43ce2d1322de444432795271a94b184"
   },
   {
    "folder": "FarmCoach",
