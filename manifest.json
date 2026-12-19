@@ -6,16 +6,16 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.27.0",
+   "version": "0.28.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.27.0.zip",
-   "size": 1403466,
-   "sha256": "f068b38f983b127de377c0218d7ee92875b524991ff68bdb0a6019f95d4b20b9"
+   "file": "EvinciaUI-0.28.0.zip",
+   "size": 2143820,
+   "sha256": "0f437bbd1b4f7b52a0022a2cd4f08263187de48a529d75090388d81ae00c5e0d"
   },
   {
    "folder": "Evincia",
