@@ -6,16 +6,16 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.14.0",
+   "version": "0.14.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.14.0.zip",
-   "size": 1340517,
-   "sha256": "738da402a0a7b0083d1fb2e2ffe2297abcbbbe7b426425d3c62a17f9b01fee42"
+   "file": "EvinciaUI-0.14.1.zip",
+   "size": 1340764,
+   "sha256": "4052c9c63772ed17116203f58b698d3a1bf36e6f96417057c61c9ba32f05a53c"
   },
   {
    "folder": "Evincia",
@@ -143,16 +143,16 @@
     "RedThread"
    ],
    "name": "The Red Thread",
-   "version": "0.8.3",
+   "version": "0.8.4",
    "icon": "redthread.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Une enquête secrète à travers Azeroth, sur la vraie carte.",
    "en": "A secret investigation across Azeroth, on the real map.",
-   "file": "RedThread-0.8.3.zip",
-   "size": 1702926,
-   "sha256": "2e1995bc01377fd0f6bb153d9589a7d9a6063536c71a1064728461256268fd7c"
+   "file": "RedThread-0.8.4.zip",
+   "size": 1703383,
+   "sha256": "49d92c185ac315aa0624f14dff4a45d9ee42e4c0bb1665a7a0591608743e7df9"
   },
   {
    "folder": "TankRadar",
