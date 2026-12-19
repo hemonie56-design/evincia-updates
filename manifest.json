@@ -6,16 +6,16 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.10.2",
+   "version": "0.10.3",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.10.2.zip",
-   "size": 1319873,
-   "sha256": "b066c662073cf0316db22179f862a80e3d718eb577068f36f5552998b97bf0e0"
+   "file": "EvinciaUI-0.10.3.zip",
+   "size": 1320063,
+   "sha256": "d99734115ccce5f4f1e439c1e49d43fc28603f04135af5812651e3dc8f20f6c2"
   },
   {
    "folder": "Evincia",
@@ -92,16 +92,16 @@
     "TightLines"
    ],
    "name": "Tight Lines",
-   "version": "0.11.3",
+   "version": "0.11.4",
    "icon": "tightlines.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La pêche en un geste, et tout un jeu par-dessus.",
    "en": "Fishing in one gesture, with a whole game on top.",
-   "file": "TightLines-0.11.3.zip",
-   "size": 3840037,
-   "sha256": "5746feba62f5fed7063286f42280b534ecf6bb53d9e374cc963413c5de4179ad"
+   "file": "TightLines-0.11.4.zip",
+   "size": 3840777,
+   "sha256": "96794d7852f6239265c6a3856c52924d6b198d455643adc5a7a61d5b7c32194c"
   },
   {
    "folder": "CozyCamp",
@@ -126,16 +126,16 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.9.8",
+   "version": "0.9.9",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.9.8.zip",
-   "size": 1008441,
-   "sha256": "72a5b4235aaa29fa6887cc667d04da7fccc4afb07f7f595b7d5e5b0c7d98c077"
+   "file": "ScenicRoute-0.9.9.zip",
+   "size": 1008625,
+   "sha256": "2f87f1dd8a950564dc27f91900ee98dbd4f89049ef956c13ba5b48468912caaf"
   },
   {
    "folder": "RedThread",
@@ -143,16 +143,16 @@
     "RedThread"
    ],
    "name": "The Red Thread",
-   "version": "0.8.2",
+   "version": "0.8.3",
    "icon": "redthread.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Une enquête secrète à travers Azeroth, sur la vraie carte.",
    "en": "A secret investigation across Azeroth, on the real map.",
-   "file": "RedThread-0.8.2.zip",
-   "size": 1702248,
-   "sha256": "ebb71565ca5102897e1b1342f41a204727e8858368260ace5269c35d8b2188ed"
+   "file": "RedThread-0.8.3.zip",
+   "size": 1702926,
+   "sha256": "2e1995bc01377fd0f6bb153d9589a7d9a6063536c71a1064728461256268fd7c"
   },
   {
    "folder": "TankRadar",
