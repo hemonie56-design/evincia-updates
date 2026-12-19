@@ -1,0 +1,232 @@
+{
+ "addons": [
+  {
+   "folder": "Evincia",
+   "folders": [
+    "Evincia"
+   ],
+   "name": "Evincia",
+   "version": "2.3.2",
+   "icon": "evincia_s.png",
+   "tagfr": "",
+   "tagen": "",
+   "col": "#D8C08A",
+   "fr": "Active les bons addons selon ta classe et ton rôle.",
+   "en": "Enables the right addons for your class and role.",
+   "file": "Evincia-2.3.2.zip",
+   "size": 460520,
+   "sha256": "81cbbff83e98138d1fa60741d99e9d893a1d34f908aeb1d686ca4cfd7927921e"
+  },
+  {
+   "folder": "DuoQuest",
+   "folders": [
+    "DuoQuest"
+   ],
+   "name": "DuoQuest",
+   "version": "2.20.3",
+   "icon": "duoquest.png",
+   "tagfr": "",
+   "tagen": "",
+   "col": "#D8C08A",
+   "fr": "Le plan de route de tes quêtes, seul ou à deux.",
+   "en": "Your quest route, solo or as a duo.",
+   "file": "DuoQuest-2.20.3.zip",
+   "size": 2304411,
+   "sha256": "99e3eb0c484e2a9daa6f8794d3c4943b181ef0c0c4e6c5dff725094970031f18"
+  },
+  {
+   "folder": "CarnetAventure",
+   "folders": [
+    "CarnetAventure",
+    "CarnetAventure_Cartes"
+   ],
+   "name": "Carnet d'Aventure",
+   "version": "12.31.1",
+   "icon": "carnet.png",
+   "tagfr": "",
+   "tagen": "",
+   "col": "#D8C08A",
+   "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
+   "en": "A game within the game: bestiary, achievements, albums and a card game.",
+   "file": "CarnetAventure-12.31.1.zip",
+   "size": 37512751,
+   "sha256": "65f1858a00f4639aff801e21d0a00f84a7c274befa0374c5c49e81ad2eea174d"
+  },
+  {
+   "folder": "FarmCoach",
+   "folders": [
+    "FarmCoach"
+   ],
+   "name": "Farm Coach",
+   "version": "4.4.4",
+   "icon": "farmcoach.png",
+   "tagfr": "",
+   "tagen": "",
+   "col": "#D8C08A",
+   "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
+   "en": "Gold, items and XP per hour, your best spots, what to sell.",
+   "file": "FarmCoach-4.4.4.zip",
+   "size": 1462688,
+   "sha256": "f2faa901184bac59ac36f0454c7aa310adcc5233fa0da8bd8c6747dcd4151e07"
+  },
+  {
+   "folder": "TightLines",
+   "folders": [
+    "TightLines"
+   ],
+   "name": "Tight Lines",
+   "version": "0.11.2",
+   "icon": "tightlines.png",
+   "tagfr": "",
+   "tagen": "",
+   "col": "#D8C08A",
+   "fr": "La pêche en un geste, et tout un jeu par-dessus.",
+   "en": "Fishing in one gesture, with a whole game on top.",
+   "file": "TightLines-0.11.2.zip",
+   "size": 3839762,
+   "sha256": "85c6296d00fb9ae5d3430a6fdc64e71a76adc0fb2fc7b1257431179f3643100a"
+  },
+  {
+   "folder": "CozyCamp",
+   "folders": [
+    "CozyCamp"
+   ],
+   "name": "Cozy Camp",
+   "version": "0.10.5",
+   "icon": "cozycamp.png",
+   "tagfr": "",
+   "tagen": "",
+   "col": "#D8C08A",
+   "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
+   "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
+   "file": "CozyCamp-0.10.5.zip",
+   "size": 1084374,
+   "sha256": "de1b13fdc6abb22fb510a53b2639fa0010c0da922cd8ae8083994463dfa6f831"
+  },
+  {
+   "folder": "ScenicRoute",
+   "folders": [
+    "ScenicRoute"
+   ],
+   "name": "Scenic Route",
+   "version": "0.9.7",
+   "icon": "scenicroute.png",
+   "tagfr": "",
+   "tagen": "",
+   "col": "#D8C08A",
+   "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
+   "en": "The world like a film: cinematic flights, strolls, viewpoints.",
+   "file": "ScenicRoute-0.9.7.zip",
+   "size": 1008161,
+   "sha256": "8b3b8c23b4cfeb865d61ac7c2e7126787bf01f60606ae2fb09ed5f32f00edce8"
+  },
+  {
+   "folder": "RedThread",
+   "folders": [
+    "RedThread"
+   ],
+   "name": "The Red Thread",
+   "version": "0.8.1",
+   "icon": "redthread.png",
+   "tagfr": "",
+   "tagen": "",
+   "col": "#D8C08A",
+   "fr": "Une enquête secrète à travers Azeroth, sur la vraie carte.",
+   "en": "A secret investigation across Azeroth, on the real map.",
+   "file": "RedThread-0.8.1.zip",
+   "size": 1701956,
+   "sha256": "3499f5476c48d74dd71a0d38676923a38d99aa526e89cdbe6b5b77afc5bc543e"
+  },
+  {
+   "folder": "TankRadar",
+   "folders": [
+    "TankRadar"
+   ],
+   "name": "Tank Radar",
+   "version": "1.12.3",
+   "icon": "tankradar.png",
+   "tagfr": "Tank",
+   "tagen": "Tank",
+   "col": "#8FB8FF",
+   "fr": "La menace sur chaque monstre, d'un coup d'œil.",
+   "en": "Threat on every mob, at a glance.",
+   "file": "TankRadar-1.12.3.zip",
+   "size": 143389,
+   "sha256": "2d307dacb242acfe145a91bfa7770a8c41a463ee0e234529507b8224ee2a9e1c"
+  },
+  {
+   "folder": "ManaBreak",
+   "folders": [
+    "ManaBreak"
+   ],
+   "name": "Mana Break",
+   "version": "1.10.2",
+   "icon": "manabreak.png",
+   "tagfr": "Soigneur",
+   "tagen": "Healer",
+   "col": "#8FE0B0",
+   "fr": "Un bouton : prévient le groupe et boit ta meilleure eau.",
+   "en": "One button: tells the group and drinks your best water.",
+   "file": "ManaBreak-1.10.2.zip",
+   "size": 69599,
+   "sha256": "02337b61cb3b3df48fa888bb367d28a1594234adb72a28d8de425b6c09b7d8d4"
+  },
+  {
+   "folder": "BeastMode",
+   "folders": [
+    "BeastMode"
+   ],
+   "name": "Beast Mode",
+   "version": "0.9.3",
+   "icon": "beastmode.png",
+   "tagfr": "Chasseur",
+   "tagen": "Hunter",
+   "col": "#B8E07A",
+   "fr": "Familier, munitions, bêtes à dompter, macros prêtes.",
+   "en": "Pet, ammo, tameable beasts, ready-made macros.",
+   "file": "BeastMode-0.9.3.zip",
+   "size": 543288,
+   "sha256": "ffc00389e08fddd10248f065d72cf3fc6a0e150ddc8c35c646c612adbf129e2b"
+  },
+  {
+   "folder": "StickyFingers",
+   "folders": [
+    "StickyFingers"
+   ],
+   "name": "Sticky Fingers",
+   "version": "0.2.2",
+   "icon": "stickyfingers.png",
+   "tagfr": "Voleur",
+   "tagen": "Rogue",
+   "col": "#FFE66B",
+   "fr": "Le vol à la tire devient un métier : contrats et curiosités.",
+   "en": "Pickpocketing becomes a trade: contracts and curios.",
+   "file": "StickyFingers-0.2.2.zip",
+   "size": 1730702,
+   "sha256": "9e5d32b29895dc20419a61cf1d67be41b7578bd695d44621650d801a72487921"
+  },
+  {
+   "folder": "FelPact",
+   "folders": [
+    "FelPact"
+   ],
+   "name": "Fel Pact",
+   "version": "0.1.1",
+   "icon": "felpact.png",
+   "tagfr": "Démoniste",
+   "tagen": "Warlock",
+   "col": "#C4A0FF",
+   "fr": "Le grimoire vivant du démoniste : démons, âmes et pactes.",
+   "en": "The warlock's living grimoire: demons, souls and pacts.",
+   "file": "FelPact-0.1.1.zip",
+   "size": 1632824,
+   "sha256": "69cbb26d6402878a88d985d4d7c39022a33acc60b2cae3fba765f560fa23e138"
+  }
+ ],
+ "obsolete": [
+  "Bivouac",
+  "BonnePeche",
+  "FilRouge"
+ ],
+ "published": "19/12/2026"
+}
