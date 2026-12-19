@@ -40,16 +40,16 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.20.6",
+   "version": "2.20.7",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.20.6.zip",
-   "size": 2305645,
-   "sha256": "ce3bdcc46a9d076ab94e9bf94b1c8249a6cec3eec70e562f0c33ff7243eb59a7"
+   "file": "DuoQuest-2.20.7.zip",
+   "size": 2307115,
+   "sha256": "f921ae84a6974d5efe83512b07e701355e9efc350ef3fa7c60e9c9d1265c5020"
   },
   {
    "folder": "CarnetAventure",
