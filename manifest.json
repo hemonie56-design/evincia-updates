@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.58.0",
+   "version": "0.59.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.58.0.zip",
-   "size": 2559378,
-   "sha256": "fd01600e5a39883124dafb20ef7cec8badc502b5e8f8b1b6209f66475a8105ef",
+   "file": "EvinciaUI-0.59.0.zip",
+   "size": 2560334,
+   "sha256": "e148245036bf619bd824257d86c1f87c6b898d58074c2a0157dacbd78b3383b0",
    "changes": [
+    {
+     "v": "0.59.0",
+     "d": "20/12/2026",
+     "fr": [
+      "Chaque écran a sa taille : en passant du PC à un portable ou un Mac (MacBook Air, écran 16:10), ou en branchant un autre écran, Evincia UI refait l'ajustement tout seul. Il retient la taille choisie pour chaque écran : en revenant sur le premier, tu retrouves la tienne. Réglage « S'adapter tout seul à chaque écran » dans Options > Général.",
+      "Mac : un Evincia Updater pour macOS (EvinciaUpdater-Mac.zip) trouve ton jeu, montre ce qui est à mettre à jour, installe et affiche les nouveautés."
+     ],
+     "en": [
+      "Each screen has its size: switching from a PC to a laptop or a Mac (MacBook Air, 16:10 screen), or plugging in another screen, Evincia UI fits itself again. It remembers the size chosen for each screen: back on the first one, you get yours again. Setting \"Adapt by itself to each screen\" in Options > General.",
+      "Mac: an Evincia Updater for macOS (EvinciaUpdater-Mac.zip) finds your game, shows what needs updating, installs it and shows what's new."
+     ]
+    },
     {
      "v": "0.58.0",
      "d": "20/12/2026",
@@ -77,18 +89,6 @@
      "en": [
       "Gathering glow: it lights up as soon as you approach (up to 15 yd), whichever side the object is on. You had to stand right on it, facing it: the game only searched straight ahead. Evincia UI now asks it to search all around (game setting SoftTargetInteractArc = 2) and no longer cuts the search at the edge of gathering range.",
       "NPCs and monsters no longer get the game's \"interact\" icon and plate: only world objects do. These settings are put back as they were if you turn the glow off."
-     ]
-    },
-    {
-     "v": "0.54.2",
-     "d": "20/12/2026",
-     "fr": [
-      "Lueur de récolte : la grosse boule lumineuse au-dessus de l'objet a disparu. Elle venait de calques inutilisés de l'effet : laissés sans taille, le jeu les dessinait à la taille de leur image. Ils sont maintenant vraiment cachés, et chaque calque a toujours une taille.",
-      "/eui lueur dit aussi ce que la lueur dessine (calques visibles et leur taille), pour comprendre vite un affichage bizarre."
-     ],
-     "en": [
-      "Gathering glow: the big ball of light above the object is gone. It came from unused layers of the effect: left without a size, the game drew them at their image size. They are now truly hidden, and every layer always has a size.",
-      "/eui glow also reports what the glow draws (visible layers and their size), to quickly understand an odd display."
      ]
     }
    ]
