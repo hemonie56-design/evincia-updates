@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.56.0",
+   "version": "0.57.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.56.0.zip",
-   "size": 2554566,
-   "sha256": "1ac35dce55835710d4443386d6238de82a8f4e2c2e5d3eb34da7dc71601f68c4",
+   "file": "EvinciaUI-0.57.0.zip",
+   "size": 2557471,
+   "sha256": "8793af5f897b162e2b9bf29a4e7dacb9d025432f3b6c58ef251bbfbd0b60bb48",
    "changes": [
+    {
+     "v": "0.57.0",
+     "d": "20/12/2026",
+     "fr": [
+      "Le bouton potion devient un panneau de consommables : de 1 à 6 boutons, en ligne ou en colonne, avec la taille et l'espacement que tu veux (Options > Compteur et monture > Panneau de consommables). Il se place à gauche de ton cadre de joueur et se déplace en le glissant (hors combat).",
+      "Chaque bouton prend lui-même le meilleur de tes sacs pour ton niveau : potion de soins, potion de mana, pierre de soins, élixir ou flacon, deuxième élixir, bandage. Ou un objet précis : glisse-le depuis tes sacs sur le bouton (nourriture, boisson, parchemin…). Clic droit sur un bouton : changer ce qu'il contient.",
+      "Prêt dès le départ : 4 boutons (soins, mana, pierre de soins, élixir ; sans mana : soins, pierre de soins, élixir, bandage). Le nombre restant et la recharge s'affichent sur chaque bouton. Les boutons marchent en combat, avec un raccourci chacun (Raccourcis > Addons > Evincia UI)."
+     ],
+     "en": [
+      "The potion button becomes a consumables panel: 1 to 6 buttons, horizontal or vertical, with the size and spacing you like (Options > Meter and mount > Consumables panel). It sits left of your player frame and moves by dragging (out of combat).",
+      "Each button picks the best from your bags for your level: healing potion, mana potion, healthstone, elixir or flask, second elixir, bandage. Or a specific item: drag it from your bags onto the button (food, drink, scroll…). Right click a button: change what it holds.",
+      "Ready out of the box: 4 buttons (healing, mana, healthstone, elixir; without mana: healing, healthstone, elixir, bandage). Count and cooldown show on each button. The buttons work in combat, each with its own key binding (Key Bindings > AddOns > Evincia UI)."
+     ]
+    },
     {
      "v": "0.56.0",
      "d": "20/12/2026",
@@ -75,20 +89,6 @@
      "en": [
       "Gathering glow: monsters no longer glow. A rogue aiming at a monster to pick its pocket also goes through the Interact key, and the glow lit up on it. It now only lights up world objects (herbs, veins, chests, bobber, quest objects), never a monster, NPC or player.",
       "The glow keeps its size whatever the game's nameplate scale: no more big white ball."
-     ]
-    },
-    {
-     "v": "0.54.0",
-     "d": "20/12/2026",
-     "fr": [
-      "Lueur de récolte, nouveau style « Auto » (par défaut) : chaque sorte d'objet a son effet. Des lucioles qui flottent sur les plantes, des éclats d'étoile qui scintillent sur les filons, deux comètes qui tournent autour des coffres, un réticule de quatre chevrons sur les objets de quête, une onde douce sous le bouchon.",
-      "Trois nouveaux styles à choisir pour tout : Orbite (les comètes), Réticule et Lucioles. Les styles Éclat, Sceau et Colonne restent pour qui aime le spectaculaire.",
-      "Les effets « Auto » sont plus fins : une petite flaque de lumière au sol, l'effet posé sur le corps de l'objet, une naissance plus discrète."
-     ],
-     "en": [
-      "Gathering glow, new \"Auto\" style (default): each kind of object gets its own effect. Fireflies drifting over herbs, twinkling star glints on ore veins, two comets circling chests, a four-chevron reticle on quest objects, a soft ripple under the bobber.",
-      "Three new styles you can use for everything: Orbit (the comets), Reticle and Fireflies. Radiance, Sigil and Beam stay for those who like it showy.",
-      "The \"Auto\" effects are finer: a small pool of light on the ground, the effect sitting on the object's body, a subtler entrance."
      ]
     }
    ]
