@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.55.1",
+   "version": "0.56.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.55.1.zip",
-   "size": 2553243,
-   "sha256": "072f2f9fa1324b9e1e2d49910501cd8eb218cbb2091519d1b8950a3aec563e07",
+   "file": "EvinciaUI-0.56.0.zip",
+   "size": 2554566,
+   "sha256": "1ac35dce55835710d4443386d6238de82a8f4e2c2e5d3eb34da7dc71601f68c4",
    "changes": [
+    {
+     "v": "0.56.0",
+     "d": "20/12/2026",
+     "fr": [
+      "Lueur de récolte à ta façon : dans Options > Confort > Lueur de récolte, chaque sorte d'objet (plantes, filons, coffres, objets de quête, bouchon, autres objets) a son effet et sa couleur. Huit effets au choix, huit couleurs toutes prêtes ou « Autre… » pour n'importe quelle couleur, et « D'origine » pour revenir au réglage de départ.",
+      "Chaque changement se montre tout de suite au milieu de l'écran, sur la sorte que tu règles. L'aperçu se voit maintenant par-dessus la fenêtre des options."
+     ],
+     "en": [
+      "Gathering glow your way: in Options > Comfort > Gathering glow, each kind of object (herbs, ore veins, chests, quest objects, bobber, other objects) gets its own effect and colour. Eight effects to choose from, eight ready colours or \"Other…\" for any colour, and \"Default\" to go back to the original setting.",
+      "Every change shows right away in the middle of the screen, on the kind you are setting. The preview now shows above the options window."
+     ]
+    },
     {
      "v": "0.55.1",
      "d": "20/12/2026",
@@ -77,22 +89,6 @@
       "Gathering glow, new \"Auto\" style (default): each kind of object gets its own effect. Fireflies drifting over herbs, twinkling star glints on ore veins, two comets circling chests, a four-chevron reticle on quest objects, a soft ripple under the bobber.",
       "Three new styles you can use for everything: Orbit (the comets), Reticle and Fireflies. Radiance, Sigil and Beam stay for those who like it showy.",
       "The \"Auto\" effects are finer: a small pool of light on the ground, the effect sitting on the object's body, a subtler entrance."
-     ]
-    },
-    {
-     "v": "0.53.0",
-     "d": "20/12/2026",
-     "fr": [
-      "Lueur de récolte refaite. Elle se pose au pied de l'objet, comme un disque de lumière vu de biais, au lieu de flotter sous l'icône du jeu. Une gerbe de lumière la fait naître quand tu vises un nouvel objet.",
-      "Six styles au choix (Options > Lueur de récolte) : Éclat (sceau runique qui tourne, ondes, colonne de lumière, étincelles, par défaut), Sceau, Colonne, Orbite (orbes qui tournent autour), Étincelles et Discret. « Voir l'aperçu » les montre au milieu de l'écran.",
-      "Nouveau réglage : hauteur de la lueur, pour la caler au pied des plantes et des filons selon ta caméra.",
-      "Les couleurs ont du relief : le cœur et les étincelles sont plus clairs que le halo. Une plante que ta compétence ne permet pas encore de cueillir reste grise et plus pâle."
-     ],
-     "en": [
-      "Gathering glow redone. It now sits at the object's foot, like a disc of light seen at an angle, instead of floating under the game's icon. A burst of light marks each newly targeted object.",
-      "Six styles to choose from (Options > Gathering glow): Radiance (turning rune sigil, ripples, light beam, sparkles, default), Sigil, Beam, Orbit (orbs circling around), Sparkles and Subtle. \"Show the preview\" plays them in the middle of the screen.",
-      "New setting: glow height, to set it at the foot of herbs and veins for your camera.",
-      "Colours have depth: the core and sparkles are lighter than the halo. A herb your skill can't gather yet stays grey and dimmer."
      ]
     }
    ]
