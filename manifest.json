@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.54.2",
+   "version": "0.55.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.54.2.zip",
-   "size": 2552339,
-   "sha256": "fd585734abf88bddd29a97c231f27667b0c40353ffc841f24be9d6b4e29edee5",
+   "file": "EvinciaUI-0.55.0.zip",
+   "size": 2552901,
+   "sha256": "34654b3c54a7f817ca04b8cb1571888394651112454f1cab6be3804b9f5de6ae",
    "changes": [
+    {
+     "v": "0.55.0",
+     "d": "20/12/2026",
+     "fr": [
+      "Lueur de récolte : elle s'allume dès que tu approches (jusqu'à 15 m), de quel côté que soit l'objet. Il fallait être pile dessus et face à lui : le jeu ne cherchait que droit devant. Evincia UI lui demande maintenant de chercher tout autour (réglage du jeu SoftTargetInteractArc = 2) et ne coupe plus la recherche au bord de la portée de cueillette.",
+      "Les PNJ et les monstres n'ont plus l'icône ni la barre « interagir » du jeu : seuls les objets du monde en ont. Ces réglages sont rendus tels qu'ils étaient si tu éteins la lueur."
+     ],
+     "en": [
+      "Gathering glow: it lights up as soon as you approach (up to 15 yd), whichever side the object is on. You had to stand right on it, facing it: the game only searched straight ahead. Evincia UI now asks it to search all around (game setting SoftTargetInteractArc = 2) and no longer cuts the search at the edge of gathering range.",
+      "NPCs and monsters no longer get the game's \"interact\" icon and plate: only world objects do. These settings are put back as they were if you turn the glow off."
+     ]
+    },
     {
      "v": "0.54.2",
      "d": "20/12/2026",
@@ -83,18 +95,6 @@
       "New: potion button, always at hand, even in combat. Click: the best healing potion in your bags for your level (or your healthstone). Right click: the best mana potion. Shift+click: healthstone first. It shows how many are left and the cooldown, and sits left of your player frame (drag to move it). Key bindings in Key Bindings > AddOns > Evincia UI.",
       "Gathering glow: no more jumping. It stays anchored as long as you aim at the same object, fades in and out, and no longer flickers when the aim is lost for a split second.",
       "Bags: no longer empty when opened in combat. Slots are prepared out of combat, at login and after every change."
-     ]
-    },
-    {
-     "v": "0.51.10",
-     "d": "20/12/2026",
-     "fr": [
-      "Lueur de récolte, la vraie cause (trouvée grâce à /eui bug) : sur WoW Forever, le jeu répond « rien n'est visé » quand on vise une plante ou un filon, alors que son nom et sa barre sont bien là. La lueur se fiait à cette réponse et se cachait. Elle regarde maintenant le nom et l'identifiant de l'objet visé.",
-      "Les noms sont comparés sans accents : « Eglantine » (nom du client) est bien reconnue comme « Églantine »."
-     ],
-     "en": [
-      "Gathering glow, the real cause (found thanks to /eui bug): on WoW: Forever, the game says \"nothing is targeted\" when you aim at a herb or vein, while its name and nameplate are there. The glow trusted that answer and hid itself. It now checks the targeted object's name and ID instead.",
-      "Names are compared without accents: \"Eglantine\" (as the client spells it) is recognised as \"Églantine\"."
      ]
     }
    ]
