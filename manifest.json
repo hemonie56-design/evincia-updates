@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.54.0",
+   "version": "0.54.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.54.0.zip",
-   "size": 2551049,
-   "sha256": "03369afeae8403337ea686837eb6f76097a56f47a8d1664811578aaf8f012447",
+   "file": "EvinciaUI-0.54.1.zip",
+   "size": 2551735,
+   "sha256": "98e89f8ef28d0705f37d4ac4cac624a98dfddf9797e5ef962b79b01300c47b70",
    "changes": [
+    {
+     "v": "0.54.1",
+     "d": "20/12/2026",
+     "fr": [
+      "Lueur de récolte : les monstres ne brillent plus. Un voleur qui vise un monstre pour lui faire les poches passe aussi par la touche « Interagir », et la lueur s'allumait dessus. Elle ne s'allume plus que sur les objets du monde (plantes, filons, coffres, bouchon, objets de quête), jamais sur un monstre, un PNJ ou un joueur.",
+      "La lueur garde sa taille quelle que soit l'échelle des barres du jeu : plus de grosse boule blanche."
+     ],
+     "en": [
+      "Gathering glow: monsters no longer glow. A rogue aiming at a monster to pick its pocket also goes through the Interact key, and the glow lit up on it. It now only lights up world objects (herbs, veins, chests, bobber, quest objects), never a monster, NPC or player.",
+      "The glow keeps its size whatever the game's nameplate scale: no more big white ball."
+     ]
+    },
     {
      "v": "0.54.0",
      "d": "20/12/2026",
@@ -81,22 +93,6 @@
      ],
      "en": [
       "/eui bug (or /eui report): a window with a ready-to-copy report. Game and Evincia addon versions, other loaded addons, disabled modules, this session's Lua errors (with where they happen), actions blocked by the game, and what the glow and the skull see right now. The text is already selected: Ctrl+C, then paste it on the Discord (#bugs) or in chat."
-     ]
-    },
-    {
-     "v": "0.51.8",
-     "d": "20/12/2026",
-     "fr": [
-      "Lueur de récolte : elle ne s'affichait pas sur WoW Forever. Le jeu y donne un numéro de fichier au lieu du nom du curseur, l'objet était classé « autre » et caché. Les plantes et filons sont maintenant aussi reconnus à leur nom (Pacifique, Feuillargent, Filon de cuivre…), et tout objet du monde visé brille, au pire en couleur neutre.",
-      "La lueur se place sous l'icône que le jeu pose sur l'objet, et elle est plus visible : plus grande, plus lumineuse, avec une ombre douce dessous pour ressortir sur un sol clair (herbe sèche, sable, neige).",
-      "Seuls les monstres morts et les PNJ sont ignorés, plus les objets que le jeu marque mal.",
-      "/eui lueur : ce que voit l'addon sur l'objet visé (nom, sorte, réglages du ciblage doux)."
-     ],
-     "en": [
-      "Gathering glow: it did not show on WoW: Forever. The game gives a file number instead of the cursor name there, so the object was filed as \"other\" and hidden. Herbs and veins are now also recognised by name (Peacebloom, Silverleaf, Copper Vein…), and any targeted world object glows, in a neutral colour at worst.",
-      "The glow sits under the icon the game puts on the object, and it is easier to see: bigger, brighter, with a soft shadow underneath so it stands out on light ground (dry grass, sand, snow).",
-      "Only dead monsters and NPCs are ignored, no longer objects the game labels wrongly.",
-      "/eui lueur (or /eui glow): what the addon sees on the targeted object (name, kind, soft-target settings)."
      ]
     }
    ]
