@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.54.1",
+   "version": "0.54.2",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.54.1.zip",
-   "size": 2551735,
-   "sha256": "98e89f8ef28d0705f37d4ac4cac624a98dfddf9797e5ef962b79b01300c47b70",
+   "file": "EvinciaUI-0.54.2.zip",
+   "size": 2552339,
+   "sha256": "fd585734abf88bddd29a97c231f27667b0c40353ffc841f24be9d6b4e29edee5",
    "changes": [
+    {
+     "v": "0.54.2",
+     "d": "20/12/2026",
+     "fr": [
+      "Lueur de récolte : la grosse boule lumineuse au-dessus de l'objet a disparu. Elle venait de calques inutilisés de l'effet : laissés sans taille, le jeu les dessinait à la taille de leur image. Ils sont maintenant vraiment cachés, et chaque calque a toujours une taille.",
+      "/eui lueur dit aussi ce que la lueur dessine (calques visibles et leur taille), pour comprendre vite un affichage bizarre."
+     ],
+     "en": [
+      "Gathering glow: the big ball of light above the object is gone. It came from unused layers of the effect: left without a size, the game drew them at their image size. They are now truly hidden, and every layer always has a size.",
+      "/eui glow also reports what the glow draws (visible layers and their size), to quickly understand an odd display."
+     ]
+    },
     {
      "v": "0.54.1",
      "d": "20/12/2026",
@@ -83,16 +95,6 @@
      "en": [
       "Gathering glow, the real cause (found thanks to /eui bug): on WoW: Forever, the game says \"nothing is targeted\" when you aim at a herb or vein, while its name and nameplate are there. The glow trusted that answer and hid itself. It now checks the targeted object's name and ID instead.",
       "Names are compared without accents: \"Eglantine\" (as the client spells it) is recognised as \"Églantine\"."
-     ]
-    },
-    {
-     "v": "0.51.9",
-     "d": "20/12/2026",
-     "fr": [
-      "/eui bug (ou /eui rapport) : une fenêtre avec un rapport prêt à copier. Versions du jeu et de tous les addons Evincia, autres addons chargés, modules coupés, erreurs Lua de la session (avec l'endroit où elles se produisent), actions bloquées par le jeu, et ce que voient la lueur et la tête de mort à cet instant. Le texte est déjà sélectionné : Ctrl+C, puis colle-le sur le Discord (#bugs) ou dans la discussion."
-     ],
-     "en": [
-      "/eui bug (or /eui report): a window with a ready-to-copy report. Game and Evincia addon versions, other loaded addons, disabled modules, this session's Lua errors (with where they happen), actions blocked by the game, and what the glow and the skull see right now. The text is already selected: Ctrl+C, then paste it on the Discord (#bugs) or in chat."
      ]
     }
    ]
