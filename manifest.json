@@ -6,16 +6,16 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.51.0",
+   "version": "0.51.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.51.0.zip",
-   "size": 2381298,
-   "sha256": "49703707da25e8057767ac030568ab0c9e960abc3e3d3e03ae9980e15a90f1d7"
+   "file": "EvinciaUI-0.51.1.zip",
+   "size": 2381561,
+   "sha256": "f087bfdfcf7891911c74bc49484d76749e8e8e5d19cbb4ad5634ef0041bae728"
   },
   {
    "folder": "Evincia",
@@ -126,16 +126,16 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.9.9",
+   "version": "0.10.0",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.9.9.zip",
-   "size": 1008625,
-   "sha256": "2f87f1dd8a950564dc27f91900ee98dbd4f89049ef956c13ba5b48468912caaf"
+   "file": "ScenicRoute-0.10.0.zip",
+   "size": 1009165,
+   "sha256": "fca456831a6dee827028e157b8bd8bb221bea24362afecef4a8e1a7c6b7719f5"
   },
   {
    "folder": "RedThread",
