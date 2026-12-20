@@ -6,16 +6,16 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.29.1",
+   "version": "0.30.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.29.1.zip",
-   "size": 2147513,
-   "sha256": "2ec2efe8ded3bfb36c546c182ba0487c8b64710bf442557683443a0e19c97e5c"
+   "file": "EvinciaUI-0.30.0.zip",
+   "size": 2150773,
+   "sha256": "b9d83a2235435fab6836c727683ceff6c28b12eb9649636727cdc347038e3d22"
   },
   {
    "folder": "Evincia",
@@ -160,16 +160,16 @@
     "TankRadar"
    ],
    "name": "Tank Radar",
-   "version": "1.12.3",
+   "version": "1.12.4",
    "icon": "tankradar.png",
    "tagfr": "Tank",
    "tagen": "Tank",
    "col": "#8FB8FF",
    "fr": "La menace sur chaque monstre, d'un coup d'œil.",
    "en": "Threat on every mob, at a glance.",
-   "file": "TankRadar-1.12.3.zip",
-   "size": 143389,
-   "sha256": "2d307dacb242acfe145a91bfa7770a8c41a463ee0e234529507b8224ee2a9e1c"
+   "file": "TankRadar-1.12.4.zip",
+   "size": 143608,
+   "sha256": "870c8ee91b7459465be6fcdf74543012f7afd28b790cd0244263b29fda86e548"
   },
   {
    "folder": "ManaBreak",
