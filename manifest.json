@@ -109,16 +109,16 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.11.0",
+   "version": "0.11.1",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.11.0.zip",
-   "size": 1085107,
-   "sha256": "7adb50a0fc2b829a8353325ffbec599ebeb7df263e768b22523981b3212f1446"
+   "file": "CozyCamp-0.11.1.zip",
+   "size": 1085858,
+   "sha256": "69faf9615ba8250d65afd5282724734b406eaa7b71325535aa96347de25a4d24"
   },
   {
    "folder": "ScenicRoute",
