@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.57.0",
+   "version": "0.58.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.57.0.zip",
-   "size": 2557471,
-   "sha256": "8793af5f897b162e2b9bf29a4e7dacb9d025432f3b6c58ef251bbfbd0b60bb48",
+   "file": "EvinciaUI-0.58.0.zip",
+   "size": 2559378,
+   "sha256": "fd01600e5a39883124dafb20ef7cec8badc502b5e8f8b1b6209f66475a8105ef",
    "changes": [
+    {
+     "v": "0.58.0",
+     "d": "20/12/2026",
+     "fr": [
+      "Options rangées : 19 pages en 5 catégories (L'essentiel, Cadres et barres, Combat, Cartes et infos, Au quotidien), chaque réglage à l'endroit où on le cherche. La lueur a sa page « Récolte », potions et monture la leur, le combat rassemble l'incantation, tes effets sur la cible, la tête de mort et les points de combo, la discussion et les infobulles sont sur une seule page, la carte du monde est avec la minimap.",
+      "Recherche refaite : elle liste chaque réglage trouvé avec sa page. Un clic (ou Entrée) ouvre la page au bon endroit et fait briller le réglage. Elle comprend aussi les mots de tous les jours (popo, herbe, minerai, mob, nameplate, tchat…)."
+     ],
+     "en": [
+      "Tidier options: 19 pages in 5 categories (Essentials, Frames and bars, Combat, Maps and info, Everyday), each setting where you would look for it. The glow has its \"Gathering\" page, potions and mount theirs, combat gathers casting, your effects on the target, the skull and combo points, chat and tooltips share one page, the world map sits with the minimap.",
+      "Search redone: it lists every matching setting with its page. A click (or Enter) opens the page at the right spot and makes the setting glow. It also understands everyday words (potion, herb, ore, mob, nameplate, chat…)."
+     ]
+    },
     {
      "v": "0.57.0",
      "d": "20/12/2026",
@@ -77,18 +89,6 @@
      "en": [
       "Gathering glow: the big ball of light above the object is gone. It came from unused layers of the effect: left without a size, the game drew them at their image size. They are now truly hidden, and every layer always has a size.",
       "/eui glow also reports what the glow draws (visible layers and their size), to quickly understand an odd display."
-     ]
-    },
-    {
-     "v": "0.54.1",
-     "d": "20/12/2026",
-     "fr": [
-      "Lueur de récolte : les monstres ne brillent plus. Un voleur qui vise un monstre pour lui faire les poches passe aussi par la touche « Interagir », et la lueur s'allumait dessus. Elle ne s'allume plus que sur les objets du monde (plantes, filons, coffres, bouchon, objets de quête), jamais sur un monstre, un PNJ ou un joueur.",
-      "La lueur garde sa taille quelle que soit l'échelle des barres du jeu : plus de grosse boule blanche."
-     ],
-     "en": [
-      "Gathering glow: monsters no longer glow. A rogue aiming at a monster to pick its pocket also goes through the Interact key, and the glow lit up on it. It now only lights up world objects (herbs, veins, chests, bobber, quest objects), never a monster, NPC or player.",
-      "The glow keeps its size whatever the game's nameplate scale: no more big white ball."
      ]
     }
    ]
