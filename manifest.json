@@ -75,16 +75,16 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.7.0",
+   "version": "4.8.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.7.0.zip",
-   "size": 1620198,
-   "sha256": "2a42100843f4a09b837f7d609e3f0aea27c7ce608337b86d6bbdb8665078518d"
+   "file": "FarmCoach-4.8.0.zip",
+   "size": 1624271,
+   "sha256": "187e5377d2be0e3ceb164dd916d37078a6c8f7d6d6a757a4daac0c9c2ef5231b"
   },
   {
    "folder": "TightLines",
