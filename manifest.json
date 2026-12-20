@@ -6,16 +6,16 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.39.3",
+   "version": "0.40.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.39.3.zip",
-   "size": 2296913,
-   "sha256": "7d0deab92271ae7a8295562bf02eab16a0995461117da7b2eb40394cfd12b5a9"
+   "file": "EvinciaUI-0.40.0.zip",
+   "size": 2305955,
+   "sha256": "0e4420930eea485bbfdc21ca39c9fdf453767b0ae2bec64288e56532e0cc8858"
   },
   {
    "folder": "Evincia",
@@ -211,16 +211,16 @@
     "StickyFingers"
    ],
    "name": "Sticky Fingers",
-   "version": "0.3.0",
+   "version": "0.4.0",
    "icon": "stickyfingers.png",
    "tagfr": "Voleur",
    "tagen": "Rogue",
    "col": "#FFE66B",
    "fr": "Le vol à la tire devient un métier : contrats et curiosités.",
    "en": "Pickpocketing becomes a trade: contracts and curios.",
-   "file": "StickyFingers-0.3.0.zip",
-   "size": 1735209,
-   "sha256": "628a2b1192bf2d46494a12bb5ea4879357604508b7f16fc1b9a499c00fe59b94"
+   "file": "StickyFingers-0.4.0.zip",
+   "size": 1740344,
+   "sha256": "41a3fee6f038be74dfb5783f7a00fb392bdb56eb15b914277352468a9fd31477"
   },
   {
    "folder": "FelPact",
