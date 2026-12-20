@@ -6,16 +6,16 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.44.2",
+   "version": "0.45.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.44.2.zip",
-   "size": 2339928,
-   "sha256": "8826d9c5f1251d70f53fcc10e267e3bbcecf577c9dd5e5c383d128a6b04e541c"
+   "file": "EvinciaUI-0.45.0.zip",
+   "size": 2342776,
+   "sha256": "d1bcaa47f9fefd91774bed9203b0724da9f1b828429945135a5e70fc82e38eda"
   },
   {
    "folder": "Evincia",
@@ -109,16 +109,16 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.10.6",
+   "version": "0.11.0",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.10.6.zip",
-   "size": 1084812,
-   "sha256": "f292b44abccfcc81afcb456bbb03a169d63f6979890c54b0b62bac337599057b"
+   "file": "CozyCamp-0.11.0.zip",
+   "size": 1085107,
+   "sha256": "7adb50a0fc2b829a8353325ffbec599ebeb7df263e768b22523981b3212f1446"
   },
   {
    "folder": "ScenicRoute",
