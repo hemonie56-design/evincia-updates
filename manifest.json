@@ -15,7 +15,91 @@
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
    "file": "EvinciaUI-0.54.0.zip",
    "size": 2551049,
-   "sha256": "03369afeae8403337ea686837eb6f76097a56f47a8d1664811578aaf8f012447"
+   "sha256": "03369afeae8403337ea686837eb6f76097a56f47a8d1664811578aaf8f012447",
+   "changes": [
+    {
+     "v": "0.54.0",
+     "d": "20/12/2026",
+     "fr": [
+      "Lueur de récolte, nouveau style « Auto » (par défaut) : chaque sorte d'objet a son effet. Des lucioles qui flottent sur les plantes, des éclats d'étoile qui scintillent sur les filons, deux comètes qui tournent autour des coffres, un réticule de quatre chevrons sur les objets de quête, une onde douce sous le bouchon.",
+      "Trois nouveaux styles à choisir pour tout : Orbite (les comètes), Réticule et Lucioles. Les styles Éclat, Sceau et Colonne restent pour qui aime le spectaculaire.",
+      "Les effets « Auto » sont plus fins : une petite flaque de lumière au sol, l'effet posé sur le corps de l'objet, une naissance plus discrète."
+     ],
+     "en": [
+      "Gathering glow, new \"Auto\" style (default): each kind of object gets its own effect. Fireflies drifting over herbs, twinkling star glints on ore veins, two comets circling chests, a four-chevron reticle on quest objects, a soft ripple under the bobber.",
+      "Three new styles you can use for everything: Orbit (the comets), Reticle and Fireflies. Radiance, Sigil and Beam stay for those who like it showy.",
+      "The \"Auto\" effects are finer: a small pool of light on the ground, the effect sitting on the object's body, a subtler entrance."
+     ]
+    },
+    {
+     "v": "0.53.0",
+     "d": "20/12/2026",
+     "fr": [
+      "Lueur de récolte refaite. Elle se pose au pied de l'objet, comme un disque de lumière vu de biais, au lieu de flotter sous l'icône du jeu. Une gerbe de lumière la fait naître quand tu vises un nouvel objet.",
+      "Six styles au choix (Options > Lueur de récolte) : Éclat (sceau runique qui tourne, ondes, colonne de lumière, étincelles, par défaut), Sceau, Colonne, Orbite (orbes qui tournent autour), Étincelles et Discret. « Voir l'aperçu » les montre au milieu de l'écran.",
+      "Nouveau réglage : hauteur de la lueur, pour la caler au pied des plantes et des filons selon ta caméra.",
+      "Les couleurs ont du relief : le cœur et les étincelles sont plus clairs que le halo. Une plante que ta compétence ne permet pas encore de cueillir reste grise et plus pâle."
+     ],
+     "en": [
+      "Gathering glow redone. It now sits at the object's foot, like a disc of light seen at an angle, instead of floating under the game's icon. A burst of light marks each newly targeted object.",
+      "Six styles to choose from (Options > Gathering glow): Radiance (turning rune sigil, ripples, light beam, sparkles, default), Sigil, Beam, Orbit (orbs circling around), Sparkles and Subtle. \"Show the preview\" plays them in the middle of the screen.",
+      "New setting: glow height, to set it at the foot of herbs and veins for your camera.",
+      "Colours have depth: the core and sparkles are lighter than the halo. A herb your skill can't gather yet stays grey and dimmer."
+     ]
+    },
+    {
+     "v": "0.52.0",
+     "d": "20/12/2026",
+     "fr": [
+      "Nouveau : bouton potion, toujours à portée, même en combat. Clic : la meilleure potion de soins de tes sacs pour ton niveau (sinon ta pierre de soins). Clic droit : la meilleure potion de mana. Maj+clic : la pierre de soins d'abord. Il affiche le nombre restant et la recharge, et se place à gauche de ton cadre de joueur (glisse-le pour le déplacer). Raccourcis dans Raccourcis > Addons > Evincia UI.",
+      "Lueur de récolte : elle ne saute plus. Elle reste accrochée au même endroit tant que tu vises le même objet, apparaît et disparaît en fondu, et ne clignote plus quand la visée se perd une fraction de seconde.",
+      "Sacs : ils ne sont plus vides quand on les ouvre en combat. Les cases sont préparées hors combat, dès la connexion et après chaque changement."
+     ],
+     "en": [
+      "New: potion button, always at hand, even in combat. Click: the best healing potion in your bags for your level (or your healthstone). Right click: the best mana potion. Shift+click: healthstone first. It shows how many are left and the cooldown, and sits left of your player frame (drag to move it). Key bindings in Key Bindings > AddOns > Evincia UI.",
+      "Gathering glow: no more jumping. It stays anchored as long as you aim at the same object, fades in and out, and no longer flickers when the aim is lost for a split second.",
+      "Bags: no longer empty when opened in combat. Slots are prepared out of combat, at login and after every change."
+     ]
+    },
+    {
+     "v": "0.51.10",
+     "d": "20/12/2026",
+     "fr": [
+      "Lueur de récolte, la vraie cause (trouvée grâce à /eui bug) : sur WoW Forever, le jeu répond « rien n'est visé » quand on vise une plante ou un filon, alors que son nom et sa barre sont bien là. La lueur se fiait à cette réponse et se cachait. Elle regarde maintenant le nom et l'identifiant de l'objet visé.",
+      "Les noms sont comparés sans accents : « Eglantine » (nom du client) est bien reconnue comme « Églantine »."
+     ],
+     "en": [
+      "Gathering glow, the real cause (found thanks to /eui bug): on WoW: Forever, the game says \"nothing is targeted\" when you aim at a herb or vein, while its name and nameplate are there. The glow trusted that answer and hid itself. It now checks the targeted object's name and ID instead.",
+      "Names are compared without accents: \"Eglantine\" (as the client spells it) is recognised as \"Églantine\"."
+     ]
+    },
+    {
+     "v": "0.51.9",
+     "d": "20/12/2026",
+     "fr": [
+      "/eui bug (ou /eui rapport) : une fenêtre avec un rapport prêt à copier. Versions du jeu et de tous les addons Evincia, autres addons chargés, modules coupés, erreurs Lua de la session (avec l'endroit où elles se produisent), actions bloquées par le jeu, et ce que voient la lueur et la tête de mort à cet instant. Le texte est déjà sélectionné : Ctrl+C, puis colle-le sur le Discord (#bugs) ou dans la discussion."
+     ],
+     "en": [
+      "/eui bug (or /eui report): a window with a ready-to-copy report. Game and Evincia addon versions, other loaded addons, disabled modules, this session's Lua errors (with where they happen), actions blocked by the game, and what the glow and the skull see right now. The text is already selected: Ctrl+C, then paste it on the Discord (#bugs) or in chat."
+     ]
+    },
+    {
+     "v": "0.51.8",
+     "d": "20/12/2026",
+     "fr": [
+      "Lueur de récolte : elle ne s'affichait pas sur WoW Forever. Le jeu y donne un numéro de fichier au lieu du nom du curseur, l'objet était classé « autre » et caché. Les plantes et filons sont maintenant aussi reconnus à leur nom (Pacifique, Feuillargent, Filon de cuivre…), et tout objet du monde visé brille, au pire en couleur neutre.",
+      "La lueur se place sous l'icône que le jeu pose sur l'objet, et elle est plus visible : plus grande, plus lumineuse, avec une ombre douce dessous pour ressortir sur un sol clair (herbe sèche, sable, neige).",
+      "Seuls les monstres morts et les PNJ sont ignorés, plus les objets que le jeu marque mal.",
+      "/eui lueur : ce que voit l'addon sur l'objet visé (nom, sorte, réglages du ciblage doux)."
+     ],
+     "en": [
+      "Gathering glow: it did not show on WoW: Forever. The game gives a file number instead of the cursor name there, so the object was filed as \"other\" and hidden. Herbs and veins are now also recognised by name (Peacebloom, Silverleaf, Copper Vein…), and any targeted world object glows, in a neutral colour at worst.",
+      "The glow sits under the icon the game puts on the object, and it is easier to see: bigger, brighter, with a soft shadow underneath so it stands out on light ground (dry grass, sand, snow).",
+      "Only dead monsters and NPCs are ignored, no longer objects the game labels wrongly.",
+      "/eui lueur (or /eui glow): what the addon sees on the targeted object (name, kind, soft-target settings)."
+     ]
+    }
+   ]
   },
   {
    "folder": "Evincia",
@@ -32,7 +116,79 @@
    "en": "Enables the right addons for your class and role.",
    "file": "Evincia-2.4.1.zip",
    "size": 502439,
-   "sha256": "73547519a1269eae73bd744be512dfc66bc41ad92a97dd72ea85e21cd4938db2"
+   "sha256": "73547519a1269eae73bd744be512dfc66bc41ad92a97dd72ea85e21cd4938db2",
+   "changes": [
+    {
+     "v": "2.4.1",
+     "d": "19/12/2026",
+     "fr": [
+      "La carte d'Evincia UI porte sa nouvelle icône."
+     ],
+     "en": [
+      "The Evincia UI card shows its new icon."
+     ]
+    },
+    {
+     "v": "2.4.0",
+     "d": "19/12/2026",
+     "fr": [
+      "Nouveau membre de la famille : Evincia UI, l'interface complète (cadres du joueur et de la cible, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer). Sa carte apparaît en premier dans la suite.",
+      "La fenêtre de la suite s'agrandit pour accueillir une cinquième rangée de cartes."
+     ],
+     "en": [
+      "New family member: Evincia UI, the complete interface (player and target frames, minimap, info bar, two themes, an editor to move everything). Its card comes first in the suite.",
+      "The suite window is taller to fit a fifth row of cards."
+     ]
+    },
+    {
+     "v": "2.3.2",
+     "d": "19/12/2026",
+     "fr": [
+      "Visites guidées : après le choix du rôle, chaque addon actif présente sa courte visite, une par une, dans la même fenêtre. « Tout passer » les ferme toutes ; /visite les relance. Il n'y a plus de limite de deux fenêtres par connexion."
+     ],
+     "en": [
+      "Guided tours: after the role choice, each active addon shows its short tour, one at a time, in the same window. \"Skip all\" closes them all; /visite replays them. The limit of two windows per login is gone."
+     ]
+    },
+    {
+     "v": "2.3.1",
+     "d": "19/12/2026",
+     "fr": [
+      "« Valider et recharger » : les addons cochés ou décochés sont maintenant bien enregistrés avant le rechargement (le jeu les oubliait). Si le jeu refuse de recharger tout seul, Evincia te dit de taper /reload."
+     ],
+     "en": [
+      "\"Confirm and reload\": ticked and unticked addons are now properly saved before the reload (the game used to forget them). If the game refuses to reload by itself, Evincia tells you to type /reload."
+     ]
+    },
+    {
+     "v": "2.3.0",
+     "d": "19/12/2026",
+     "fr": [
+      "Chef d'orchestre : à la connexion, les fenêtres d'accueil de tes addons (choix du rôle, lettre de The Red Thread, tutoriel de Farm Coach, Carnet du jour) s'ouvrent une par une, deux au plus par connexion. Le choix du rôle passe toujours en premier ; les autres attendent la connexion suivante.",
+      "Les annonces de tous les addons de la famille s'empilent dans une seule colonne au lieu de se recouvrir.",
+      "En donjon, ce qui ne sert pas au combat se range tout seul : suivi de The Red Thread, médaillon de Tight Lines, bouton météo de Scenic Route. Tout revient à la sortie.",
+      "Chaque addon continue de fonctionner seul : ces réglages sont embarqués dans chacun, Evincia n'est pas obligatoire.",
+      "Le Carnet d'Aventure et Farm Coach ont leur médaillon peint dans la fenêtre d'Evincia."
+     ],
+     "en": [
+      "Conductor: at login, your addons' welcome windows (role choice, The Red Thread's letter, Farm Coach's tutorial, the Carnet's daily page) now open one at a time, two at most per login. The role choice always comes first; the others wait for the next login.",
+      "Notices from every addon of the family stack in a single column instead of overlapping.",
+      "In dungeons, whatever is useless in a fight tucks itself away: The Red Thread's tracker, Tight Lines' medallion, Scenic Route's weather button. Everything comes back when you leave.",
+      "Every addon still works on its own: these rules ship inside each of them, Evincia is not required.",
+      "Carnet d'Aventure and Farm Coach now have their painted medallion in the Evincia window."
+     ]
+    },
+    {
+     "v": "2.2.0",
+     "d": "19/12/2026",
+     "fr": [
+      "Nouveau membre de la famille : Fel Pact, le grimoire vivant du démoniste. Il s'active tout seul sur tes démonistes."
+     ],
+     "en": [
+      "New family member: Fel Pact, the warlock's living grimoire. It turns on by itself for your warlocks."
+     ]
+    }
+   ]
   },
   {
    "folder": "DuoQuest",
@@ -49,7 +205,75 @@
    "en": "Your quest route, solo or as a duo.",
    "file": "DuoQuest-2.23.1.zip",
    "size": 2351527,
-   "sha256": "f2748612a2244a3d37339f252b1dd583e4fe50bcb198350ccd5cb73e2dc78053"
+   "sha256": "f2748612a2244a3d37339f252b1dd583e4fe50bcb198350ccd5cb73e2dc78053",
+   "changes": [
+    {
+     "v": "2.23.1",
+     "d": "20/12/2026",
+     "fr": [
+      "Combat : le suivi de quêtes ne se redimensionne plus en plein combat quand il porte un bouton d'objet de quête. Le jeu bloquait ces changements (« action bloquée : DuoQuestTracker:SetHeight… ») ; ils sont faits à la sortie du combat."
+     ],
+     "en": [
+      "Combat: the quest tracker no longer resizes mid-fight while it carries a quest item button. The game blocked those changes (\"action blocked: DuoQuestTracker:SetHeight…\"); they now happen when the fight ends."
+     ]
+    },
+    {
+     "v": "2.23.0",
+     "d": "20/12/2026",
+     "fr": [
+      "Base de quêtes mise à jour avec la dernière QuestieDB pour WoW Forever (19/12/2026) : plus de 300 corrections depuis la version précédente, quêtes, PNJ, objets et traductions. 6 114 quêtes. Les noms d'objets sont maintenant en français.",
+      "Quêtes sur les monstres : les quêtes qui se lancent avec un objet lâché par des monstres ont leur propre repère sur la carte (« ! » orange avec un sac), posé là où vivent ces monstres. L'infobulle dit quel objet, quels monstres le lâchent avec leur niveau, et comment lancer la quête. Case « Quêtes sur les monstres (objet) » dans le filtre de la carte."
+     ],
+     "en": [
+      "Quest database updated with the latest QuestieDB for WoW Forever (19/12/2026): over 300 fixes since the previous version, quests, NPCs, items and translations. 6,114 quests. Item names are now in French on French clients.",
+      "Quests from monsters: quests started by an item dropped by monsters have their own map marker (orange \"!\" with a bag), placed where those monsters live. The tooltip says which item, which monsters drop it with their level, and how to start the quest. \"Quests from monster drops\" box in the map filter."
+     ]
+    },
+    {
+     "v": "2.22.0",
+     "d": "20/12/2026",
+     "fr": [
+      "Compatible UnrealWorld : avec cette carte installée, les repères de DuoQuest (quêtes, objectifs, découvertes, ton duo, ta balise) passent par HereBeDragons, comme ceux de Questie ou HandyNotes. UnrealWorld les reprend et les garde à leur place quand tu zoomes. Sans UnrealWorld, rien ne change."
+     ],
+     "en": [
+      "UnrealWorld compatible: with that map installed, DuoQuest's markers (quests, objectives, discoveries, your duo partner, your beacon) go through HereBeDragons, like Questie's or HandyNotes'. UnrealWorld picks them up and keeps them in place as you zoom. Without UnrealWorld, nothing changes."
+     ]
+    },
+    {
+     "v": "2.21.1",
+     "d": "20/12/2026",
+     "fr": [
+      "Minimap : sur WoW Forever, les « ? » des quêtes à rendre apparaissaient en double (celui du jeu et celui de DuoQuest, juste à côté). DuoQuest laisse maintenant le jeu les afficher seul sur la minimap ; la carte du monde ne change pas. Sur Classic, rien ne change."
+     ],
+     "en": [
+      "Minimap: on WoW Forever, the \"?\" of quests to turn in showed twice (the game's and DuoQuest's, right next to it). DuoQuest now lets the game show them alone on the minimap; the world map is unchanged. On Classic, nothing changes."
+     ]
+    },
+    {
+     "v": "2.21.0",
+     "d": "20/12/2026",
+     "fr": [
+      "Les quêtes sur la carte, sans Questie : la carte du monde et la minimap montrent maintenant les quêtes à prendre (« ! »), les quêtes finies à rendre (« ? ») et les endroits où avancent tes objectifs (rond : monstre, losange : objet à ramasser, carré : chose à utiliser), avec une couleur par quête. L'infobulle donne la quête, son niveau, le PNJ et la ligne d'objectif ; un clic pose la flèche vers le point.",
+      "Le bouton en bas à gauche de la carte choisit ce qui s'affiche : quêtes à prendre, à rendre, objectifs, quêtes de bas niveau (grises, décochées au départ), minimap. /duo quetes coupe ou remet tout.",
+      "Aucun calcul tant que ton journal ne change pas : un monstre tué ne redessine rien. Avec Questie installé, cette partie reste éteinte."
+     ],
+     "en": [
+      "Quests on the map, without Questie: the world map and the minimap now show quests to pick up (\"!\"), finished quests to turn in (\"?\") and the places where your objectives progress (circle: monster, diamond: item to loot, square: thing to use), with one colour per quest. The tooltip gives the quest, its level, the NPC and the objective line; a click sets the arrow to the point.",
+      "The button at the bottom left of the map chooses what shows: quests to pick up, to turn in, objectives, low-level quests (grey, off by default), minimap. /duo quetes turns it all off or on.",
+      "Nothing is computed while your quest log does not change: a kill redraws nothing. With Questie installed, this part stays off."
+     ]
+    },
+    {
+     "v": "2.20.7",
+     "d": "20/12/2026",
+     "fr": [
+      "Fluidité : le calcul du plan de route ne fige plus le jeu. Avec un gros journal (30 étapes et plus, à deux), chaque recalcul prenait plus de 150 ms, et il se relançait à chaque monstre tué ou objet ramassé. Il ne se relance plus que si le trajet change vraiment (quête prise ou rendue, objectif terminé, déplacement), et il s'arrête au bout de quelques millisecondes en gardant le meilleur ordre trouvé. Ouvrir l'onglet Plan lance toujours un calcul complet."
+     ],
+     "en": [
+      "Smoothness: the route plan calculation no longer freezes the game. With a large quest log (30 stops and more, as a duo), each recalculation took over 150 ms, and it restarted on every kill or pickup. It now only restarts when the route really changes (quest picked up or turned in, objective completed, movement), and it stops after a few milliseconds, keeping the best order found. Opening the Plan tab still runs a full calculation."
+     ]
+    }
+   ]
   },
   {
    "folder": "CarnetAventure",
@@ -67,7 +291,73 @@
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
    "file": "CarnetAventure-12.31.2.zip",
    "size": 37513758,
-   "sha256": "e43f012e2a12d752a90f72b17db25aa8d43ce2d1322de444432795271a94b184"
+   "sha256": "e43f012e2a12d752a90f72b17db25aa8d43ce2d1322de444432795271a94b184",
+   "changes": [
+    {
+     "v": "12.31.2",
+     "d": "19/12/2026",
+     "fr": [
+      "Compagnon : il était trop imposant à l'écran, il est environ un quart plus petit. Avec Evincia UI, il suit aussi la taille choisie pour les addons de la famille. Le réglage « Taille du compagnon » reste disponible."
+     ],
+     "en": [
+      "Companion: it was too imposing on screen, it is about a quarter smaller. With Evincia UI, it also follows the size chosen for the family's addons. The \"Companion size\" setting is still there."
+     ]
+    },
+    {
+     "v": "12.31.1",
+     "d": "19/12/2026",
+     "fr": [
+      "Visite guidée : une courte visite de l'addon, à jour, s'affiche une fois après l'installation. Avec d'autres addons Evincia, les visites s'enchaînent une par une dans la même fenêtre ; « Tout passer » les ferme toutes, et /visite les relance."
+     ],
+     "en": [
+      "Guided tour: a short, up-to-date tour of the addon shows once after install. With other Evincia addons, tours follow one another in the same window; \"Skip all\" closes them all, and /visite replays them."
+     ]
+    },
+    {
+     "v": "12.31.0",
+     "d": "19/12/2026",
+     "fr": [
+      "Avec les autres addons Evincia : les fenêtres d'accueil s'ouvrent une par une au lieu de s'empiler à la connexion. Le Carnet du jour et la liste des nouveautés attendent leur tour (deux fenêtres au plus par connexion).",
+      "Première installation : la liste des nouveautés ne s'ouvre plus toute seule (elle reste dans /ca nouveautes). Le message « Nouveau client détecté » n'apparaît plus sur WoW Forever.",
+      "Puzzles : les images passent dans un format compressé. L'addon pèse 22 Mo de moins, sans rien perdre à l'écran."
+     ],
+     "en": [
+      "With the other Evincia addons: welcome windows now open one at a time instead of piling up at login. The Carnet's daily page and the what's-new list wait their turn (two windows at most per login).",
+      "First install: the what's-new list no longer opens by itself (it is still in /ca news). The \"New client detected\" message no longer shows on WoW Forever.",
+      "Puzzles: the images now use a compressed format. The addon is 22 MB lighter, with nothing lost on screen."
+     ]
+    },
+    {
+     "v": "12.30.2",
+     "d": "19/12/2026",
+     "fr": [
+      "Donjons, étoiles « au complet » et « express » : elles se gagnent maintenant même quand un boss tombe après le boss final (par exemple Fairbanks tué après Whitemane à la Cathédrale écarlate), mesurées à l'heure de ce dernier boss. À la Cathédrale, la mort de Whitemane compte aussi Mograine, qu'elle ne fait apparaître qu'une fois tombé. Merci à ohnoto pour son signalement."
+     ],
+     "en": [
+      "Dungeons, \"full clear\" and \"express\" stars: you now earn them even when a boss falls after the final boss (e.g. Fairbanks killed after Whitemane in the Scarlet Cathedral), timed at that last boss. In the Cathedral, Whitemane's death also counts Mograine, since she only shows up once he has fallen. Thanks to ohnoto for the report."
+     ]
+    },
+    {
+     "v": "12.30.1",
+     "d": "17/12/2026",
+     "fr": [
+      "Jeu de cartes, expéditions de donjon : les 12 boss finaux ont leur portrait peint (Taragaman, VanCleef, Mutanus, Arugal, Bazil Thredd, Aku'mai, Thermaplugg, Charlga Trancheflanc, Whitemane, Amnennar, Archaedas et Chef Ukorz), sur les tuiles, le chemin, en combat et sur leur carte."
+     ],
+     "en": [
+      "Card game, dungeon expeditions: all 12 final bosses now have a painted portrait (Taragaman, VanCleef, Mutanus, Arugal, Bazil Thredd, Aku'mai, Thermaplugg, Charlga Razorflank, Whitemane, Amnennar, Archaedas and Chief Ukorz), on the tiles, the path, in the fight and on their card."
+     ]
+    },
+    {
+     "v": "12.30.0",
+     "d": "17/12/2026",
+     "fr": [
+      "Jeu de cartes (idée d'ohnoto) : nouvel onglet « Donjons » dans les Aventures de zone. Douze expéditions de donjon, des Mortemines à Zul'Farrak : tu affrontes les vrais boss de l'instance un par un avec ton deck, jusqu'au dernier (VanCleef, Mutanus, Arugal…). PV pleins à chaque combat, une défaite fait seulement retenter le combat, et le boss final vaincu une première fois rejoint ta collection (+150 Éclats). Elles s'ouvrent après 3, 5 puis 7 aventures terminées."
+     ],
+     "en": [
+      "Card game (ohnoto's idea): new \"Dungeons\" tab in Zone adventures. Twelve dungeon expeditions, from the Deadmines to Zul'Farrak: face the dungeon's real bosses one by one with your deck, all the way to the last (VanCleef, Mutanus, Arugal…). Full HP every fight, a loss only means retrying that fight, and the final boss joins your collection the first time you beat it (+150 Shards). They open after 3, 5 then 7 finished adventures."
+     ]
+    }
+   ]
   },
   {
    "folder": "FarmCoach",
@@ -84,7 +374,115 @@
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
    "file": "FarmCoach-4.8.0.zip",
    "size": 1624271,
-   "sha256": "187e5377d2be0e3ceb164dd916d37078a6c8f7d6d6a757a4daac0c9c2ef5231b"
+   "sha256": "187e5377d2be0e3ceb164dd916d37078a6c8f7d6d6a757a4daac0c9c2ef5231b",
+   "changes": [
+    {
+     "v": "4.8.0",
+     "d": "20/12/2026",
+     "fr": [
+      "Nouvel onglet « Rentables » dans « Où farmer ? » (/fc rentables) : tes farms classés en or de l'heure. Valeur moyenne d'un cadavre d'après ton butin et les prix (HV ou marchand, selon ton réglage), multipliée par ton rythme de tués mesuré (60 par heure tant qu'il n'est pas connu). Estimation prudente sous 15 cadavres pour qu'un coup de chance ne fasse pas la tête du classement.",
+      "Point de couleur sur chaque farm : orange sous 5 cadavres, jaune jusqu'à 14, vert clair jusqu'à 49, vert au-delà. Case « Seulement ceux qui donnent de l'XP ».",
+      "« À tester » : les matériaux qui se vendent le mieux à ton HV, lâchés par un monstre proche de ton niveau dont tu ne connais pas encore le taux. Clic : balise vers le monstre.",
+      "Niveaux colorés comme dans le jeu (gris sans XP, vert, jaune, orange, rouge) dans les camps et les listes de monstres. L'infobulle d'un camp donne ton or de l'heure quand tu l'as déjà farmé.",
+      "Correctif : Farm Coach n'écoute plus le journal de combat quand le jeu le réserve à son interface (pas de fenêtre « action bloquée »). Les tués se comptent par la mort de la cible ou d'une barre de nom et par les cadavres fouillés.",
+      "Idées inspirées de GoldScout ; code propre à Farm Coach, aucune donnée reprise."
+     ],
+     "en": [
+      "New \"Best gold\" tab in \"Where to farm?\" (/fc rentables): your farms ranked by gold per hour. Average corpse value from your loot and prices (AH or vendor, per your setting), times your measured kill pace (60 per hour until known). Cautious estimate under 15 corpses so one lucky drop doesn't top the list.",
+      "Color dot per farm: orange under 5 corpses, yellow up to 14, light green up to 49, green beyond. \"Only farms that give XP\" toggle.",
+      "\"Worth testing\": the materials selling best on your AH, dropped by a monster near your level whose rate you don't know yet. Click: beacon to the monster.",
+      "Levels colored like in the game (gray no XP, green, yellow, orange, red) in camps and monster lists. A camp's tooltip shows your gold per hour once you've farmed it.",
+      "Fix: Farm Coach no longer listens to the combat log when the game reserves it for its own UI (no \"action blocked\" window). Kills are counted from the death of your target or a nameplate and from looted corpses.",
+      "Ideas inspired by GoldScout; Farm Coach's own code, no data taken."
+     ]
+    },
+    {
+     "v": "4.7.0",
+     "d": "20/12/2026",
+     "fr": [
+      "Nouvelle fenêtre « Où farmer ? », ouverte depuis l'onglet Spots ou par /fc chercher.",
+      "Chercher : tape « lin », « cuivre », « feuillargent »… Farm Coach dit quels monstres lâchent l'objet (niveau, zone, distance si c'est ta zone), quelles plantes, quels filons ou quels coffres le donnent, et ce que tu en as ramassé toi-même. Ta zone et ton niveau passent en premier. Pour les étoffes et les cuirs, un repère de niveau.",
+      "Camps : les camps de monstres de ton niveau (au moins 10 points d'apparition), les plus proches d'abord, avec ce qu'ils lâchent. Boutons pour monter ou descendre de niveau et pour n'afficher que ta zone.",
+      "Mes monstres : tes tués et ton butin par monstre, avec ton pourcentage de chance mesuré. Le nombre de tués s'affiche à gauche de la barre de nom et dans l'infobulle du monstre.",
+      "Objectifs : « tuer 30 fois ce monstre », « avoir 20 minerais de cuivre », « tuer 50 monstres ». Un petit suivi à droite de l'écran (déplaçable, clic droit pour ouvrir la liste), un son quand c'est atteint.",
+      "Un clic sur un monstre, un camp ou une zone pose une balise : la flèche de DuoQuest si tu l'as, sinon le repère de la carte du jeu.",
+      "Données tirées de QuestieDB pour WoW Forever (1 816 objets, 2 846 monstres, 2 273 camps). Idées inspirées de Blackthornes Farmer, code et données propres à Farm Coach.",
+      "/fc où tout seul garde son conseil dans le chat ; /fc où cuivre ouvre la recherche. /fc camps, /fc monstres, /fc objectifs ouvrent l'onglet."
+     ],
+     "en": [
+      "New \"Where to farm?\" window, opened from the Spots tab or with /fc search.",
+      "Search: type \"linen\", \"copper\", \"silverleaf\"… Farm Coach tells you which monsters drop the item (level, zone, distance in your zone), which herbs, veins or chests give it, and what you looted yourself. Your zone and level come first. Cloth and leather get a level hint.",
+      "Camps: monster camps at your level (10+ spawn points), nearest first, with what they drop. Buttons to go up or down in level and to show your zone only.",
+      "My monsters: your kills and loot per monster, with your measured drop chance. The kill count shows left of the nameplate and in the monster's tooltip.",
+      "Goals: \"kill this monster 30 times\", \"have 20 copper ore\", \"kill 50 monsters\". A small tracker on the right of the screen (movable, right-click opens the list), a sound when reached.",
+      "Clicking a monster, camp or zone sets a beacon: DuoQuest's arrow if you have it, otherwise the game's map pin.",
+      "Data from QuestieDB for WoW Forever (1,816 items, 2,846 monsters, 2,273 camps). Ideas inspired by Blackthornes Farmer; Farm Coach's own code and data.",
+      "/fc where alone keeps its chat advice; /fc where copper opens the search. /fc camps, /fc mobs, /fc goals open the tab."
+     ]
+    },
+    {
+     "v": "4.6.0",
+     "d": "20/12/2026",
+     "fr": [
+      "Le panneau de l'hôtel des ventes a maintenant quatre onglets : Vendre, Courses, Enchères, Affaires. Un bouton « Farm Coach » sur la fenêtre de l'HV, à côté de ses onglets, le montre ou le cache.",
+      "Affaires : après un scan complet, Farm Coach liste ce qui est en vente moins cher que le prix du marchand (à racheter pour le revendre au PNJ) et l'équipement vert ou bleu dont les composants de désenchantement valent plus que son prix. Gain estimé par ligne, détail des composants dans l'infobulle, clic pour chercher l'objet à l'HV.",
+      "Courses : des listes d'objets à acheter. Écris un nom (ou « 20 Étoffe de soie »), ou fais Maj+clic sur un objet pendant la saisie. « Chercher les prix » donne le prix le plus bas, la quantité en vente et le coût total de la liste. Plusieurs listes, gardées d'une session à l'autre.",
+      "Enchères : « Vérifier mes enchères » lit tes enchères en cours et compare chaque prix au moins cher des autres vendeurs. Les enchères dépassées passent en tête ; un clic en annule une, « Annuler la suivante » les enchaîne (un clic par annulation, c'est le jeu qui l'impose).",
+      "Rien n'est acheté tout seul. /fc courses, /fc encheres, /fc affaires ouvrent directement l'onglet."
+     ],
+     "en": [
+      "The auction house panel now has four tabs: Sell, Shopping, Auctions, Deals. A \"Farm Coach\" button on the AH window, next to its tabs, shows or hides it.",
+      "Deals: after a full scan, Farm Coach lists what is for sale below the vendor price (buy it and sell it to an NPC) and green or blue gear whose disenchanting materials are worth more than its price. Estimated gain per row, material breakdown in the tooltip, click to look the item up at the AH.",
+      "Shopping: lists of items to buy. Type a name (or \"20 Silk Cloth\"), or shift-click an item while typing. \"Look up prices\" gives the lowest price, the quantity for sale and the list's total cost. Several lists, kept between sessions.",
+      "Auctions: \"Check my auctions\" reads your current auctions and compares each price with the cheapest from other sellers. Undercut auctions come first; a click cancels one, \"Cancel the next one\" chains them (one click per cancel, the game requires it).",
+      "Nothing is bought by itself. /fc courses, /fc encheres, /fc affaires open the tab directly."
+     ]
+    },
+    {
+     "v": "4.5.0",
+     "d": "20/12/2026",
+     "fr": [
+      "Hôtel des ventes de WoW Forever : le panneau « À vendre à l'HV » fonctionne enfin. Farm Coach n'apprenait les prix que sur l'ancienne interface d'HV ; sur la nouvelle il ne voyait rien et ne proposait donc rien. Il lit maintenant chaque résultat de recherche (matières, objets, liste « Parcourir »).",
+      "Scanner mes sacs : un bouton cherche à l'HV le prix de chaque sorte d'objet de tes sacs, en quelques secondes. Il se lance aussi tout seul à l'ouverture de l'HV pour les objets dont le prix a plus de 2 heures (case « scan auto »).",
+      "Scan complet : un bouton lit toute la liste de l'HV et note le prix le plus bas de chaque objet. Ces prix servent aussi aux infobulles et au conseil de farm.",
+      "Le panneau reste affiché à l'ouverture de l'HV même sans rien à proposer, et dit pourquoi : objets sans prix connu, objets qui valent mieux au marchand, objets sans enchère en cours.",
+      "Un scan ne fait que lire des prix : rien n'est acheté ni mis en vente. /fc vente scan, /fc vente complet, /fc vente stop, /fc vente auto."
+     ],
+     "en": [
+      "WoW Forever auction house: the \"To sell at the AH\" panel finally works. Farm Coach only learned prices on the old AH interface; on the new one it saw nothing and so suggested nothing. It now reads every search result (commodities, items, the Browse list).",
+      "Scan my bags: a button looks up the AH price of each kind of item in your bags, in a few seconds. It also runs by itself when the AH opens, for items whose price is over 2 hours old (\"auto scan\" checkbox).",
+      "Full scan: a button reads the whole AH list and records each item's lowest price. These prices also feed the tooltips and the farming advice.",
+      "The panel stays shown when the AH opens even with nothing to suggest, and says why: items with no known price, items better sold to the vendor, items with no auction up.",
+      "A scan only reads prices: nothing is bought or listed. /fc vente scan, /fc vente complet, /fc vente stop, /fc vente auto."
+     ]
+    },
+    {
+     "v": "4.4.4",
+     "d": "19/12/2026",
+     "fr": [
+      "Visite guidée : une courte visite de l'addon, à jour, s'affiche une fois après l'installation. Avec d'autres addons Evincia, les visites s'enchaînent une par une dans la même fenêtre ; « Tout passer » les ferme toutes, et /visite les relance.",
+      "Le tutoriel complet ne s'ouvre plus tout seul à la première connexion : la visite courte le remplace, et il reste disponible avec /fc tuto."
+     ],
+     "en": [
+      "Guided tour: a short, up-to-date tour of the addon shows once after install. With other Evincia addons, tours follow one another in the same window; \"Skip all\" closes them all, and /visite replays them.",
+      "The full tutorial no longer opens by itself at first login: the short tour replaces it, and it is still available with /fc tuto."
+     ]
+    },
+    {
+     "v": "4.4.3",
+     "d": "19/12/2026",
+     "fr": [
+      "Annonces : quand d'autres addons Evincia sont installés, les annonces de tous s'empilent dans une seule colonne en haut de l'écran, au lieu de se recouvrir.",
+      "Tutoriel de bienvenue : avec d'autres addons Evincia, il attend son tour au lieu de s'ouvrir par-dessus leurs fenêtres d'accueil (deux fenêtres au plus par connexion).",
+      "Le message « Nouveau client détecté » n'apparaît plus sur WoW Forever."
+     ],
+     "en": [
+      "Notices: when other Evincia addons are installed, everyone's notices now stack in a single column at the top of the screen instead of overlapping.",
+      "Welcome tutorial: with other Evincia addons, it now waits its turn instead of opening on top of their welcome windows (two windows at most per login).",
+      "The \"New client detected\" message no longer shows on WoW Forever."
+     ]
+    }
+   ]
   },
   {
    "folder": "TightLines",
@@ -101,7 +499,95 @@
    "en": "Fishing in one gesture, with a whole game on top.",
    "file": "TightLines-0.11.4.zip",
    "size": 3840777,
-   "sha256": "96794d7852f6239265c6a3856c52924d6b198d455643adc5a7a61d5b7c32194c"
+   "sha256": "96794d7852f6239265c6a3856c52924d6b198d455643adc5a7a61d5b7c32194c",
+   "changes": [
+    {
+     "v": "0.11.4",
+     "d": "19/12/2026",
+     "fr": [
+      "Correction du message « TightLines a été bloqué à cause d'une action qui n'est utilisable que par l'IU de Blizzard », qui s'affichait en combat (monstre tué, niveau gagné). Les repères de l'addon sur la carte du monde ne passent plus par le mécanisme officiel de la carte, qui en était la cause ; ils s'affichent comme avant."
+     ],
+     "en": [
+      "Fixed the \"TightLines has been blocked from an action only available to the Blizzard UI\" message that showed in combat (mob killed, level gained). The addon's world map markers no longer go through the map's official mechanism, which caused it; they look the same as before."
+     ]
+    },
+    {
+     "v": "0.11.3",
+     "d": "19/12/2026",
+     "fr": [
+      "Correction : le message « TightLines a été bloqué à cause d'une action qui n'est utilisable que par l'IU de Blizzard » ne s'affiche plus en combat. Il venait des épingles de l'addon sur la carte du monde."
+     ],
+     "en": [
+      "Fix: the \"TightLines has been blocked from an action only available to the Blizzard UI\" message no longer shows in combat. It came from the addon's pins on the world map."
+     ]
+    },
+    {
+     "v": "0.11.2",
+     "d": "19/12/2026",
+     "fr": [
+      "Visite guidée : une courte visite de l'addon, à jour, s'affiche une fois après l'installation. Avec d'autres addons Evincia, les visites s'enchaînent une par une dans la même fenêtre ; « Tout passer » les ferme toutes, et /visite les relance."
+     ],
+     "en": [
+      "Guided tour: a short, up-to-date tour of the addon shows once after install. With other Evincia addons, tours follow one another in the same window; \"Skip all\" closes them all, and /visite replays them."
+     ]
+    },
+    {
+     "v": "0.11.1",
+     "d": "19/12/2026",
+     "fr": [
+      "Annonces : quand d'autres addons Evincia sont installés, les annonces de tous s'empilent dans une seule colonne en haut de l'écran, au lieu de se recouvrir.",
+      "En donjon, le médaillon se range tout seul et revient à la sortie. Si tu équipes ta canne, le ponton s'ouvre comme d'habitude."
+     ],
+     "en": [
+      "Notices: when other Evincia addons are installed, everyone's notices now stack in a single column at the top of the screen instead of overlapping.",
+      "In dungeons, the medallion tucks itself away and comes back when you leave. If you equip your pole, the dock opens as usual."
+     ]
+    },
+    {
+     "v": "0.11.0",
+     "d": "17/12/2026",
+     "fr": [
+      "Nouvel onglet Guide : ton métier pas à pas. Il dit où tu en es (Apprenti, Compagnon, Expert, Artisan) et la prochaine étape, avec ce qu'il te manque (points de pêche, niveau) : le maître de pêche pour Compagnon, le livre « Expert Fishing - The Bass and You » de Old Man Heming à Baie-du-Butin pour Expert (il te dit aussi quand le livre est déjà dans tes sacs), Nat Pagle et ses 4 poissons rares pour Artisan. Le bouton « Repère sur la carte » ouvre la carte du monde avec un point sur le bon PNJ.",
+      "Maîtres de pêche : ceux de ta zone d'abord, puis ceux de ta faction, puis les neutres (Baie-du-Butin, et les deux de Zephras). Un clic pose le repère. Pour ceux de Zephras, Tight Lines retient leur place la première fois que tu les cibles.",
+      "Quêtes de pêche de ta faction, avec leur état (disponible, en cours, faite, niveau requis) : la canne de la famille Blump à Auberdine, la canne FC-5000 de Katoom dans les Hinterlands, et le chemin vers Nat Pagle. Survole une quête pour le détail, clique pour le repère.",
+      "Bancs et débris flottants : le Guide liste ceux qu'on croise dans ta zone d'après Classic et ce qu'ils donnent. Passe la souris sur un banc ou un débris : Tight Lines le note sur ta carte du monde (point poisson), avec le nombre de fois où tu l'as vu et tes prises dedans. Les bancs revenant aux mêmes endroits, la carte devient ta carte des bons coins. Canne en main, une annonce te dit « Banc repéré » ou « Le banc est revenu ».",
+      "Historique : une prise faite dans un banc est marquée « banc ».",
+      "Le carnet est un peu plus large pour loger ses 8 onglets.",
+      "/tight guide ouvre l'onglet ; /tight bancs masque ou remet les bancs sur la carte."
+     ],
+     "en": [
+      "New Guide tab: your craft step by step. It shows where you stand (Apprentice, Journeyman, Expert, Artisan) and the next step, with what you still need (skill points, level): the fishing trainer for Journeyman, Old Man Heming's \"Expert Fishing - The Bass and You\" in Booty Bay for Expert (it also tells you when the book is already in your bags), Nat Pagle and his 4 rare fish for Artisan. The \"Show on map\" button opens the world map with a marker on the right NPC.",
+      "Fishing trainers: the ones in your zone first, then your faction's, then the neutral ones (Booty Bay, and the two on Zephras). One click sets the waypoint. For the Zephras trainers, Tight Lines remembers their spot the first time you target them.",
+      "Your faction's fishing quests, with their state (available, in progress, done, level needed): the Blump family pole in Auberdine, Katoom's FC-5000 pole in the Hinterlands, and the road to Nat Pagle. Hover a quest for details, click for the waypoint.",
+      "Pools and floating debris: the Guide lists the ones found in your zone according to Classic and what they give. Hover a pool or debris: Tight Lines marks it on your world map (fish dot), with how many times you saw it and your catches in it. Pools come back to the same spots, so the map becomes your map of good spots. With the pole in hand, a notice says \"Pool spotted\" or \"The pool is back\".",
+      "History: a catch from a pool is marked \"pool\".",
+      "The log is a bit wider to fit its 8 tabs.",
+      "/tight guide opens the tab; /tight pools hides or shows pools on the map."
+     ]
+    },
+    {
+     "v": "0.10.0",
+     "d": "17/12/2026",
+     "fr": [
+      "Nouvel onglet Eaux : la collection de la zone où tu es. Les poissons qu'on y trouve d'après Classic, ceux que tu y as déjà pris (en couleur) et ceux qui te manquent (en gris), avec une barre « 4 / 6 espèces ». Le bouton « Autres zones » passe en revue toutes les zones où tu as pêché. Dans les zones nouvelles de Forever (Zephras…), la liste se remplit avec ce que tu y pêches.",
+      "Nouvelle espèce pour la zone : une annonce « Nouveau à Zephras : … · Collection de la zone 4 / 6 ».",
+      "Poissons du moment : le Vivaneau nageoire-de-nuit ne mord que la nuit (18 h – 6 h, heure du royaume), le Saumon écaille-de-soleil que le jour, le Calmar d'hiver du 23 septembre au 20 mars, le Bar d'été le reste de l'année. L'onglet Eaux dit ce qui mord maintenant et dans combien de temps le reste mordra. Quand la nuit tombe ou que le jour se lève, une annonce te prévient si un de ces poissons mord dans ta zone (/tight moment pour la couper).",
+      "Objectif sous la jauge : une fois les contrats du jour remplis, il indique les espèces qui te manquent ici et qui mordent maintenant, avant la maîtrise de la zone.",
+      "Tes meilleurs créneaux : d'après ton historique, les 3 endroits et moments de la journée (matin, après-midi, soir, nuit) où tu sors le plus de kilos à l'heure.",
+      "Ta collection par zone se remplit tout de suite avec ton historique et tes espèces déjà prises.",
+      "/tight eaux ouvre directement l'onglet."
+     ],
+     "en": [
+      "New Waters tab: the collection for the zone you are in. The fish found there according to Classic, the ones you already caught there (in colour) and the ones you are missing (in grey), with a \"4 / 6 species\" bar. The \"Other zones\" button goes through every zone you have fished. In Forever's new zones (Zephras…), the list fills up with what you catch there.",
+      "New species for the zone: a \"New in Zephras: … · Zone collection 4 / 6\" notice.",
+      "Fish of the moment: Nightfin Snapper only bites at night (6 pm – 6 am, realm time), Sunscale Salmon only by day, Winter Squid from September 23 to March 20, Summer Bass the rest of the year. The Waters tab says what bites now and how long until the rest does. When night falls or day breaks, a notice tells you if one of these fish bites in your zone (/tight moment to turn it off).",
+      "Goal under the flair bar: once the daily contracts are done, it shows the species you are missing here that bite right now, before zone mastery.",
+      "Your best times: from your history, the 3 places and times of day (morning, afternoon, evening, night) where you land the most kilos per hour.",
+      "Your zone collections fill up right away from your history and the species you already caught.",
+      "/tight waters opens the tab directly."
+     ]
+    }
+   ]
   },
   {
    "folder": "CozyCamp",
@@ -118,7 +604,69 @@
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
    "file": "CozyCamp-0.11.3.zip",
    "size": 1086323,
-   "sha256": "e9eeab6d596299c4f4176e56157efe8200e0f4acb3bb33322776fa033f4d9f02"
+   "sha256": "e9eeab6d596299c4f4176e56157efe8200e0f4acb3bb33322776fa033f4d9f02",
+   "changes": [
+    {
+     "v": "0.11.3",
+     "d": "20/12/2026",
+     "fr": [
+      "Sac de couchage : un personnage sans sac affichait quand même le losange « SAC ! ». Se coucher dans le sac de quelqu'un d'autre (ton duo) suffisait à faire croire à l'addon que ce personnage en avait un. Maintenant, seuls comptent : un sac dans tes sacs, un sac que tu as posé toi-même, ou /cozy sac oui (sac en banque)."
+     ],
+     "en": [
+      "Sleeping bag: a character with no bag still showed the \"BAG !\" diamond. Lying in someone else's bag (your duo partner's) was enough for the addon to think this character had one. Now only these count: a bag in your bags, a bag you placed yourself, or /cozy bag on (bag in the bank)."
+     ]
+    },
+    {
+     "v": "0.11.2",
+     "d": "20/12/2026",
+     "fr": [
+      "Sac de couchage : couché dans un sac, son losange reste affiché même au maximum (+3 %), avec le temps restant."
+     ],
+     "en": [
+      "Sleeping bag: while lying in a bag, its diamond stays shown even at the maximum (+3%), with the time left."
+     ]
+    },
+    {
+     "v": "0.11.1",
+     "d": "20/12/2026",
+     "fr": [
+      "Sac de couchage : le losange n'apparaissait pas quand tu étais couché. Il se montre maintenant dès que tu poses ton sac et que le jeu te met au repos, ou quand l'effet du sac est sur toi, avec le compte à rebours de la minute à rester couché. Ton sac est aussi reconnu à son nom dans tes sacs (Forever a ses propres objets), et retenu dès que tu en as profité une fois."
+     ],
+     "en": [
+      "Sleeping bag: the diamond did not show while you were lying down. It now shows as soon as you place your bag and the game marks you as resting, or when the bag's effect is on you, with the countdown of the minute to stay down. Your bag is also recognised by its name in your bags (Forever has its own items), and remembered once you have used it."
+     ]
+    },
+    {
+     "v": "0.11.0",
+     "d": "20/12/2026",
+     "fr": [
+      "Nourriture : elle ne s'étale plus toute seule à l'écran quand le rappel « Bien nourri » revient. Seul le losange s'affiche ; passe la souris dessus et ta nourriture apparaît au-dessus, clique pour manger. Elle se range quand la souris s'en va. L'ancien comportement reste possible : options, « Afficher ma nourriture quand le rappel revient », ou /cozy nourriture auto."
+     ],
+     "en": [
+      "Food: it no longer spreads across the screen by itself when the \"Well Fed\" reminder comes back. Only the diamond shows; hover it and your food appears above, click to eat. It tucks away when the mouse leaves. The old behaviour is still there: options, \"Show my food when the reminder comes back\", or /cozy food auto."
+     ]
+    },
+    {
+     "v": "0.10.6",
+     "d": "20/12/2026",
+     "fr": [
+      "Losanges : la rangée « Ton sac et tes objets de camp » et les annonces s'affichent bien au-dessus de leur losange. Quand les losanges n'avaient pas la même taille que le reste de l'écran (réglage de taille, ou Evincia UI), elles partaient sur le côté."
+     ],
+     "en": [
+      "Diamonds: the \"Your bag and camp objects\" row and the notices now show right above their diamond. When the diamonds were not the same size as the rest of the screen (size setting, or Evincia UI), they drifted sideways."
+     ]
+    },
+    {
+     "v": "0.10.5",
+     "d": "19/12/2026",
+     "fr": [
+      "Visite guidée : une courte visite de l'addon, à jour, s'affiche une fois après l'installation. Avec d'autres addons Evincia, les visites s'enchaînent une par une dans la même fenêtre ; « Tout passer » les ferme toutes, et /visite les relance."
+     ],
+     "en": [
+      "Guided tour: a short, up-to-date tour of the addon shows once after install. With other Evincia addons, tours follow one another in the same window; \"Skip all\" closes them all, and /visite replays them."
+     ]
+    }
+   ]
   },
   {
    "folder": "ScenicRoute",
@@ -135,7 +683,75 @@
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
    "file": "ScenicRoute-0.10.0.zip",
    "size": 1009165,
-   "sha256": "fca456831a6dee827028e157b8bd8bb221bea24362afecef4a8e1a7c6b7719f5"
+   "sha256": "fca456831a6dee827028e157b8bd8bb221bea24362afecef4a8e1a7c6b7719f5",
+   "changes": [
+    {
+     "v": "0.10.0",
+     "d": "20/12/2026",
+     "fr": [
+      "Belvédères : la caméra ne part plus toute seule quand tu t'arrêtes sur un belvédère. L'invitation s'affiche en haut de l'écran, et c'est ton clic dessus qui lance le panorama. Pour revenir à l'ancien fonctionnement : /scenic panorama auto.",
+      "Belvédères : si tu te remets à marcher pendant le panorama, il s'arrête tout de suite et la caméra revient à sa place."
+     ],
+     "en": [
+      "Viewpoints: the camera no longer takes off on its own when you stop on a viewpoint. The invitation shows at the top of the screen, and clicking it starts the panorama. To get the old behaviour back: /scenic panorama auto.",
+      "Viewpoints: if you start walking during the panorama, it stops at once and the camera comes back."
+     ]
+    },
+    {
+     "v": "0.9.9",
+     "d": "19/12/2026",
+     "fr": [
+      "Correction du message « ScenicRoute a été bloqué à cause d'une action qui n'est utilisable que par l'IU de Blizzard », qui s'affichait en combat (monstre tué, niveau gagné). Les repères de l'addon sur la carte du monde ne passent plus par le mécanisme officiel de la carte, qui en était la cause ; ils s'affichent comme avant."
+     ],
+     "en": [
+      "Fixed the \"ScenicRoute has been blocked from an action only available to the Blizzard UI\" message that showed in combat (mob killed, level gained). The addon's world map markers no longer go through the map's official mechanism, which caused it; they look the same as before."
+     ]
+    },
+    {
+     "v": "0.9.8",
+     "d": "19/12/2026",
+     "fr": [
+      "Correction : le message « ScenicRoute a été bloqué à cause d'une action qui n'est utilisable que par l'IU de Blizzard » ne s'affiche plus en combat. Il venait des épingles de l'addon sur la carte du monde."
+     ],
+     "en": [
+      "Fix: the \"ScenicRoute has been blocked from an action only available to the Blizzard UI\" message no longer shows in combat. It came from the addon's pins on the world map."
+     ]
+    },
+    {
+     "v": "0.9.7",
+     "d": "19/12/2026",
+     "fr": [
+      "Visite guidée : une courte visite de l'addon, à jour, s'affiche une fois après l'installation. Avec d'autres addons Evincia, les visites s'enchaînent une par une dans la même fenêtre ; « Tout passer » les ferme toutes, et /visite les relance."
+     ],
+     "en": [
+      "Guided tour: a short, up-to-date tour of the addon shows once after install. With other Evincia addons, tours follow one another in the same window; \"Skip all\" closes them all, and /visite replays them."
+     ]
+    },
+    {
+     "v": "0.9.6",
+     "d": "19/12/2026",
+     "fr": [
+      "Annonces : quand d'autres addons Evincia sont installés, les annonces de tous s'empilent dans une seule colonne en haut de l'écran, au lieu de se recouvrir.",
+      "En donjon, le bouton météo se range tout seul et revient à la sortie."
+     ],
+     "en": [
+      "Notices: when other Evincia addons are installed, everyone's notices now stack in a single column at the top of the screen instead of overlapping.",
+      "In dungeons, the weather button tucks itself away and comes back when you leave."
+     ]
+    },
+    {
+     "v": "0.9.5",
+     "d": "17/12/2026",
+     "fr": [
+      "Belvédère : la caméra ne s'incline plus vers l'horizon. Au bord d'une falaise ou contre une pente, le sol la bloquait : elle restait collée à ton visage, puis finissait à la verticale au-dessus de toi. Elle recule et tourne autour de toi, puis revient exactement à sa place.",
+      "Le repère d'un belvédère passe en doré dès que tu le découvres, même si la carte était déjà ouverte ou à sa prochaine ouverture."
+     ],
+     "en": [
+      "Viewpoint: the camera no longer tilts towards the horizon. On a cliff edge or against a slope, the ground blocked it: it stayed close to your face, then ended straight above you. It now pulls back and circles around you, then returns exactly to where it was.",
+      "A viewpoint's marker turns gold as soon as you discover it, whether the map was open or the next time you open it."
+     ]
+    }
+   ]
   },
   {
    "folder": "RedThread",
@@ -152,7 +768,79 @@
    "en": "A secret investigation across Azeroth, on the real map.",
    "file": "RedThread-0.8.4.zip",
    "size": 1703383,
-   "sha256": "49d92c185ac315aa0624f14dff4a45d9ee42e4c0bb1665a7a0591608743e7df9"
+   "sha256": "49d92c185ac315aa0624f14dff4a45d9ee42e4c0bb1665a7a0591608743e7df9",
+   "changes": [
+    {
+     "v": "0.8.4",
+     "d": "19/12/2026",
+     "fr": [
+      "Correction, la vraie cette fois, du message « RedThread a été bloqué à cause d'une action qui n'est utilisable que par l'IU de Blizzard ». Sur WoW Forever, le journal de combat est réservé au jeu, et The Red Thread s'y abonnait sans vérifier. Il ne le fait plus ; les victoires sont comptées par le message d'expérience et la mort de ta cible."
+     ],
+     "en": [
+      "Fixed, for real this time, the \"RedThread has been blocked from an action only available to the Blizzard UI\" message. On WoW Forever the combat log is reserved for the game, and The Red Thread subscribed to it without checking. It no longer does; kills are counted from the experience message and your target's death."
+     ]
+    },
+    {
+     "v": "0.8.3",
+     "d": "19/12/2026",
+     "fr": [
+      "Correction du message « RedThread a été bloqué à cause d'une action qui n'est utilisable que par l'IU de Blizzard », qui s'affichait en combat (monstre tué, niveau gagné). Les repères de l'addon sur la carte du monde ne passent plus par le mécanisme officiel de la carte, qui en était la cause ; ils s'affichent comme avant."
+     ],
+     "en": [
+      "Fixed the \"RedThread has been blocked from an action only available to the Blizzard UI\" message that showed in combat (mob killed, level gained). The addon's world map markers no longer go through the map's official mechanism, which caused it; they look the same as before."
+     ]
+    },
+    {
+     "v": "0.8.2",
+     "d": "19/12/2026",
+     "fr": [
+      "Correction : le message « RedThread a été bloqué à cause d'une action qui n'est utilisable que par l'IU de Blizzard » ne s'affiche plus en combat. Il venait des épingles de l'addon sur la carte du monde."
+     ],
+     "en": [
+      "Fix: the \"RedThread has been blocked from an action only available to the Blizzard UI\" message no longer shows in combat. It came from the addon's pins on the world map."
+     ]
+    },
+    {
+     "v": "0.8.1",
+     "d": "19/12/2026",
+     "fr": [
+      "La première lettre attend son tour : avec d'autres addons Evincia, elle ne s'ouvre plus par-dessus leurs fenêtres d'accueil (deux fenêtres au plus par connexion).",
+      "En donjon, le suivi se range tout seul et revient à la sortie.",
+      "Le suivi se place par défaut plus bas, sous celui du Carnet d'Aventure, au lieu de le recouvrir. Si tu l'avais déjà déplacé, il garde ta place."
+     ],
+     "en": [
+      "The first letter waits its turn: with other Evincia addons, it no longer opens on top of their welcome windows (two windows at most per login).",
+      "In dungeons, the tracker tucks itself away and comes back when you leave.",
+      "The tracker's default spot is lower, below the Carnet d'Aventure's tracker instead of covering it. If you had already moved it, it keeps your spot."
+     ]
+    },
+    {
+     "v": "0.8.0",
+     "d": "17/12/2026",
+     "fr": [
+      "Décisions jouées en jeu : « Montrer le sceau au premier garde » t'envoie vraiment voir un garde (approche-toi d'un garde ou d'une sentinelle et cible-le) ; la suite du récit n'arrive qu'à ce moment-là. Même chose à la fin de l'acte pour porter le manifeste à la garde de Hurlevent ou d'Orgrimmar. Tu peux changer d'avis avec « Décider » tant que tu n'y es pas allé.",
+      "Journal : tourne les pages ! En relisant une page du récit, « < » et « > » passent à la page d'avant ou d'après. La toute première lettre est désormais la première page du récit.",
+      "Journal : une ligne de récit trop longue ne déborde plus sur la colonne de l'enquête."
+     ],
+     "en": [
+      "Decisions played in the world: \"Show the seal to the first guard\" really sends you to a guard (walk up to a guard or a sentinel and target them); the story goes on only then. Same at the end of the act to take the manifest to the Stormwind or Orgrimmar guard. You can change your mind with \"Decide\" until you have gone.",
+      "Journal: turn the pages! When reading a story page again, \"<\" and \">\" go to the previous or next page. The very first letter is now the first page of the story.",
+      "Journal: a long story line no longer spills over the investigation column."
+     ]
+    },
+    {
+     "v": "0.7.4",
+     "d": "17/12/2026",
+     "fr": [
+      "Bouton sur la minicarte (le sceau noir) : clic pour rouvrir le suivi, clic droit pour le journal, Maj + clic pour le point sur la carte. Au survol, ton objectif du moment. Glisse-le pour le déplacer ; /fil bouton pour le cacher ou le remettre.",
+      "/fil aide liste toutes les commandes."
+     ],
+     "en": [
+      "Minimap button (the black seal): click to reopen the tracker, right-click for the journal, Shift + click for the map waypoint. Hover to see your current objective. Drag it to move it; /fil button to hide or show it.",
+      "/fil help lists every command."
+     ]
+    }
+   ]
   },
   {
    "folder": "TankRadar",
@@ -169,7 +857,75 @@
    "en": "Threat on every mob, at a glance.",
    "file": "TankRadar-1.12.4.zip",
    "size": 143608,
-   "sha256": "870c8ee91b7459465be6fcdf74543012f7afd28b790cd0244263b29fda86e548"
+   "sha256": "870c8ee91b7459465be6fcdf74543012f7afd28b790cd0244263b29fda86e548",
+   "changes": [
+    {
+     "v": "1.12.4",
+     "d": "20/12/2026",
+     "fr": [
+      "Avec les barres de monstres d'Evincia UI, l'emblème de menace se pose sous la barre et son incantation, au lieu de la recouvrir."
+     ],
+     "en": [
+      "With Evincia UI's mob bars, the threat emblem sits below the bar and its cast, instead of covering it."
+     ]
+    },
+    {
+     "v": "1.12.3",
+     "d": "19/12/2026",
+     "fr": [
+      "Visite guidée : une courte visite de l'addon, à jour, s'affiche une fois après l'installation. Avec d'autres addons Evincia, les visites s'enchaînent une par une dans la même fenêtre ; « Tout passer » les ferme toutes, et /visite les relance."
+     ],
+     "en": [
+      "Guided tour: a short, up-to-date tour of the addon shows once after install. With other Evincia addons, tours follow one another in the same window; \"Skip all\" closes them all, and /visite replays them."
+     ]
+    },
+    {
+     "v": "1.12.2",
+     "d": "19/12/2026",
+     "fr": [
+      "Annonces : quand d'autres addons Evincia sont installés, les annonces de tous s'empilent dans une seule colonne en haut de l'écran, au lieu de se recouvrir."
+     ],
+     "en": [
+      "Notices: when other Evincia addons are installed, everyone's notices now stack in a single column at the top of the screen instead of overlapping."
+     ]
+    },
+    {
+     "v": "1.12.1",
+     "d": "17/12/2026",
+     "fr": [
+      "Compatible WoW Forever 1.60.2 et Classic Era : l'addon se déclare pour les deux versions de Forever (1.60.1 et 1.60.2) et pour Classic Era, et a été vérifié sur un client Classic."
+     ],
+     "en": [
+      "Compatible with WoW Forever 1.60.2 and Classic Era: the addon now declares both Forever versions (1.60.1 and 1.60.2) and Classic Era, and was checked on a Classic client."
+     ]
+    },
+    {
+     "v": "1.12.0",
+     "d": "10/12/2026",
+     "fr": [
+      "Donjons : nouveau correctif contre les « ? ». Quand le jeu cache le détail de la menace, Tank Radar lit maintenant l'état de menace simple, que le jeu laisse souvent visible : bouclier vert (tu l'as), orange (tu vas la perdre), griffes rouges et nom de la cible (sur un équipier). Le pourcentage reste indisponible en donjon.",
+      "Si même cet état est caché, une petite barre d'état remplace le « ? » (pleine = sur toi). /radar sante indique ce qui a été lu (« état simple lu » et « affichage en donjon »)."
+     ],
+     "en": [
+      "Dungeons: another fix for the \"?\". When the game hides the threat details, Tank Radar now reads the simple threat state, which the game often leaves visible: green shield (you have it), orange (you're about to lose it), red claws and the target's name (on a group member). The percentage stays unavailable in dungeons.",
+      "If even that state is hidden, a small state bar replaces the \"?\" (full = on you). /radar health shows what was read (\"simple state read\" and \"dungeon display\")."
+     ]
+    },
+    {
+     "v": "1.11.0",
+     "d": "06/12/2026",
+     "fr": [
+      "Donjons : fini les « ? » sur tous les monstres. En donjon, le jeu cache la menace aux addons ; Tank Radar ne pouvait plus rien lire et marquait chaque monstre d'un point d'interrogation. Il laisse maintenant le jeu choisir lui-même l'emblème : bouclier vert quand le monstre te cible, griffes rouges et nom de sa cible sinon.",
+      "Si le jeu ne permet pas cet affichage, une petite barre verte montre ta menace sur chaque monstre (pleine = il est sur toi), avec le nom de sa cible. /radar sante indique l'affichage utilisé (« affichage en donjon »).",
+      "En donjon, le pourcentage, le poursuivant, « FRAGILE » et la croix rose du soigneur restent indisponibles : le jeu ne donne pas ces valeurs."
+     ],
+     "en": [
+      "Dungeons: no more \"?\" on every mob. In dungeons the game hides threat from addons; Tank Radar could not read anything and marked every mob with a question mark. It now lets the game pick the emblem itself: green shield when the mob targets you, red claws and its target's name otherwise.",
+      "If the game does not allow that display, a small green bar shows your threat on each mob (full = it is on you), with its target's name. /radar health tells which display is used (\"dungeon display\").",
+      "In dungeons, the percentage, the chaser, \"SLIPPING\" and the healer's pink cross stay unavailable: the game does not give those values."
+     ]
+    }
+   ]
   },
   {
    "folder": "ManaBreak",
@@ -186,7 +942,81 @@
    "en": "One button: tells the group and drinks your best water.",
    "file": "ManaBreak-1.10.2.zip",
    "size": 69599,
-   "sha256": "02337b61cb3b3df48fa888bb367d28a1594234adb72a28d8de425b6c09b7d8d4"
+   "sha256": "02337b61cb3b3df48fa888bb367d28a1594234adb72a28d8de425b6c09b7d8d4",
+   "changes": [
+    {
+     "v": "1.10.2",
+     "d": "19/12/2026",
+     "fr": [
+      "Visite guidée : une courte visite de l'addon, à jour, s'affiche une fois après l'installation. Avec d'autres addons Evincia, les visites s'enchaînent une par une dans la même fenêtre ; « Tout passer » les ferme toutes, et /visite les relance."
+     ],
+     "en": [
+      "Guided tour: a short, up-to-date tour of the addon shows once after install. With other Evincia addons, tours follow one another in the same window; \"Skip all\" closes them all, and /visite replays them."
+     ]
+    },
+    {
+     "v": "1.10.1",
+     "d": "19/12/2026",
+     "fr": [
+      "Annonces : quand d'autres addons Evincia sont installés, les annonces de tous s'empilent dans une seule colonne en haut de l'écran, au lieu de se recouvrir."
+     ],
+     "en": [
+      "Notices: when other Evincia addons are installed, everyone's notices now stack in a single column at the top of the screen instead of overlapping."
+     ]
+    },
+    {
+     "v": "1.10.0",
+     "d": "17/12/2026",
+     "fr": [
+      "Ta regen de mana s'affiche maintenant au-dessus de l'icône, plus grande et lisible sur tous les fonds : « +30 mana/s » en temps réel, et en dessous « plein dans 14 s » (vert si ta boisson suffit, orange si elle finira avant).",
+      "Mesure plus juste : la mana remonte par à-coups (toutes les 2 s) ; Mana Break mesure d'un à-coup à l'autre, la valeur ne saute plus et se met à jour à chaque gain.",
+      "En combat, après un sort : « regen dans 3 s » (règle des 5 secondes), comme avant.",
+      "/mana sante indique maintenant si la mana est lisible, si l'option est cochée et la regen mesurée."
+     ],
+     "en": [
+      "Your mana regen now shows above the icon, bigger and readable on any background: \"+30 mana/s\" in real time, and below it \"full in 14 s\" (green if your drink is enough, orange if it runs out first).",
+      "More accurate: mana comes back in ticks (every 2 s); Mana Break measures from one tick to the next, so the value no longer jumps and updates on every gain.",
+      "In combat, after a spell: \"regen in 3 s\" (five-second rule), as before.",
+      "/mana health now tells whether your mana can be read, whether the option is on, and the measured regen."
+     ]
+    },
+    {
+     "v": "1.9.0",
+     "d": "15/12/2026",
+     "fr": [
+      "Règle des 5 secondes : en combat, après chaque sort qui coûte de la mana, l'icône affiche « regen 4 s », le temps qu'il reste avant que ta regen d'Esprit reparte. Pratique pour savoir quand t'arrêter de lancer. /mana 5s pour couper."
+     ],
+     "en": [
+      "Five-second rule: in combat, after every spell that costs mana, the icon shows \"regen 4 s\", the time left before your Spirit regen resumes. Handy to know when to stop casting. /mana fsr to turn it off."
+     ]
+    },
+    {
+     "v": "1.8.0",
+     "d": "15/12/2026",
+     "fr": [
+      "Hors combat, l'icône affiche à côté de la regen le temps qu'il te reste avant d'être plein (« +45/s 14 s »).",
+      "Pendant que tu bois, ce temps est vert si ta boisson suffit pour remonter à fond, orange si elle finira avant : tu sais tout de suite s'il faudra en reboire une.",
+      "/mana temps pour couper cet affichage."
+     ],
+     "en": [
+      "Out of combat, the icon shows next to your regen how long until you are full (\"+45/s 14 s\").",
+      "While you drink, that time is green if your drink is enough to fill up, orange if it will run out first: you know at once whether you will need another one.",
+      "/mana eta to turn this display off."
+     ]
+    },
+    {
+     "v": "1.7.0",
+     "d": "10/12/2026",
+     "fr": [
+      "Langue des annonces au groupe, au choix : français, anglais, allemand ou espagnol, quelle que soit la langue de ton jeu. Pratique dans un groupe d'anglophones : tape /mana en, puis /mana fr pour revenir. /mana langue passe à la suivante, /mana langue auto reprend celle du jeu. Aussi dans les options (Échap > Options > AddOns > Mana Break).",
+      "Seuls les messages envoyés au groupe changent de langue : ton interface et tes alertes restent dans la langue du jeu."
+     ],
+     "en": [
+      "Group announcements language, your pick: French, English, German or Spanish, whatever your game language. Handy in a group of English speakers: type /mana en, then /mana fr to switch back. /mana lang cycles to the next one, /mana lang auto goes back to the game language. Also in the options (Esc > Options > AddOns > Mana Break).",
+      "Only the messages sent to the group change language: your interface and alerts stay in the game language."
+     ]
+    }
+   ]
   },
   {
    "folder": "BeastMode",
@@ -203,7 +1033,75 @@
    "en": "Pet, ammo, tameable beasts, ready-made macros.",
    "file": "BeastMode-0.9.3.zip",
    "size": 543288,
-   "sha256": "ffc00389e08fddd10248f065d72cf3fc6a0e150ddc8c35c646c612adbf129e2b"
+   "sha256": "ffc00389e08fddd10248f065d72cf3fc6a0e150ddc8c35c646c612adbf129e2b",
+   "changes": [
+    {
+     "v": "0.9.3",
+     "d": "19/12/2026",
+     "fr": [
+      "Visite guidée : une courte visite de l'addon, à jour, s'affiche une fois après l'installation. Avec d'autres addons Evincia, les visites s'enchaînent une par une dans la même fenêtre ; « Tout passer » les ferme toutes, et /visite les relance."
+     ],
+     "en": [
+      "Guided tour: a short, up-to-date tour of the addon shows once after install. With other Evincia addons, tours follow one another in the same window; \"Skip all\" closes them all, and /visite replays them."
+     ]
+    },
+    {
+     "v": "0.9.2",
+     "d": "19/12/2026",
+     "fr": [
+      "Annonces : quand d'autres addons Evincia sont installés, les annonces de tous s'empilent dans une seule colonne en haut de l'écran, au lieu de se recouvrir."
+     ],
+     "en": [
+      "Notices: when other Evincia addons are installed, everyone's notices now stack in a single column at the top of the screen instead of overlapping."
+     ]
+    },
+    {
+     "v": "0.9.1",
+     "d": "17/12/2026",
+     "fr": [
+      "Compatible WoW Forever 1.60.2 et Classic Era : l'addon se déclare pour les deux versions de Forever (1.60.1 et 1.60.2) et pour Classic Era, et a été vérifié sur un client Classic."
+     ],
+     "en": [
+      "Compatible with WoW Forever 1.60.2 and Classic Era: the addon now declares both Forever versions (1.60.1 and 1.60.2) and Classic Era, and was checked on a Classic client."
+     ]
+    },
+    {
+     "v": "0.9.0",
+     "d": "06/12/2026",
+     "fr": [
+      "Beast Mode parle maintenant allemand et espagnol : fenêtre, fiche du familier, dressage, domptables, macros, barre du chasseur, rappels, options et messages. Le jeu choisit la langue tout seul (deDE, esES, esMX).",
+      "Sur un jeu allemand ou espagnol, Beast Mode reconnaît maintenant la famille du familier (Katze, Bär, Felino, Oso…) et ses régimes (Fleisch, Pescado…) : la bonne nourriture est choisie, comme en français et en anglais."
+     ],
+     "en": [
+      "Beast Mode now speaks German and Spanish: window, pet sheet, training, tameables, macros, hunter bar, reminders, options and messages. The game picks the language for you (deDE, esES, esMX).",
+      "On a German or Spanish client, Beast Mode now recognises your pet's family (Katze, Bär, Felino, Oso…) and its diets (Fleisch, Pescado…): the right food is picked, as in French and English."
+     ]
+    },
+    {
+     "v": "0.8.0",
+     "d": "06/12/2026",
+     "fr": [
+      "Compatibilité WoW Forever : la barre de tir automatique marche même quand le jeu cache l'identifiant des sorts. Beast Mode le lit alors dans l'identifiant du lancer, ou se fie au tir automatique en cours. Plus aucune comparaison avec une valeur cachée (qui pouvait provoquer une erreur à chaque tir).",
+      "Marque du chasseur : plus de faux rappel quand le jeu cache les effets posés sur ta cible. Le rappel ne vient que si la Marque est vraiment absente.",
+      "Options : la famille des addons du même auteur, en bas du panneau."
+     ],
+     "en": [
+      "WoW Forever compatibility: the Auto Shot bar works even when the game hides spell IDs. Beast Mode then reads it from the cast ID, or relies on the running Auto Shot. No more comparisons with hidden values (which could cause an error on every shot).",
+      "Hunter's Mark: no more false reminder when the game hides the effects on your target. The reminder only comes when the Mark is really missing.",
+      "Options: the family of addons by the same author, at the bottom of the panel."
+     ]
+    },
+    {
+     "v": "0.7.5",
+     "d": "29/11/2026",
+     "fr": [
+      "Carte du monde : les repères des bêtes pouvaient encore rester énormes après un zoom. Leur taille est maintenant recalculée en continu tant que la carte est ouverte."
+     ],
+     "en": [
+      "World map: beast markers could still stay huge after zooming. Their size is now recomputed continuously while the map is open."
+     ]
+    }
+   ]
   },
   {
    "folder": "StickyFingers",
@@ -220,7 +1118,99 @@
    "en": "Pickpocketing becomes a trade: contracts and curios.",
    "file": "StickyFingers-0.4.0.zip",
    "size": 1740344,
-   "sha256": "41a3fee6f038be74dfb5783f7a00fb392bdb56eb15b914277352468a9fd31477"
+   "sha256": "41a3fee6f038be74dfb5783f7a00fb392bdb56eb15b914277352468a9fd31477",
+   "changes": [
+    {
+     "v": "0.4.0",
+     "d": "20/12/2026",
+     "fr": [
+      "Marques : seulement sur les monstres qui ont des poches, c'est-à-dire les humanoïdes et les morts-vivants. Plus jamais sur les bêtes, démons, élémentaires, géants, dragons, machines ni bestioles. Le type est lu par son numéro (sûr dans toutes les langues). Quand le jeu le cache (combat, donjon), l'addon se sert de ce qu'il a déjà appris de ce monstre ; une bête reste reconnue à sa famille (loup, ours…). Un monstre inconnu n'a plus de marque par défaut : mieux vaut rien qu'une marque fausse. Chaque vol réussi ou « sans poches » est retenu pour la suite.",
+      "Marques plus grosses (34 au lieu de 22) avec un halo vert, repérables d'un coup d'œil.",
+      "Le suivi en camouflage est plus grand et plus lisible (texte plus gros)."
+     ],
+     "en": [
+      "Marks: only on mobs that have pockets, that is humanoids and undead. Never again on beasts, demons, elementals, giants, dragonkin, mechanicals or critters. The type is read by its number (safe in every language). When the game hides it (combat, dungeon), the addon uses what it already learned about that mob; a beast is still recognised by its family (wolf, bear…). An unknown mob gets no mark by default: better nothing than a wrong mark. Every successful pick or \"no pockets\" is remembered for later.",
+      "Bigger marks (34 instead of 22) with a green halo, easy to spot at a glance.",
+      "The stealth tracker is bigger and easier to read (larger text)."
+     ]
+    },
+    {
+     "v": "0.3.0",
+     "d": "19/12/2026",
+     "fr": [
+      "Marques sur les monstres : en camouflage, une marque apparaît au-dessus de la barre de vie des monstres à qui tu peux faire les poches. Elle se grise une fois la poche vidée, et revient quand la poche s'est remplie. /sf marques : en camouflage, toujours ou cachées.",
+      "Deux touches à régler dans les raccourcis du jeu (catégorie Addons, « Sticky Fingers ») : Vol à la tire et Assommer sur le monstre survolé, sans changer de cible. Sans monstre sous la souris, la touche vise ta cible. /sf touche rappelle où les régler.",
+      "L'addon apprend des messages du jeu : un monstre « sans poches » n'est plus marqué, un monstre « déjà détroussé » est grisé.",
+      "En donjon, où le type de créature est caché, la marque s'affiche par défaut."
+     ],
+     "en": [
+      "Marks on mobs: while stealthed, a mark shows above the health bar of mobs whose pockets you can pick. It greys out once the pocket is empty and comes back when the pocket has refilled. /sf marks: in stealth, always or hidden.",
+      "Two keys to set in the game's key bindings (AddOns category, \"Sticky Fingers\"): Pick Pocket and Sap on the mob under the mouse, without changing target. With no mob under the mouse, the key aims at your target. /sf key reminds you where to set them.",
+      "The addon learns from the game's messages: a mob with \"no pockets\" is no longer marked, an \"already pickpocketed\" mob is greyed.",
+      "In dungeons, where the creature type is hidden, the mark shows by default."
+     ]
+    },
+    {
+     "v": "0.2.2",
+     "d": "19/12/2026",
+     "fr": [
+      "Visite guidée : une courte visite de l'addon, à jour, s'affiche une fois après l'installation. Avec d'autres addons Evincia, les visites s'enchaînent une par une dans la même fenêtre ; « Tout passer » les ferme toutes, et /visite les relance."
+     ],
+     "en": [
+      "Guided tour: a short, up-to-date tour of the addon shows once after install. With other Evincia addons, tours follow one another in the same window; \"Skip all\" closes them all, and /visite replays them."
+     ]
+    },
+    {
+     "v": "0.2.1",
+     "d": "19/12/2026",
+     "fr": [
+      "Annonces : quand d'autres addons Evincia sont installés, les annonces de tous s'empilent dans une seule colonne en haut de l'écran, au lieu de se recouvrir.",
+      "Un mot d'accueil dans le chat à la première connexion de ton voleur : quoi faire et quelle commande taper."
+     ],
+     "en": [
+      "Notices: when other Evincia addons are installed, everyone's notices now stack in a single column at the top of the screen instead of overlapping.",
+      "A welcome line in chat the first time your rogue logs in: what to do and which command to type."
+     ]
+    },
+    {
+     "v": "0.2.0",
+     "d": "19/12/2026",
+     "fr": [
+      "Les Curiosités : 26 objets insolites, drôles ou précieux, qu'on ne trouve que dans certaines poches. Cinq vitrines (la Confrérie défias, le bric-à-brac kobold, les trésors gnolls, le cabinet des murlocs, les raretés de grand chemin) et une légende : la Bourse sans fond.",
+      "Cinq raretés, de Commun (1 poche sur 10 chez le bon ennemi) à Légendaire (1 sur 2000). Chaque curiosité a son petit texte. La première trouvée de chaque sorte donne de la réputation, une vitrine complète +100.",
+      "Nouvel onglet « Curiosités » : une vitrine de voleur peinte, chaque objet dans sa niche, la Bourse sans fond au centre entre les deux bougies. Les objets manquants sont des ombres ; au survol, où les chercher, ou quand et sur qui tu as trouvé le tien.",
+      "Les 26 curiosités ont leur illustration peinte.",
+      "Cibles juteuses : les ennemis qui t'ont donné des curiosités l'indiquent.",
+      "Nouvelle icône peinte."
+     ],
+     "en": [
+      "Curiosities: 26 odd, funny or precious items found only in certain pockets. Five showcases (Defias Brotherhood, kobold knick-knacks, gnoll treasures, the murloc cabinet, highway oddities) and one legend: the Bottomless Purse.",
+      "Five rarities, from Common (1 pocket in 10 on the right enemy) to Legendary (1 in 2000). Each curiosity has its own little text. The first of each kind gives reputation, a complete showcase +100.",
+      "New \"Curiosities\" tab: a painted thief's cabinet, each item in its niche, the Bottomless Purse in the middle between the two candles. Missing items are shadows; on hover, where to look, or when and from whom you found yours.",
+      "All 26 curiosities have their painted art.",
+      "Juicy targets: enemies that gave you curiosities now show it.",
+      "New painted icon."
+     ]
+    },
+    {
+     "v": "0.1.0",
+     "d": "19/12/2026",
+     "fr": [
+      "Première version, réservée aux voleurs. Le vol à la tire devient un métier : chaque poche faite est reconnue (le sort Vol à la tire, ou une fenêtre de butin ouverte en camouflage sur une cible vivante) et notée avec la victime, la zone, les pièces et les objets.",
+      "Trois contrats de la pègre chaque jour, adaptés à ton niveau. Ils ne comptent que dans le monde : en capitale, les gardes ne valent pas le risque.",
+      "Réputation de l'ombre : de Tire-laine à Prince des voleurs.",
+      "Le carnet du voleur (/sf) : Contrats et palmarès, Butin volé, Cibles juteuses et Bourse.",
+      "Un petit suivi qui n'apparaît qu'en camouflage, avec un rappel quand ta lame n'a pas de poison (dès le niveau 20)."
+     ],
+     "en": [
+      "First release, rogues only. Pickpocketing becomes a trade: every pocket you pick is recognised (the Pick Pocket spell, or a loot window opened from stealth on a living target) and logged with the victim, zone, coins and items.",
+      "Three underworld contracts every day, scaled to your level. They only count out in the world: in capital cities, guards aren't worth the risk.",
+      "Shadow reputation: from Cutpurse to Prince of Thieves.",
+      "The thief's ledger (/sf): Contracts and record, Stolen loot, Juicy targets and Purse.",
+      "A small tracker that only shows in stealth, with a reminder when your blade has no poison (from level 20)."
+     ]
+    }
+   ]
   },
   {
    "folder": "FelPact",
@@ -237,7 +1227,49 @@
    "en": "The warlock's living grimoire: demons, souls and pacts.",
    "file": "FelPact-0.1.1.zip",
    "size": 1632824,
-   "sha256": "69cbb26d6402878a88d985d4d7c39022a33acc60b2cae3fba765f560fa23e138"
+   "sha256": "69cbb26d6402878a88d985d4d7c39022a33acc60b2cae3fba765f560fa23e138",
+   "changes": [
+    {
+     "v": "0.1.1",
+     "d": "19/12/2026",
+     "fr": [
+      "Visite guidée : une courte visite de l'addon, à jour, s'affiche une fois après l'installation. Avec d'autres addons Evincia, les visites s'enchaînent une par une dans la même fenêtre ; « Tout passer » les ferme toutes, et /visite les relance."
+     ],
+     "en": [
+      "Guided tour: a short, up-to-date tour of the addon shows once after install. With other Evincia addons, tours follow one another in the same window; \"Skip all\" closes them all, and /visite replays them."
+     ]
+    },
+    {
+     "v": "0.1.0",
+     "d": "19/12/2026",
+     "fr": [
+      "Première version, réservée aux démonistes : le grimoire vivant du démoniste.",
+      "Les 8 démons ont leur portrait peint dans le grimoire. Nouvelle icône et nouvelle page de grimoire en fond.",
+      "Tes démons : chaque démon invoqué entre dans ton grimoire sous son vrai nom (Kurgath, Zirvex…). Il tisse un lien avec toi, une minute à tes côtés et chaque victoire ensemble, d'Inconnu à Lié par le sang. Chaque palier écrit une page de son histoire, drôle ou inquiétante. Diablotin, Marcheur du Vide, Succube, Chasseur corrompu, Infernal, Garde funeste, et les montures Palefroi corrompu et Destrier de l'effroi. Pour ceux qui te manquent : comment les obtenir.",
+      "Les âmes : un fragment gagné juste après un Siphon d'âme inscrit l'âme de ta victime (nom, niveau, zone). Les élites, les rares et les boss deviennent des âmes remarquables, tes trophées.",
+      "Trois pactes par jour, adaptés à ton niveau et à tes démons : récolter des fragments, garder tel démon à tes côtés, gagner des combats avec lui, arracher une âme d'élite, invoquer plusieurs démons, varier tes victimes. Ils ne comptent que dans le monde, hors capitales.",
+      "Le pouvoir infernal : d'Apprenti occultiste à Archidémoniste, en passant par Invocateur, Lieur de démons, Maître des ombres et Gardien du grimoire.",
+      "Le grimoire (/pact) : Démons (galerie et page de chaque démon), Pactes (et tes chiffres), Âmes (trophées et dernières âmes).",
+      "Un petit suivi quand un démon est à tes côtés, hors combat : son nom, son lien, le prochain pacte et tes fragments d'âme. Clic droit pour ouvrir le grimoire, glisser pour le déplacer.",
+      "/pact suivi : suivi avec un démon, toujours ou caché ; /pact annonces : annonces oui ou non.",
+      "Au niveau maximum, où plus aucun combat ne rapporte d'expérience, un combat d'au moins 8 secondes dont tu sors vivant compte comme une victoire avec ton démon.",
+      "Un mot d'accueil dans le chat à la première connexion de ton démoniste. Avec d'autres addons Evincia, les annonces s'empilent dans une seule colonne."
+     ],
+     "en": [
+      "First release, warlocks only: the warlock's living grimoire.",
+      "All 8 demons have their painted portrait in the grimoire. New icon and a new grimoire page background.",
+      "Your demons: every demon you summon joins your grimoire under its real name (Kurgath, Zirvex…). It builds a bond with you, one minute at your side and every victory together, from Stranger to Blood-bound. Each step writes a page of its story, funny or unsettling. Imp, Voidwalker, Succubus, Felhunter, Infernal, Doomguard, and the Felsteed and Dreadsteed mounts. For the ones you're missing: how to get them.",
+      "Souls: a shard gained right after a Drain Soul records your victim's soul (name, level, zone). Elites, rares and bosses become notable souls, your trophies.",
+      "Three pacts a day, scaled to your level and your demons: harvest shards, keep a given demon at your side, win fights with it, rip an elite's soul, summon several demons, vary your victims. They only count out in the world, not in capitals.",
+      "Infernal power: from Apprentice Occultist to Arch-Warlock, by way of Summoner, Demonbinder, Shadow Master and Keeper of the Grimoire.",
+      "The grimoire (/pact): Demons (gallery and a page for each demon), Pacts (and your numbers), Souls (trophies and latest souls).",
+      "A small tracker when a demon is at your side, out of combat: its name, its bond, the next pact and your soul shards. Right-click to open the grimoire, drag to move it.",
+      "/pact tracker: tracker with a demon out, always or hidden; /pact toasts: notices on or off.",
+      "At max level, where no fight grants experience any more, a fight of at least 8 seconds that you walk away from counts as a victory with your demon.",
+      "A welcome line in chat the first time your warlock logs in. With other Evincia addons, notices stack in a single column."
+     ]
+    }
+   ]
   }
  ],
  "obsolete": [
@@ -245,5 +1277,10 @@
   "BonnePeche",
   "FilRouge"
  ],
+ "updater": {
+  "version": "2.0.0",
+  "file": "EvinciaUpdater.exe",
+  "sha256": "3b3f7b48cdc2ea6fd166770c458634e64d3a55fa8d5f4f85e504981b41e068f1"
+ },
  "published": "20/12/2026"
 }
