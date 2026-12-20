@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.55.0",
+   "version": "0.55.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.55.0.zip",
-   "size": 2552901,
-   "sha256": "34654b3c54a7f817ca04b8cb1571888394651112454f1cab6be3804b9f5de6ae",
+   "file": "EvinciaUI-0.55.1.zip",
+   "size": 2553243,
+   "sha256": "072f2f9fa1324b9e1e2d49910501cd8eb218cbb2091519d1b8950a3aec563e07",
    "changes": [
+    {
+     "v": "0.55.1",
+     "d": "20/12/2026",
+     "fr": [
+      "Lueur de récolte plus grande et plus visible : l'échelle de l'interface la rapetissait (à 67 %, les lucioles faisaient quelques pixels). Elle se mesure maintenant à l'écran, et l'effet de base est un peu plus grand.",
+      "Un objet que ta compétence ne permet pas encore de récolter (une plante pour un personnage sans herboristerie) brille en gris, mais assez fort pour se voir."
+     ],
+     "en": [
+      "Bigger, more visible gathering glow: the interface scale shrank it (at 67%, the fireflies were a few pixels wide). It is now measured on screen, and the base effect is a bit larger.",
+      "An object your skill can't gather yet (a herb for a character without herbalism) glows grey, but bright enough to be seen."
+     ]
+    },
     {
      "v": "0.55.0",
      "d": "20/12/2026",
@@ -81,20 +93,6 @@
       "Six styles to choose from (Options > Gathering glow): Radiance (turning rune sigil, ripples, light beam, sparkles, default), Sigil, Beam, Orbit (orbs circling around), Sparkles and Subtle. \"Show the preview\" plays them in the middle of the screen.",
       "New setting: glow height, to set it at the foot of herbs and veins for your camera.",
       "Colours have depth: the core and sparkles are lighter than the halo. A herb your skill can't gather yet stays grey and dimmer."
-     ]
-    },
-    {
-     "v": "0.52.0",
-     "d": "20/12/2026",
-     "fr": [
-      "Nouveau : bouton potion, toujours à portée, même en combat. Clic : la meilleure potion de soins de tes sacs pour ton niveau (sinon ta pierre de soins). Clic droit : la meilleure potion de mana. Maj+clic : la pierre de soins d'abord. Il affiche le nombre restant et la recharge, et se place à gauche de ton cadre de joueur (glisse-le pour le déplacer). Raccourcis dans Raccourcis > Addons > Evincia UI.",
-      "Lueur de récolte : elle ne saute plus. Elle reste accrochée au même endroit tant que tu vises le même objet, apparaît et disparaît en fondu, et ne clignote plus quand la visée se perd une fraction de seconde.",
-      "Sacs : ils ne sont plus vides quand on les ouvre en combat. Les cases sont préparées hors combat, dès la connexion et après chaque changement."
-     ],
-     "en": [
-      "New: potion button, always at hand, even in combat. Click: the best healing potion in your bags for your level (or your healthstone). Right click: the best mana potion. Shift+click: healthstone first. It shows how many are left and the cooldown, and sits left of your player frame (drag to move it). Key bindings in Key Bindings > AddOns > Evincia UI.",
-      "Gathering glow: no more jumping. It stays anchored as long as you aim at the same object, fades in and out, and no longer flickers when the aim is lost for a split second.",
-      "Bags: no longer empty when opened in combat. Slots are prepared out of combat, at login and after every change."
      ]
     }
    ]
