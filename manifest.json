@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.67.0",
+   "version": "0.67.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.67.0.zip",
-   "size": 2628392,
-   "sha256": "a368f880a493accbd836a2c8e5c64d3d7416dc2e7093d66dbc5f0e9d065446d8",
+   "file": "EvinciaUI-0.67.1.zip",
+   "size": 2628707,
+   "sha256": "4e61816ec374417619931196398028264a335c776be3c8ae90fa60d2c955b607",
    "changes": [
+    {
+     "v": "0.67.1",
+     "d": "21/12/2026",
+     "fr": [
+      "Consommables : un sort glissé sur le panneau avec un personnage (l'Évasion du voleur) ne s'affiche plus sur les autres, qui ne le connaissent pas. La case reprend son contenu habituel ; le choix reste gardé pour le personnage qui l'a fait."
+     ],
+     "en": [
+      "Consumables: a spell dragged onto the panel on one character (the rogue's Evasion) no longer shows on the others, who do not know it. The cell goes back to its usual content; the choice is kept for the character that made it."
+     ]
+    },
     {
      "v": "0.67.0",
      "d": "21/12/2026",
@@ -69,16 +79,6 @@
      ],
      "en": [
       "Square minimap: the large round white halo that appeared with a tracked quest (the ring the game draws around quest areas) is turned off. Quest areas are still shown."
-     ]
-    },
-    {
-     "v": "0.65.3",
-     "d": "21/12/2026",
-     "fr": [
-      "Noms des joueurs amis : plus grands au départ (15 au lieu de 12), et réglables jusqu'à 24 dans Options > Barres de vie."
-     ],
-     "en": [
-      "Friendly player names: larger by default (15 instead of 12), adjustable up to 24 in Options > Health bars."
      ]
     }
    ]
