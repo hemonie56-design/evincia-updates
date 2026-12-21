@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.61.0",
+   "version": "0.62.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.61.0.zip",
-   "size": 2575449,
-   "sha256": "e7e3c81ff9ae6da6dd3f137cd223052abd0ef37eaaab2363b4a9e4128dded792",
+   "file": "EvinciaUI-0.62.0.zip",
+   "size": 2597820,
+   "sha256": "ec6c0e63d1189e73a5b495f377e04bfd1aef7544dbdc23245dc951f319e9b0ff",
    "changes": [
+    {
+     "v": "0.62.0",
+     "d": "21/12/2026",
+     "fr": [
+      "Nouveaux styles de barres pour le joueur, la cible et les monstres : Brossée (métal brossé), Soie (reflet ondulé), Tube (barre ronde, éclat net), Verre (moitié haute brillante) et Grain. Options > Joueur et cible > Barre de vie, et Options > Barres des monstres > Style des barres.",
+      "Barres des monstres en biais : deux nouveaux styles, « En biais » et « En biais, tube », aux bouts taillés en oblique.",
+      "Effets animés sur les barres de vie : Braises (des étincelles qui montent), Comète (un éclat qui file d'un bout à l'autre) ou Reflets d'eau. Ils suivent le remplissage de la barre, même en combat sur Forever. À régler séparément pour tes cadres et pour les monstres."
+     ],
+     "en": [
+      "New bar styles for the player, target and nameplates: Brushed (brushed metal), Silk (rippling sheen), Tube (round bar, sharp highlight), Glass (shiny top half) and Grain. Options > Player and target > Health bar, and Options > Nameplates > Bar style.",
+      "Slanted nameplates: two new styles, \"Slanted\" and \"Slanted, tube\", with angled ends.",
+      "Animated effects on health bars: Embers (rising sparks), Comet (a flash running from end to end) or Water ripples. They follow the bar's fill, even in combat on Forever. Set separately for your frames and for nameplates."
+     ]
+    },
     {
      "v": "0.61.0",
      "d": "21/12/2026",
@@ -71,16 +85,6 @@
      ],
      "en": [
       "Action bars and consumables panel as a block: besides a row or a column, lay your buttons out as a block on 2 rows (6 buttons = 3 + 3) or a square (4 buttons = 2 × 2), or choose the number of buttons per row. In the editor (/eui move, click a bar): \"Block\", \"Square\", − and + buttons. In Options > Action bars and Options > Potions and mount."
-     ]
-    },
-    {
-     "v": "0.59.1",
-     "d": "21/12/2026",
-     "fr": [
-      "Lueur de récolte : les chaises, bancs, boîtes aux lettres, portes et autres objets du décor ne brillent plus. Seuls les plantes, filons, coffres, objets de quête et le bouchon brillent d'office. Pour les autres, coche « Autres objets » dans Options > Récolte."
-     ],
-     "en": [
-      "Gathering glow: chairs, benches, mailboxes, doors and other scenery objects no longer glow. Only herbs, ore veins, chests, quest objects and the bobber glow by default. For the rest, tick \"Other objects\" in Options > Gathering."
      ]
     }
    ]
