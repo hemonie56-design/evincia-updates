@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.60.0",
+   "version": "0.60.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.60.0.zip",
-   "size": 2561514,
-   "sha256": "43ddd5cf21b7a13354f07a8f2c9f8551dcd55b82d6f74fd542f65ee48b9e03fc",
+   "file": "EvinciaUI-0.60.1.zip",
+   "size": 2564105,
+   "sha256": "c3c9775f521e8fcda36dfc4b348e7930149d20feae1de460161a9da1b074c3c3",
    "changes": [
+    {
+     "v": "0.60.1",
+     "d": "21/12/2026",
+     "fr": [
+      "Panneau de consommables : les CD défensifs de chaque classe. Un bouton peut prendre « CD défensif de ta classe » (le plus fort appris), le 2e ou le 3e : Mur protecteur et Dernier rempart (guerrier), Bouclier divin et Protection divine (paladin), Évasion et Disparition (voleur), Bloc de glace et Barrière de glace (mage), Écorce et Régénération frénétique (druide), Feindre la mort (chasseur), Mot de pouvoir : Bouclier (prêtre), Gardien de l'ombre (démoniste), Totem de griffes de pierre (chaman)… Tu peux aussi glisser n'importe quel sort de ton grimoire sur un bouton. Le temps de recharge s'affiche sur le bouton."
+     ],
+     "en": [
+      "Consumables panel: each class's defensive cooldowns. A button can hold \"Your class defensive cooldown\" (the strongest learned), the 2nd or the 3rd: Shield Wall and Last Stand (warrior), Divine Shield and Divine Protection (paladin), Evasion and Vanish (rogue), Ice Block and Ice Barrier (mage), Barkskin and Frenzied Regeneration (druid), Feign Death (hunter), Power Word: Shield (priest), Shadow Ward (warlock), Stoneclaw Totem (shaman)… You can also drag any spell from your spellbook onto a button. The cooldown shows on the button."
+     ]
+    },
     {
      "v": "0.60.0",
      "d": "21/12/2026",
@@ -73,18 +83,6 @@
       "The potion button becomes a consumables panel: 1 to 6 buttons, horizontal or vertical, with the size and spacing you like (Options > Meter and mount > Consumables panel). It sits left of your player frame and moves by dragging (out of combat).",
       "Each button picks the best from your bags for your level: healing potion, mana potion, healthstone, elixir or flask, second elixir, bandage. Or a specific item: drag it from your bags onto the button (food, drink, scroll…). Right click a button: change what it holds.",
       "Ready out of the box: 4 buttons (healing, mana, healthstone, elixir; without mana: healing, healthstone, elixir, bandage). Count and cooldown show on each button. The buttons work in combat, each with its own key binding (Key Bindings > AddOns > Evincia UI)."
-     ]
-    },
-    {
-     "v": "0.56.0",
-     "d": "20/12/2026",
-     "fr": [
-      "Lueur de récolte à ta façon : dans Options > Confort > Lueur de récolte, chaque sorte d'objet (plantes, filons, coffres, objets de quête, bouchon, autres objets) a son effet et sa couleur. Huit effets au choix, huit couleurs toutes prêtes ou « Autre… » pour n'importe quelle couleur, et « D'origine » pour revenir au réglage de départ.",
-      "Chaque changement se montre tout de suite au milieu de l'écran, sur la sorte que tu règles. L'aperçu se voit maintenant par-dessus la fenêtre des options."
-     ],
-     "en": [
-      "Gathering glow your way: in Options > Comfort > Gathering glow, each kind of object (herbs, ore veins, chests, quest objects, bobber, other objects) gets its own effect and colour. Eight effects to choose from, eight ready colours or \"Other…\" for any colour, and \"Default\" to go back to the original setting.",
-      "Every change shows right away in the middle of the screen, on the kind you are setting. The preview now shows above the options window."
      ]
     }
    ]
