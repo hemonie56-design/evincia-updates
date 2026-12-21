@@ -648,17 +648,29 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.13.2",
+   "version": "0.14.0",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.13.2.zip",
-   "size": 1041870,
-   "sha256": "f592854945e6e25dcb98def54a5413b70c1e1e92c203b39024551d0e297b1cdb",
+   "file": "ScenicRoute-0.14.0.zip",
+   "size": 1043214,
+   "sha256": "63523f829fba5612b9c0a69c23b1ae46c0f0795c18637df7f8617dc4404036d5",
    "changes": [
+    {
+     "v": "0.14.0",
+     "d": "21/12/2026",
+     "fr": [
+      "Pierre de foyer refaite. La barre avance à chaque image au lieu de quatre fois par seconde, sur le vrai temps d'incantation. La caméra recule d'un mouvement continu, qui démarre et finit en douceur, au lieu de grands pas saccadés.",
+      "Arrivée : dès que tu es à l'auberge, l'interface revient tout de suite (elle attendait jusqu'à 4 secondes). La caméra reprend sa distance d'un seul geste, sans refaire le tour à l'envers. L'interface ne s'efface plus toute seule dans les 45 secondes qui suivent."
+     ],
+     "en": [
+      "Hearthstone scene redone. The bar moves every frame instead of four times a second, on the real cast time. The camera pulls back in one continuous move, easing in and out, instead of large jerky steps.",
+      "Arrival: as soon as you are at the inn, the interface comes back at once (it used to wait up to 4 seconds). The camera returns to its distance in one move, without spinning back. The interface no longer fades on its own for the next 45 seconds."
+     ]
+    },
     {
      "v": "0.13.2",
      "d": "21/12/2026",
@@ -721,16 +733,6 @@
       "Moment titles: when you die, the screen darkens with \"Fallen\" and the place; at the start of a boss fight, its name shows in large letters.",
       "Automatic cameras: standing still for 2 minutes without touching the mouse, the camera turns slowly (move or touch the mouse to come back); sitting by a campfire, the same after a few seconds; while fishing, the camera moves closer to see the bobber, and goes back when you stop.",
       "All these options are in the Scenic Route panel, which now shrinks to fit small screens."
-     ]
-    },
-    {
-     "v": "0.11.0",
-     "d": "21/12/2026",
-     "fr": [
-      "Pierre de foyer en cinéma : quand tu lances ta pierre de foyer (ou le Rappel astral du chaman), l'interface s'efface comme pendant un vol. Il ne reste qu'une barre de retour, d'ici vers ton auberge, avec le temps qui reste. Le nom de l'auberge s'affiche en grand, et la caméra tourne lentement autour de toi en reculant doucement. Bouger ou être attaqué annule le retour : l'interface revient tout de suite. Échap la fait revenir aussi. Case « Pierre de foyer » dans les options, ou /scenic foyer."
-     ],
-     "en": [
-      "Cinematic hearthstone: when you use your hearthstone (or the shaman's Astral Recall), the interface fades like during a flight. Only a return bar remains, from here to your inn, with the time left. The inn's name shows in large letters, and the camera slowly turns around you while pulling back gently. Moving or being attacked cancels the return: the interface comes back at once. Esc brings it back too. \"Hearthstone\" box in the options, or /scenic hearth."
      ]
     }
    ]
