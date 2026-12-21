@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.72.2",
+   "version": "0.72.3",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.72.2.zip",
-   "size": 2638101,
-   "sha256": "65242b068b14e14a33e4614edbe80b10537f6a38f38376a121ead167029916c1",
+   "file": "EvinciaUI-0.72.3.zip",
+   "size": 2638230,
+   "sha256": "b1d833538f6a054979aa5bebd998501d25a0697ffe239bd0ff0bd085d3509c3f",
    "changes": [
+    {
+     "v": "0.72.3",
+     "d": "21/12/2026",
+     "fr": [
+      "Récompenses de quête : celle qui se revend le plus cher porte une simple pièce d'or, à la place des mots « meilleure revente »."
+     ],
+     "en": [
+      "Quest rewards: the one that sells for the most carries a plain gold coin, instead of the words \"best sell price\"."
+     ]
+    },
     {
      "v": "0.72.2",
      "d": "21/12/2026",
@@ -73,16 +83,6 @@
      "en": [
       "Monster bars, \"Slanted\" (and \"Slanted, tube\") style: the image that cuts the corners was wrong, the bar stayed rectangular. Fixed. Quit the game completely and start it again: a /reload does not reload images.",
       "\"Rounded\" style: the cut-out was lost as soon as the bar was redrawn. It now holds."
-     ]
-    },
-    {
-     "v": "0.70.0",
-     "d": "21/12/2026",
-     "fr": [
-      "Chiffres de soins flottants : les « +45 » verts s'affichent pour les soins que tu donnes (au-dessus de la cible) et ceux que tu reçois (au-dessus de toi), pour toutes les classes. Ce sont les chiffres du jeu, allumés pour toi ; quand le texte de combat sur toi était éteint, seuls les soins sont montrés, pas les dégâts subis. Se décoche dans Options > Confort > Soins."
-     ],
-     "en": [
-      "Floating healing numbers: the green \"+45\" shows for heals you give (above the target) and heals you receive (above you), for every class. These are the game's own numbers, switched on for you; when combat text on yourself was off, only heals are shown, not damage taken. Untick it in Options > Comfort > Healing."
      ]
     }
    ]
