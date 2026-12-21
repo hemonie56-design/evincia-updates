@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.59.1",
+   "version": "0.60.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.59.1.zip",
-   "size": 2560648,
-   "sha256": "43fdab0b70aeb672216054187fdfa4cc8861ac38f00d004b1db46387faf7c7e1",
+   "file": "EvinciaUI-0.60.0.zip",
+   "size": 2561514,
+   "sha256": "43ddd5cf21b7a13354f07a8f2c9f8551dcd55b82d6f74fd542f65ee48b9e03fc",
    "changes": [
+    {
+     "v": "0.60.0",
+     "d": "21/12/2026",
+     "fr": [
+      "Barres d'action et panneau de consommables en bloc : en plus d'en ligne et en colonne, range tes boutons en bloc sur 2 rangées (6 boutons = 3 + 3) ou en carré (4 boutons = 2 × 2), ou choisis le nombre de boutons par rangée. Dans l'éditeur (/eui move, clic sur une barre) : boutons « Bloc », « Carré », − et +. Dans Options > Barres d'action et Options > Potions et monture."
+     ],
+     "en": [
+      "Action bars and consumables panel as a block: besides a row or a column, lay your buttons out as a block on 2 rows (6 buttons = 3 + 3) or a square (4 buttons = 2 × 2), or choose the number of buttons per row. In the editor (/eui move, click a bar): \"Block\", \"Square\", − and + buttons. In Options > Action bars and Options > Potions and mount."
+     ]
+    },
     {
      "v": "0.59.1",
      "d": "21/12/2026",
@@ -75,18 +85,6 @@
      "en": [
       "Gathering glow your way: in Options > Comfort > Gathering glow, each kind of object (herbs, ore veins, chests, quest objects, bobber, other objects) gets its own effect and colour. Eight effects to choose from, eight ready colours or \"Other…\" for any colour, and \"Default\" to go back to the original setting.",
       "Every change shows right away in the middle of the screen, on the kind you are setting. The preview now shows above the options window."
-     ]
-    },
-    {
-     "v": "0.55.1",
-     "d": "20/12/2026",
-     "fr": [
-      "Lueur de récolte plus grande et plus visible : l'échelle de l'interface la rapetissait (à 67 %, les lucioles faisaient quelques pixels). Elle se mesure maintenant à l'écran, et l'effet de base est un peu plus grand.",
-      "Un objet que ta compétence ne permet pas encore de récolter (une plante pour un personnage sans herboristerie) brille en gris, mais assez fort pour se voir."
-     ],
-     "en": [
-      "Bigger, more visible gathering glow: the interface scale shrank it (at 67%, the fireflies were a few pixels wide). It is now measured on screen, and the base effect is a bit larger.",
-      "An object your skill can't gather yet (a herb for a character without herbalism) glows grey, but bright enough to be seen."
      ]
     }
    ]
