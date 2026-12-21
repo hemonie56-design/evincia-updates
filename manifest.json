@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.67.2",
+   "version": "0.68.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.67.2.zip",
-   "size": 2630051,
-   "sha256": "40ad515e82c5b82feca64b3dbf58768fa6e397145ac4d7303de5406bda56d42d",
+   "file": "EvinciaUI-0.68.0.zip",
+   "size": 2630733,
+   "sha256": "61d225ee8385ca09285549237f5705af742e6b9db028e87455d60069e5e77001",
    "changes": [
+    {
+     "v": "0.68.0",
+     "d": "21/12/2026",
+     "fr": [
+      "Consommables : le contenu des cases est maintenant propre à chaque personnage (potions, CD défensifs, sorts et objets épinglés). La place du panneau, sa disposition et sa taille restent communes. À sa première connexion, chaque personnage reprend le réglage commun d'avant."
+     ],
+     "en": [
+      "Consumables: the content of the cells is now per character (potions, defensive cooldowns, pinned spells and items). The panel's place, layout and size stay shared. On first login each character starts from the previous shared setup."
+     ]
+    },
     {
      "v": "0.67.2",
      "d": "21/12/2026",
@@ -71,16 +81,6 @@
      ],
      "en": [
       "Player names: the game's large blue names (distant players, pets, guilds) are hidden; only class-coloured names remain, shown as far as the game allows. In dungeons, raids and battlegrounds the game's names come back, since ours are not allowed there. Untick it in Options > Health bars."
-     ]
-    },
-    {
-     "v": "0.66.0",
-     "d": "21/12/2026",
-     "fr": [
-      "Éclats de déclenchement refaits : plus d'anneaux ni de colonne de lumière sur le personnage. Une pastille sobre à droite du personnage (icône du sort, liseré de couleur, lueur douce, nom à côté), jusqu'à trois à la fois. Elle se déplace avec l'éditeur (/eui move)."
-     ],
-     "en": [
-      "Proc flares redone: no more rings or light column on your character. A sober badge to the right of your character (spell icon, coloured edge, soft glow, name beside it), up to three at once. Move it with the editor (/eui move)."
      ]
     }
    ]
