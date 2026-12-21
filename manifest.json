@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.70.1",
+   "version": "0.71.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.70.1.zip",
-   "size": 2636135,
-   "sha256": "06a95e88aeabfc4038829de09fb533c817683ef23eed07c7b7ee86eed883fe34",
+   "file": "EvinciaUI-0.71.0.zip",
+   "size": 2637142,
+   "sha256": "cdb33a6177810e4a8e31040170c873ba9e77473e690a7d37884b9e21b4ba7e7e",
    "changes": [
+    {
+     "v": "0.71.0",
+     "d": "21/12/2026",
+     "fr": [
+      "Barre de vie « liquide » : le trait clair vertical au bout du niveau est supprimé. À la place, une clarté douce à l'intérieur du liquide qui monte vers le front, une ombre légère à l'arrière pour l'épaisseur, et une onde deux fois plus fine, lisse au lieu d'être en escalier.",
+      "Cartes postales : plus de carte à chaque niveau (l'interface s'effaçait juste quand on veut lire ce que le niveau apporte). Au départ, seulement au niveau maximum. « À chaque niveau » reste possible dans Options > Confort."
+     ],
+     "en": [
+      "\"Liquid\" health bar: the bright vertical line at the end of the level is gone. Instead, a soft light inside the liquid rising towards the front, a slight shade at the back for depth, and a wave twice as fine, smooth rather than stepped.",
+      "Postcards: no more card at every level (the interface faded right when you want to read what the level brings). By default, only at the maximum level. \"At every level\" remains available in Options > Comfort."
+     ]
+    },
     {
      "v": "0.70.1",
      "d": "21/12/2026",
@@ -69,16 +81,6 @@
      ],
      "en": [
       "Friendly player names: larger again by default (19 instead of 15), adjustable up to 30 in Options > Health bars."
-     ]
-    },
-    {
-     "v": "0.69.2",
-     "d": "21/12/2026",
-     "fr": [
-      "Barres de vie des monstres : elles sont de nouveau visibles hors combat. Depuis la 0.65.2 elles ne s'affichaient plus qu'en combat. Pour ne les voir qu'en combat et sur ta cible, décoche « Toujours afficher » dans Options > Barres de vie."
-     ],
-     "en": [
-      "Monster health bars: visible out of combat again. Since 0.65.2 they only showed in combat. To see them only in combat and on your target, untick \"Always show\" in Options > Health bars."
      ]
     }
    ]
