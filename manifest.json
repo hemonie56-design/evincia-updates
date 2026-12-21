@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.65.1",
+   "version": "0.65.2",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.65.1.zip",
-   "size": 2623831,
-   "sha256": "adc6d39d0817dcbc59afdad8efcf74a7a13280c1b6de5a9e0836bd92d5a4cd69",
+   "file": "EvinciaUI-0.65.2.zip",
+   "size": 2624641,
+   "sha256": "901a2516b9c61beebda227412818c3302b1d3fcb62e08fb054e39f266d989787",
    "changes": [
+    {
+     "v": "0.65.2",
+     "d": "21/12/2026",
+     "fr": [
+      "Corrigé : les noms des joueurs amis en couleur de classe n'apparaissaient qu'en combat, le jeu n'affichant ses barres qu'à ce moment-là. Ils sont maintenant visibles tout le temps ; les barres des monstres restent cachées hors combat si c'était ton réglage (sauf ta cible)."
+     ],
+     "en": [
+      "Fixed: class-coloured friendly player names only appeared in combat, since the game only showed its bars then. They are now visible all the time; monster bars stay hidden out of combat if that was your setting (except your target)."
+     ]
+    },
     {
      "v": "0.65.1",
      "d": "21/12/2026",
@@ -91,22 +101,6 @@
       "Gear advisor: the tooltip now only shows your spec name and the percentage (\"Combat  ▲ +30%\").",
       "Healers: each class now has its own weights, in the order given by class guides. Priest: healing, then mp5, spirit, intellect, crit. Druid: healing, mp5, intellect, spirit. Paladin: healing, intellect, crit, mp5 (spirit counts little). Shaman: healing, mp5, intellect, crit.",
       "/eui weights shows the weights used for your spec and their date."
-     ]
-    },
-    {
-     "v": "0.64.0",
-     "d": "21/12/2026",
-     "fr": [
-      "Conseiller d'équipement : chaque infobulle d'objet indique s'il est meilleur que ce que tu portes, pour ta classe et ta spé (la branche où tu as mis le plus de points) : « ▲ +24 % amélioration » en vert, « ▼ −8 % » en rouge, « emplacement vide » quand tu n'as rien à cet endroit. Les objets que ta classe ne peut pas porter sont ignorés. Anneaux et bijoux : comparés au moins bon des deux ; arme à deux mains : comparée à tes deux armes ensemble.",
-      "Flèche verte sur les améliorations : dans les sacs, la fenêtre de butin et les récompenses de quête (avec le % à côté, en plus de « meilleure revente »).",
-      "Armes dans le bon sens : voleur, guerrier et chasseur à deux armes sont prévenus quand elles sont à l'envers, avec la raison (voleur Combat : l'arme qui n'est pas une dague en main droite ; voleur Assassinat ou Finesse : la dague en main droite pour Attaque sournoise et Embuscade ; sinon l'arme qui frappe le plus fort en main droite, la main gauche faisant moitié moins de dégâts). Un bandeau au-dessus de ta fiche de personnage propose « Intervertir », hors combat.",
-      "Options > Confort > Conseiller d'équipement."
-     ],
-     "en": [
-      "Gear advisor: every item tooltip tells you whether it beats what you wear, for your class and spec (the talent tree with the most points): \"▲ +24% upgrade\" in green, \"▼ −8%\" in red, \"empty slot\" when you have nothing there. Items your class can't wear are ignored. Rings and trinkets: compared with the weaker of the two; two-handers: compared with both your weapons together.",
-      "Green arrow on upgrades: in bags, the loot window and quest rewards (with the % next to it, besides \"best sell price\").",
-      "Weapons the right way round: dual-wielding rogues, warriors and hunters are warned when their weapons are swapped, with the reason (Combat rogue: the non-dagger in the main hand; Assassination or Subtlety rogue: the dagger in the main hand for Backstab and Ambush; otherwise the hardest-hitting weapon in the main hand, since the off hand deals half damage). A banner above your character sheet offers \"Swap\", out of combat.",
-      "Options > Comfort > Gear advisor."
      ]
     }
    ]
