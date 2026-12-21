@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.64.0",
+   "version": "0.64.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.64.0.zip",
-   "size": 2608118,
-   "sha256": "e6bcf6925e31e37742ca2c0475c2d94a1c23aa12491b7aebeadce0d509c8cb79",
+   "file": "EvinciaUI-0.64.1.zip",
+   "size": 2608807,
+   "sha256": "7507bce934c16ae0eed47863b0b8fed71258ac63f25c23143815624d4fd14775",
    "changes": [
+    {
+     "v": "0.64.1",
+     "d": "21/12/2026",
+     "fr": [
+      "Conseiller d'équipement : l'infobulle n'affiche plus que le nom de ta spé et le pourcentage (« Combat  ▲ +30 % »).",
+      "Soigneurs : chaque classe a maintenant ses propres poids, dans l'ordre des guides de classe. Prêtre : soins, puis mp5, esprit, intelligence, critique. Druide : soins, mp5, intelligence, esprit. Paladin : soins, intelligence, critique, mp5 (l'esprit compte peu). Chaman : soins, mp5, intelligence, critique.",
+      "/eui poids affiche les poids utilisés pour ta spé et leur date."
+     ],
+     "en": [
+      "Gear advisor: the tooltip now only shows your spec name and the percentage (\"Combat  ▲ +30%\").",
+      "Healers: each class now has its own weights, in the order given by class guides. Priest: healing, then mp5, spirit, intellect, crit. Druid: healing, mp5, intellect, spirit. Paladin: healing, intellect, crit, mp5 (spirit counts little). Shaman: healing, mp5, intellect, crit.",
+      "/eui weights shows the weights used for your spec and their date."
+     ]
+    },
     {
      "v": "0.64.0",
      "d": "21/12/2026",
@@ -79,20 +93,6 @@
       "New bar styles for the player, target and nameplates: Brushed (brushed metal), Silk (rippling sheen), Tube (round bar, sharp highlight), Glass (shiny top half) and Grain. Options > Player and target > Health bar, and Options > Nameplates > Bar style.",
       "Slanted nameplates: two new styles, \"Slanted\" and \"Slanted, tube\", with angled ends.",
       "Animated effects on health bars: Embers (rising sparks), Comet (a flash running from end to end) or Water ripples. They follow the bar's fill, even in combat on Forever. Set separately for your frames and for nameplates."
-     ]
-    },
-    {
-     "v": "0.61.0",
-     "d": "21/12/2026",
-     "fr": [
-      "Éclats de déclenchement : quand un sort se déclenche, une lueur à sa couleur s'allume autour de ton personnage, avec l'icône et le nom du sort au-dessus et un petit son. Elle reste tant que le sort est disponible. Fulgurance, Vengeance et Exécution (guerrier), Riposte (voleur), Morsure de la mangouste et Contre-attaque (chasseur), Marteau de courroux (paladin), Idées claires (mage, druide, chaman), Transe de l'ombre (démoniste). Essai : /eui eclat. Options > Confort.",
-      "Fil des gains : à gauche du personnage, une colonne où passent les objets ramassés (couleur de rareté, quantités cumulées), l'or, l'XP et la réputation. Chaque ligne glisse, reste 5 secondes, puis s'efface. Se déplace avec l'éditeur.",
-      "Bilan de combat : à la fin d'un combat d'au moins 6 secondes, une ligne dans le fil avec la durée, tes dégâts et tes dégâts par seconde."
-     ],
-     "en": [
-      "Proc flares: when a spell procs, a glow in its colour lights up around your character, with the spell's icon and name above and a small sound. It stays as long as the spell is available. Overpower, Revenge and Execute (warrior), Riposte (rogue), Mongoose Bite and Counterattack (hunter), Hammer of Wrath (paladin), Clearcasting (mage, druid, shaman), Shadow Trance (warlock). Try it: /eui eclat. Options > Comfort.",
-      "Gains feed: left of your character, a column showing looted items (rarity colour, stacked counts), gold, XP and reputation. Each line slides in, stays 5 seconds, then fades. Move it with the editor.",
-      "Fight recap: at the end of a fight of 6 seconds or more, one line in the feed with the duration, your damage and your damage per second."
      ]
     }
    ]
