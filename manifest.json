@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.66.1",
+   "version": "0.66.2",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.66.1.zip",
-   "size": 2626343,
-   "sha256": "bda5f609c79b5fd8aa3064ba16c35c602caa5c1db85798e68744aaf5e3c8412d",
+   "file": "EvinciaUI-0.66.2.zip",
+   "size": 2626428,
+   "sha256": "6f1e55b01d440f29ece9fb53e1fbf56b9dec444aaca69755a7144fd90e8b2936",
    "changes": [
+    {
+     "v": "0.66.2",
+     "d": "21/12/2026",
+     "fr": [
+      "Noms des joueurs en couleur de classe : la portée n'était pas étendue comme annoncé en 0.66.1. Elle l'est maintenant, au plus loin que le jeu accepte."
+     ],
+     "en": [
+      "Class-coloured player names: the range was not extended as announced in 0.66.1. It now is, as far as the game accepts."
+     ]
+    },
     {
      "v": "0.66.1",
      "d": "21/12/2026",
@@ -65,18 +75,6 @@
      ],
      "en": [
       "Fixed: class-coloured friendly player names only appeared in combat, since the game only showed its bars then. They are now visible all the time; monster bars stay hidden out of combat if that was your setting (except your target)."
-     ]
-    },
-    {
-     "v": "0.65.1",
-     "d": "21/12/2026",
-     "fr": [
-      "Noms au-dessus des personnages : une police étroite et sobre remplace celle du jeu pour tous les noms qui flottent dans le monde (joueurs, PNJ, créatures). Elle s'applique après un retour à l'écran des personnages. Choix dans Options (« Police des noms au-dessus des personnages »), « Jeu » pour revenir à l'ancienne.",
-      "Corrigé : les noms des joueurs amis en couleur de classe ne s'affichaient que si « Régler le placement » était coché, et pas du tout sur les clients récents. Ils marchent maintenant dès l'installation, même avec les barres Evincia UI éteintes."
-     ],
-     "en": [
-      "Names above characters: a narrow, sober font replaces the game's for every name floating in the world (players, NPCs, creatures). It applies after going back to the character screen. Choice in Options (\"Font of the names above characters\"), \"Game\" to go back.",
-      "Fixed: class-coloured friendly player names only showed with \"Tune placement\" ticked, and not at all on recent clients. They now work from install, even with Evincia UI bars turned off."
      ]
     }
    ]
