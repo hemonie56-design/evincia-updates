@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.74.0",
+   "version": "0.74.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.74.0.zip",
-   "size": 2673981,
-   "sha256": "e697dc95e1f9dfb49a27fdf72487359653f083ab860c4dbe4f6c54e64a42ee09",
+   "file": "EvinciaUI-0.74.1.zip",
+   "size": 2674202,
+   "sha256": "947883a3159d90b8c3f03e585891a55e894dc6b66a08f521eb98b180f05e35d8",
    "changes": [
+    {
+     "v": "0.74.1",
+     "d": "22/12/2026",
+     "fr": [
+      "Sacs : la fenêtre se déplace en la glissant directement à la souris (par son titre, son bord ou un espace vide entre les objets). Sa position est gardée."
+     ],
+     "en": [
+      "Bags: the window can be dragged directly with the mouse (by its title, its edge or an empty space between items). Its position is kept."
+     ]
+    },
     {
      "v": "0.74.0",
      "d": "22/12/2026",
@@ -71,16 +81,6 @@
      ],
      "en": [
       "Quest rewards: the one that sells for the most carries a plain gold coin, instead of the words \"best sell price\"."
-     ]
-    },
-    {
-     "v": "0.72.2",
-     "d": "21/12/2026",
-     "fr": [
-      "Conseiller d'équipement : avant le niveau 10, l'infobulle ne montre que le gain (« +100 %  +5 Armure »). Le nom de la spé s'ajoute à partir du niveau 10."
-     ],
-     "en": [
-      "Gear advisor: before level 10 the tooltip only shows the gain (\"+100%  +5 Armor\"). The spec name is added from level 10."
      ]
     }
    ]
