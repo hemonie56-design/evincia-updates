@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.67.1",
+   "version": "0.67.2",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.67.1.zip",
-   "size": 2628707,
-   "sha256": "4e61816ec374417619931196398028264a335c776be3c8ae90fa60d2c955b607",
+   "file": "EvinciaUI-0.67.2.zip",
+   "size": 2630051,
+   "sha256": "40ad515e82c5b82feca64b3dbf58768fa6e397145ac4d7303de5406bda56d42d",
    "changes": [
+    {
+     "v": "0.67.2",
+     "d": "21/12/2026",
+     "fr": [
+      "Conseiller d'équipement : l'infobulle d'une amélioration dit maintenant ce qu'elle apporte, en clair (« +5 Armure, +2 Force »), les deux gains qui pèsent le plus pour ta spé. « plus de +100 % » seul ne disait rien à bas niveau.",
+      "Sacs : le titre d'une catégorie prend la largeur de son texte (« Améliorations », « À vendre à l'HV » étaient coupés quand le groupe ne tenait qu'un objet)."
+     ],
+     "en": [
+      "Gear advisor: an upgrade's tooltip now says what it brings, in plain words (\"+5 Armor, +2 Strength\"), the two gains that weigh most for your spec. \"over +100%\" alone said nothing at low level.",
+      "Bags: a category heading takes the width of its text (\"Upgrades\", \"To sell at the AH\" were cut off when the group held a single item)."
+     ]
+    },
     {
      "v": "0.67.1",
      "d": "21/12/2026",
@@ -69,16 +81,6 @@
      ],
      "en": [
       "Proc flares redone: no more rings or light column on your character. A sober badge to the right of your character (spell icon, coloured edge, soft glow, name beside it), up to three at once. Move it with the editor (/eui move)."
-     ]
-    },
-    {
-     "v": "0.65.4",
-     "d": "21/12/2026",
-     "fr": [
-      "Minicarte carrée : le grand halo rond et blanc qui apparaissait avec une quête suivie (l'anneau que le jeu dessine autour des zones de quête) est éteint. Les zones de quête restent affichées."
-     ],
-     "en": [
-      "Square minimap: the large round white halo that appeared with a tracked quest (the ring the game draws around quest areas) is turned off. Quest areas are still shown."
      ]
     }
    ]
@@ -341,17 +343,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.9.0",
+   "version": "4.9.1",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.9.0.zip",
-   "size": 1626076,
-   "sha256": "2420a0236af095981f7e96d1900daf9b588f3c06a021a74709466aaf9f164daa",
+   "file": "FarmCoach-4.9.1.zip",
+   "size": 1626433,
+   "sha256": "12c0f04e848d3667e991fdc20290ed15fa84b1377ccd3ae963927561e325c4f5",
    "changes": [
+    {
+     "v": "4.9.1",
+     "d": "21/12/2026",
+     "fr": [
+      "Infobulle : plus de « vends au PNJ » sur une pièce d'équipement qu'Evincia UI juge meilleure que ce que tu portes. Elle dit « garde-le » à la place."
+     ],
+     "en": [
+      "Tooltip: no more \"sell to the vendor\" on a piece of gear Evincia UI rates better than what you wear. It says \"keep it\" instead."
+     ]
+    },
     {
      "v": "4.9.0",
      "d": "21/12/2026",
@@ -446,18 +458,6 @@
       "Full scan: a button reads the whole AH list and records each item's lowest price. These prices also feed the tooltips and the farming advice.",
       "The panel stays shown when the AH opens even with nothing to suggest, and says why: items with no known price, items better sold to the vendor, items with no auction up.",
       "A scan only reads prices: nothing is bought or listed. /fc vente scan, /fc vente complet, /fc vente stop, /fc vente auto."
-     ]
-    },
-    {
-     "v": "4.4.4",
-     "d": "19/12/2026",
-     "fr": [
-      "Visite guidée : une courte visite de l'addon, à jour, s'affiche une fois après l'installation. Avec d'autres addons Evincia, les visites s'enchaînent une par une dans la même fenêtre ; « Tout passer » les ferme toutes, et /visite les relance.",
-      "Le tutoriel complet ne s'ouvre plus tout seul à la première connexion : la visite courte le remplace, et il reste disponible avec /fc tuto."
-     ],
-     "en": [
-      "Guided tour: a short, up-to-date tour of the addon shows once after install. With other Evincia addons, tours follow one another in the same window; \"Skip all\" closes them all, and /visite replays them.",
-      "The full tutorial no longer opens by itself at first login: the short tour replaces it, and it is still available with /fc tuto."
      ]
     }
    ]
