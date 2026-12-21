@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.73.0",
+   "version": "0.73.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.73.0.zip",
-   "size": 2672947,
-   "sha256": "4d73afb2156312f0592a269acaef27f6c4d4b7991a1e80216368b78059e45967",
+   "file": "EvinciaUI-0.73.1.zip",
+   "size": 2673046,
+   "sha256": "79a19c105218aa7b3746e0fbfaf34d31adaad8105d7f323b305b7154e0b732df",
    "changes": [
+    {
+     "v": "0.73.1",
+     "d": "22/12/2026",
+     "fr": [
+      "Récompenses de quête : un seul chevron par récompense, celui devant le pourcentage. L'icône reste libre."
+     ],
+     "en": [
+      "Quest rewards: a single chevron per reward, the one before the percentage. The icon stays clear."
+     ]
+    },
     {
      "v": "0.73.0",
      "d": "21/12/2026",
@@ -71,18 +81,6 @@
      "en": [
       "Distant monster bars: a small pale bar, with no name, level, percentage or quest counter. A camp in the distance no longer covers the screen. Your target and nearby monsters stay complete. Untick it in Options > Health bars.",
       "Gear advisor: shorter note (\"lighter armour\")."
-     ]
-    },
-    {
-     "v": "0.71.0",
-     "d": "21/12/2026",
-     "fr": [
-      "Barre de vie « liquide » : le trait clair vertical au bout du niveau est supprimé. À la place, une clarté douce à l'intérieur du liquide qui monte vers le front, une ombre légère à l'arrière pour l'épaisseur, et une onde deux fois plus fine, lisse au lieu d'être en escalier.",
-      "Cartes postales : plus de carte à chaque niveau (l'interface s'effaçait juste quand on veut lire ce que le niveau apporte). Au départ, seulement au niveau maximum. « À chaque niveau » reste possible dans Options > Confort."
-     ],
-     "en": [
-      "\"Liquid\" health bar: the bright vertical line at the end of the level is gone. Instead, a soft light inside the liquid rising towards the front, a slight shade at the back for depth, and a wave twice as fine, smooth rather than stepped.",
-      "Postcards: no more card at every level (the interface faded right when you want to read what the level brings). By default, only at the maximum level. \"At every level\" remains available in Options > Comfort."
      ]
     }
    ]
