@@ -182,17 +182,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.26.0",
+   "version": "2.27.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.26.0.zip",
-   "size": 2368572,
-   "sha256": "b76ced41d1b21ffe33b2155619a7702e0322bda041f3d286488719a9b39ff965",
+   "file": "DuoQuest-2.27.0.zip",
+   "size": 2371283,
+   "sha256": "39c58f70a26c3e3fdeea302a4e6793a75495765595678e10b331ea0a59f61a9b",
    "changes": [
+    {
+     "v": "2.27.0",
+     "d": "22/12/2026",
+     "fr": [
+      "Carte et minimap : une icône à part pour les objets de quête qui tombent sur les monstres (le sac). Les objets à ramasser au sol ou dans le décor ont maintenant un coffre. L'infobulle dit « Butin sur les monstres » ou « Ramasser »."
+     ],
+     "en": [
+      "Map and minimap: a separate icon for quest items that drop from monsters (the bag). Items to pick up from the ground or the scenery now have a chest. The tooltip says \"Monster loot\" or \"Pick up\"."
+     ]
+    },
     {
      "v": "2.26.0",
      "d": "22/12/2026",
@@ -241,16 +251,6 @@
      ],
      "en": [
       "Weapon reminders: once the poison is on, the buff bar's key binding can no longer apply another one by mistake."
-     ]
-    },
-    {
-     "v": "2.25.0",
-     "d": "21/12/2026",
-     "fr": [
-      "Rappels d'armes dans la barre de buffs. Voleur : un bouton par arme (main droite, main gauche) quand le poison manque ou expire dans moins de 2 minutes ; un clic applique directement le meilleur poison de tes sacs sur la bonne arme (Instantané en main droite, Mortel en main gauche, sinon Douloureux, Affaiblissant ou de Distraction mentale). Chaman : l'imprégnation d'arme (Furie-des-vents, Langue de feu, Croque-roc, Givre) ; clic droit pour l'autre, et ton dernier choix est retenu. Les rappels se mettent à jour toutes les 20 secondes, puisque le jeu ne prévient pas quand un poison s'épuise. Case dans Options > Nouveautés."
-     ],
-     "en": [
-      "Weapon reminders in the buff bar. Rogue: one button per weapon (main hand, off hand) when the poison is missing or runs out in under 2 minutes; one click applies the best poison in your bags straight onto the right weapon (Instant in the main hand, Deadly in the off hand, otherwise Wound, Crippling or Mind-numbing). Shaman: the weapon imbue (Windfury, Flametongue, Rockbiter, Frostbrand); right-click for the other one, and your last choice is remembered. Reminders refresh every 20 seconds, since the game doesn't warn when a poison wears off. Box in Options > What's new."
      ]
     }
    ]
