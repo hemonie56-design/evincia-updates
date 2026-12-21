@@ -178,17 +178,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.23.1",
+   "version": "2.23.2",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.23.1.zip",
-   "size": 2351527,
-   "sha256": "f2748612a2244a3d37339f252b1dd583e4fe50bcb198350ccd5cb73e2dc78053",
+   "file": "DuoQuest-2.23.2.zip",
+   "size": 2351920,
+   "sha256": "4acb1da5349938eeb2ab8a88b391a3aa9e8146316840353f1d3c67b2d3a3c351",
    "changes": [
+    {
+     "v": "2.23.2",
+     "d": "21/12/2026",
+     "fr": [
+      "Combat : le suivi de quêtes ne se redimensionnait encore parfois en plein combat (série d'« actions bloquées » sur DuoQuestTracker), quand le bouton d'objet de quête n'était pas sur la première ligne. Corrigé : dès qu'un bouton d'objet existe, le suivi attend la fin du combat."
+     ],
+     "en": [
+      "Combat: the quest tracker could still resize mid-fight (a string of \"action blocked\" on DuoQuestTracker) when the quest item button was not on the first line. Fixed: as soon as an item button exists, the tracker waits for the fight to end."
+     ]
+    },
     {
      "v": "2.23.1",
      "d": "20/12/2026",
@@ -243,16 +253,6 @@
       "Quests on the map, without Questie: the world map and the minimap now show quests to pick up (\"!\"), finished quests to turn in (\"?\") and the places where your objectives progress (circle: monster, diamond: item to loot, square: thing to use), with one colour per quest. The tooltip gives the quest, its level, the NPC and the objective line; a click sets the arrow to the point.",
       "The button at the bottom left of the map chooses what shows: quests to pick up, to turn in, objectives, low-level quests (grey, off by default), minimap. /duo quetes turns it all off or on.",
       "Nothing is computed while your quest log does not change: a kill redraws nothing. With Questie installed, this part stays off."
-     ]
-    },
-    {
-     "v": "2.20.7",
-     "d": "20/12/2026",
-     "fr": [
-      "Fluidité : le calcul du plan de route ne fige plus le jeu. Avec un gros journal (30 étapes et plus, à deux), chaque recalcul prenait plus de 150 ms, et il se relançait à chaque monstre tué ou objet ramassé. Il ne se relance plus que si le trajet change vraiment (quête prise ou rendue, objectif terminé, déplacement), et il s'arrête au bout de quelques millisecondes en gardant le meilleur ordre trouvé. Ouvrir l'onglet Plan lance toujours un calcul complet."
-     ],
-     "en": [
-      "Smoothness: the route plan calculation no longer freezes the game. With a large quest log (30 stops and more, as a duo), each recalculation took over 150 ms, and it restarted on every kill or pickup. It now only restarts when the route really changes (quest picked up or turned in, objective completed, movement), and it stops after a few milliseconds, keeping the best order found. Opening the Plan tab still runs a full calculation."
      ]
     }
    ]
