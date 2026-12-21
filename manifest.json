@@ -186,17 +186,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.24.1",
+   "version": "2.25.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.24.1.zip",
-   "size": 2355547,
-   "sha256": "ac611c3d9c46f3f282da686fb9abc237039749532d40a0d75c2fa5aa4838eea8",
+   "file": "DuoQuest-2.25.0.zip",
+   "size": 2358377,
+   "sha256": "42143c31b021eee2f6d5fdedc6f9fb6fab02cc7d9329d0a37bbfc5717d702c7a",
    "changes": [
+    {
+     "v": "2.25.0",
+     "d": "21/12/2026",
+     "fr": [
+      "Rappels d'armes dans la barre de buffs. Voleur : un bouton par arme (main droite, main gauche) quand le poison manque ou expire dans moins de 2 minutes ; un clic applique directement le meilleur poison de tes sacs sur la bonne arme (Instantané en main droite, Mortel en main gauche, sinon Douloureux, Affaiblissant ou de Distraction mentale). Chaman : l'imprégnation d'arme (Furie-des-vents, Langue de feu, Croque-roc, Givre) ; clic droit pour l'autre, et ton dernier choix est retenu. Les rappels se mettent à jour toutes les 20 secondes, puisque le jeu ne prévient pas quand un poison s'épuise. Case dans Options > Nouveautés."
+     ],
+     "en": [
+      "Weapon reminders in the buff bar. Rogue: one button per weapon (main hand, off hand) when the poison is missing or runs out in under 2 minutes; one click applies the best poison in your bags straight onto the right weapon (Instant in the main hand, Deadly in the off hand, otherwise Wound, Crippling or Mind-numbing). Shaman: the weapon imbue (Windfury, Flametongue, Rockbiter, Frostbrand); right-click for the other one, and your last choice is remembered. Reminders refresh every 20 seconds, since the game doesn't warn when a poison wears off. Box in Options > What's new."
+     ]
+    },
     {
      "v": "2.24.1",
      "d": "21/12/2026",
@@ -247,16 +257,6 @@
      "en": [
       "Quest database updated with the latest QuestieDB for WoW Forever (19/12/2026): over 300 fixes since the previous version, quests, NPCs, items and translations. 6,114 quests. Item names are now in French on French clients.",
       "Quests from monsters: quests started by an item dropped by monsters have their own map marker (orange \"!\" with a bag), placed where those monsters live. The tooltip says which item, which monsters drop it with their level, and how to start the quest. \"Quests from monster drops\" box in the map filter."
-     ]
-    },
-    {
-     "v": "2.22.0",
-     "d": "20/12/2026",
-     "fr": [
-      "Compatible UnrealWorld : avec cette carte installée, les repères de DuoQuest (quêtes, objectifs, découvertes, ton duo, ta balise) passent par HereBeDragons, comme ceux de Questie ou HandyNotes. UnrealWorld les reprend et les garde à leur place quand tu zoomes. Sans UnrealWorld, rien ne change."
-     ],
-     "en": [
-      "UnrealWorld compatible: with that map installed, DuoQuest's markers (quests, objectives, discoveries, your duo partner, your beacon) go through HereBeDragons, like Questie's or HandyNotes'. UnrealWorld picks them up and keeps them in place as you zoom. Without UnrealWorld, nothing changes."
      ]
     }
    ]
