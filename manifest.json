@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.69.0",
+   "version": "0.69.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.69.0.zip",
-   "size": 2634187,
-   "sha256": "8bcd298f41b7160d8307dfc4279dab7ada4ac3c7bfcea284b9578345e4b4e384",
+   "file": "EvinciaUI-0.69.1.zip",
+   "size": 2632711,
+   "sha256": "bb3ab71f2bbd7a8f927b1f643e50896f0eaca11d46e9e6e7850b0cf1d578ca61",
    "changes": [
+    {
+     "v": "0.69.1",
+     "d": "21/12/2026",
+     "fr": [
+      "Le bouton « Équiper le mieux » de la 0.69.0 est retiré : Evincia UI ne change jamais ton équipement à ta place. Le conseiller conseille, c'est toi qui équipes."
+     ],
+     "en": [
+      "The \"Equip the best\" button from 0.69.0 is removed: Evincia UI never changes your gear for you. The advisor advises, you equip."
+     ]
+    },
     {
      "v": "0.69.0",
      "d": "21/12/2026",
@@ -24,7 +34,6 @@
       "Conseiller d'équipement, lecture plus nette : « +24 % » en vert, « -12 % » en rouge, « = équivalent » en orange. Plus de « plus de » : au-delà de 100 %, il écrit +100 %.",
       "Le pourquoi en clair : les gains d'une amélioration (« +5 Armure, +2 Force ») et, pour un objet moins bon, ce qu'il fait perdre (« -3 Endurance »).",
       "Anneaux, bijoux, deux armes : l'infobulle dit à quelle pièce portée l'objet est comparé (la moins bonne des deux).",
-      "Bouton « Équiper le mieux » sur la fiche de personnage, quand une amélioration attend dans tes sacs : il met tout d'un coup, la meilleure d'abord. Les objets pas encore liés à toi ne sont pas touchés ; il te les signale.",
       "Spé au choix par personnage (Options > Confort) : automatique, ou une branche choisie à la main si tu t'équipes pour une autre spé que celle où tu montes.",
       "Armure : un petit gain (moins de 12 %) sur une armure plus légère que celle de ta classe compte comme équivalent."
      ],
@@ -32,7 +41,6 @@
       "Gear advisor, clearer reading: a green \"+24%\", a red \"-12%\", an orange \"= about the same\". No more \"over\": above 100% it writes +100%.",
       "The why in plain words: an upgrade's gains (\"+5 Armor, +2 Strength\") and, for a worse item, what it loses (\"-3 Stamina\").",
       "Rings, trinkets, two weapons: the tooltip says which worn piece the item is compared with (the weaker of the two).",
-      "\"Equip the best\" button on the character sheet when an upgrade is waiting in your bags: it equips everything at once, best first. Items not yet bound to you are left alone; it points them out.",
       "Spec of your choice per character (Options > Comfort): automatic, or a tree picked by hand if you gear for another spec than the one you level in.",
       "Armour: a small gain (under 12%) on armour lighter than your class wears counts as about the same."
      ]
@@ -81,16 +89,6 @@
       "Bags: finer categories. Consumables split into Potions, Food, Bandages; crafting into Herbs, Leather and hides, Meat and cooking, Ore and stone, Cloth, Elemental, Enchanting. A kind holding a single sort of item stays in its broad category, to avoid a pile of headings.",
       "Bags: \"Upgrades\" first (gear the advisor rates better than what you wear) and \"To sell at the AH\" (what Farm Coach suggests selling, if installed).",
       "Bags: slightly smaller cells by default (32 instead of 36), adjustable in Options > Bags and loot. Each new feature can be unticked there."
-     ]
-    },
-    {
-     "v": "0.66.2",
-     "d": "21/12/2026",
-     "fr": [
-      "Noms des joueurs en couleur de classe : la portée n'était pas étendue comme annoncé en 0.66.1. Elle l'est maintenant, au plus loin que le jeu accepte."
-     ],
-     "en": [
-      "Class-coloured player names: the range was not extended as announced in 0.66.1. It now is, as far as the game accepts."
      ]
     }
    ]
