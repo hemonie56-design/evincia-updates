@@ -6,17 +6,33 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.63.0",
+   "version": "0.64.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.63.0.zip",
-   "size": 2600393,
-   "sha256": "d97c14cbe4ca950c2c0f937f2c22860de0bbd9acfc1dce29b81a942cfbc35614",
+   "file": "EvinciaUI-0.64.0.zip",
+   "size": 2608118,
+   "sha256": "e6bcf6925e31e37742ca2c0475c2d94a1c23aa12491b7aebeadce0d509c8cb79",
    "changes": [
+    {
+     "v": "0.64.0",
+     "d": "21/12/2026",
+     "fr": [
+      "Conseiller d'équipement : chaque infobulle d'objet indique s'il est meilleur que ce que tu portes, pour ta classe et ta spé (la branche où tu as mis le plus de points) : « ▲ +24 % amélioration » en vert, « ▼ −8 % » en rouge, « emplacement vide » quand tu n'as rien à cet endroit. Les objets que ta classe ne peut pas porter sont ignorés. Anneaux et bijoux : comparés au moins bon des deux ; arme à deux mains : comparée à tes deux armes ensemble.",
+      "Flèche verte sur les améliorations : dans les sacs, la fenêtre de butin et les récompenses de quête (avec le % à côté, en plus de « meilleure revente »).",
+      "Armes dans le bon sens : voleur, guerrier et chasseur à deux armes sont prévenus quand elles sont à l'envers, avec la raison (voleur Combat : l'arme qui n'est pas une dague en main droite ; voleur Assassinat ou Finesse : la dague en main droite pour Attaque sournoise et Embuscade ; sinon l'arme qui frappe le plus fort en main droite, la main gauche faisant moitié moins de dégâts). Un bandeau au-dessus de ta fiche de personnage propose « Intervertir », hors combat.",
+      "Options > Confort > Conseiller d'équipement."
+     ],
+     "en": [
+      "Gear advisor: every item tooltip tells you whether it beats what you wear, for your class and spec (the talent tree with the most points): \"▲ +24% upgrade\" in green, \"▼ −8%\" in red, \"empty slot\" when you have nothing there. Items your class can't wear are ignored. Rings and trinkets: compared with the weaker of the two; two-handers: compared with both your weapons together.",
+      "Green arrow on upgrades: in bags, the loot window and quest rewards (with the % next to it, besides \"best sell price\").",
+      "Weapons the right way round: dual-wielding rogues, warriors and hunters are warned when their weapons are swapped, with the reason (Combat rogue: the non-dagger in the main hand; Assassination or Subtlety rogue: the dagger in the main hand for Backstab and Ambush; otherwise the hardest-hitting weapon in the main hand, since the off hand deals half damage). A banner above your character sheet offers \"Swap\", out of combat.",
+      "Options > Comfort > Gear advisor."
+     ]
+    },
     {
      "v": "0.63.0",
      "d": "21/12/2026",
@@ -77,16 +93,6 @@
       "Proc flares: when a spell procs, a glow in its colour lights up around your character, with the spell's icon and name above and a small sound. It stays as long as the spell is available. Overpower, Revenge and Execute (warrior), Riposte (rogue), Mongoose Bite and Counterattack (hunter), Hammer of Wrath (paladin), Clearcasting (mage, druid, shaman), Shadow Trance (warlock). Try it: /eui eclat. Options > Comfort.",
       "Gains feed: left of your character, a column showing looted items (rarity colour, stacked counts), gold, XP and reputation. Each line slides in, stays 5 seconds, then fades. Move it with the editor.",
       "Fight recap: at the end of a fight of 6 seconds or more, one line in the feed with the duration, your damage and your damage per second."
-     ]
-    },
-    {
-     "v": "0.60.3",
-     "d": "21/12/2026",
-     "fr": [
-      "Lueur de récolte : les lucioles ne scintillent plus. Leur lumière reste fixe et elles flottent doucement sur la plante, sans les petites étoiles qui s'allumaient et s'éteignaient."
-     ],
-     "en": [
-      "Gathering glow: the fireflies no longer twinkle. Their light stays steady and they float gently over the herb, without the little stars that flashed on and off."
      ]
     }
    ]
