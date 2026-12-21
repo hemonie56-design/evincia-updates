@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.73.1",
+   "version": "0.73.2",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.73.1.zip",
-   "size": 2673046,
-   "sha256": "79a19c105218aa7b3746e0fbfaf34d31adaad8105d7f323b305b7154e0b732df",
+   "file": "EvinciaUI-0.73.2.zip",
+   "size": 2673256,
+   "sha256": "4afd9591d06e58ca63c8671f1323259c7d102902717192b7d1c1ac45951e498d",
    "changes": [
+    {
+     "v": "0.73.2",
+     "d": "22/12/2026",
+     "fr": [
+      "Barres des monstres lointains : le nom et la marque de quête restent affichés, pour savoir de quel monstre il s'agit et si tu en as besoin. Seuls le niveau et le pourcentage s'effacent au loin. Les barres lointaines sont aussi un peu moins réduites, pour que le nom reste lisible."
+     ],
+     "en": [
+      "Distant monster bars: the name and the quest marker stay visible, so you know which monster it is and whether you need it. Only the level and the percentage fade at a distance. Distant bars are also shrunk a little less, so the name stays readable."
+     ]
+    },
     {
      "v": "0.73.1",
      "d": "22/12/2026",
@@ -69,18 +79,6 @@
      "en": [
       "\"Liquid\" health bar: the light added in 0.71 came out as an opaque white block in the bar. It is removed. What remains is the earlier bar, without the vertical line, with a finer wave.",
       "Monster bars: the level sits against the bar when the monster is not your target (the room kept for the target arrows left it floating away)."
-     ]
-    },
-    {
-     "v": "0.72.0",
-     "d": "21/12/2026",
-     "fr": [
-      "Barres des monstres lointains : une petite barre pâle, sans nom, niveau, pourcentage ni compteur de quête. Un camp au loin ne couvre plus l'écran. Ta cible et les monstres proches restent complets. Se décoche dans Options > Barres de vie.",
-      "Conseiller d'équipement : mention plus courte (« armure plus légère »)."
-     ],
-     "en": [
-      "Distant monster bars: a small pale bar, with no name, level, percentage or quest counter. A camp in the distance no longer covers the screen. Your target and nearby monsters stay complete. Untick it in Options > Health bars.",
-      "Gear advisor: shorter note (\"lighter armour\")."
      ]
     }
    ]
