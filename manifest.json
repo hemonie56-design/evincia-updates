@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.72.0",
+   "version": "0.72.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.72.0.zip",
-   "size": 2637879,
-   "sha256": "89859eae68771588cdf7d63a9819c409b1398950a0e820ebdde30eccc62e3262",
+   "file": "EvinciaUI-0.72.1.zip",
+   "size": 2637957,
+   "sha256": "b088a19001d08cad0407b48a9694279899812d86c28965a19cbbdc6d2308b02f",
    "changes": [
+    {
+     "v": "0.72.1",
+     "d": "21/12/2026",
+     "fr": [
+      "Barre de vie « liquide » : la clarté ajoutée en 0.71 sortait en bloc blanc opaque dans la barre. Elle est retirée. Il reste la barre d'avant, sans le trait vertical, avec une onde plus fine.",
+      "Barres des monstres : le niveau se colle à la barre quand le monstre n'est pas ta cible (la place gardée pour les flèches de cible le laissait flotter à l'écart)."
+     ],
+     "en": [
+      "\"Liquid\" health bar: the light added in 0.71 came out as an opaque white block in the bar. It is removed. What remains is the earlier bar, without the vertical line, with a finer wave.",
+      "Monster bars: the level sits against the bar when the monster is not your target (the room kept for the target arrows left it floating away)."
+     ]
+    },
     {
      "v": "0.72.0",
      "d": "21/12/2026",
@@ -71,18 +83,6 @@
      ],
      "en": [
       "Target bar: slightly thinner border, with a fixed thickness on screen (it used to grow with the bar). Adjustable from 1 to 6 in Options > Health bars."
-     ]
-    },
-    {
-     "v": "0.69.4",
-     "d": "21/12/2026",
-     "fr": [
-      "Noms des joueurs amis : la vraie cause de leur petite taille est corrigée. Ils rétrécissaient avec la distance (et le jeu dessine déjà leur support en petit sur WoW Forever). Ils gardent maintenant leur taille réelle partout, comme les barres des monstres. La taille de départ revient à 13, qui correspond enfin à 13 à l'écran.",
-      "Barres de vie des monstres : même taille à toutes les distances. Depuis que les barres s'affichent plus loin, celles des monstres très éloignés restaient minuscules à côté des autres."
-     ],
-     "en": [
-      "Friendly player names: the real cause of their small size is fixed. They shrank with distance (and the game already draws their holder small on WoW Forever). They now keep their real size everywhere, like monster bars. The default size goes back to 13, which finally means 13 on screen.",
-      "Monster health bars: same size at every distance. Since bars show from further away, those of very distant monsters stayed tiny next to the others."
      ]
     }
    ]
