@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.70.0",
+   "version": "0.70.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.70.0.zip",
-   "size": 2635756,
-   "sha256": "f9730e4809b1206a7a61f8c1e31f7efb2ba1bf18ca11b205ebacbe8aa068d3b6",
+   "file": "EvinciaUI-0.70.1.zip",
+   "size": 2636135,
+   "sha256": "06a95e88aeabfc4038829de09fb533c817683ef23eed07c7b7ee86eed883fe34",
    "changes": [
+    {
+     "v": "0.70.1",
+     "d": "21/12/2026",
+     "fr": [
+      "Barres des monstres, style « En biais » (et « En biais, tube ») : l'image qui découpe les coins était mal faite, la barre restait rectangulaire. Corrigé. Quitte le jeu complètement puis relance-le : un /reload ne recharge pas les images.",
+      "Style « Arrondie » : la découpe se perdait dès que la barre était redessinée. Elle tient maintenant."
+     ],
+     "en": [
+      "Monster bars, \"Slanted\" (and \"Slanted, tube\") style: the image that cuts the corners was wrong, the bar stayed rectangular. Fixed. Quit the game completely and start it again: a /reload does not reload images.",
+      "\"Rounded\" style: the cut-out was lost as soon as the bar was redrawn. It now holds."
+     ]
+    },
     {
      "v": "0.70.0",
      "d": "21/12/2026",
@@ -67,16 +79,6 @@
      ],
      "en": [
       "Monster health bars: visible out of combat again. Since 0.65.2 they only showed in combat. To see them only in combat and on your target, untick \"Always show\" in Options > Health bars."
-     ]
-    },
-    {
-     "v": "0.69.1",
-     "d": "21/12/2026",
-     "fr": [
-      "Le bouton « Équiper le mieux » de la 0.69.0 est retiré : Evincia UI ne change jamais ton équipement à ta place. Le conseiller conseille, c'est toi qui équipes."
-     ],
-     "en": [
-      "The \"Equip the best\" button from 0.69.0 is removed: Evincia UI never changes your gear for you. The advisor advises, you equip."
      ]
     }
    ]
