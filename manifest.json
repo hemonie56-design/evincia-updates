@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.62.2",
+   "version": "0.63.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.62.2.zip",
-   "size": 2598710,
-   "sha256": "3de78df175fa2a87cb46c7e1f1b03a4a8f74389c6fdd051fb4f5eed8c910894c",
+   "file": "EvinciaUI-0.63.0.zip",
+   "size": 2600393,
+   "sha256": "d97c14cbe4ca950c2c0f937f2c22860de0bbd9acfc1dce29b81a942cfbc35614",
    "changes": [
+    {
+     "v": "0.63.0",
+     "d": "21/12/2026",
+     "fr": [
+      "Éclats de déclenchement pour toutes les spés : le prêtre en a enfin trois, Connexion spirituelle (Ombre, après un monstre tué), Incantation concentrée (Discipline, talent Martyre) et Récupération bénie (Sacré). S'y ajoutent Enrager (guerrier Fureur), Attaques impitoyables (voleur), Tirs rapides (chasseur), Grâce de la nature (druide Équilibre), Redoute, Vengeance et Rétribution (paladin). Idées claires et Transe de l'ombre se voient aussi par leur effet.",
+      "Quand le jeu met lui-même un sort en lumière, l'éclat s'allume aussi, aux couleurs de ta classe."
+     ],
+     "en": [
+      "Proc flares for every spec: the priest finally gets three, Spirit Tap (Shadow, after a kill), Focused Casting (Discipline, Martyrdom talent) and Blessed Recovery (Holy). Also added: Enrage (Fury warrior), Remorseless Attacks (rogue), Quick Shots (hunter), Nature's Grace (Balance druid), Redoubt, Vengeance and Reckoning (paladin). Clearcasting and Shadow Trance are also read from their buff.",
+      "When the game itself highlights a spell, the flare lights up too, in your class colour."
+     ]
+    },
     {
      "v": "0.62.2",
      "d": "21/12/2026",
@@ -75,18 +87,6 @@
      ],
      "en": [
       "Gathering glow: the fireflies no longer twinkle. Their light stays steady and they float gently over the herb, without the little stars that flashed on and off."
-     ]
-    },
-    {
-     "v": "0.60.2",
-     "d": "21/12/2026",
-     "fr": [
-      "Carte Evincia : le monde entier. Dézoome au maximum sur un continent : la carte passe au monde, avec tous les continents à leur place. Promène-toi partout à la souris et à la molette ; zoome sur un continent pour y rentrer, au même endroit. Un onglet « Monde » ouvre aussi cette vue directement.",
-      "Lueur de récolte : les lucioles des plantes flottent seules, sans le cercle vert au sol qui clignotait. La gerbe d'apparition ne se rejoue plus quand le même objet revient après un court instant."
-     ],
-     "en": [
-      "Evincia map: the whole world. Zoom all the way out on a continent: the map switches to the world, with every continent in its place. Roam everywhere with the mouse and the wheel; zoom in on a continent to enter it, at the same spot. A \"World\" tab also opens this view directly.",
-      "Gathering glow: the fireflies on herbs float on their own, without the flickering green circle on the ground. The appearance burst no longer replays when the same object comes back after a moment."
      ]
     }
    ]
@@ -186,17 +186,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.24.0",
+   "version": "2.24.1",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.24.0.zip",
-   "size": 2354806,
-   "sha256": "774e592bfb90c2899ddf316127b46bb7a8fbb7a33d3beaf1d8b97267ecda0400",
+   "file": "DuoQuest-2.24.1.zip",
+   "size": 2355547,
+   "sha256": "ac611c3d9c46f3f282da686fb9abc237039749532d40a0d75c2fa5aa4838eea8",
    "changes": [
+    {
+     "v": "2.24.1",
+     "d": "21/12/2026",
+     "fr": [
+      "Rappels de buffs : prêtre, Protection contre l'Ombre (clic droit : la prière de groupe) et Forme d'Ombre pour la spé Ombre ; druide, Augure de clarté ; paladin, une aura toujours active (Dévotion par défaut, n'importe quelle aura compte)."
+     ],
+     "en": [
+      "Buff reminders: priest, Shadow Protection (right-click: the group prayer) and Shadowform for Shadow spec; druid, Omen of Clarity; paladin, an aura always on (Devotion by default, any aura counts)."
+     ]
+    },
     {
      "v": "2.24.0",
      "d": "21/12/2026",
@@ -247,16 +257,6 @@
      ],
      "en": [
       "UnrealWorld compatible: with that map installed, DuoQuest's markers (quests, objectives, discoveries, your duo partner, your beacon) go through HereBeDragons, like Questie's or HandyNotes'. UnrealWorld picks them up and keeps them in place as you zoom. Without UnrealWorld, nothing changes."
-     ]
-    },
-    {
-     "v": "2.21.1",
-     "d": "20/12/2026",
-     "fr": [
-      "Minimap : sur WoW Forever, les « ? » des quêtes à rendre apparaissaient en double (celui du jeu et celui de DuoQuest, juste à côté). DuoQuest laisse maintenant le jeu les afficher seul sur la minimap ; la carte du monde ne change pas. Sur Classic, rien ne change."
-     ],
-     "en": [
-      "Minimap: on WoW Forever, the \"?\" of quests to turn in showed twice (the game's and DuoQuest's, right next to it). DuoQuest now lets the game show them alone on the minimap; the world map is unchanged. On Classic, nothing changes."
      ]
     }
    ]
@@ -660,17 +660,31 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.12.1",
+   "version": "0.13.0",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.12.1.zip",
-   "size": 1037857,
-   "sha256": "59119f283486f5ddf26371a867886412f6eae916dab96ee6fac6dd0e6e451021",
+   "file": "ScenicRoute-0.13.0.zip",
+   "size": 1041306,
+   "sha256": "8cf1bd687b83d6622671daa9dd71cabad5993aa91916175683a33afa92fe1c50",
    "changes": [
+    {
+     "v": "0.13.0",
+     "d": "21/12/2026",
+     "fr": [
+      "Le panneau de réglages passe en onglets : Scènes, Moments, Image, Graphismes, Son. Il est deux fois moins haut et retient le dernier onglet ouvert.",
+      "Nouvel onglet Graphismes : le rendu poussé en permanence, pas seulement pendant les scènes. Herbe (densité, distance, fondu), distance des objets et des petits objets, terrain et bâtiments lointains, horizon, reflets et remous de l'eau, rayons de soleil, météo, netteté, finesse des ombres. Chaque réglage se règle à part, « Tout au maximum » en un clic, et « Remettre comme avant » rend exactement les valeurs d'origine.",
+      "Moments : réglage du délai avant que l'interface s'efface, option « En groupe aussi », réglage du temps avant la caméra « immobile »."
+     ],
+     "en": [
+      "The settings panel now uses tabs: Scenes, Moments, Image, Graphics, Sound. It is half as tall and remembers the last tab.",
+      "New Graphics tab: enhanced rendering all the time, not only during scenes. Grass (density, distance, fade), object and small object distance, distant terrain and buildings, horizon, water reflections and ripples, sun shafts, weather, sharpening, shadow resolution. Each setting is adjustable, \"Everything to maximum\" in one click, and \"Put it all back\" restores the exact original values.",
+      "Moments: delay before the interface fades, \"In a group too\" option, delay before the \"standing still\" camera."
+     ]
+    },
     {
      "v": "0.12.1",
      "d": "21/12/2026",
@@ -731,16 +745,6 @@
      ],
      "en": [
       "Fixed the \"ScenicRoute has been blocked from an action only available to the Blizzard UI\" message that showed in combat (mob killed, level gained). The addon's world map markers no longer go through the map's official mechanism, which caused it; they look the same as before."
-     ]
-    },
-    {
-     "v": "0.9.8",
-     "d": "19/12/2026",
-     "fr": [
-      "Correction : le message « ScenicRoute a été bloqué à cause d'une action qui n'est utilisable que par l'IU de Blizzard » ne s'affiche plus en combat. Il venait des épingles de l'addon sur la carte du monde."
-     ],
-     "en": [
-      "Fix: the \"ScenicRoute has been blocked from an action only available to the Blizzard UI\" message no longer shows in combat. It came from the addon's pins on the world map."
      ]
     }
    ]
