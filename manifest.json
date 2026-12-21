@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.66.0",
+   "version": "0.66.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.66.0.zip",
-   "size": 2625273,
-   "sha256": "3e070e886d595f7ad2dd07c671dc66e7ab2f3cf54f673edbb46aee522579ac70",
+   "file": "EvinciaUI-0.66.1.zip",
+   "size": 2626343,
+   "sha256": "bda5f609c79b5fd8aa3064ba16c35c602caa5c1db85798e68744aaf5e3c8412d",
    "changes": [
+    {
+     "v": "0.66.1",
+     "d": "21/12/2026",
+     "fr": [
+      "Noms des joueurs : les gros noms bleus du jeu (joueurs lointains, familiers, guildes) sont cachés ; il ne reste que les noms en couleur de classe, affichés aussi loin que le jeu le permet. En donjon, raid ou champ de bataille, les noms du jeu reviennent, car le jeu y interdit les nôtres. Se décoche dans Options > Barres de vie."
+     ],
+     "en": [
+      "Player names: the game's large blue names (distant players, pets, guilds) are hidden; only class-coloured names remain, shown as far as the game allows. In dungeons, raids and battlegrounds the game's names come back, since ours are not allowed there. Untick it in Options > Health bars."
+     ]
+    },
     {
      "v": "0.66.0",
      "d": "21/12/2026",
@@ -67,16 +77,6 @@
      "en": [
       "Names above characters: a narrow, sober font replaces the game's for every name floating in the world (players, NPCs, creatures). It applies after going back to the character screen. Choice in Options (\"Font of the names above characters\"), \"Game\" to go back.",
       "Fixed: class-coloured friendly player names only showed with \"Tune placement\" ticked, and not at all on recent clients. They now work from install, even with Evincia UI bars turned off."
-     ]
-    },
-    {
-     "v": "0.65.0",
-     "d": "21/12/2026",
-     "fr": [
-      "Nouveau : les cartes postales. Aux grands moments (niveau gagné, région découverte, boss vaincu, objet épique), l'interface s'efface une seconde, une légende soignée se pose sur l'image du jeu et une capture d'écran est prise toute seule, prête à partager. /eui photo pour en prendre une quand tu veux, /eui photo Ta légende pour choisir le titre, /eui souvenirs pour revoir la liste. Jamais en plein combat. Réglages dans Options > Confort."
-     ],
-     "en": [
-      "New: postcards. At big moments (level gained, region discovered, boss defeated, epic item), the interface fades for a second, a neat caption settles on the game image and a screenshot is taken on its own, ready to share. /eui photo to take one any time, /eui photo Your caption to choose the title, /eui souvenirs to see the list. Never in the middle of a fight. Settings in Options > Comfort."
      ]
     }
    ]
@@ -648,17 +648,27 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.14.0",
+   "version": "0.14.1",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.14.0.zip",
-   "size": 1043214,
-   "sha256": "63523f829fba5612b9c0a69c23b1ae46c0f0795c18637df7f8617dc4404036d5",
+   "file": "ScenicRoute-0.14.1.zip",
+   "size": 1043947,
+   "sha256": "4aeabe8ad63b219146ced6a85e9182e7636d2804612cb6c8d601c90e7fbf8d08",
    "changes": [
+    {
+     "v": "0.14.1",
+     "d": "21/12/2026",
+     "fr": [
+      "Vols : le repère de la barre de trajet glisse maintenant à chaque image au lieu de sauter quatre fois par seconde, avec une traînée de lumière derrière lui. Ligne un peu plus épaisse."
+     ],
+     "en": [
+      "Flights: the marker on the trip bar now glides every frame instead of jumping four times a second, with a trail of light behind it. Slightly thicker line."
+     ]
+    },
     {
      "v": "0.14.0",
      "d": "21/12/2026",
@@ -713,26 +723,6 @@
      ],
      "en": [
       "The fading interface now stays visible while any window that closes with Esc is open, the game's and the addons' alike (Journal, guided tours, options…), not only the game's main windows."
-     ]
-    },
-    {
-     "v": "0.12.0",
-     "d": "21/12/2026",
-     "fr": [
-      "L'interface s'efface toute seule : hors combat, quand rien ne la demande depuis 12 secondes, elle disparaît en douceur pour laisser toute la place au paysage. Elle revient tout de suite au combat, avec une cible, quand ta vie ou ta mana ne sont pas pleines, quand tu incantes, quand la souris passe sur un cadre, quand une fenêtre s'ouvre ou quand tu tiens Alt. En groupe, elle reste affichée.",
-      "Caméra de dialogue : quand tu parles à un personnage (quête, discussion), la caméra se rapproche doucement, puis revient à sa place à la fin.",
-      "Vie basse : sous 35 % de vie, les bords de l'écran rougissent et battent, plus fort à mesure que la vie baisse. Fonctionne aussi en combat sur Forever.",
-      "Titres de moments : à ta mort, l'écran s'assombrit avec « Tombé au combat » et le lieu ; au début d'un combat de boss, son nom s'affiche en grand.",
-      "Caméras automatiques : immobile 2 minutes sans toucher à la souris, la caméra tourne lentement (bouge ou touche la souris pour revenir) ; assis au coin d'un feu de camp, pareil au bout de quelques secondes ; à la pêche, la caméra se rapproche pour mieux voir le bouchon, et revient quand tu arrêtes.",
-      "Toutes ces options sont dans le panneau de Scenic Route, qui rétrécit maintenant pour tenir sur les petits écrans."
-     ],
-     "en": [
-      "The interface fades on its own: out of combat, when nothing has needed it for 12 seconds, it gently disappears to leave the whole screen to the landscape. It comes back at once in combat, with a target, when your health or mana isn't full, while casting, when the mouse goes over a frame, when a window opens or when you hold Alt. In a group, it stays visible.",
-      "Dialogue camera: when you talk to a character (quest, gossip), the camera moves gently closer, then goes back at the end.",
-      "Low health: under 35% health, the edges of the screen turn red and pulse, stronger as your health drops. Also works in combat on Forever.",
-      "Moment titles: when you die, the screen darkens with \"Fallen\" and the place; at the start of a boss fight, its name shows in large letters.",
-      "Automatic cameras: standing still for 2 minutes without touching the mouse, the camera turns slowly (move or touch the mouse to come back); sitting by a campfire, the same after a few seconds; while fishing, the camera moves closer to see the bobber, and goes back when you stop.",
-      "All these options are in the Scenic Route panel, which now shrinks to fit small screens."
      ]
     }
    ]
