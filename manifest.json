@@ -6,17 +6,37 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.68.0",
+   "version": "0.69.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.68.0.zip",
-   "size": 2630733,
-   "sha256": "61d225ee8385ca09285549237f5705af742e6b9db028e87455d60069e5e77001",
+   "file": "EvinciaUI-0.69.0.zip",
+   "size": 2634187,
+   "sha256": "8bcd298f41b7160d8307dfc4279dab7ada4ac3c7bfcea284b9578345e4b4e384",
    "changes": [
+    {
+     "v": "0.69.0",
+     "d": "21/12/2026",
+     "fr": [
+      "Conseiller d'équipement, lecture plus nette : « +24 % » en vert, « -12 % » en rouge, « = équivalent » en orange. Plus de « plus de » : au-delà de 100 %, il écrit +100 %.",
+      "Le pourquoi en clair : les gains d'une amélioration (« +5 Armure, +2 Force ») et, pour un objet moins bon, ce qu'il fait perdre (« -3 Endurance »).",
+      "Anneaux, bijoux, deux armes : l'infobulle dit à quelle pièce portée l'objet est comparé (la moins bonne des deux).",
+      "Bouton « Équiper le mieux » sur la fiche de personnage, quand une amélioration attend dans tes sacs : il met tout d'un coup, la meilleure d'abord. Les objets pas encore liés à toi ne sont pas touchés ; il te les signale.",
+      "Spé au choix par personnage (Options > Confort) : automatique, ou une branche choisie à la main si tu t'équipes pour une autre spé que celle où tu montes.",
+      "Armure : un petit gain (moins de 12 %) sur une armure plus légère que celle de ta classe compte comme équivalent."
+     ],
+     "en": [
+      "Gear advisor, clearer reading: a green \"+24%\", a red \"-12%\", an orange \"= about the same\". No more \"over\": above 100% it writes +100%.",
+      "The why in plain words: an upgrade's gains (\"+5 Armor, +2 Strength\") and, for a worse item, what it loses (\"-3 Stamina\").",
+      "Rings, trinkets, two weapons: the tooltip says which worn piece the item is compared with (the weaker of the two).",
+      "\"Equip the best\" button on the character sheet when an upgrade is waiting in your bags: it equips everything at once, best first. Items not yet bound to you are left alone; it points them out.",
+      "Spec of your choice per character (Options > Comfort): automatic, or a tree picked by hand if you gear for another spec than the one you level in.",
+      "Armour: a small gain (under 12%) on armour lighter than your class wears counts as about the same."
+     ]
+    },
     {
      "v": "0.68.0",
      "d": "21/12/2026",
@@ -71,16 +91,6 @@
      ],
      "en": [
       "Class-coloured player names: the range was not extended as announced in 0.66.1. It now is, as far as the game accepts."
-     ]
-    },
-    {
-     "v": "0.66.1",
-     "d": "21/12/2026",
-     "fr": [
-      "Noms des joueurs : les gros noms bleus du jeu (joueurs lointains, familiers, guildes) sont cachés ; il ne reste que les noms en couleur de classe, affichés aussi loin que le jeu le permet. En donjon, raid ou champ de bataille, les noms du jeu reviennent, car le jeu y interdit les nôtres. Se décoche dans Options > Barres de vie."
-     ],
-     "en": [
-      "Player names: the game's large blue names (distant players, pets, guilds) are hidden; only class-coloured names remain, shown as far as the game allows. In dungeons, raids and battlegrounds the game's names come back, since ours are not allowed there. Untick it in Options > Health bars."
      ]
     }
    ]
