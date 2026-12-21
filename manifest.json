@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.60.1",
+   "version": "0.60.2",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.60.1.zip",
-   "size": 2564105,
-   "sha256": "c3c9775f521e8fcda36dfc4b348e7930149d20feae1de460161a9da1b074c3c3",
+   "file": "EvinciaUI-0.60.2.zip",
+   "size": 2566132,
+   "sha256": "69154effd1815f1e9b7a6375599c679ba67b1f6946ecb9f4590bad507aed0458",
    "changes": [
+    {
+     "v": "0.60.2",
+     "d": "21/12/2026",
+     "fr": [
+      "Carte Evincia : le monde entier. Dézoome au maximum sur un continent : la carte passe au monde, avec tous les continents à leur place. Promène-toi partout à la souris et à la molette ; zoome sur un continent pour y rentrer, au même endroit. Un onglet « Monde » ouvre aussi cette vue directement.",
+      "Lueur de récolte : les lucioles des plantes flottent seules, sans le cercle vert au sol qui clignotait. La gerbe d'apparition ne se rejoue plus quand le même objet revient après un court instant."
+     ],
+     "en": [
+      "Evincia map: the whole world. Zoom all the way out on a continent: the map switches to the world, with every continent in its place. Roam everywhere with the mouse and the wheel; zoom in on a continent to enter it, at the same spot. A \"World\" tab also opens this view directly.",
+      "Gathering glow: the fireflies on herbs float on their own, without the flickering green circle on the ground. The appearance burst no longer replays when the same object comes back after a moment."
+     ]
+    },
     {
      "v": "0.60.1",
      "d": "21/12/2026",
@@ -69,20 +81,6 @@
      "en": [
       "Tidier options: 19 pages in 5 categories (Essentials, Frames and bars, Combat, Maps and info, Everyday), each setting where you would look for it. The glow has its \"Gathering\" page, potions and mount theirs, combat gathers casting, your effects on the target, the skull and combo points, chat and tooltips share one page, the world map sits with the minimap.",
       "Search redone: it lists every matching setting with its page. A click (or Enter) opens the page at the right spot and makes the setting glow. It also understands everyday words (potion, herb, ore, mob, nameplate, chat…)."
-     ]
-    },
-    {
-     "v": "0.57.0",
-     "d": "20/12/2026",
-     "fr": [
-      "Le bouton potion devient un panneau de consommables : de 1 à 6 boutons, en ligne ou en colonne, avec la taille et l'espacement que tu veux (Options > Compteur et monture > Panneau de consommables). Il se place à gauche de ton cadre de joueur et se déplace en le glissant (hors combat).",
-      "Chaque bouton prend lui-même le meilleur de tes sacs pour ton niveau : potion de soins, potion de mana, pierre de soins, élixir ou flacon, deuxième élixir, bandage. Ou un objet précis : glisse-le depuis tes sacs sur le bouton (nourriture, boisson, parchemin…). Clic droit sur un bouton : changer ce qu'il contient.",
-      "Prêt dès le départ : 4 boutons (soins, mana, pierre de soins, élixir ; sans mana : soins, pierre de soins, élixir, bandage). Le nombre restant et la recharge s'affichent sur chaque bouton. Les boutons marchent en combat, avec un raccourci chacun (Raccourcis > Addons > Evincia UI)."
-     ],
-     "en": [
-      "The potion button becomes a consumables panel: 1 to 6 buttons, horizontal or vertical, with the size and spacing you like (Options > Meter and mount > Consumables panel). It sits left of your player frame and moves by dragging (out of combat).",
-      "Each button picks the best from your bags for your level: healing potion, mana potion, healthstone, elixir or flask, second elixir, bandage. Or a specific item: drag it from your bags onto the button (food, drink, scroll…). Right click a button: change what it holds.",
-      "Ready out of the box: 4 buttons (healing, mana, healthstone, elixir; without mana: healing, healthstone, elixir, bandage). Count and cooldown show on each button. The buttons work in combat, each with its own key binding (Key Bindings > AddOns > Evincia UI)."
      ]
     }
    ]
