@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.60.3",
+   "version": "0.61.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.60.3.zip",
-   "size": 2566256,
-   "sha256": "266464c1f1dd8e251fc43d3cf820613a75e8be669cfcc6df630bb68f795cfa49",
+   "file": "EvinciaUI-0.61.0.zip",
+   "size": 2575449,
+   "sha256": "e7e3c81ff9ae6da6dd3f137cd223052abd0ef37eaaab2363b4a9e4128dded792",
    "changes": [
+    {
+     "v": "0.61.0",
+     "d": "21/12/2026",
+     "fr": [
+      "Éclats de déclenchement : quand un sort se déclenche, une lueur à sa couleur s'allume autour de ton personnage, avec l'icône et le nom du sort au-dessus et un petit son. Elle reste tant que le sort est disponible. Fulgurance, Vengeance et Exécution (guerrier), Riposte (voleur), Morsure de la mangouste et Contre-attaque (chasseur), Marteau de courroux (paladin), Idées claires (mage, druide, chaman), Transe de l'ombre (démoniste). Essai : /eui eclat. Options > Confort.",
+      "Fil des gains : à gauche du personnage, une colonne où passent les objets ramassés (couleur de rareté, quantités cumulées), l'or, l'XP et la réputation. Chaque ligne glisse, reste 5 secondes, puis s'efface. Se déplace avec l'éditeur.",
+      "Bilan de combat : à la fin d'un combat d'au moins 6 secondes, une ligne dans le fil avec la durée, tes dégâts et tes dégâts par seconde."
+     ],
+     "en": [
+      "Proc flares: when a spell procs, a glow in its colour lights up around your character, with the spell's icon and name above and a small sound. It stays as long as the spell is available. Overpower, Revenge and Execute (warrior), Riposte (rogue), Mongoose Bite and Counterattack (hunter), Hammer of Wrath (paladin), Clearcasting (mage, druid, shaman), Shadow Trance (warlock). Try it: /eui eclat. Options > Comfort.",
+      "Gains feed: left of your character, a column showing looted items (rarity colour, stacked counts), gold, XP and reputation. Each line slides in, stays 5 seconds, then fades. Move it with the editor.",
+      "Fight recap: at the end of a fight of 6 seconds or more, one line in the feed with the duration, your damage and your damage per second."
+     ]
+    },
     {
      "v": "0.60.3",
      "d": "21/12/2026",
@@ -67,18 +81,6 @@
      ],
      "en": [
       "Gathering glow: chairs, benches, mailboxes, doors and other scenery objects no longer glow. Only herbs, ore veins, chests, quest objects and the bobber glow by default. For the rest, tick \"Other objects\" in Options > Gathering."
-     ]
-    },
-    {
-     "v": "0.59.0",
-     "d": "20/12/2026",
-     "fr": [
-      "Chaque écran a sa taille : en passant du PC à un portable ou un Mac (MacBook Air, écran 16:10), ou en branchant un autre écran, Evincia UI refait l'ajustement tout seul. Il retient la taille choisie pour chaque écran : en revenant sur le premier, tu retrouves la tienne. Réglage « S'adapter tout seul à chaque écran » dans Options > Général.",
-      "Mac : un Evincia Updater pour macOS (EvinciaUpdater-Mac.zip) trouve ton jeu, montre ce qui est à mettre à jour, installe et affiche les nouveautés."
-     ],
-     "en": [
-      "Each screen has its size: switching from a PC to a laptop or a Mac (MacBook Air, 16:10 screen), or plugging in another screen, Evincia UI fits itself again. It remembers the size chosen for each screen: back on the first one, you get yours again. Setting \"Adapt by itself to each screen\" in Options > General.",
-      "Mac: an Evincia Updater for macOS (EvinciaUpdater-Mac.zip) finds your game, shows what needs updating, installs it and shows what's new."
      ]
     }
    ]
@@ -652,17 +654,37 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.11.0",
+   "version": "0.12.0",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.11.0.zip",
-   "size": 1011104,
-   "sha256": "c50b3b190fd7029ceccb944d8f7f8641009012831f0030ea376c5528b2610929",
+   "file": "ScenicRoute-0.12.0.zip",
+   "size": 1037609,
+   "sha256": "553a28c1ab8042b2851822fe8aff5e1c5bb6fbdc5b508dff43bd90429fe55602",
    "changes": [
+    {
+     "v": "0.12.0",
+     "d": "21/12/2026",
+     "fr": [
+      "L'interface s'efface toute seule : hors combat, quand rien ne la demande depuis 12 secondes, elle disparaît en douceur pour laisser toute la place au paysage. Elle revient tout de suite au combat, avec une cible, quand ta vie ou ta mana ne sont pas pleines, quand tu incantes, quand la souris passe sur un cadre, quand une fenêtre s'ouvre ou quand tu tiens Alt. En groupe, elle reste affichée.",
+      "Caméra de dialogue : quand tu parles à un personnage (quête, discussion), la caméra se rapproche doucement, puis revient à sa place à la fin.",
+      "Vie basse : sous 35 % de vie, les bords de l'écran rougissent et battent, plus fort à mesure que la vie baisse. Fonctionne aussi en combat sur Forever.",
+      "Titres de moments : à ta mort, l'écran s'assombrit avec « Tombé au combat » et le lieu ; au début d'un combat de boss, son nom s'affiche en grand.",
+      "Caméras automatiques : immobile 2 minutes sans toucher à la souris, la caméra tourne lentement (bouge ou touche la souris pour revenir) ; assis au coin d'un feu de camp, pareil au bout de quelques secondes ; à la pêche, la caméra se rapproche pour mieux voir le bouchon, et revient quand tu arrêtes.",
+      "Toutes ces options sont dans le panneau de Scenic Route, qui rétrécit maintenant pour tenir sur les petits écrans."
+     ],
+     "en": [
+      "The interface fades on its own: out of combat, when nothing has needed it for 12 seconds, it gently disappears to leave the whole screen to the landscape. It comes back at once in combat, with a target, when your health or mana isn't full, while casting, when the mouse goes over a frame, when a window opens or when you hold Alt. In a group, it stays visible.",
+      "Dialogue camera: when you talk to a character (quest, gossip), the camera moves gently closer, then goes back at the end.",
+      "Low health: under 35% health, the edges of the screen turn red and pulse, stronger as your health drops. Also works in combat on Forever.",
+      "Moment titles: when you die, the screen darkens with \"Fallen\" and the place; at the start of a boss fight, its name shows in large letters.",
+      "Automatic cameras: standing still for 2 minutes without touching the mouse, the camera turns slowly (move or touch the mouse to come back); sitting by a campfire, the same after a few seconds; while fishing, the camera moves closer to see the bobber, and goes back when you stop.",
+      "All these options are in the Scenic Route panel, which now shrinks to fit small screens."
+     ]
+    },
     {
      "v": "0.11.0",
      "d": "21/12/2026",
@@ -713,18 +735,6 @@
      ],
      "en": [
       "Guided tour: a short, up-to-date tour of the addon shows once after install. With other Evincia addons, tours follow one another in the same window; \"Skip all\" closes them all, and /visite replays them."
-     ]
-    },
-    {
-     "v": "0.9.6",
-     "d": "19/12/2026",
-     "fr": [
-      "Annonces : quand d'autres addons Evincia sont installés, les annonces de tous s'empilent dans une seule colonne en haut de l'écran, au lieu de se recouvrir.",
-      "En donjon, le bouton météo se range tout seul et revient à la sortie."
-     ],
-     "en": [
-      "Notices: when other Evincia addons are installed, everyone's notices now stack in a single column at the top of the screen instead of overlapping.",
-      "In dungeons, the weather button tucks itself away and comes back when you leave."
      ]
     }
    ]
