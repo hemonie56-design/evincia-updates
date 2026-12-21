@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.69.2",
+   "version": "0.69.3",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.69.2.zip",
-   "size": 2632967,
-   "sha256": "057ecfd663c1e68df55f109c809bf834f578c47af4076748444a9f0f190433ed",
+   "file": "EvinciaUI-0.69.3.zip",
+   "size": 2633018,
+   "sha256": "ce51d05916d64fbdd5cd801d7adcc7fcf66e2a7ff618ce9f9e29feeed08e3a9f",
    "changes": [
+    {
+     "v": "0.69.3",
+     "d": "21/12/2026",
+     "fr": [
+      "Noms des joueurs amis : encore plus grands au départ (19 au lieu de 15), réglables jusqu'à 30 dans Options > Barres de vie."
+     ],
+     "en": [
+      "Friendly player names: larger again by default (19 instead of 15), adjustable up to 30 in Options > Health bars."
+     ]
+    },
     {
      "v": "0.69.2",
      "d": "21/12/2026",
@@ -75,16 +85,6 @@
      "en": [
       "Gear advisor: an upgrade's tooltip now says what it brings, in plain words (\"+5 Armor, +2 Strength\"), the two gains that weigh most for your spec. \"over +100%\" alone said nothing at low level.",
       "Bags: a category heading takes the width of its text (\"Upgrades\", \"To sell at the AH\" were cut off when the group held a single item)."
-     ]
-    },
-    {
-     "v": "0.67.1",
-     "d": "21/12/2026",
-     "fr": [
-      "Consommables : un sort glissé sur le panneau avec un personnage (l'Évasion du voleur) ne s'affiche plus sur les autres, qui ne le connaissent pas. La case reprend son contenu habituel ; le choix reste gardé pour le personnage qui l'a fait."
-     ],
-     "en": [
-      "Consumables: a spell dragged onto the panel on one character (the rogue's Evasion) no longer shows on the others, who do not know it. The cell goes back to its usual content; the choice is kept for the character that made it."
      ]
     }
    ]
