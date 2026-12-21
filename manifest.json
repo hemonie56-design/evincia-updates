@@ -6,17 +6,43 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.64.2",
+   "version": "0.65.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.64.2.zip",
-   "size": 2613907,
-   "sha256": "aa9a6812191e5ddd058e9dc5b34ea8988c6f4e90f0c8c2cadabef8a51e74416a",
+   "file": "EvinciaUI-0.65.0.zip",
+   "size": 2622450,
+   "sha256": "c3822466d4856d45b343f58dd61cd20912cfc33ca357026f476e86b739a2c1dd",
    "changes": [
+    {
+     "v": "0.65.0",
+     "d": "21/12/2026",
+     "fr": [
+      "Nouveau : les cartes postales. Aux grands moments (niveau gagné, région découverte, boss vaincu, objet épique), l'interface s'efface une seconde, une légende soignée se pose sur l'image du jeu et une capture d'écran est prise toute seule, prête à partager. /eui photo pour en prendre une quand tu veux, /eui photo Ta légende pour choisir le titre, /eui souvenirs pour revoir la liste. Jamais en plein combat. Réglages dans Options > Confort."
+     ],
+     "en": [
+      "New: postcards. At big moments (level gained, region discovered, boss defeated, epic item), the interface fades for a second, a neat caption settles on the game image and a screenshot is taken on its own, ready to share. /eui photo to take one any time, /eui photo Your caption to choose the title, /eui souvenirs to see the list. Never in the middle of a fight. Settings in Options > Comfort."
+     ]
+    },
+    {
+     "v": "0.64.3",
+     "d": "21/12/2026",
+     "fr": [
+      "Conseiller d'équipement : sacs plus rapides (le calcul est gardé par objet et refait seulement quand ton équipement, ta spé ou ton niveau changent). Arcs, fusils et baguettes bien comparés sur les clients sans emplacement d'arme à distance.",
+      "Armes à l'envers : plus d'avertissement pour le chasseur, dont les armes de mêlée ne servent qu'à leurs caractéristiques.",
+      "Fil des gains : l'or s'écrit « g s c » en anglais (il restait en « o a c »).",
+      "Solidité : passé au test de stress (événements au hasard, valeurs cachées par le jeu, 9 classes) ; une erreur rare de l'horloge de niveau corrigée."
+     ],
+     "en": [
+      "Gear advisor: faster bags (the result is kept per item and only redone when your gear, spec or level change). Bows, guns and wands compared properly on clients without a ranged slot.",
+      "Swapped weapons: no more warning for hunters, whose melee weapons are only there for their stats.",
+      "Gains feed: gold now reads \"g s c\" in English (it was still \"o a c\").",
+      "Robustness: run through a stress test (random events, values hidden by the game, 9 classes); a rare level-clock error fixed."
+     ]
+    },
     {
      "v": "0.64.2",
      "d": "21/12/2026",
@@ -81,28 +107,6 @@
      "en": [
       "Proc flares for every spec: the priest finally gets three, Spirit Tap (Shadow, after a kill), Focused Casting (Discipline, Martyrdom talent) and Blessed Recovery (Holy). Also added: Enrage (Fury warrior), Remorseless Attacks (rogue), Quick Shots (hunter), Nature's Grace (Balance druid), Redoubt, Vengeance and Reckoning (paladin). Clearcasting and Shadow Trance are also read from their buff.",
       "When the game itself highlights a spell, the flare lights up too, in your class colour."
-     ]
-    },
-    {
-     "v": "0.62.2",
-     "d": "21/12/2026",
-     "fr": [
-      "Éditeur : le suivi et les rappels de DuoQuest (qui contiennent des boutons d'objet) ne sont plus jamais replacés pendant un combat, même après un changement de taille de la fenêtre du jeu. Ils le sont à la sortie du combat. Évite une « action bloquée ».",
-      "Fil des gains : il ne tourne plus du tout quand il est vide (moins de travail à chaque image)."
-     ],
-     "en": [
-      "Editor: DuoQuest's tracker and reminders (which hold item buttons) are never repositioned during a fight anymore, even after the game window changes size. It happens when the fight ends. Avoids an \"action blocked\".",
-      "Gains feed: it no longer runs at all when empty (less work every frame)."
-     ]
-    },
-    {
-     "v": "0.62.1",
-     "d": "21/12/2026",
-     "fr": [
-      "Correction : choisir un liquide (Sang, Poison, Arcane, Lave, Givre, Lumière, Ombre) ne changeait rien avec la barre Vivante, celle par défaut ; il ne marchait qu'avec le style Sang. Le réglage s'appelle maintenant « Couleur de la vie » et colore la vie quel que soit le style choisi, bulles comprises. « Couleur de classe / de la cible » revient aux couleurs habituelles. Changer de style ne remet plus ton liquide à zéro."
-     ],
-     "en": [
-      "Fix: picking a liquid (Blood, Poison, Arcane, Lava, Frost, Light, Shadow) did nothing with the default Alive bar; it only worked with the Blood style. The setting is now called \"Health colour\" and colours your health whatever the style, bubbles included. \"Class / target colour\" goes back to the usual colours. Changing the style no longer resets your liquid."
      ]
     }
    ]
@@ -202,17 +206,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.25.1",
+   "version": "2.25.2",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.25.1.zip",
-   "size": 2358533,
-   "sha256": "f29a14795c4d08dbe71d495bfad1674604d202ab61fbfea7c82503fb71d4218d",
+   "file": "DuoQuest-2.25.2.zip",
+   "size": 2358711,
+   "sha256": "77c08dab21579f5bfc55e661179f0c7ba6862a68dc87230907a1dd63bd99d442",
    "changes": [
+    {
+     "v": "2.25.2",
+     "d": "21/12/2026",
+     "fr": [
+      "Solidité : deux lectures de position et de vitesse protégées contre les valeurs cachées par le jeu."
+     ],
+     "en": [
+      "Robustness: two position and speed reads guarded against values hidden by the game."
+     ]
+    },
     {
      "v": "2.25.1",
      "d": "21/12/2026",
@@ -261,16 +275,6 @@
      ],
      "en": [
       "Combat: the quest tracker could still resize mid-fight (a string of \"action blocked\" on DuoQuestTracker) when the quest item button was not on the first line. Fixed: as soon as an item button exists, the tracker waits for the fight to end."
-     ]
-    },
-    {
-     "v": "2.23.1",
-     "d": "20/12/2026",
-     "fr": [
-      "Combat : le suivi de quêtes ne se redimensionne plus en plein combat quand il porte un bouton d'objet de quête. Le jeu bloquait ces changements (« action bloquée : DuoQuestTracker:SetHeight… ») ; ils sont faits à la sortie du combat."
-     ],
-     "en": [
-      "Combat: the quest tracker no longer resizes mid-fight while it carries a quest item button. The game blocked those changes (\"action blocked: DuoQuestTracker:SetHeight…\"); they now happen when the fight ends."
      ]
     }
    ]
@@ -674,17 +678,27 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.13.1",
+   "version": "0.13.2",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.13.1.zip",
-   "size": 1041762,
-   "sha256": "42dabfa73f2563d58e633403f169e48f465df6c626a5bab00e0a41b8bdfca98c",
+   "file": "ScenicRoute-0.13.2.zip",
+   "size": 1041870,
+   "sha256": "f592854945e6e25dcb98def54a5413b70c1e1e92c203b39024551d0e297b1cdb",
    "changes": [
+    {
+     "v": "0.13.2",
+     "d": "21/12/2026",
+     "fr": [
+      "Solidité : deux lectures de position et de vitesse protégées contre les valeurs cachées par le jeu."
+     ],
+     "en": [
+      "Robustness: two position and speed reads guarded against values hidden by the game."
+     ]
+    },
     {
      "v": "0.13.1",
      "d": "21/12/2026",
@@ -747,18 +761,6 @@
      ],
      "en": [
       "Cinematic hearthstone: when you use your hearthstone (or the shaman's Astral Recall), the interface fades like during a flight. Only a return bar remains, from here to your inn, with the time left. The inn's name shows in large letters, and the camera slowly turns around you while pulling back gently. Moving or being attacked cancels the return: the interface comes back at once. Esc brings it back too. \"Hearthstone\" box in the options, or /scenic hearth."
-     ]
-    },
-    {
-     "v": "0.10.0",
-     "d": "20/12/2026",
-     "fr": [
-      "Belvédères : la caméra ne part plus toute seule quand tu t'arrêtes sur un belvédère. L'invitation s'affiche en haut de l'écran, et c'est ton clic dessus qui lance le panorama. Pour revenir à l'ancien fonctionnement : /scenic panorama auto.",
-      "Belvédères : si tu te remets à marcher pendant le panorama, il s'arrête tout de suite et la caméra revient à sa place."
-     ],
-     "en": [
-      "Viewpoints: the camera no longer takes off on its own when you stop on a viewpoint. The invitation shows at the top of the screen, and clicking it starts the panorama. To get the old behaviour back: /scenic panorama auto.",
-      "Viewpoints: if you start walking during the panorama, it stops at once and the camera comes back."
      ]
     }
    ]
