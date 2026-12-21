@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.59.0",
+   "version": "0.59.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.59.0.zip",
-   "size": 2560334,
-   "sha256": "e148245036bf619bd824257d86c1f87c6b898d58074c2a0157dacbd78b3383b0",
+   "file": "EvinciaUI-0.59.1.zip",
+   "size": 2560648,
+   "sha256": "43fdab0b70aeb672216054187fdfa4cc8861ac38f00d004b1db46387faf7c7e1",
    "changes": [
+    {
+     "v": "0.59.1",
+     "d": "21/12/2026",
+     "fr": [
+      "Lueur de récolte : les chaises, bancs, boîtes aux lettres, portes et autres objets du décor ne brillent plus. Seuls les plantes, filons, coffres, objets de quête et le bouchon brillent d'office. Pour les autres, coche « Autres objets » dans Options > Récolte."
+     ],
+     "en": [
+      "Gathering glow: chairs, benches, mailboxes, doors and other scenery objects no longer glow. Only herbs, ore veins, chests, quest objects and the bobber glow by default. For the rest, tick \"Other objects\" in Options > Gathering."
+     ]
+    },
     {
      "v": "0.59.0",
      "d": "20/12/2026",
@@ -77,18 +87,6 @@
      "en": [
       "Bigger, more visible gathering glow: the interface scale shrank it (at 67%, the fireflies were a few pixels wide). It is now measured on screen, and the base effect is a bit larger.",
       "An object your skill can't gather yet (a herb for a character without herbalism) glows grey, but bright enough to be seen."
-     ]
-    },
-    {
-     "v": "0.55.0",
-     "d": "20/12/2026",
-     "fr": [
-      "Lueur de récolte : elle s'allume dès que tu approches (jusqu'à 15 m), de quel côté que soit l'objet. Il fallait être pile dessus et face à lui : le jeu ne cherchait que droit devant. Evincia UI lui demande maintenant de chercher tout autour (réglage du jeu SoftTargetInteractArc = 2) et ne coupe plus la recherche au bord de la portée de cueillette.",
-      "Les PNJ et les monstres n'ont plus l'icône ni la barre « interagir » du jeu : seuls les objets du monde en ont. Ces réglages sont rendus tels qu'ils étaient si tu éteins la lueur."
-     ],
-     "en": [
-      "Gathering glow: it lights up as soon as you approach (up to 15 yd), whichever side the object is on. You had to stand right on it, facing it: the game only searched straight ahead. Evincia UI now asks it to search all around (game setting SoftTargetInteractArc = 2) and no longer cuts the search at the edge of gathering range.",
-      "NPCs and monsters no longer get the game's \"interact\" icon and plate: only world objects do. These settings are put back as they were if you turn the glow off."
      ]
     }
    ]
