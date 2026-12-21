@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.69.3",
+   "version": "0.69.4",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.69.3.zip",
-   "size": 2633018,
-   "sha256": "ce51d05916d64fbdd5cd801d7adcc7fcf66e2a7ff618ce9f9e29feeed08e3a9f",
+   "file": "EvinciaUI-0.69.4.zip",
+   "size": 2633669,
+   "sha256": "c1c247cd6fa8595f9d2406ffe4eb2ac75560d283fe4647a57635536797a4dd9c",
    "changes": [
+    {
+     "v": "0.69.4",
+     "d": "21/12/2026",
+     "fr": [
+      "Noms des joueurs amis : la vraie cause de leur petite taille est corrigée. Ils rétrécissaient avec la distance (et le jeu dessine déjà leur support en petit sur WoW Forever). Ils gardent maintenant leur taille réelle partout, comme les barres des monstres. La taille de départ revient à 13, qui correspond enfin à 13 à l'écran.",
+      "Barres de vie des monstres : même taille à toutes les distances. Depuis que les barres s'affichent plus loin, celles des monstres très éloignés restaient minuscules à côté des autres."
+     ],
+     "en": [
+      "Friendly player names: the real cause of their small size is fixed. They shrank with distance (and the game already draws their holder small on WoW Forever). They now keep their real size everywhere, like monster bars. The default size goes back to 13, which finally means 13 on screen.",
+      "Monster health bars: same size at every distance. Since bars show from further away, those of very distant monsters stayed tiny next to the others."
+     ]
+    },
     {
      "v": "0.69.3",
      "d": "21/12/2026",
@@ -73,18 +85,6 @@
      ],
      "en": [
       "Consumables: the content of the cells is now per character (potions, defensive cooldowns, pinned spells and items). The panel's place, layout and size stay shared. On first login each character starts from the previous shared setup."
-     ]
-    },
-    {
-     "v": "0.67.2",
-     "d": "21/12/2026",
-     "fr": [
-      "Conseiller d'équipement : l'infobulle d'une amélioration dit maintenant ce qu'elle apporte, en clair (« +5 Armure, +2 Force »), les deux gains qui pèsent le plus pour ta spé. « plus de +100 % » seul ne disait rien à bas niveau.",
-      "Sacs : le titre d'une catégorie prend la largeur de son texte (« Améliorations », « À vendre à l'HV » étaient coupés quand le groupe ne tenait qu'un objet)."
-     ],
-     "en": [
-      "Gear advisor: an upgrade's tooltip now says what it brings, in plain words (\"+5 Armor, +2 Strength\"), the two gains that weigh most for your spec. \"over +100%\" alone said nothing at low level.",
-      "Bags: a category heading takes the width of its text (\"Upgrades\", \"To sell at the AH\" were cut off when the group held a single item)."
      ]
     }
    ]
