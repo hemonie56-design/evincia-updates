@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.71.0",
+   "version": "0.72.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.71.0.zip",
-   "size": 2637142,
-   "sha256": "cdb33a6177810e4a8e31040170c873ba9e77473e690a7d37884b9e21b4ba7e7e",
+   "file": "EvinciaUI-0.72.0.zip",
+   "size": 2637879,
+   "sha256": "89859eae68771588cdf7d63a9819c409b1398950a0e820ebdde30eccc62e3262",
    "changes": [
+    {
+     "v": "0.72.0",
+     "d": "21/12/2026",
+     "fr": [
+      "Barres des monstres lointains : une petite barre pâle, sans nom, niveau, pourcentage ni compteur de quête. Un camp au loin ne couvre plus l'écran. Ta cible et les monstres proches restent complets. Se décoche dans Options > Barres de vie.",
+      "Conseiller d'équipement : mention plus courte (« armure plus légère »)."
+     ],
+     "en": [
+      "Distant monster bars: a small pale bar, with no name, level, percentage or quest counter. A camp in the distance no longer covers the screen. Your target and nearby monsters stay complete. Untick it in Options > Health bars.",
+      "Gear advisor: shorter note (\"lighter armour\")."
+     ]
+    },
     {
      "v": "0.71.0",
      "d": "21/12/2026",
@@ -71,16 +83,6 @@
      "en": [
       "Friendly player names: the real cause of their small size is fixed. They shrank with distance (and the game already draws their holder small on WoW Forever). They now keep their real size everywhere, like monster bars. The default size goes back to 13, which finally means 13 on screen.",
       "Monster health bars: same size at every distance. Since bars show from further away, those of very distant monsters stayed tiny next to the others."
-     ]
-    },
-    {
-     "v": "0.69.3",
-     "d": "21/12/2026",
-     "fr": [
-      "Noms des joueurs amis : encore plus grands au départ (19 au lieu de 15), réglables jusqu'à 30 dans Options > Barres de vie."
-     ],
-     "en": [
-      "Friendly player names: larger again by default (19 instead of 15), adjustable up to 30 in Options > Health bars."
      ]
     }
    ]
@@ -339,17 +341,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.9.1",
+   "version": "4.9.2",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.9.1.zip",
-   "size": 1626433,
-   "sha256": "12c0f04e848d3667e991fdc20290ed15fa84b1377ccd3ae963927561e325c4f5",
+   "file": "FarmCoach-4.9.2.zip",
+   "size": 1626421,
+   "sha256": "970e101309dc667aff4455e3ea9744cd4b50ee2972dd88f9fb9aabdc8ee260f8",
    "changes": [
+    {
+     "v": "4.9.2",
+     "d": "21/12/2026",
+     "fr": [
+      "Infobulle : « garde-le », sans la phrase."
+     ],
+     "en": [
+      "Tooltip: \"keep it\", without the sentence."
+     ]
+    },
     {
      "v": "4.9.1",
      "d": "21/12/2026",
@@ -436,24 +448,6 @@
       "Shopping: lists of items to buy. Type a name (or \"20 Silk Cloth\"), or shift-click an item while typing. \"Look up prices\" gives the lowest price, the quantity for sale and the list's total cost. Several lists, kept between sessions.",
       "Auctions: \"Check my auctions\" reads your current auctions and compares each price with the cheapest from other sellers. Undercut auctions come first; a click cancels one, \"Cancel the next one\" chains them (one click per cancel, the game requires it).",
       "Nothing is bought by itself. /fc courses, /fc encheres, /fc affaires open the tab directly."
-     ]
-    },
-    {
-     "v": "4.5.0",
-     "d": "20/12/2026",
-     "fr": [
-      "Hôtel des ventes de WoW Forever : le panneau « À vendre à l'HV » fonctionne enfin. Farm Coach n'apprenait les prix que sur l'ancienne interface d'HV ; sur la nouvelle il ne voyait rien et ne proposait donc rien. Il lit maintenant chaque résultat de recherche (matières, objets, liste « Parcourir »).",
-      "Scanner mes sacs : un bouton cherche à l'HV le prix de chaque sorte d'objet de tes sacs, en quelques secondes. Il se lance aussi tout seul à l'ouverture de l'HV pour les objets dont le prix a plus de 2 heures (case « scan auto »).",
-      "Scan complet : un bouton lit toute la liste de l'HV et note le prix le plus bas de chaque objet. Ces prix servent aussi aux infobulles et au conseil de farm.",
-      "Le panneau reste affiché à l'ouverture de l'HV même sans rien à proposer, et dit pourquoi : objets sans prix connu, objets qui valent mieux au marchand, objets sans enchère en cours.",
-      "Un scan ne fait que lire des prix : rien n'est acheté ni mis en vente. /fc vente scan, /fc vente complet, /fc vente stop, /fc vente auto."
-     ],
-     "en": [
-      "WoW Forever auction house: the \"To sell at the AH\" panel finally works. Farm Coach only learned prices on the old AH interface; on the new one it saw nothing and so suggested nothing. It now reads every search result (commodities, items, the Browse list).",
-      "Scan my bags: a button looks up the AH price of each kind of item in your bags, in a few seconds. It also runs by itself when the AH opens, for items whose price is over 2 hours old (\"auto scan\" checkbox).",
-      "Full scan: a button reads the whole AH list and records each item's lowest price. These prices also feed the tooltips and the farming advice.",
-      "The panel stays shown when the AH opens even with nothing to suggest, and says why: items with no known price, items better sold to the vendor, items with no auction up.",
-      "A scan only reads prices: nothing is bought or listed. /fc vente scan, /fc vente complet, /fc vente stop, /fc vente auto."
      ]
     }
    ]
