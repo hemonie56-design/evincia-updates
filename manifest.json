@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.69.4",
+   "version": "0.69.5",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.69.4.zip",
-   "size": 2633669,
-   "sha256": "c1c247cd6fa8595f9d2406ffe4eb2ac75560d283fe4647a57635536797a4dd9c",
+   "file": "EvinciaUI-0.69.5.zip",
+   "size": 2633981,
+   "sha256": "d650877574c84ba3f1e875ebaaf4b8ae3cd35ea5a983d2b2d3b6fc909d6e6b49",
    "changes": [
+    {
+     "v": "0.69.5",
+     "d": "21/12/2026",
+     "fr": [
+      "Barre de la cible : liseré un peu plus fin, d'épaisseur fixe à l'écran (il grossissait avec la barre). Réglable de 1 à 6 dans Options > Barres de vie."
+     ],
+     "en": [
+      "Target bar: slightly thinner border, with a fixed thickness on screen (it used to grow with the bar). Adjustable from 1 to 6 in Options > Health bars."
+     ]
+    },
     {
      "v": "0.69.4",
      "d": "21/12/2026",
@@ -75,16 +85,6 @@
       "Rings, trinkets, two weapons: the tooltip says which worn piece the item is compared with (the weaker of the two).",
       "Spec of your choice per character (Options > Comfort): automatic, or a tree picked by hand if you gear for another spec than the one you level in.",
       "Armour: a small gain (under 12%) on armour lighter than your class wears counts as about the same."
-     ]
-    },
-    {
-     "v": "0.68.0",
-     "d": "21/12/2026",
-     "fr": [
-      "Consommables : le contenu des cases est maintenant propre à chaque personnage (potions, CD défensifs, sorts et objets épinglés). La place du panneau, sa disposition et sa taille restent communes. À sa première connexion, chaque personnage reprend le réglage commun d'avant."
-     ],
-     "en": [
-      "Consumables: the content of the cells is now per character (potions, defensive cooldowns, pinned spells and items). The panel's place, layout and size stay shared. On first login each character starts from the previous shared setup."
      ]
     }
    ]
