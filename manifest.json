@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.62.1",
+   "version": "0.62.2",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.62.1.zip",
-   "size": 2598260,
-   "sha256": "3612ceea5a20583fb08eda1c531d94f2cb7d61cda14dd5cf9bf95384ca00f407",
+   "file": "EvinciaUI-0.62.2.zip",
+   "size": 2598710,
+   "sha256": "3de78df175fa2a87cb46c7e1f1b03a4a8f74389c6fdd051fb4f5eed8c910894c",
    "changes": [
+    {
+     "v": "0.62.2",
+     "d": "21/12/2026",
+     "fr": [
+      "Éditeur : le suivi et les rappels de DuoQuest (qui contiennent des boutons d'objet) ne sont plus jamais replacés pendant un combat, même après un changement de taille de la fenêtre du jeu. Ils le sont à la sortie du combat. Évite une « action bloquée ».",
+      "Fil des gains : il ne tourne plus du tout quand il est vide (moins de travail à chaque image)."
+     ],
+     "en": [
+      "Editor: DuoQuest's tracker and reminders (which hold item buttons) are never repositioned during a fight anymore, even after the game window changes size. It happens when the fight ends. Avoids an \"action blocked\".",
+      "Gains feed: it no longer runs at all when empty (less work every frame)."
+     ]
+    },
     {
      "v": "0.62.1",
      "d": "21/12/2026",
@@ -75,16 +87,6 @@
      "en": [
       "Evincia map: the whole world. Zoom all the way out on a continent: the map switches to the world, with every continent in its place. Roam everywhere with the mouse and the wheel; zoom in on a continent to enter it, at the same spot. A \"World\" tab also opens this view directly.",
       "Gathering glow: the fireflies on herbs float on their own, without the flickering green circle on the ground. The appearance burst no longer replays when the same object comes back after a moment."
-     ]
-    },
-    {
-     "v": "0.60.1",
-     "d": "21/12/2026",
-     "fr": [
-      "Panneau de consommables : les CD défensifs de chaque classe. Un bouton peut prendre « CD défensif de ta classe » (le plus fort appris), le 2e ou le 3e : Mur protecteur et Dernier rempart (guerrier), Bouclier divin et Protection divine (paladin), Évasion et Disparition (voleur), Bloc de glace et Barrière de glace (mage), Écorce et Régénération frénétique (druide), Feindre la mort (chasseur), Mot de pouvoir : Bouclier (prêtre), Gardien de l'ombre (démoniste), Totem de griffes de pierre (chaman)… Tu peux aussi glisser n'importe quel sort de ton grimoire sur un bouton. Le temps de recharge s'affiche sur le bouton."
-     ],
-     "en": [
-      "Consumables panel: each class's defensive cooldowns. A button can hold \"Your class defensive cooldown\" (the strongest learned), the 2nd or the 3rd: Shield Wall and Last Stand (warrior), Divine Shield and Divine Protection (paladin), Evasion and Vanish (rogue), Ice Block and Ice Barrier (mage), Barkskin and Frenzied Regeneration (druid), Feign Death (hunter), Power Word: Shield (priest), Shadow Ward (warlock), Stoneclaw Totem (shaman)… You can also drag any spell from your spellbook onto a button. The cooldown shows on the button."
      ]
     }
    ]
@@ -658,17 +660,27 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.12.0",
+   "version": "0.12.1",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.12.0.zip",
-   "size": 1037609,
-   "sha256": "553a28c1ab8042b2851822fe8aff5e1c5bb6fbdc5b508dff43bd90429fe55602",
+   "file": "ScenicRoute-0.12.1.zip",
+   "size": 1037857,
+   "sha256": "59119f283486f5ddf26371a867886412f6eae916dab96ee6fac6dd0e6e451021",
    "changes": [
+    {
+     "v": "0.12.1",
+     "d": "21/12/2026",
+     "fr": [
+      "L'interface qui s'efface reste maintenant affichée tant qu'une fenêtre se fermant avec Échap est ouverte, celles du jeu comme celles des addons (Carnet, visites guidées, options…), et pas seulement les fenêtres principales du jeu."
+     ],
+     "en": [
+      "The fading interface now stays visible while any window that closes with Esc is open, the game's and the addons' alike (Journal, guided tours, options…), not only the game's main windows."
+     ]
+    },
     {
      "v": "0.12.0",
      "d": "21/12/2026",
@@ -729,16 +741,6 @@
      ],
      "en": [
       "Fix: the \"ScenicRoute has been blocked from an action only available to the Blizzard UI\" message no longer shows in combat. It came from the addon's pins on the world map."
-     ]
-    },
-    {
-     "v": "0.9.7",
-     "d": "19/12/2026",
-     "fr": [
-      "Visite guidée : une courte visite de l'addon, à jour, s'affiche une fois après l'installation. Avec d'autres addons Evincia, les visites s'enchaînent une par une dans la même fenêtre ; « Tout passer » les ferme toutes, et /visite les relance."
-     ],
-     "en": [
-      "Guided tour: a short, up-to-date tour of the addon shows once after install. With other Evincia addons, tours follow one another in the same window; \"Skip all\" closes them all, and /visite replays them."
      ]
     }
    ]
