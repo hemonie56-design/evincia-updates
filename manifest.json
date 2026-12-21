@@ -182,17 +182,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.25.3",
+   "version": "2.25.4",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.25.3.zip",
-   "size": 2359061,
-   "sha256": "e604452f012f615b92c720b121fafc047c1519cd7d9bf134e96c2f0ae54b6bfb",
+   "file": "DuoQuest-2.25.4.zip",
+   "size": 2359697,
+   "sha256": "d422304c41f2909c6a610c7973372bbfd1ae31cf82726ae2638b215150d117b3",
    "changes": [
+    {
+     "v": "2.25.4",
+     "d": "22/12/2026",
+     "fr": [
+      "Minimap : quand deux marques de quête tombent au même endroit (une quête à rendre et une à prendre sur le même personnage), elles ne se superposent plus : la seconde se place juste à côté."
+     ],
+     "en": [
+      "Minimap: when two quest markers land on the same spot (one to turn in and one to pick up from the same character), they no longer overlap: the second one sits right beside it."
+     ]
+    },
     {
      "v": "2.25.3",
      "d": "21/12/2026",
@@ -241,16 +251,6 @@
      ],
      "en": [
       "Buff reminders: priest, Shadow Protection (right-click: the group prayer) and Shadowform for Shadow spec; druid, Omen of Clarity; paladin, an aura always on (Devotion by default, any aura counts)."
-     ]
-    },
-    {
-     "v": "2.24.0",
-     "d": "21/12/2026",
-     "fr": [
-      "Pierre de foyer dans la barre du haut du suivi de quêtes, à gauche du bouton Plan : un clic pour rentrer à l'auberge, sans raccourci ni fouille dans les sacs. L'infobulle dit où elle te ramène, et son temps de recharge s'affiche dessus. Elle n'apparaît que si tu as la pierre dans tes sacs. Case « Pierre de foyer dans la barre du haut du suivi » dans Options > Nouveautés."
-     ],
-     "en": [
-      "Hearthstone in the quest tracker's top bar, left of the Plan button: one click to go back to the inn, no key binding or bag digging. The tooltip says where it takes you, and its cooldown shows on it. It only appears if the stone is in your bags. \"Hearthstone in the tracker's top bar\" box in Options > What's new."
      ]
     }
    ]
@@ -1232,5 +1232,5 @@
   "file": "EvinciaUpdater.exe",
   "sha256": "87684b2d3011250a028b9b32a247c9230e19942999676b5f2efb1d753edabb56"
  },
- "published": "21/12/2026"
+ "published": "22/12/2026"
 }
