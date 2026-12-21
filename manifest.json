@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.74.1",
+   "version": "0.75.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.74.1.zip",
-   "size": 2674202,
-   "sha256": "947883a3159d90b8c3f03e585891a55e894dc6b66a08f521eb98b180f05e35d8",
+   "file": "EvinciaUI-0.75.0.zip",
+   "size": 2674907,
+   "sha256": "0a140e6772da5ee398c3e1ca116e3baaacc9ae620c66ed1678adcf560d899c69",
    "changes": [
+    {
+     "v": "0.75.0",
+     "d": "22/12/2026",
+     "fr": [
+      "Portrait en médaillon : disponible dans tous les thèmes (il n'apparaissait qu'avec le thème Fantasy, même coché). Hors Fantasy, l'anneau prend la couleur d'accent du thème.",
+      "Nouveau choix « Dans le médaillon » (Joueur et cible) : le visage, ou l'icône de classe pour les joueurs.",
+      "Barre de vie « liquide » : le trait clair au bout du niveau est retiré ; le bord reste l'onde seule."
+     ],
+     "en": [
+      "Medallion portrait: available in every theme (it only showed with the Fantasy theme, even when ticked). Outside Fantasy the ring takes the theme's accent colour.",
+      "New \"In the medallion\" choice (Player and target): the face, or the class icon for players.",
+      "\"Liquid\" health bar: the bright line at the end of the level is removed; the edge is the wave alone."
+     ]
+    },
     {
      "v": "0.74.1",
      "d": "22/12/2026",
@@ -71,16 +85,6 @@
      "en": [
       "\"Liquid\" health bar redrawn with real images: water reflections drifting in the liquid, a rim of light at the end of the level, a glass reflection across the bar. Quit the game completely and start it again to see them: a /reload does not load new images.",
       "Gear advisor: new arrows (green double chevron for better, red for worse) and an orange sign for \"about the same\". On icons the chevron has a small dark backing to stay readable."
-     ]
-    },
-    {
-     "v": "0.72.3",
-     "d": "21/12/2026",
-     "fr": [
-      "Récompenses de quête : celle qui se revend le plus cher porte une simple pièce d'or, à la place des mots « meilleure revente »."
-     ],
-     "en": [
-      "Quest rewards: the one that sells for the most carries a plain gold coin, instead of the words \"best sell price\"."
      ]
     }
    ]
