@@ -200,17 +200,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.25.2",
+   "version": "2.25.3",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.25.2.zip",
-   "size": 2358713,
-   "sha256": "ff0c87de3f488584b2f966346b1cae280fd2a10d0c6efbb675fb4b9f1509d436",
+   "file": "DuoQuest-2.25.3.zip",
+   "size": 2359061,
+   "sha256": "e604452f012f615b92c720b121fafc047c1519cd7d9bf134e96c2f0ae54b6bfb",
    "changes": [
+    {
+     "v": "2.25.3",
+     "d": "21/12/2026",
+     "fr": [
+      "Pierre de foyer du suivi : elle suit maintenant la fenêtre pendant que tu la déplaces (elle ne se recollait qu'après coup). Bouton un peu plus petit, liseré plus discret."
+     ],
+     "en": [
+      "Tracker hearthstone: it now follows the window while you move it (it only snapped back afterwards). Slightly smaller button, subtler edge."
+     ]
+    },
     {
      "v": "2.25.2",
      "d": "21/12/2026",
@@ -260,16 +270,6 @@
      "en": [
       "Hearthstone in the quest tracker's top bar, left of the Plan button: one click to go back to the inn, no key binding or bag digging. The tooltip says where it takes you, and its cooldown shows on it. It only appears if the stone is in your bags. \"Hearthstone in the tracker's top bar\" box in Options > What's new."
      ]
-    },
-    {
-     "v": "2.23.2",
-     "d": "21/12/2026",
-     "fr": [
-      "Combat : le suivi de quêtes ne se redimensionnait encore parfois en plein combat (série d'« actions bloquées » sur DuoQuestTracker), quand le bouton d'objet de quête n'était pas sur la première ligne. Corrigé : dès qu'un bouton d'objet existe, le suivi attend la fin du combat."
-     ],
-     "en": [
-      "Combat: the quest tracker could still resize mid-fight (a string of \"action blocked\" on DuoQuestTracker) when the quest item button was not on the first line. Fixed: as soon as an item button exists, the tracker waits for the fight to end."
-     ]
     }
    ]
   },
@@ -280,17 +280,27 @@
     "CarnetAventure_Cartes"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.31.4",
+   "version": "12.31.5",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.31.4.zip",
-   "size": 37515394,
-   "sha256": "7c1aeed73c9ae9ecf80b94a7dbf3399e11e532c000670b5d125b4cb9e9f97d88",
+   "file": "CarnetAventure-12.31.5.zip",
+   "size": 37516178,
+   "sha256": "100b1e8655d2cfb2b624de22115a12ee8ecaed1d2797955fe246dfdb09e70d82",
    "changes": [
+    {
+     "v": "12.31.5",
+     "d": "21/12/2026",
+     "fr": [
+      "Avis de recherche : quand l'affiche s'ouvre toute seule (nouvel avis, prime encaissée), elle prend la taille des pop-ups au lieu d'occuper la moitié de l'écran. Elle suit le réglage « Taille des pop-ups ». Ouverte à la main, elle garde la taille des fenêtres."
+     ],
+     "en": [
+      "Wanted notice: when the poster opens on its own (new notice, bounty cashed in), it takes the pop-up size instead of filling half the screen. It follows the \"Pop-up size\" setting. Opened by hand, it keeps the window size."
+     ]
+    },
     {
      "v": "12.31.4",
      "d": "21/12/2026",
@@ -343,16 +353,6 @@
       "With the other Evincia addons: welcome windows now open one at a time instead of piling up at login. The Carnet's daily page and the what's-new list wait their turn (two windows at most per login).",
       "First install: the what's-new list no longer opens by itself (it is still in /ca news). The \"New client detected\" message no longer shows on WoW Forever.",
       "Puzzles: the images now use a compressed format. The addon is 22 MB lighter, with nothing lost on screen."
-     ]
-    },
-    {
-     "v": "12.30.2",
-     "d": "19/12/2026",
-     "fr": [
-      "Donjons, étoiles « au complet » et « express » : elles se gagnent maintenant même quand un boss tombe après le boss final (par exemple Fairbanks tué après Whitemane à la Cathédrale écarlate), mesurées à l'heure de ce dernier boss. À la Cathédrale, la mort de Whitemane compte aussi Mograine, qu'elle ne fait apparaître qu'une fois tombé. Merci à ohnoto pour son signalement."
-     ],
-     "en": [
-      "Dungeons, \"full clear\" and \"express\" stars: you now earn them even when a boss falls after the final boss (e.g. Fairbanks killed after Whitemane in the Scarlet Cathedral), timed at that last boss. In the Cathedral, Whitemane's death also counts Mograine, since she only shows up once he has fallen. Thanks to ohnoto for the report."
      ]
     }
    ]
