@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.69.5",
+   "version": "0.70.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.69.5.zip",
-   "size": 2633981,
-   "sha256": "d650877574c84ba3f1e875ebaaf4b8ae3cd35ea5a983d2b2d3b6fc909d6e6b49",
+   "file": "EvinciaUI-0.70.0.zip",
+   "size": 2635756,
+   "sha256": "f9730e4809b1206a7a61f8c1e31f7efb2ba1bf18ca11b205ebacbe8aa068d3b6",
    "changes": [
+    {
+     "v": "0.70.0",
+     "d": "21/12/2026",
+     "fr": [
+      "Chiffres de soins flottants : les « +45 » verts s'affichent pour les soins que tu donnes (au-dessus de la cible) et ceux que tu reçois (au-dessus de toi), pour toutes les classes. Ce sont les chiffres du jeu, allumés pour toi ; quand le texte de combat sur toi était éteint, seuls les soins sont montrés, pas les dégâts subis. Se décoche dans Options > Confort > Soins."
+     ],
+     "en": [
+      "Floating healing numbers: the green \"+45\" shows for heals you give (above the target) and heals you receive (above you), for every class. These are the game's own numbers, switched on for you; when combat text on yourself was off, only heals are shown, not damage taken. Untick it in Options > Comfort > Healing."
+     ]
+    },
     {
      "v": "0.69.5",
      "d": "21/12/2026",
@@ -67,24 +77,6 @@
      ],
      "en": [
       "The \"Equip the best\" button from 0.69.0 is removed: Evincia UI never changes your gear for you. The advisor advises, you equip."
-     ]
-    },
-    {
-     "v": "0.69.0",
-     "d": "21/12/2026",
-     "fr": [
-      "Conseiller d'équipement, lecture plus nette : « +24 % » en vert, « -12 % » en rouge, « = équivalent » en orange. Plus de « plus de » : au-delà de 100 %, il écrit +100 %.",
-      "Le pourquoi en clair : les gains d'une amélioration (« +5 Armure, +2 Force ») et, pour un objet moins bon, ce qu'il fait perdre (« -3 Endurance »).",
-      "Anneaux, bijoux, deux armes : l'infobulle dit à quelle pièce portée l'objet est comparé (la moins bonne des deux).",
-      "Spé au choix par personnage (Options > Confort) : automatique, ou une branche choisie à la main si tu t'équipes pour une autre spé que celle où tu montes.",
-      "Armure : un petit gain (moins de 12 %) sur une armure plus légère que celle de ta classe compte comme équivalent."
-     ],
-     "en": [
-      "Gear advisor, clearer reading: a green \"+24%\", a red \"-12%\", an orange \"= about the same\". No more \"over\": above 100% it writes +100%.",
-      "The why in plain words: an upgrade's gains (\"+5 Armor, +2 Strength\") and, for a worse item, what it loses (\"-3 Stamina\").",
-      "Rings, trinkets, two weapons: the tooltip says which worn piece the item is compared with (the weaker of the two).",
-      "Spec of your choice per character (Options > Comfort): automatic, or a tree picked by hand if you gear for another spec than the one you level in.",
-      "Armour: a small gain (under 12%) on armour lighter than your class wears counts as about the same."
      ]
     }
    ]
