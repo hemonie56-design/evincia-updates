@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.65.0",
+   "version": "0.65.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.65.0.zip",
-   "size": 2622450,
-   "sha256": "c3822466d4856d45b343f58dd61cd20912cfc33ca357026f476e86b739a2c1dd",
+   "file": "EvinciaUI-0.65.1.zip",
+   "size": 2623831,
+   "sha256": "adc6d39d0817dcbc59afdad8efcf74a7a13280c1b6de5a9e0836bd92d5a4cd69",
    "changes": [
+    {
+     "v": "0.65.1",
+     "d": "21/12/2026",
+     "fr": [
+      "Noms au-dessus des personnages : une police étroite et sobre remplace celle du jeu pour tous les noms qui flottent dans le monde (joueurs, PNJ, créatures). Elle s'applique après un retour à l'écran des personnages. Choix dans Options (« Police des noms au-dessus des personnages »), « Jeu » pour revenir à l'ancienne.",
+      "Corrigé : les noms des joueurs amis en couleur de classe ne s'affichaient que si « Régler le placement » était coché, et pas du tout sur les clients récents. Ils marchent maintenant dès l'installation, même avec les barres Evincia UI éteintes."
+     ],
+     "en": [
+      "Names above characters: a narrow, sober font replaces the game's for every name floating in the world (players, NPCs, creatures). It applies after going back to the character screen. Choice in Options (\"Font of the names above characters\"), \"Game\" to go back.",
+      "Fixed: class-coloured friendly player names only showed with \"Tune placement\" ticked, and not at all on recent clients. They now work from install, even with Evincia UI bars turned off."
+     ]
+    },
     {
      "v": "0.65.0",
      "d": "21/12/2026",
@@ -95,18 +107,6 @@
       "Green arrow on upgrades: in bags, the loot window and quest rewards (with the % next to it, besides \"best sell price\").",
       "Weapons the right way round: dual-wielding rogues, warriors and hunters are warned when their weapons are swapped, with the reason (Combat rogue: the non-dagger in the main hand; Assassination or Subtlety rogue: the dagger in the main hand for Backstab and Ambush; otherwise the hardest-hitting weapon in the main hand, since the off hand deals half damage). A banner above your character sheet offers \"Swap\", out of combat.",
       "Options > Comfort > Gear advisor."
-     ]
-    },
-    {
-     "v": "0.63.0",
-     "d": "21/12/2026",
-     "fr": [
-      "Éclats de déclenchement pour toutes les spés : le prêtre en a enfin trois, Connexion spirituelle (Ombre, après un monstre tué), Incantation concentrée (Discipline, talent Martyre) et Récupération bénie (Sacré). S'y ajoutent Enrager (guerrier Fureur), Attaques impitoyables (voleur), Tirs rapides (chasseur), Grâce de la nature (druide Équilibre), Redoute, Vengeance et Rétribution (paladin). Idées claires et Transe de l'ombre se voient aussi par leur effet.",
-      "Quand le jeu met lui-même un sort en lumière, l'éclat s'allume aussi, aux couleurs de ta classe."
-     ],
-     "en": [
-      "Proc flares for every spec: the priest finally gets three, Spirit Tap (Shadow, after a kill), Focused Casting (Discipline, Martyrdom talent) and Blessed Recovery (Holy). Also added: Enrage (Fury warrior), Remorseless Attacks (rogue), Quick Shots (hunter), Nature's Grace (Balance druid), Redoubt, Vengeance and Reckoning (paladin). Clearcasting and Shadow Trance are also read from their buff.",
-      "When the game itself highlights a spell, the flare lights up too, in your class colour."
      ]
     }
    ]
@@ -214,8 +214,8 @@
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
    "file": "DuoQuest-2.25.2.zip",
-   "size": 2358711,
-   "sha256": "77c08dab21579f5bfc55e661179f0c7ba6862a68dc87230907a1dd63bd99d442",
+   "size": 2358713,
+   "sha256": "ff0c87de3f488584b2f966346b1cae280fd2a10d0c6efbb675fb4b9f1509d436",
    "changes": [
     {
      "v": "2.25.2",
