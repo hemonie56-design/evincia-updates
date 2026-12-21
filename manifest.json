@@ -182,17 +182,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.27.0",
+   "version": "2.27.1",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.27.0.zip",
-   "size": 2371283,
-   "sha256": "39c58f70a26c3e3fdeea302a4e6793a75495765595678e10b331ea0a59f61a9b",
+   "file": "DuoQuest-2.27.1.zip",
+   "size": 2373595,
+   "sha256": "d2674bfce4699b93675a5c4c87cffbab5f77d408bfa1fab6dccf46ff0e3244c5",
    "changes": [
+    {
+     "v": "2.27.1",
+     "d": "22/12/2026",
+     "fr": [
+      "Carte et minimap : les icônes d'objectifs épées, sac et engrenage sont redessinées, plus nettes. Quitte le jeu complètement puis relance-le pour les voir."
+     ],
+     "en": [
+      "Map and minimap: the sword, bag and gear objective icons are redrawn, crisper. Quit the game completely and start it again to see them."
+     ]
+    },
     {
      "v": "2.27.0",
      "d": "22/12/2026",
@@ -241,16 +251,6 @@
      ],
      "en": [
       "Robustness: two position and speed reads guarded against values hidden by the game."
-     ]
-    },
-    {
-     "v": "2.25.1",
-     "d": "21/12/2026",
-     "fr": [
-      "Rappels d'armes : une fois le poison posé, le raccourci clavier de la barre de buffs ne peut plus en remettre un par erreur."
-     ],
-     "en": [
-      "Weapon reminders: once the poison is on, the buff bar's key binding can no longer apply another one by mistake."
      ]
     }
    ]
