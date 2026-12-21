@@ -826,17 +826,27 @@
     "TankRadar"
    ],
    "name": "Tank Radar",
-   "version": "1.12.4",
+   "version": "1.12.5",
    "icon": "tankradar.png",
    "tagfr": "Tank",
    "tagen": "Tank",
    "col": "#8FB8FF",
    "fr": "La menace sur chaque monstre, d'un coup d'œil.",
    "en": "Threat on every mob, at a glance.",
-   "file": "TankRadar-1.12.4.zip",
-   "size": 143608,
-   "sha256": "870c8ee91b7459465be6fcdf74543012f7afd28b790cd0244263b29fda86e548",
+   "file": "TankRadar-1.12.5.zip",
+   "size": 143816,
+   "sha256": "87da7d8dcb06257c6289b7c480c7b60b85425608b9d89606b071de9283685e3b",
    "changes": [
+    {
+     "v": "1.12.5",
+     "d": "21/12/2026",
+     "fr": [
+      "Avec les barres d'Evincia UI, l'emblème se pose juste sous la barre de vie du monstre (il descendait jusque sur son torse). Pendant une incantation, juste sous la barre d'incantation."
+     ],
+     "en": [
+      "With Evincia UI bars, the emblem sits right under the mob's health bar (it used to drop onto its chest). During a cast, right under the cast bar."
+     ]
+    },
     {
      "v": "1.12.4",
      "d": "20/12/2026",
@@ -887,20 +897,6 @@
      "en": [
       "Dungeons: another fix for the \"?\". When the game hides the threat details, Tank Radar now reads the simple threat state, which the game often leaves visible: green shield (you have it), orange (you're about to lose it), red claws and the target's name (on a group member). The percentage stays unavailable in dungeons.",
       "If even that state is hidden, a small state bar replaces the \"?\" (full = on you). /radar health shows what was read (\"simple state read\" and \"dungeon display\")."
-     ]
-    },
-    {
-     "v": "1.11.0",
-     "d": "06/12/2026",
-     "fr": [
-      "Donjons : fini les « ? » sur tous les monstres. En donjon, le jeu cache la menace aux addons ; Tank Radar ne pouvait plus rien lire et marquait chaque monstre d'un point d'interrogation. Il laisse maintenant le jeu choisir lui-même l'emblème : bouclier vert quand le monstre te cible, griffes rouges et nom de sa cible sinon.",
-      "Si le jeu ne permet pas cet affichage, une petite barre verte montre ta menace sur chaque monstre (pleine = il est sur toi), avec le nom de sa cible. /radar sante indique l'affichage utilisé (« affichage en donjon »).",
-      "En donjon, le pourcentage, le poursuivant, « FRAGILE » et la croix rose du soigneur restent indisponibles : le jeu ne donne pas ces valeurs."
-     ],
-     "en": [
-      "Dungeons: no more \"?\" on every mob. In dungeons the game hides threat from addons; Tank Radar could not read anything and marked every mob with a question mark. It now lets the game pick the emblem itself: green shield when the mob targets you, red claws and its target's name otherwise.",
-      "If the game does not allow that display, a small green bar shows your threat on each mob (full = it is on you), with its target's name. /radar health tells which display is used (\"dungeon display\").",
-      "In dungeons, the percentage, the chaser, \"SLIPPING\" and the healer's pink cross stay unavailable: the game does not give those values."
      ]
     }
    ]
