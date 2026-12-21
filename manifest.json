@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.60.2",
+   "version": "0.60.3",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.60.2.zip",
-   "size": 2566132,
-   "sha256": "69154effd1815f1e9b7a6375599c679ba67b1f6946ecb9f4590bad507aed0458",
+   "file": "EvinciaUI-0.60.3.zip",
+   "size": 2566256,
+   "sha256": "266464c1f1dd8e251fc43d3cf820613a75e8be669cfcc6df630bb68f795cfa49",
    "changes": [
+    {
+     "v": "0.60.3",
+     "d": "21/12/2026",
+     "fr": [
+      "Lueur de récolte : les lucioles ne scintillent plus. Leur lumière reste fixe et elles flottent doucement sur la plante, sans les petites étoiles qui s'allumaient et s'éteignaient."
+     ],
+     "en": [
+      "Gathering glow: the fireflies no longer twinkle. Their light stays steady and they float gently over the herb, without the little stars that flashed on and off."
+     ]
+    },
     {
      "v": "0.60.2",
      "d": "21/12/2026",
@@ -69,18 +79,6 @@
      "en": [
       "Each screen has its size: switching from a PC to a laptop or a Mac (MacBook Air, 16:10 screen), or plugging in another screen, Evincia UI fits itself again. It remembers the size chosen for each screen: back on the first one, you get yours again. Setting \"Adapt by itself to each screen\" in Options > General.",
       "Mac: an Evincia Updater for macOS (EvinciaUpdater-Mac.zip) finds your game, shows what needs updating, installs it and shows what's new."
-     ]
-    },
-    {
-     "v": "0.58.0",
-     "d": "20/12/2026",
-     "fr": [
-      "Options rangées : 19 pages en 5 catégories (L'essentiel, Cadres et barres, Combat, Cartes et infos, Au quotidien), chaque réglage à l'endroit où on le cherche. La lueur a sa page « Récolte », potions et monture la leur, le combat rassemble l'incantation, tes effets sur la cible, la tête de mort et les points de combo, la discussion et les infobulles sont sur une seule page, la carte du monde est avec la minimap.",
-      "Recherche refaite : elle liste chaque réglage trouvé avec sa page. Un clic (ou Entrée) ouvre la page au bon endroit et fait briller le réglage. Elle comprend aussi les mots de tous les jours (popo, herbe, minerai, mob, nameplate, tchat…)."
-     ],
-     "en": [
-      "Tidier options: 19 pages in 5 categories (Essentials, Frames and bars, Combat, Maps and info, Everyday), each setting where you would look for it. The glow has its \"Gathering\" page, potions and mount theirs, combat gathers casting, your effects on the target, the skull and combo points, chat and tooltips share one page, the world map sits with the minimap.",
-      "Search redone: it lists every matching setting with its page. A click (or Enter) opens the page at the right spot and makes the setting glow. It also understands everyday words (potion, herb, ore, mob, nameplate, chat…)."
      ]
     }
    ]
