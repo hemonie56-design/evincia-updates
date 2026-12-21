@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.69.1",
+   "version": "0.69.2",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.69.1.zip",
-   "size": 2632711,
-   "sha256": "bb3ab71f2bbd7a8f927b1f643e50896f0eaca11d46e9e6e7850b0cf1d578ca61",
+   "file": "EvinciaUI-0.69.2.zip",
+   "size": 2632967,
+   "sha256": "057ecfd663c1e68df55f109c809bf834f578c47af4076748444a9f0f190433ed",
    "changes": [
+    {
+     "v": "0.69.2",
+     "d": "21/12/2026",
+     "fr": [
+      "Barres de vie des monstres : elles sont de nouveau visibles hors combat. Depuis la 0.65.2 elles ne s'affichaient plus qu'en combat. Pour ne les voir qu'en combat et sur ta cible, décoche « Toujours afficher » dans Options > Barres de vie."
+     ],
+     "en": [
+      "Monster health bars: visible out of combat again. Since 0.65.2 they only showed in combat. To see them only in combat and on your target, untick \"Always show\" in Options > Health bars."
+     ]
+    },
     {
      "v": "0.69.1",
      "d": "21/12/2026",
@@ -75,20 +85,6 @@
      ],
      "en": [
       "Consumables: a spell dragged onto the panel on one character (the rogue's Evasion) no longer shows on the others, who do not know it. The cell goes back to its usual content; the choice is kept for the character that made it."
-     ]
-    },
-    {
-     "v": "0.67.0",
-     "d": "21/12/2026",
-     "fr": [
-      "Sacs : catégories plus fines. Les consommables se rangent en Potions, Nourriture, Bandages ; l'artisanat en Herbes, Cuir et peaux, Viandes et cuisine, Minerais et pierres, Tissus, Éléments, Enchantement. Un genre qui ne contient qu'une sorte d'objet reste dans sa catégorie large, pour ne pas multiplier les titres.",
-      "Sacs : « Améliorations » en tête (l'équipement que le conseiller juge meilleur que ce que tu portes) et « À vendre à l'HV » (ce que Farm Coach conseille de vendre, s'il est installé).",
-      "Sacs : cases un peu plus petites au départ (32 au lieu de 36), réglables dans Options > Sacs et butin. Chaque nouveauté se décoche au même endroit."
-     ],
-     "en": [
-      "Bags: finer categories. Consumables split into Potions, Food, Bandages; crafting into Herbs, Leather and hides, Meat and cooking, Ore and stone, Cloth, Elemental, Enchanting. A kind holding a single sort of item stays in its broad category, to avoid a pile of headings.",
-      "Bags: \"Upgrades\" first (gear the advisor rates better than what you wear) and \"To sell at the AH\" (what Farm Coach suggests selling, if installed).",
-      "Bags: slightly smaller cells by default (32 instead of 36), adjustable in Options > Bags and loot. Each new feature can be unticked there."
      ]
     }
    ]
