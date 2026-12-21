@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.66.2",
+   "version": "0.67.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.66.2.zip",
-   "size": 2626428,
-   "sha256": "6f1e55b01d440f29ece9fb53e1fbf56b9dec444aaca69755a7144fd90e8b2936",
+   "file": "EvinciaUI-0.67.0.zip",
+   "size": 2628392,
+   "sha256": "a368f880a493accbd836a2c8e5c64d3d7416dc2e7093d66dbc5f0e9d065446d8",
    "changes": [
+    {
+     "v": "0.67.0",
+     "d": "21/12/2026",
+     "fr": [
+      "Sacs : catégories plus fines. Les consommables se rangent en Potions, Nourriture, Bandages ; l'artisanat en Herbes, Cuir et peaux, Viandes et cuisine, Minerais et pierres, Tissus, Éléments, Enchantement. Un genre qui ne contient qu'une sorte d'objet reste dans sa catégorie large, pour ne pas multiplier les titres.",
+      "Sacs : « Améliorations » en tête (l'équipement que le conseiller juge meilleur que ce que tu portes) et « À vendre à l'HV » (ce que Farm Coach conseille de vendre, s'il est installé).",
+      "Sacs : cases un peu plus petites au départ (32 au lieu de 36), réglables dans Options > Sacs et butin. Chaque nouveauté se décoche au même endroit."
+     ],
+     "en": [
+      "Bags: finer categories. Consumables split into Potions, Food, Bandages; crafting into Herbs, Leather and hides, Meat and cooking, Ore and stone, Cloth, Elemental, Enchanting. A kind holding a single sort of item stays in its broad category, to avoid a pile of headings.",
+      "Bags: \"Upgrades\" first (gear the advisor rates better than what you wear) and \"To sell at the AH\" (what Farm Coach suggests selling, if installed).",
+      "Bags: slightly smaller cells by default (32 instead of 36), adjustable in Options > Bags and loot. Each new feature can be unticked there."
+     ]
+    },
     {
      "v": "0.66.2",
      "d": "21/12/2026",
@@ -65,16 +79,6 @@
      ],
      "en": [
       "Friendly player names: larger by default (15 instead of 12), adjustable up to 24 in Options > Health bars."
-     ]
-    },
-    {
-     "v": "0.65.2",
-     "d": "21/12/2026",
-     "fr": [
-      "Corrigé : les noms des joueurs amis en couleur de classe n'apparaissaient qu'en combat, le jeu n'affichant ses barres qu'à ce moment-là. Ils sont maintenant visibles tout le temps ; les barres des monstres restent cachées hors combat si c'était ton réglage (sauf ta cible)."
-     ],
-     "en": [
-      "Fixed: class-coloured friendly player names only appeared in combat, since the game only showed its bars then. They are now visible all the time; monster bars stay hidden out of combat if that was your setting (except your target)."
      ]
     }
    ]
@@ -337,17 +341,33 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.8.0",
+   "version": "4.9.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.8.0.zip",
-   "size": 1624271,
-   "sha256": "187e5377d2be0e3ceb164dd916d37078a6c8f7d6d6a757a4daac0c9c2ef5231b",
+   "file": "FarmCoach-4.9.0.zip",
+   "size": 1626076,
+   "sha256": "2420a0236af095981f7e96d1900daf9b588f3c06a021a74709466aaf9f164daa",
    "changes": [
+    {
+     "v": "4.9.0",
+     "d": "21/12/2026",
+     "fr": [
+      "Panneau « Vendre » : la fiabilité du prix tient en un point de couleur par ligne (vert : fiable ; orange : peu de données ou prix ancien ; rouge : à vérifier), au lieu de la même phrase répétée partout. Le détail est dans l'infobulle.",
+      "Prix à vérifier : un prix très au-dessus de ce que vaut d'habitude l'objet est signalé en rouge et ne compte plus dans « Si tout se vend ». C'est souvent une seule annonce farfelue.",
+      "L'aide des clics tient en une ligne (le détail au survol) : le panneau est plus court.",
+      "Evincia UI peut ranger dans ses sacs, sous « À vendre à l'HV », ce que ce panneau conseille."
+     ],
+     "en": [
+      "\"Sell\" panel: price reliability is now one coloured dot per row (green: reliable; orange: little data or an old price; red: to check), instead of the same sentence on every row. Details are in the tooltip.",
+      "Prices to check: a price far above what the item is usually worth is flagged red and left out of \"If it all sells\". It is often a single silly listing.",
+      "Click help fits on one line (details on hover): the panel is shorter.",
+      "Evincia UI can file what this panel suggests under \"To sell at the AH\" in its bags."
+     ]
+    },
     {
      "v": "4.8.0",
      "d": "20/12/2026",
@@ -438,20 +458,6 @@
      "en": [
       "Guided tour: a short, up-to-date tour of the addon shows once after install. With other Evincia addons, tours follow one another in the same window; \"Skip all\" closes them all, and /visite replays them.",
       "The full tutorial no longer opens by itself at first login: the short tour replaces it, and it is still available with /fc tuto."
-     ]
-    },
-    {
-     "v": "4.4.3",
-     "d": "19/12/2026",
-     "fr": [
-      "Annonces : quand d'autres addons Evincia sont installés, les annonces de tous s'empilent dans une seule colonne en haut de l'écran, au lieu de se recouvrir.",
-      "Tutoriel de bienvenue : avec d'autres addons Evincia, il attend son tour au lieu de s'ouvrir par-dessus leurs fenêtres d'accueil (deux fenêtres au plus par connexion).",
-      "Le message « Nouveau client détecté » n'apparaît plus sur WoW Forever."
-     ],
-     "en": [
-      "Notices: when other Evincia addons are installed, everyone's notices now stack in a single column at the top of the screen instead of overlapping.",
-      "Welcome tutorial: with other Evincia addons, it now waits its turn instead of opening on top of their welcome windows (two windows at most per login).",
-      "The \"New client detected\" message no longer shows on WoW Forever."
      ]
     }
    ]
