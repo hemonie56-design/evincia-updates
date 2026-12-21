@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.72.1",
+   "version": "0.72.2",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.72.1.zip",
-   "size": 2637957,
-   "sha256": "b088a19001d08cad0407b48a9694279899812d86c28965a19cbbdc6d2308b02f",
+   "file": "EvinciaUI-0.72.2.zip",
+   "size": 2638101,
+   "sha256": "65242b068b14e14a33e4614edbe80b10537f6a38f38376a121ead167029916c1",
    "changes": [
+    {
+     "v": "0.72.2",
+     "d": "21/12/2026",
+     "fr": [
+      "Conseiller d'équipement : avant le niveau 10, l'infobulle ne montre que le gain (« +100 %  +5 Armure »). Le nom de la spé s'ajoute à partir du niveau 10."
+     ],
+     "en": [
+      "Gear advisor: before level 10 the tooltip only shows the gain (\"+100%  +5 Armor\"). The spec name is added from level 10."
+     ]
+    },
     {
      "v": "0.72.1",
      "d": "21/12/2026",
@@ -73,16 +83,6 @@
      ],
      "en": [
       "Floating healing numbers: the green \"+45\" shows for heals you give (above the target) and heals you receive (above you), for every class. These are the game's own numbers, switched on for you; when combat text on yourself was off, only heals are shown, not damage taken. Untick it in Options > Comfort > Healing."
-     ]
-    },
-    {
-     "v": "0.69.5",
-     "d": "21/12/2026",
-     "fr": [
-      "Barre de la cible : liseré un peu plus fin, d'épaisseur fixe à l'écran (il grossissait avec la barre). Réglable de 1 à 6 dans Options > Barres de vie."
-     ],
-     "en": [
-      "Target bar: slightly thinner border, with a fixed thickness on screen (it used to grow with the bar). Adjustable from 1 to 6 in Options > Health bars."
      ]
     }
    ]
@@ -341,17 +341,29 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.9.2",
+   "version": "4.9.3",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.9.2.zip",
-   "size": 1626421,
-   "sha256": "970e101309dc667aff4455e3ea9744cd4b50ee2972dd88f9fb9aabdc8ee260f8",
+   "file": "FarmCoach-4.9.3.zip",
+   "size": 1626764,
+   "sha256": "c3d8445d17d03ec2c83c5eeb48a9dc5f07294892077f92f62a7d567ebda16c21",
    "changes": [
+    {
+     "v": "4.9.3",
+     "d": "21/12/2026",
+     "fr": [
+      "Le compteur de monstres tués n'est plus affiché sur la barre du monstre : il est déjà dans l'infobulle. /fc compteur le remet.",
+      "Infobulle d'une pièce meilleure que la tienne : plus de « garde-le » ni de « vends-le ». Tu décides."
+     ],
+     "en": [
+      "The kill counter is no longer shown on the monster's bar: it is already in the tooltip. /fc counter brings it back.",
+      "Tooltip of a piece better than yours: no more \"keep it\" or \"sell it\". You decide."
+     ]
+    },
     {
      "v": "4.9.2",
      "d": "21/12/2026",
@@ -430,24 +442,6 @@
       "Clicking a monster, camp or zone sets a beacon: DuoQuest's arrow if you have it, otherwise the game's map pin.",
       "Data from QuestieDB for WoW Forever (1,816 items, 2,846 monsters, 2,273 camps). Ideas inspired by Blackthornes Farmer; Farm Coach's own code and data.",
       "/fc where alone keeps its chat advice; /fc where copper opens the search. /fc camps, /fc mobs, /fc goals open the tab."
-     ]
-    },
-    {
-     "v": "4.6.0",
-     "d": "20/12/2026",
-     "fr": [
-      "Le panneau de l'hôtel des ventes a maintenant quatre onglets : Vendre, Courses, Enchères, Affaires. Un bouton « Farm Coach » sur la fenêtre de l'HV, à côté de ses onglets, le montre ou le cache.",
-      "Affaires : après un scan complet, Farm Coach liste ce qui est en vente moins cher que le prix du marchand (à racheter pour le revendre au PNJ) et l'équipement vert ou bleu dont les composants de désenchantement valent plus que son prix. Gain estimé par ligne, détail des composants dans l'infobulle, clic pour chercher l'objet à l'HV.",
-      "Courses : des listes d'objets à acheter. Écris un nom (ou « 20 Étoffe de soie »), ou fais Maj+clic sur un objet pendant la saisie. « Chercher les prix » donne le prix le plus bas, la quantité en vente et le coût total de la liste. Plusieurs listes, gardées d'une session à l'autre.",
-      "Enchères : « Vérifier mes enchères » lit tes enchères en cours et compare chaque prix au moins cher des autres vendeurs. Les enchères dépassées passent en tête ; un clic en annule une, « Annuler la suivante » les enchaîne (un clic par annulation, c'est le jeu qui l'impose).",
-      "Rien n'est acheté tout seul. /fc courses, /fc encheres, /fc affaires ouvrent directement l'onglet."
-     ],
-     "en": [
-      "The auction house panel now has four tabs: Sell, Shopping, Auctions, Deals. A \"Farm Coach\" button on the AH window, next to its tabs, shows or hides it.",
-      "Deals: after a full scan, Farm Coach lists what is for sale below the vendor price (buy it and sell it to an NPC) and green or blue gear whose disenchanting materials are worth more than its price. Estimated gain per row, material breakdown in the tooltip, click to look the item up at the AH.",
-      "Shopping: lists of items to buy. Type a name (or \"20 Silk Cloth\"), or shift-click an item while typing. \"Look up prices\" gives the lowest price, the quantity for sale and the list's total cost. Several lists, kept between sessions.",
-      "Auctions: \"Check my auctions\" reads your current auctions and compares each price with the cheapest from other sellers. Undercut auctions come first; a click cancels one, \"Cancel the next one\" chains them (one click per cancel, the game requires it).",
-      "Nothing is bought by itself. /fc courses, /fc encheres, /fc affaires open the tab directly."
      ]
     }
    ]
