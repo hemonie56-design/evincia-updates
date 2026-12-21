@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.73.2",
+   "version": "0.74.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.73.2.zip",
-   "size": 2673256,
-   "sha256": "4afd9591d06e58ca63c8671f1323259c7d102902717192b7d1c1ac45951e498d",
+   "file": "EvinciaUI-0.74.0.zip",
+   "size": 2673981,
+   "sha256": "e697dc95e1f9dfb49a27fdf72487359653f083ab860c4dbe4f6c54e64a42ee09",
    "changes": [
+    {
+     "v": "0.74.0",
+     "d": "22/12/2026",
+     "fr": [
+      "Barres des monstres épurées : chaque barre montre le nom au-dessus et, si le monstre sert à une de tes quêtes, la marque « ! » collée au bout de la barre. Le niveau et le pourcentage n'apparaissent que sur ta cible ou sous ta souris. L'option s'appelle « Barres épurées » (Barres de vie) : décoche-la pour tout voir partout.",
+      "Toutes les barres à la même taille, près ou loin : le jeu ne les rétrécit plus avec la distance, seule ta cible grossit.",
+      "Portée des barres et des noms sur WoW Forever : réglée à 45, le maximum que le jeu accepte (lui en demander plus la raccourcissait)."
+     ],
+     "en": [
+      "Clean monster bars: each bar shows the name above it and, if the monster is needed for one of your quests, the \"!\" marker right at the end of the bar. Level and percentage only appear on your target or under your mouse. The option is called \"Clean bars\" (Health bars): untick it to see everything everywhere.",
+      "All bars at the same size, near or far: the game no longer shrinks them with distance, only your target grows.",
+      "Bar and name range on WoW Forever: set to 45, the most the game accepts (asking for more made it shorter)."
+     ]
+    },
     {
      "v": "0.73.2",
      "d": "22/12/2026",
@@ -67,18 +81,6 @@
      ],
      "en": [
       "Gear advisor: before level 10 the tooltip only shows the gain (\"+100%  +5 Armor\"). The spec name is added from level 10."
-     ]
-    },
-    {
-     "v": "0.72.1",
-     "d": "21/12/2026",
-     "fr": [
-      "Barre de vie « liquide » : la clarté ajoutée en 0.71 sortait en bloc blanc opaque dans la barre. Elle est retirée. Il reste la barre d'avant, sans le trait vertical, avec une onde plus fine.",
-      "Barres des monstres : le niveau se colle à la barre quand le monstre n'est pas ta cible (la place gardée pour les flèches de cible le laissait flotter à l'écart)."
-     ],
-     "en": [
-      "\"Liquid\" health bar: the light added in 0.71 came out as an opaque white block in the bar. It is removed. What remains is the earlier bar, without the vertical line, with a finer wave.",
-      "Monster bars: the level sits against the bar when the monster is not your target (the room kept for the target arrows left it floating away)."
      ]
     }
    ]
