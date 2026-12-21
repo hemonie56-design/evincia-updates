@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.72.3",
+   "version": "0.73.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.72.3.zip",
-   "size": 2638230,
-   "sha256": "b1d833538f6a054979aa5bebd998501d25a0697ffe239bd0ff0bd085d3509c3f",
+   "file": "EvinciaUI-0.73.0.zip",
+   "size": 2672947,
+   "sha256": "4d73afb2156312f0592a269acaef27f6c4d4b7991a1e80216368b78059e45967",
    "changes": [
+    {
+     "v": "0.73.0",
+     "d": "21/12/2026",
+     "fr": [
+      "Barre de vie « liquide » redessinée avec de vraies images : des reflets d'eau qui dérivent dans le liquide, un liseré de lumière au bout du niveau, un reflet de verre sur toute la barre. Quitte le jeu complètement puis relance-le pour les voir : un /reload ne charge pas les nouvelles images.",
+      "Conseiller d'équipement : nouvelles flèches (double chevron vert pour mieux, rouge pour moins bien) et un signe orange pour « équivalent ». Sur les icônes, le chevron a un petit fond sombre pour rester lisible."
+     ],
+     "en": [
+      "\"Liquid\" health bar redrawn with real images: water reflections drifting in the liquid, a rim of light at the end of the level, a glass reflection across the bar. Quit the game completely and start it again to see them: a /reload does not load new images.",
+      "Gear advisor: new arrows (green double chevron for better, red for worse) and an orange sign for \"about the same\". On icons the chevron has a small dark backing to stay readable."
+     ]
+    },
     {
      "v": "0.72.3",
      "d": "21/12/2026",
@@ -71,18 +83,6 @@
      "en": [
       "\"Liquid\" health bar: the bright vertical line at the end of the level is gone. Instead, a soft light inside the liquid rising towards the front, a slight shade at the back for depth, and a wave twice as fine, smooth rather than stepped.",
       "Postcards: no more card at every level (the interface faded right when you want to read what the level brings). By default, only at the maximum level. \"At every level\" remains available in Options > Comfort."
-     ]
-    },
-    {
-     "v": "0.70.1",
-     "d": "21/12/2026",
-     "fr": [
-      "Barres des monstres, style « En biais » (et « En biais, tube ») : l'image qui découpe les coins était mal faite, la barre restait rectangulaire. Corrigé. Quitte le jeu complètement puis relance-le : un /reload ne recharge pas les images.",
-      "Style « Arrondie » : la découpe se perdait dès que la barre était redessinée. Elle tient maintenant."
-     ],
-     "en": [
-      "Monster bars, \"Slanted\" (and \"Slanted, tube\") style: the image that cuts the corners was wrong, the bar stayed rectangular. Fixed. Quit the game completely and start it again: a /reload does not reload images.",
-      "\"Rounded\" style: the cut-out was lost as soon as the bar was redrawn. It now holds."
      ]
     }
    ]
