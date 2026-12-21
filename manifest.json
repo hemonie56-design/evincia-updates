@@ -274,17 +274,27 @@
     "CarnetAventure_Cartes"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.31.2",
+   "version": "12.31.3",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.31.2.zip",
-   "size": 37513758,
-   "sha256": "e43f012e2a12d752a90f72b17db25aa8d43ce2d1322de444432795271a94b184",
+   "file": "CarnetAventure-12.31.3.zip",
+   "size": 37514583,
+   "sha256": "f65d790714d58e9a3e8a91bfca0d669e266e0dbd9998f640492f7f6b1831d207",
    "changes": [
+    {
+     "v": "12.31.3",
+     "d": "21/12/2026",
+     "fr": [
+      "Onglet « Accueil » (au-dessus du Calendrier, des Objectifs, des Avis…) : il ouvrait l'ancienne page d'accueil, avec le passe de saison (Saison du Loup) retiré depuis. Il ouvre maintenant la page « Aujourd'hui », comme le message d'accueil du jour et les premiers pas. Merci au joueur qui l'a signalé sur le Discord."
+     ],
+     "en": [
+      "\"Home\" tab (above Calendar, Objectives, Wanted…): it opened the old home page, with the season pass (Season of the Wolf) removed long ago. It now opens the \"Today\" page, like the daily welcome and the first steps. Thanks to the player who reported it on the Discord."
+     ]
+    },
     {
      "v": "12.31.2",
      "d": "19/12/2026",
@@ -337,16 +347,6 @@
      ],
      "en": [
       "Card game, dungeon expeditions: all 12 final bosses now have a painted portrait (Taragaman, VanCleef, Mutanus, Arugal, Bazil Thredd, Aku'mai, Thermaplugg, Charlga Razorflank, Whitemane, Amnennar, Archaedas and Chief Ukorz), on the tiles, the path, in the fight and on their card."
-     ]
-    },
-    {
-     "v": "12.30.0",
-     "d": "17/12/2026",
-     "fr": [
-      "Jeu de cartes (idée d'ohnoto) : nouvel onglet « Donjons » dans les Aventures de zone. Douze expéditions de donjon, des Mortemines à Zul'Farrak : tu affrontes les vrais boss de l'instance un par un avec ton deck, jusqu'au dernier (VanCleef, Mutanus, Arugal…). PV pleins à chaque combat, une défaite fait seulement retenter le combat, et le boss final vaincu une première fois rejoint ta collection (+150 Éclats). Elles s'ouvrent après 3, 5 puis 7 aventures terminées."
-     ],
-     "en": [
-      "Card game (ohnoto's idea): new \"Dungeons\" tab in Zone adventures. Twelve dungeon expeditions, from the Deadmines to Zul'Farrak: face the dungeon's real bosses one by one with your deck, all the way to the last (VanCleef, Mutanus, Arugal…). Full HP every fight, a loss only means retrying that fight, and the final boss joins your collection the first time you beat it (+150 Shards). They open after 3, 5 then 7 finished adventures."
      ]
     }
    ]
@@ -1274,5 +1274,5 @@
   "file": "EvinciaUpdater.exe",
   "sha256": "3b3f7b48cdc2ea6fd166770c458634e64d3a55fa8d5f4f85e504981b41e068f1"
  },
- "published": "20/12/2026"
+ "published": "21/12/2026"
 }
