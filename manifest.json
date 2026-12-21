@@ -652,17 +652,27 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.10.0",
+   "version": "0.11.0",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.10.0.zip",
-   "size": 1009165,
-   "sha256": "fca456831a6dee827028e157b8bd8bb221bea24362afecef4a8e1a7c6b7719f5",
+   "file": "ScenicRoute-0.11.0.zip",
+   "size": 1011104,
+   "sha256": "c50b3b190fd7029ceccb944d8f7f8641009012831f0030ea376c5528b2610929",
    "changes": [
+    {
+     "v": "0.11.0",
+     "d": "21/12/2026",
+     "fr": [
+      "Pierre de foyer en cinéma : quand tu lances ta pierre de foyer (ou le Rappel astral du chaman), l'interface s'efface comme pendant un vol. Il ne reste qu'une barre de retour, d'ici vers ton auberge, avec le temps qui reste. Le nom de l'auberge s'affiche en grand, et la caméra tourne lentement autour de toi en reculant doucement. Bouger ou être attaqué annule le retour : l'interface revient tout de suite. Échap la fait revenir aussi. Case « Pierre de foyer » dans les options, ou /scenic foyer."
+     ],
+     "en": [
+      "Cinematic hearthstone: when you use your hearthstone (or the shaman's Astral Recall), the interface fades like during a flight. Only a return bar remains, from here to your inn, with the time left. The inn's name shows in large letters, and the camera slowly turns around you while pulling back gently. Moving or being attacked cancels the return: the interface comes back at once. Esc brings it back too. \"Hearthstone\" box in the options, or /scenic hearth."
+     ]
+    },
     {
      "v": "0.10.0",
      "d": "20/12/2026",
@@ -715,18 +725,6 @@
      "en": [
       "Notices: when other Evincia addons are installed, everyone's notices now stack in a single column at the top of the screen instead of overlapping.",
       "In dungeons, the weather button tucks itself away and comes back when you leave."
-     ]
-    },
-    {
-     "v": "0.9.5",
-     "d": "17/12/2026",
-     "fr": [
-      "Belvédère : la caméra ne s'incline plus vers l'horizon. Au bord d'une falaise ou contre une pente, le sol la bloquait : elle restait collée à ton visage, puis finissait à la verticale au-dessus de toi. Elle recule et tourne autour de toi, puis revient exactement à sa place.",
-      "Le repère d'un belvédère passe en doré dès que tu le découvres, même si la carte était déjà ouverte ou à sa prochaine ouverture."
-     ],
-     "en": [
-      "Viewpoint: the camera no longer tilts towards the horizon. On a cliff edge or against a slope, the ground blocked it: it stayed close to your face, then ended straight above you. It now pulls back and circles around you, then returns exactly to where it was.",
-      "A viewpoint's marker turns gold as soon as you discover it, whether the map was open or the next time you open it."
      ]
     }
    ]
