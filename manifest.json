@@ -178,17 +178,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.23.2",
+   "version": "2.24.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.23.2.zip",
-   "size": 2351920,
-   "sha256": "4acb1da5349938eeb2ab8a88b391a3aa9e8146316840353f1d3c67b2d3a3c351",
+   "file": "DuoQuest-2.24.0.zip",
+   "size": 2354806,
+   "sha256": "774e592bfb90c2899ddf316127b46bb7a8fbb7a33d3beaf1d8b97267ecda0400",
    "changes": [
+    {
+     "v": "2.24.0",
+     "d": "21/12/2026",
+     "fr": [
+      "Pierre de foyer dans la barre du haut du suivi de quêtes, à gauche du bouton Plan : un clic pour rentrer à l'auberge, sans raccourci ni fouille dans les sacs. L'infobulle dit où elle te ramène, et son temps de recharge s'affiche dessus. Elle n'apparaît que si tu as la pierre dans tes sacs. Case « Pierre de foyer dans la barre du haut du suivi » dans Options > Nouveautés."
+     ],
+     "en": [
+      "Hearthstone in the quest tracker's top bar, left of the Plan button: one click to go back to the inn, no key binding or bag digging. The tooltip says where it takes you, and its cooldown shows on it. It only appears if the stone is in your bags. \"Hearthstone in the tracker's top bar\" box in Options > What's new."
+     ]
+    },
     {
      "v": "2.23.2",
      "d": "21/12/2026",
@@ -239,20 +249,6 @@
      ],
      "en": [
       "Minimap: on WoW Forever, the \"?\" of quests to turn in showed twice (the game's and DuoQuest's, right next to it). DuoQuest now lets the game show them alone on the minimap; the world map is unchanged. On Classic, nothing changes."
-     ]
-    },
-    {
-     "v": "2.21.0",
-     "d": "20/12/2026",
-     "fr": [
-      "Les quêtes sur la carte, sans Questie : la carte du monde et la minimap montrent maintenant les quêtes à prendre (« ! »), les quêtes finies à rendre (« ? ») et les endroits où avancent tes objectifs (rond : monstre, losange : objet à ramasser, carré : chose à utiliser), avec une couleur par quête. L'infobulle donne la quête, son niveau, le PNJ et la ligne d'objectif ; un clic pose la flèche vers le point.",
-      "Le bouton en bas à gauche de la carte choisit ce qui s'affiche : quêtes à prendre, à rendre, objectifs, quêtes de bas niveau (grises, décochées au départ), minimap. /duo quetes coupe ou remet tout.",
-      "Aucun calcul tant que ton journal ne change pas : un monstre tué ne redessine rien. Avec Questie installé, cette partie reste éteinte."
-     ],
-     "en": [
-      "Quests on the map, without Questie: the world map and the minimap now show quests to pick up (\"!\"), finished quests to turn in (\"?\") and the places where your objectives progress (circle: monster, diamond: item to loot, square: thing to use), with one colour per quest. The tooltip gives the quest, its level, the NPC and the objective line; a click sets the arrow to the point.",
-      "The button at the bottom left of the map chooses what shows: quests to pick up, to turn in, objectives, low-level quests (grey, off by default), minimap. /duo quetes turns it all off or on.",
-      "Nothing is computed while your quest log does not change: a kill redraws nothing. With Questie installed, this part stays off."
      ]
     }
    ]
