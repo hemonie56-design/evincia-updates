@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.62.0",
+   "version": "0.62.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.62.0.zip",
-   "size": 2597820,
-   "sha256": "ec6c0e63d1189e73a5b495f377e04bfd1aef7544dbdc23245dc951f319e9b0ff",
+   "file": "EvinciaUI-0.62.1.zip",
+   "size": 2598260,
+   "sha256": "3612ceea5a20583fb08eda1c531d94f2cb7d61cda14dd5cf9bf95384ca00f407",
    "changes": [
+    {
+     "v": "0.62.1",
+     "d": "21/12/2026",
+     "fr": [
+      "Correction : choisir un liquide (Sang, Poison, Arcane, Lave, Givre, Lumière, Ombre) ne changeait rien avec la barre Vivante, celle par défaut ; il ne marchait qu'avec le style Sang. Le réglage s'appelle maintenant « Couleur de la vie » et colore la vie quel que soit le style choisi, bulles comprises. « Couleur de classe / de la cible » revient aux couleurs habituelles. Changer de style ne remet plus ton liquide à zéro."
+     ],
+     "en": [
+      "Fix: picking a liquid (Blood, Poison, Arcane, Lava, Frost, Light, Shadow) did nothing with the default Alive bar; it only worked with the Blood style. The setting is now called \"Health colour\" and colours your health whatever the style, bubbles included. \"Class / target colour\" goes back to the usual colours. Changing the style no longer resets your liquid."
+     ]
+    },
     {
      "v": "0.62.0",
      "d": "21/12/2026",
@@ -75,16 +85,6 @@
      ],
      "en": [
       "Consumables panel: each class's defensive cooldowns. A button can hold \"Your class defensive cooldown\" (the strongest learned), the 2nd or the 3rd: Shield Wall and Last Stand (warrior), Divine Shield and Divine Protection (paladin), Evasion and Vanish (rogue), Ice Block and Ice Barrier (mage), Barkskin and Frenzied Regeneration (druid), Feign Death (hunter), Power Word: Shield (priest), Shadow Ward (warlock), Stoneclaw Totem (shaman)… You can also drag any spell from your spellbook onto a button. The cooldown shows on the button."
-     ]
-    },
-    {
-     "v": "0.60.0",
-     "d": "21/12/2026",
-     "fr": [
-      "Barres d'action et panneau de consommables en bloc : en plus d'en ligne et en colonne, range tes boutons en bloc sur 2 rangées (6 boutons = 3 + 3) ou en carré (4 boutons = 2 × 2), ou choisis le nombre de boutons par rangée. Dans l'éditeur (/eui move, clic sur une barre) : boutons « Bloc », « Carré », − et +. Dans Options > Barres d'action et Options > Potions et monture."
-     ],
-     "en": [
-      "Action bars and consumables panel as a block: besides a row or a column, lay your buttons out as a block on 2 rows (6 buttons = 3 + 3) or a square (4 buttons = 2 × 2), or choose the number of buttons per row. In the editor (/eui move, click a bar): \"Block\", \"Square\", − and + buttons. In Options > Action bars and Options > Potions and mount."
      ]
     }
    ]
