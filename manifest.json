@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.65.4",
+   "version": "0.66.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.65.4.zip",
-   "size": 2625028,
-   "sha256": "f5097918a1707e4f4cc2a2d45d3c3655f316928674e15cff7e21f106963d5beb",
+   "file": "EvinciaUI-0.66.0.zip",
+   "size": 2625273,
+   "sha256": "3e070e886d595f7ad2dd07c671dc66e7ab2f3cf54f673edbb46aee522579ac70",
    "changes": [
+    {
+     "v": "0.66.0",
+     "d": "21/12/2026",
+     "fr": [
+      "Éclats de déclenchement refaits : plus d'anneaux ni de colonne de lumière sur le personnage. Une pastille sobre à droite du personnage (icône du sort, liseré de couleur, lueur douce, nom à côté), jusqu'à trois à la fois. Elle se déplace avec l'éditeur (/eui move)."
+     ],
+     "en": [
+      "Proc flares redone: no more rings or light column on your character. A sober badge to the right of your character (spell icon, coloured edge, soft glow, name beside it), up to three at once. Move it with the editor (/eui move)."
+     ]
+    },
     {
      "v": "0.65.4",
      "d": "21/12/2026",
@@ -67,22 +77,6 @@
      ],
      "en": [
       "New: postcards. At big moments (level gained, region discovered, boss defeated, epic item), the interface fades for a second, a neat caption settles on the game image and a screenshot is taken on its own, ready to share. /eui photo to take one any time, /eui photo Your caption to choose the title, /eui souvenirs to see the list. Never in the middle of a fight. Settings in Options > Comfort."
-     ]
-    },
-    {
-     "v": "0.64.3",
-     "d": "21/12/2026",
-     "fr": [
-      "Conseiller d'équipement : sacs plus rapides (le calcul est gardé par objet et refait seulement quand ton équipement, ta spé ou ton niveau changent). Arcs, fusils et baguettes bien comparés sur les clients sans emplacement d'arme à distance.",
-      "Armes à l'envers : plus d'avertissement pour le chasseur, dont les armes de mêlée ne servent qu'à leurs caractéristiques.",
-      "Fil des gains : l'or s'écrit « g s c » en anglais (il restait en « o a c »).",
-      "Solidité : passé au test de stress (événements au hasard, valeurs cachées par le jeu, 9 classes) ; une erreur rare de l'horloge de niveau corrigée."
-     ],
-     "en": [
-      "Gear advisor: faster bags (the result is kept per item and only redone when your gear, spec or level change). Bows, guns and wands compared properly on clients without a ranged slot.",
-      "Swapped weapons: no more warning for hunters, whose melee weapons are only there for their stats.",
-      "Gains feed: gold now reads \"g s c\" in English (it was still \"o a c\").",
-      "Robustness: run through a stress test (random events, values hidden by the game, 9 classes); a rare level-clock error fixed."
      ]
     }
    ]
