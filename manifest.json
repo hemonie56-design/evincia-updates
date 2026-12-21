@@ -268,17 +268,27 @@
     "CarnetAventure_Cartes"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.31.5",
+   "version": "12.31.6",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.31.5.zip",
-   "size": 37516178,
-   "sha256": "100b1e8655d2cfb2b624de22115a12ee8ecaed1d2797955fe246dfdb09e70d82",
+   "file": "CarnetAventure-12.31.6.zip",
+   "size": 37517044,
+   "sha256": "49f6a87649b915a2fd7e0d4dfae153d0ae141bae57c6ff9bcea83b786f69ec28",
    "changes": [
+    {
+     "v": "12.31.6",
+     "d": "21/12/2026",
+     "fr": [
+      "Avis de recherche : en 12.31.5 l'affiche était devenue minuscule, avec ses onglets énormes autour. Corrigé : elle prend maintenant la taille réelle des autres fenêtres du Carnet (elle paraissait immense à côté des grandes fenêtres, qui sont réduites pour tenir à l'écran), et un peu moins quand elle s'ouvre toute seule. Les onglets suivent."
+     ],
+     "en": [
+      "Wanted notice: in 12.31.5 the poster had become tiny, with huge tabs around it. Fixed: it now takes the real size of the Carnet's other windows (it looked huge next to the large windows, which are shrunk to fit the screen), and slightly less when it opens on its own. The tabs follow."
+     ]
+    },
     {
      "v": "12.31.5",
      "d": "21/12/2026",
@@ -327,20 +337,6 @@
      ],
      "en": [
       "Guided tour: a short, up-to-date tour of the addon shows once after install. With other Evincia addons, tours follow one another in the same window; \"Skip all\" closes them all, and /visite replays them."
-     ]
-    },
-    {
-     "v": "12.31.0",
-     "d": "19/12/2026",
-     "fr": [
-      "Avec les autres addons Evincia : les fenêtres d'accueil s'ouvrent une par une au lieu de s'empiler à la connexion. Le Carnet du jour et la liste des nouveautés attendent leur tour (deux fenêtres au plus par connexion).",
-      "Première installation : la liste des nouveautés ne s'ouvre plus toute seule (elle reste dans /ca nouveautes). Le message « Nouveau client détecté » n'apparaît plus sur WoW Forever.",
-      "Puzzles : les images passent dans un format compressé. L'addon pèse 22 Mo de moins, sans rien perdre à l'écran."
-     ],
-     "en": [
-      "With the other Evincia addons: welcome windows now open one at a time instead of piling up at login. The Carnet's daily page and the what's-new list wait their turn (two windows at most per login).",
-      "First install: the what's-new list no longer opens by itself (it is still in /ca news). The \"New client detected\" message no longer shows on WoW Forever.",
-      "Puzzles: the images now use a compressed format. The addon is 22 MB lighter, with nothing lost on screen."
      ]
     }
    ]
