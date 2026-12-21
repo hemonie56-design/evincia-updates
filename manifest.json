@@ -272,17 +272,27 @@
     "CarnetAventure_Cartes"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.31.3",
+   "version": "12.31.4",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.31.3.zip",
-   "size": 37514583,
-   "sha256": "f65d790714d58e9a3e8a91bfca0d669e266e0dbd9998f640492f7f6b1831d207",
+   "file": "CarnetAventure-12.31.4.zip",
+   "size": 37515394,
+   "sha256": "7c1aeed73c9ae9ecf80b94a7dbf3399e11e532c000670b5d125b4cb9e9f97d88",
    "changes": [
+    {
+     "v": "12.31.4",
+     "d": "21/12/2026",
+     "fr": [
+      "Passe de saison : les restes de l'ancien passe (Saison du Loup…) disparaissent. Plus de tuile « Passe de saison » dans le menu, plus d'annonce « Nouvelle saison ! » chaque mois, plus de numéro de palier sur le bouton du Carnet, et les cadres d'art de saison ne s'affichent plus dans la boutique, sauf pour ceux qui les ont déjà gagnés (ils les gardent). Le raccourci de l'ancien passe ouvre « Aujourd'hui ». Merci au joueur qui l'a signalé sur le Discord."
+     ],
+     "en": [
+      "Season pass: the leftovers of the old pass (Season of the Wolf…) are gone. No more \"Season pass\" tile in the menu, no more monthly \"New season!\" banner, no tier number on the Journal button, and the season art frames no longer show in the shop, except for players who already earned them (they keep them). The old pass key binding opens \"Today\". Thanks to the player who reported it on the Discord."
+     ]
+    },
     {
      "v": "12.31.3",
      "d": "21/12/2026",
@@ -335,16 +345,6 @@
      ],
      "en": [
       "Dungeons, \"full clear\" and \"express\" stars: you now earn them even when a boss falls after the final boss (e.g. Fairbanks killed after Whitemane in the Scarlet Cathedral), timed at that last boss. In the Cathedral, Whitemane's death also counts Mograine, since she only shows up once he has fallen. Thanks to ohnoto for the report."
-     ]
-    },
-    {
-     "v": "12.30.1",
-     "d": "17/12/2026",
-     "fr": [
-      "Jeu de cartes, expéditions de donjon : les 12 boss finaux ont leur portrait peint (Taragaman, VanCleef, Mutanus, Arugal, Bazil Thredd, Aku'mai, Thermaplugg, Charlga Trancheflanc, Whitemane, Amnennar, Archaedas et Chef Ukorz), sur les tuiles, le chemin, en combat et sur leur carte."
-     ],
-     "en": [
-      "Card game, dungeon expeditions: all 12 final bosses now have a painted portrait (Taragaman, VanCleef, Mutanus, Arugal, Bazil Thredd, Aku'mai, Thermaplugg, Charlga Razorflank, Whitemane, Amnennar, Archaedas and Chief Ukorz), on the tiles, the path, in the fight and on their card."
      ]
     }
    ]
