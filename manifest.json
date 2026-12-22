@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.87.0",
+   "version": "0.88.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.87.0.zip",
-   "size": 2703011,
-   "sha256": "096946c34052ad044ed9a18e96fc0bf673791eb9b3bdb8b27683e6f24f203369",
+   "file": "EvinciaUI-0.88.0.zip",
+   "size": 2832092,
+   "sha256": "b11f65f842fe102e743ab0f7ae1957797416239cda1bc57854aa2549389d1f53",
    "changes": [
+    {
+     "v": "0.88.0",
+     "d": "22/12/2026",
+     "fr": [
+      "Nouvelles images : quitte le jeu complètement puis relance-le.",
+      "Talents conseillés : les boutons Leveling, Donjon et Raid ont leur médaillon peint.",
+      "Barre d'impact : les critiques et la mort d'un ennemi font éclater une fissure de lumière, et un dragon doré marque les élites et les boss au coin du portrait."
+     ],
+     "en": [
+      "New images: quit the game completely and start it again.",
+      "Suggested talents: the Leveling, Dungeon and Raid buttons have their painted medallion.",
+      "Impact bar: crits and kills burst into a crack of light, and a golden dragon marks elites and bosses at the corner of the portrait."
+     ]
+    },
     {
      "v": "0.87.0",
      "d": "22/12/2026",
@@ -201,17 +215,27 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.5.1",
+   "version": "2.5.2",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.5.1.zip",
-   "size": 541279,
-   "sha256": "4bbe62cfee4032e88e2882b1e9c44b833e06af394828c1f0139ff2eacfc2a22d",
+   "file": "Evincia-2.5.2.zip",
+   "size": 539588,
+   "sha256": "cd071a6ac4f0555a33c10a453ea80f27eff84aa8087f150465647cb1f3f0bf2f",
    "changes": [
+    {
+     "v": "2.5.2",
+     "d": "22/12/2026",
+     "fr": [
+      "La carte de Wild Heart porte sa nouvelle icône, la tête d'ours."
+     ],
+     "en": [
+      "The Wild Heart card shows its new icon, the bear head."
+     ]
+    },
     {
      "v": "2.5.1",
      "d": "22/12/2026",
@@ -938,17 +962,27 @@
     "TankRadar"
    ],
    "name": "Tank Radar",
-   "version": "1.13.0",
+   "version": "1.13.1",
    "icon": "tankradar.png",
    "tagfr": "Tank",
    "tagen": "Tank",
    "col": "#8FB8FF",
    "fr": "La menace sur chaque monstre, d'un coup d'œil.",
    "en": "Threat on every mob, at a glance.",
-   "file": "TankRadar-1.13.0.zip",
-   "size": 143835,
-   "sha256": "61edfadffd0f139ce0f1b5fa7910f50517694844f36302178a0f86cecd5cf09c",
+   "file": "TankRadar-1.13.1.zip",
+   "size": 154132,
+   "sha256": "b9c8d3d0bbde863f70df89b557ad0011f24270646f2a8edead8aad1d60e1490c",
    "changes": [
+    {
+     "v": "1.13.1",
+     "d": "22/12/2026",
+     "fr": [
+      "Trois emblèmes redessinés dans le même style que les autres : ta menace monte (l'œil), ralentis (le gantelet), sur toi (la cible). Quitte le jeu complètement puis relance-le pour les voir."
+     ],
+     "en": [
+      "Three emblems redrawn in the same style as the others: your threat is rising (the eye), ease off (the gauntlet), on you (the crosshair). Quit the game completely and start it again to see them."
+     ]
+    },
     {
      "v": "1.13.0",
      "d": "22/12/2026",
@@ -1365,17 +1399,27 @@
     "WildHeart"
    ],
    "name": "Wild Heart",
-   "version": "0.0.2",
+   "version": "0.0.3",
    "icon": "wildheart.png",
    "tagfr": "Druide",
    "tagen": "Druid",
    "col": "#FFB46B",
    "fr": "Innervation et Renaissance depuis l'ours, sur une touche, sans cibler.",
    "en": "Innervate and Rebirth from Bear Form, on one key, no target needed.",
-   "file": "WildHeart-0.0.2.zip",
-   "size": 138409,
-   "sha256": "4759de7475373b3b4d2f3070bd18881ab362940a028329864d0bf54a8973b3a8",
+   "file": "WildHeart-0.0.3.zip",
+   "size": 136399,
+   "sha256": "221f7890c12239c5ec2466d34d98de7b39bafd6bd87a890dfdb2d8a47c0f9d46",
    "changes": [
+    {
+     "v": "0.0.3",
+     "d": "22/12/2026",
+     "fr": [
+      "Nouvelle icône : la tête d'ours au cœur de feuilles. Quitte le jeu complètement puis relance-le pour la voir."
+     ],
+     "en": [
+      "New icon: the bear head with the heart of leaves. Quit the game completely and start it again to see it."
+     ]
+    },
     {
      "v": "0.0.2",
      "d": "22/12/2026",
