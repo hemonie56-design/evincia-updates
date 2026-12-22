@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.89.0",
+   "version": "0.89.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.89.0.zip",
-   "size": 2835400,
-   "sha256": "75e8e66d394df1e8aeee06aafc2410f95366c9e35cf3c7532cd034ed5a91bee1",
+   "file": "EvinciaUI-0.89.1.zip",
+   "size": 2836052,
+   "sha256": "4f5d457a22dd58b825442180cb456bb132999a0dea391dc9794c3415b550ab5d",
    "changes": [
+    {
+     "v": "0.89.1",
+     "d": "22/12/2026",
+     "fr": [
+      "Hôtel des ventes : l'intérieur garde les fonds du jeu. La liste, l'achat et la vente se confondaient, et les noms d'objets pouvaient clignoter.",
+      "Fenêtres du jeu déplacées à la souris : elles ne sautent plus à leur place d'origine quand une autre fenêtre s'ouvre ou se ferme.",
+      "Fenêtres habillées : les couleurs vives (objets rares, épiques, textes rouges) ne passent plus en blanc."
+     ],
+     "en": [
+      "Auction house: the inside keeps the game's backgrounds. The list, buy and sell panes used to blend together, and item names could flicker.",
+      "Game windows moved with the mouse: they no longer jump back to their original spot when another window opens or closes.",
+      "Dressed windows: vivid colours (rare and epic items, red text) no longer turn white."
+     ]
+    },
     {
      "v": "0.89.0",
      "d": "22/12/2026",
@@ -567,17 +581,29 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.10.0",
+   "version": "4.10.1",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.10.0.zip",
-   "size": 1607105,
-   "sha256": "1642cd20b27896cdc9c783d92a47ac06ad31ca4db0530c81ff6988029782d2ea",
+   "file": "FarmCoach-4.10.1.zip",
+   "size": 1607513,
+   "sha256": "e196dd88f17126b5cf2120f87bb008a5796f5c967631c54255c9027c3820b425",
    "changes": [
+    {
+     "v": "4.10.1",
+     "d": "22/12/2026",
+     "fr": [
+      "Panneau « Vendre » : la liste ne saute plus pendant un scan. Elle se met à jour une seule fois, à la fin.",
+      "Scan automatique : il attend quand tu regardes un objet ou que tu prépares une vente, au lieu de faire recharger la page."
+     ],
+     "en": [
+      "\"Sell\" panel: the list no longer jumps during a scan. It updates once, at the end.",
+      "Automatic scan: it waits while you look at an item or prepare a sale, instead of making the page reload."
+     ]
+    },
     {
      "v": "4.10.0",
      "d": "22/12/2026",
