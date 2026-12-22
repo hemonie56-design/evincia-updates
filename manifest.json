@@ -103,17 +103,27 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.4.1",
+   "version": "2.5.0",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.4.1.zip",
-   "size": 502439,
-   "sha256": "73547519a1269eae73bd744be512dfc66bc41ad92a97dd72ea85e21cd4938db2",
+   "file": "Evincia-2.5.0.zip",
+   "size": 543639,
+   "sha256": "8b20b558af58a236318ba6414f1e892d55976584706d54c8d178d68cc801a77d",
    "changes": [
+    {
+     "v": "2.5.0",
+     "d": "22/12/2026",
+     "fr": [
+      "Nouveau membre de la famille : Wild Heart, pour les druides (Innervation et Renaissance depuis l'ours, sur une touche). Il est encore à l'essai."
+     ],
+     "en": [
+      "New family member: Wild Heart, for druids (Innervate and Rebirth from Bear Form, on one key). It is still being tested."
+     ]
+    },
     {
      "v": "2.4.1",
      "d": "19/12/2026",
@@ -172,16 +182,6 @@
       "In dungeons, whatever is useless in a fight tucks itself away: The Red Thread's tracker, Tight Lines' medallion, Scenic Route's weather button. Everything comes back when you leave.",
       "Every addon still works on its own: these rules ship inside each of them, Evincia is not required.",
       "Carnet d'Aventure and Farm Coach now have their painted medallion in the Evincia window."
-     ]
-    },
-    {
-     "v": "2.2.0",
-     "d": "19/12/2026",
-     "fr": [
-      "Nouveau membre de la famille : Fel Pact, le grimoire vivant du démoniste. Il s'active tout seul sur tes démonistes."
-     ],
-     "en": [
-      "New family member: Fel Pact, the warlock's living grimoire. It turns on by itself for your warlocks."
      ]
     }
    ]
@@ -1227,6 +1227,45 @@
       "/pact tracker: tracker with a demon out, always or hidden; /pact toasts: notices on or off.",
       "At max level, where no fight grants experience any more, a fight of at least 8 seconds that you walk away from counts as a victory with your demon.",
       "A welcome line in chat the first time your warlock logs in. With other Evincia addons, notices stack in a single column."
+     ]
+    }
+   ]
+  },
+  {
+   "folder": "WildHeart",
+   "folders": [
+    "WildHeart"
+   ],
+   "name": "Wild Heart",
+   "version": "0.0.2",
+   "icon": "wildheart.png",
+   "tagfr": "Druide",
+   "tagen": "Druid",
+   "col": "#FFB46B",
+   "fr": "Innervation et Renaissance depuis l'ours, sur une touche, sans cibler.",
+   "en": "Innervate and Rebirth from Bear Form, on one key, no target needed.",
+   "file": "WildHeart-0.0.2.zip",
+   "size": 138409,
+   "sha256": "4759de7475373b3b4d2f3070bd18881ab362940a028329864d0bf54a8973b3a8",
+   "changes": [
+    {
+     "v": "0.0.2",
+     "d": "22/12/2026",
+     "fr": [
+      "Les deux sorts ont leur médaillon peint, avec un halo quand ils sont prêts, et l'addon a son icône."
+     ],
+     "en": [
+      "Both spells have their painted medallion, with a glow when ready, and the addon has its icon."
+     ]
+    },
+    {
+     "v": "0.0.1",
+     "d": "22/12/2026",
+     "fr": [
+      "Prototype : Innervation et Renaissance depuis l'ours ou le félin, sur une touche chacune, sans cible à prendre."
+     ],
+     "en": [
+      "Prototype: Innervate and Rebirth from Bear or Cat Form, one key each, no target needed."
      ]
     }
    ]
