@@ -1597,17 +1597,29 @@
     "WildHeart"
    ],
    "name": "Wild Heart",
-   "version": "0.0.3",
+   "version": "0.1.0",
    "icon": "wildheart.png",
    "tagfr": "Druide",
    "tagen": "Druid",
    "col": "#FFB46B",
    "fr": "Innervation et Renaissance depuis l'ours, sur une touche, sans cibler.",
    "en": "Innervate and Rebirth from Bear Form, on one key, no target needed.",
-   "file": "WildHeart-0.0.3.zip",
-   "size": 136399,
-   "sha256": "221f7890c12239c5ec2466d34d98de7b39bafd6bd87a890dfdb2d8a47c0f9d46",
+   "file": "WildHeart-0.1.0.zip",
+   "size": 138096,
+   "sha256": "d820a094ebd44457ae2cc29829a65bdd1fc4c18cfab6ee07fa0c9bebc72afabe",
    "changes": [
+    {
+     "v": "0.1.0",
+     "d": "22/12/2026",
+     "fr": [
+      "Écorce avant Innervation, sur la même touche, quand elle ne rallonge pas le temps passé hors de l'ours. Lance Écorce une fois à la main en ours, hors combat : l'addon retient si l'ours a tenu.",
+      "/coeur ecorce : automatique, toujours ou jamais. L'infobulle du bouton dit ce qu'il fait."
+     ],
+     "en": [
+      "Barkskin before Innervate, on the same key, when it doesn't lengthen the time spent out of Bear Form. Cast Barkskin once by hand in Bear Form, out of combat: the addon remembers whether the form held.",
+      "/wildheart bark: automatic, always or never. The button tooltip says what it does."
+     ]
+    },
     {
      "v": "0.0.3",
      "d": "22/12/2026",
