@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.82.1",
+   "version": "0.83.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.82.1.zip",
-   "size": 2665871,
-   "sha256": "12cd499dd07145d485c9dbf2224d7492a24e8c36735b6329a4990088bf747851",
+   "file": "EvinciaUI-0.83.0.zip",
+   "size": 2671824,
+   "sha256": "2fbf3cf16e34bc293caa1a0e6fc80359d299213055afb19a6e798bc7b03637b4",
    "changes": [
+    {
+     "v": "0.83.0",
+     "d": "22/12/2026",
+     "fr": [
+      "Talents conseillés : les trois branches du paladin, du prêtre, du voleur, du démoniste et du druide ont maintenant leur parcours (16 en tout) : pour monter seul, soigner en groupe ou tenir le rôle de tank.",
+      "Le conseil suit tout seul la branche où tu as mis le plus de points. Le bouton de la barre change de parcours (clic droit : revenir en arrière)."
+     ],
+     "en": [
+      "Suggested talents: all three trees of the Paladin, Priest, Rogue, Warlock and Druid now have a path (16 in all): solo leveling, group healing or tanking.",
+      "The advice follows the tree where you spent the most points by itself. The bar's button switches path (right click: go back)."
+     ]
+    },
     {
      "v": "0.82.1",
      "d": "22/12/2026",
