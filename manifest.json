@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.79.0",
+   "version": "0.79.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.79.0.zip",
-   "size": 2702408,
-   "sha256": "dc59b17bfeb72bf0c2348187858a2472d79592435100cc021001798cb3bc3301",
+   "file": "EvinciaUI-0.79.1.zip",
+   "size": 2703090,
+   "sha256": "9f1be00e5f087484304078af1acb3012df490bfec3186b238c843aefe69889bf",
    "changes": [
+    {
+     "v": "0.79.1",
+     "d": "22/12/2026",
+     "fr": [
+      "Corrigé : changer la taille ou la police des noms des joueurs modifiait aussi les textes de DuoQuest et des autres addons Evincia. Régler un module ne touche plus que ce module.",
+      "Corrigé : les textes que DuoQuest redimensionne lui-même ne reprennent plus une ancienne taille."
+     ],
+     "en": [
+      "Fixed: changing the size or font of player names also changed the texts of DuoQuest and the other Evincia addons. Tuning a module now only touches that module.",
+      "Fixed: texts that DuoQuest resizes itself no longer fall back to an old size."
+     ]
+    },
     {
      "v": "0.79.0",
      "d": "22/12/2026",
@@ -85,16 +97,6 @@
      "en": [
       "Options: long labels no longer run under the buttons. Depending on the font and text size, they shrink slightly or wrap onto two lines. Same for button text. A cut-off search result shows in full on mouseover.",
       "Mail: no more strip below the window. \"Open all\" sits between \"Prev\" and \"Next\" (right-click: gold only) and disappears when there is nothing to take. The mail count and gold show under the title."
-     ]
-    },
-    {
-     "v": "0.75.1",
-     "d": "22/12/2026",
-     "fr": [
-      "Carte en surimpression : les objectifs de quête de DuoQuest s'y affichent avec leurs nouvelles icônes (tuer, ramasser, utiliser), un peu plus grandes pour rester lisibles."
-     ],
-     "en": [
-      "Overlay map: DuoQuest's quest objectives show there with their new icons (kill, loot, use), slightly larger to stay readable."
      ]
     }
    ]
@@ -194,17 +196,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.27.1",
+   "version": "2.27.2",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.27.1.zip",
-   "size": 2373595,
-   "sha256": "d2674bfce4699b93675a5c4c87cffbab5f77d408bfa1fab6dccf46ff0e3244c5",
+   "file": "DuoQuest-2.27.2.zip",
+   "size": 2374016,
+   "sha256": "024414f991098a724d82ef6f9e3a1bd6287e9efc6ab36fae05afdc219652ee99",
    "changes": [
+    {
+     "v": "2.27.2",
+     "d": "22/12/2026",
+     "fr": [
+      "Suivi avec Evincia UI : la taille du texte ne saute plus. Elle suit le réglage « Mes autres addons Evincia » et reste stable quand le suivi se met à jour."
+     ],
+     "en": [
+      "Tracker with Evincia UI: the text size no longer jumps. It follows the \"My other Evincia addons\" setting and stays steady when the tracker updates."
+     ]
+    },
     {
      "v": "2.27.1",
      "d": "22/12/2026",
@@ -253,16 +265,6 @@
      ],
      "en": [
       "Tracker hearthstone: it now follows the window while you move it (it only snapped back afterwards). Slightly smaller button, subtler edge."
-     ]
-    },
-    {
-     "v": "2.25.2",
-     "d": "21/12/2026",
-     "fr": [
-      "Solidité : deux lectures de position et de vitesse protégées contre les valeurs cachées par le jeu."
-     ],
-     "en": [
-      "Robustness: two position and speed reads guarded against values hidden by the game."
      ]
     }
    ]
