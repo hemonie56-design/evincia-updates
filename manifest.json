@@ -833,17 +833,31 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.11.3",
+   "version": "0.11.4",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.11.3.zip",
-   "size": 1086323,
-   "sha256": "e9eeab6d596299c4f4176e56157efe8200e0f4acb3bb33322776fa033f4d9f02",
+   "file": "CozyCamp-0.11.4.zip",
+   "size": 1068058,
+   "sha256": "004d7ba90c55dfa37197c71942dd12f94b37711118073a1be5a083c586cabee8",
    "changes": [
+    {
+     "v": "0.11.4",
+     "d": "22/12/2026",
+     "fr": [
+      "Sac de couchage : quand tu te recouches pour relancer un bonus déjà à +3 %, le losange compte maintenant la minute (« reste couché »). Il restait bloqué sur « 8 · à refaire ».",
+      "Le temps restant s'écrit « 8 m », pour ne plus le confondre avec un compte à rebours en secondes.",
+      "Un sac posé depuis longtemps, ou celui d'un ami, est mieux reconnu quand tu t'y couches."
+     ],
+     "en": [
+      "Sleeping bag: when you lie down again to refresh a bonus already at +3%, the diamond now counts the minute (\"stay down\"). It used to sit on \"8 · redo soon\".",
+      "The time left now reads \"8 m\", so it is no longer mistaken for a countdown in seconds.",
+      "A bag placed long ago, or a friend's bag, is better recognised when you lie in it."
+     ]
+    },
     {
      "v": "0.11.3",
      "d": "20/12/2026",
