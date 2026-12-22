@@ -6,17 +6,33 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.78.0",
+   "version": "0.79.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.78.0.zip",
-   "size": 2682567,
-   "sha256": "046ab07909ba806a67c94c8849eb25cce4bf669084e8d5ee0906839b8eb15a4f",
+   "file": "EvinciaUI-0.79.0.zip",
+   "size": 2702408,
+   "sha256": "dc59b17bfeb72bf0c2348187858a2472d79592435100cc021001798cb3bc3301",
    "changes": [
+    {
+     "v": "0.79.0",
+     "d": "22/12/2026",
+     "fr": [
+      "Barres d'action modernisées : cases arrondies et espacées, ombre douce, lueur à la couleur du thème au survol, à l'appui et quand un sort est actif. Les séparateurs et le fond d'origine du jeu disparaissent, et une case vide se fait discrète.",
+      "Raccourcis et quantités à la police de l'interface, plus nets. La barre d'expérience devient un trait fin sous les barres (survole-la pour le détail).",
+      "Le panneau de consommables prend les mêmes cases.",
+      "Réglage : page des barres, « Cases modernes ». Le style Fantasy peinte garde ses cadres."
+     ],
+     "en": [
+      "Modernised action bars: rounded, spaced slots with a soft shadow and a glow in the theme's colour on hover, on press and when a spell is active. The game's old dividers and slot background are gone, and an empty slot stays discreet.",
+      "Key bindings and counts use the interface font, sharper. The experience bar becomes a thin line under the bars (hover it for details).",
+      "The consumables panel uses the same slots.",
+      "Setting: bars page, \"Modern slots\". The Painted fantasy look keeps its frames."
+     ]
+    },
     {
      "v": "0.78.0",
      "d": "22/12/2026",
@@ -79,20 +95,6 @@
      ],
      "en": [
       "Overlay map: DuoQuest's quest objectives show there with their new icons (kill, loot, use), slightly larger to stay readable."
-     ]
-    },
-    {
-     "v": "0.75.0",
-     "d": "22/12/2026",
-     "fr": [
-      "Portrait en médaillon : disponible dans tous les thèmes (il n'apparaissait qu'avec le thème Fantasy, même coché). Hors Fantasy, l'anneau prend la couleur d'accent du thème.",
-      "Nouveau choix « Dans le médaillon » (Joueur et cible) : le visage, ou l'icône de classe pour les joueurs.",
-      "Barre de vie « liquide » : le trait clair au bout du niveau est retiré ; le bord reste l'onde seule."
-     ],
-     "en": [
-      "Medallion portrait: available in every theme (it only showed with the Fantasy theme, even when ticked). Outside Fantasy the ring takes the theme's accent colour.",
-      "New \"In the medallion\" choice (Player and target): the face, or the class icon for players.",
-      "\"Liquid\" health bar: the bright line at the end of the level is removed; the edge is the wave alone."
      ]
     }
    ]
