@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.86.0",
+   "version": "0.86.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.86.0.zip",
-   "size": 2700977,
-   "sha256": "a2fa6461e3fa2278dae34b77e82651d01407883a5216e61245ee0dbf08ccb874",
+   "file": "EvinciaUI-0.86.1.zip",
+   "size": 2701036,
+   "sha256": "2eb0a6d8cbf2051fd38f852efb0c5440405b8ee78d1f30c50acaceab2781120f",
    "changes": [
+    {
+     "v": "0.86.1",
+     "d": "22/12/2026",
+     "fr": [
+      "Options de la barre d'impact : le texte d'explication a sa place, sans passer sous les réglages."
+     ],
+     "en": [
+      "Impact bar options: the description has its own room and no longer runs under the settings."
+     ]
+    },
     {
      "v": "0.86.0",
      "d": "22/12/2026",
