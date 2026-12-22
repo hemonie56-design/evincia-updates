@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.89.4",
+   "version": "0.89.5",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.89.4.zip",
-   "size": 2838744,
-   "sha256": "6b0c4a3d1f0d5f729195a8a6f54ed224f255ed4ab55b6546d3799ef2b3720581",
+   "file": "EvinciaUI-0.89.5.zip",
+   "size": 2839851,
+   "sha256": "6925f118b6a8d32ae7d13d6a5e017dbf19b8bf958b7648f8cd841f582104fcd5",
    "changes": [
+    {
+     "v": "0.89.5",
+     "d": "22/12/2026",
+     "fr": [
+      "Texte de combat : un nom ou un chiffre resté accroché au milieu de l'écran est retiré au bout de quelques secondes.",
+      "Nouvelle commande /eui texte : dit quels textes sont affichés au milieu de l'écran, et d'où ils viennent."
+     ],
+     "en": [
+      "Combat text: a name or number stuck in the middle of the screen is removed after a few seconds.",
+      "New command /eui text: tells which texts are shown in the middle of the screen, and where they come from."
+     ]
+    },
     {
      "v": "0.89.4",
      "d": "22/12/2026",
