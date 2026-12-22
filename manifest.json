@@ -6,17 +6,33 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.79.1",
+   "version": "0.79.2",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.79.1.zip",
-   "size": 2703090,
-   "sha256": "9f1be00e5f087484304078af1acb3012df490bfec3186b238c843aefe69889bf",
+   "file": "EvinciaUI-0.79.2.zip",
+   "size": 2704714,
+   "sha256": "7f490cf443f640b48eafaace1f10f7f240b7249cf1563674f03ec106ce19d71e",
    "changes": [
+    {
+     "v": "0.79.2",
+     "d": "22/12/2026",
+     "fr": [
+      "Barres de postures, de formes, d'auras et du familier : elles se déplacent dans l'éditeur et se règlent comme les autres (taille, nombre, forme, écart, affichage). Au départ, elles restent là où le jeu les met.",
+      "Fenêtre de dialogue et de quête : elle se glisse directement à la souris, et sa place est gardée.",
+      "Minimap : la pastille soleil / lune de WoW Forever est masquée pour de bon (option « Garder le bouton jour / nuit » pour la revoir).",
+      "Options, page Barre d'infos et or : les réglages ne se superposent plus."
+     ],
+     "en": [
+      "Stance, form, aura and pet bars: they move in the editor and are tuned like the others (size, count, shape, gap, visibility). At first they stay where the game puts them.",
+      "Dialogue and quest window: drag it directly with the mouse, its position is kept.",
+      "Minimap: WoW Forever's sun / moon badge is now really hidden (\"Keep the day / night button\" option to bring it back).",
+      "Options, Info bar and gold page: settings no longer overlap."
+     ]
+    },
     {
      "v": "0.79.1",
      "d": "22/12/2026",
@@ -85,18 +101,6 @@
       "Every module now has its own text size and font: player names, monster bars, player and target, party, action bars, chat, damage meter, info bar, minimap, maps, bags, dialogues, character sheet, alerts and Evincia addons. Changing one no longer changes the others.",
       "New \"Text per module\" options page that gathers them; the same setting is also on each module's own page. A button resets every size.",
       "Fixed: changing the interface text size also changed the player names' size."
-     ]
-    },
-    {
-     "v": "0.76.0",
-     "d": "22/12/2026",
-     "fr": [
-      "Options : les libellés longs ne passent plus sous les boutons. Selon la police et la taille du texte, ils rétrécissent un peu ou passent sur deux lignes. Même chose pour le texte des boutons. Un résultat de recherche coupé se lit en entier au survol.",
-      "Courrier : plus de bandeau sous la fenêtre. « Tout ouvrir » est entre « Préc. » et « Suivant » (clic droit : l'or seulement) et disparaît quand il n'y a rien à prendre. Le nombre de courriers et l'or s'affichent sous le titre."
-     ],
-     "en": [
-      "Options: long labels no longer run under the buttons. Depending on the font and text size, they shrink slightly or wrap onto two lines. Same for button text. A cut-off search result shows in full on mouseover.",
-      "Mail: no more strip below the window. \"Open all\" sits between \"Prev\" and \"Next\" (right-click: gold only) and disappears when there is nothing to take. The mail count and gold show under the title."
      ]
     }
    ]
