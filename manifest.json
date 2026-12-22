@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.81.1",
+   "version": "0.82.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.81.1.zip",
-   "size": 2716284,
-   "sha256": "2dca3e0331a3269070b3d24819e548ec222da265e80772615c288a2cd94f24d8",
+   "file": "EvinciaUI-0.82.0.zip",
+   "size": 2728125,
+   "sha256": "6a24b066f346e368ff5c3272ef218bbb550c4510b1a9ec09643d054d83694e62",
    "changes": [
+    {
+     "v": "0.82.0",
+     "d": "22/12/2026",
+     "fr": [
+      "Nouveau (première version) : les talents conseillés, dans l'arbre du jeu. Le prochain brille, les trois suivants sont numérotés, et une barre dit pourquoi en une phrase.",
+      "Le conseil repart toujours de ce que tu as pris, et ne dépense jamais un point à ta place. Si le jeu change un talent du parcours, la barre le signale.",
+      "Classes : paladin, prêtre, voleur, démoniste et druide pour monter seul ; druide en ours pour les donjons."
+     ],
+     "en": [
+      "New (first version): suggested talents, in the game's own tree. The next one glows, the three after it are numbered, and a bar says why in one sentence.",
+      "The advice always carries on from what you took, and never spends a point for you. If the game changes a talent on the path, the bar says so.",
+      "Classes: Paladin, Priest, Rogue, Warlock and Druid for solo leveling; Druid as a bear for dungeons."
+     ]
+    },
     {
      "v": "0.81.1",
      "d": "22/12/2026",
@@ -83,18 +97,6 @@
       "Dialogue and quest window: drag it directly with the mouse, its position is kept.",
       "Minimap: WoW Forever's sun / moon badge is now really hidden (\"Keep the day / night button\" option to bring it back).",
       "Options, Info bar and gold page: settings no longer overlap."
-     ]
-    },
-    {
-     "v": "0.79.1",
-     "d": "22/12/2026",
-     "fr": [
-      "Corrigé : changer la taille ou la police des noms des joueurs modifiait aussi les textes de DuoQuest et des autres addons Evincia. Régler un module ne touche plus que ce module.",
-      "Corrigé : les textes que DuoQuest redimensionne lui-même ne reprennent plus une ancienne taille."
-     ],
-     "en": [
-      "Fixed: changing the size or font of player names also changed the texts of DuoQuest and the other Evincia addons. Tuning a module now only touches that module.",
-      "Fixed: texts that DuoQuest resizes itself no longer fall back to an old size."
      ]
     }
    ]
