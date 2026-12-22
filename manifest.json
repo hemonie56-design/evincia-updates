@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.82.0",
+   "version": "0.82.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.82.0.zip",
-   "size": 2728125,
-   "sha256": "6a24b066f346e368ff5c3272ef218bbb550c4510b1a9ec09643d054d83694e62",
+   "file": "EvinciaUI-0.82.1.zip",
+   "size": 2665871,
+   "sha256": "12cd499dd07145d485c9dbf2224d7492a24e8c36735b6329a4990088bf747851",
    "changes": [
+    {
+     "v": "0.82.1",
+     "d": "22/12/2026",
+     "fr": [
+      "Options et installation : WoW Forever refuse désormais qu'un addon recharge l'écran lui-même. Les boutons « Recharger » ouvrent donc une petite fenêtre dont le bouton, lui, est accepté par le jeu. Il s'ouvre sous ta souris : un second clic suffit.",
+      "Fil des gains : plus de bilan en fin de combat (durée, dégâts par seconde). Le compteur de dégâts le fait déjà."
+     ],
+     "en": [
+      "Options and setup: WoW Forever no longer lets an addon reload the screen by itself. The \"Reload\" buttons now open a small window whose own button the game accepts. It opens under your cursor: a second click is enough.",
+      "Gains feed: no more end-of-fight recap (time, damage per second). The damage meter already does it."
+     ]
+    },
     {
      "v": "0.82.0",
      "d": "22/12/2026",
@@ -107,17 +119,27 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.5.0",
+   "version": "2.5.1",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.5.0.zip",
-   "size": 543639,
-   "sha256": "8b20b558af58a236318ba6414f1e892d55976584706d54c8d178d68cc801a77d",
+   "file": "Evincia-2.5.1.zip",
+   "size": 541279,
+   "sha256": "4bbe62cfee4032e88e2882b1e9c44b833e06af394828c1f0139ff2eacfc2a22d",
    "changes": [
+    {
+     "v": "2.5.1",
+     "d": "22/12/2026",
+     "fr": [
+      "Changer de rôle : WoW Forever refuse désormais qu'un addon recharge l'écran lui-même. Les boutons « Recharger » ouvrent donc une petite fenêtre dont le bouton, lui, est accepté par le jeu. Il s'ouvre sous ta souris : un second clic suffit."
+     ],
+     "en": [
+      "Changing role: WoW Forever no longer lets an addon reload the screen by itself. The \"Reload\" buttons now open a small window whose own button the game accepts. It opens under your cursor: a second click is enough."
+     ]
+    },
     {
      "v": "2.5.0",
      "d": "22/12/2026",
@@ -276,17 +298,27 @@
     "CarnetAventure_Cartes"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.31.6",
+   "version": "12.31.7",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.31.6.zip",
-   "size": 37517044,
-   "sha256": "49f6a87649b915a2fd7e0d4dfae153d0ae141bae57c6ff9bcea83b786f69ec28",
+   "file": "CarnetAventure-12.31.7.zip",
+   "size": 36714970,
+   "sha256": "fefa67b37d62b786a730de29c324802e61a3c4a721d1058b139166781565e2a8",
    "changes": [
+    {
+     "v": "12.31.7",
+     "d": "22/12/2026",
+     "fr": [
+      "Nouveau départ, voyage, import et style : WoW Forever refuse désormais qu'un addon recharge l'écran lui-même. Les boutons « Recharger » ouvrent donc une petite fenêtre dont le bouton, lui, est accepté par le jeu. Il s'ouvre sous ta souris : un second clic suffit."
+     ],
+     "en": [
+      "Fresh start, journey, import and style: WoW Forever no longer lets an addon reload the screen by itself. The \"Reload\" buttons now open a small window whose own button the game accepts. It opens under your cursor: a second click is enough."
+     ]
+    },
     {
      "v": "12.31.6",
      "d": "21/12/2026",
