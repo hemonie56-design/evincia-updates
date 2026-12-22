@@ -6,17 +6,33 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.79.3",
+   "version": "0.80.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.79.3.zip",
-   "size": 2705239,
-   "sha256": "d431685905a9c6ac8ed5923a91ae6ecafd9cb55b8bd587354a328be96b9c00ff",
+   "file": "EvinciaUI-0.80.0.zip",
+   "size": 2708762,
+   "sha256": "9d3ea5b6a2f2d009d9be2fcf3e6f9ba5e7ac4e406360899d1b85a10ffb0d0bfb",
    "changes": [
+    {
+     "v": "0.80.0",
+     "d": "22/12/2026",
+     "fr": [
+      "Menu du jeu (Échap) aux couleurs d'Evincia UI, avec un bouton « Evincia UI » en haut pour ouvrir les options. Réglage : page Apparence.",
+      "Sacs plus compacts : cases plus petites, moins de vide, et la bande des sacs équipés repliée au départ (bouton « Sacs équipés »).",
+      "Sacs : la catégorie « À vendre à l'HV » est retirée. À toi de décider ce que tu vends ; une option permet de la remettre.",
+      "Écran de montée de niveau plus petit (75 %) et placé plus bas, sous l'annonce du jeu. Sa taille se règle à côté de ses options."
+     ],
+     "en": [
+      "Smaller level-up screen (75%), placed lower, below the game's own banner. Its size is set next to its options.",
+      "Game menu (Escape) in Evincia UI's colours, with an \"Evincia UI\" button at the top to open the options. Setting: Appearance page.",
+      "More compact bags: smaller cells, less empty space, and the equipped bags strip folded at first (\"Equipped bags\" button).",
+      "Bags: the \"To sell at the AH\" category is gone. What you sell is up to you; an option brings it back."
+     ]
+    },
     {
      "v": "0.79.3",
      "d": "22/12/2026",
@@ -87,18 +103,6 @@
       "\"Sizes and text\" page: each module is then tuned on its own (size, text, font), as a percentage of the general one. 100% = like the rest.",
       "\"Reset every size\" button (General, and Sizes and text pages): restores every size at once, including those made by hand in the editor. Positions and colours do not move.",
       "The \"Minimap size\", \"Size of my Evincia addons\" and monster bars \"Overall size\" settings are replaced by the \"Size\" column of their module."
-     ]
-    },
-    {
-     "v": "0.77.1",
-     "d": "22/12/2026",
-     "fr": [
-      "Barre de vie : le trait blanc au bout du niveau est retiré. Il venait du bouclier d'absorption, qui dessinait son bord même sans aucune absorption.",
-      "Portrait : le médaillon passe au-dessus de la barre, qui coupait le visage. Le niveau et le pourcentage s'écartent de l'anneau, et ton niveau s'écrit en blanc pour rester lisible sur la barre."
-     ],
-     "en": [
-      "Health bar: the white line at the end of the level is gone. It came from the absorb shield, which drew its edge even with no absorb at all.",
-      "Portrait: the medallion now sits above the bar, which was cutting off the face. Level and percentage move clear of the ring, and your level is written in white to stay readable on the bar."
      ]
     }
    ]
