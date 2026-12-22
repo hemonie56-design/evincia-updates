@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.76.0",
+   "version": "0.77.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.76.0.zip",
-   "size": 2676245,
-   "sha256": "fe75fbf283d299cc2c19ac8655a76466d8989469a072d6fcfc522ee2f7b6d0b7",
+   "file": "EvinciaUI-0.77.0.zip",
+   "size": 2680103,
+   "sha256": "288d2cd91d159244ae1d3c342e1f3a52f5065c71099cf33536a2b65a1d7fe62b",
    "changes": [
+    {
+     "v": "0.77.0",
+     "d": "22/12/2026",
+     "fr": [
+      "Chaque module a maintenant sa propre taille de texte et sa propre police : noms des joueurs, barres des monstres, joueur et cible, groupe, barres d'action, discussion, compteur de dégâts, barre d'infos, minimap, cartes, sacs, dialogues, fiche du personnage, alertes et addons Evincia. Changer l'un ne change plus les autres.",
+      "Nouvelle page d'options « Textes par module » qui les réunit ; le même réglage se trouve aussi sur la page de chaque module. Un bouton remet toutes les tailles d'origine.",
+      "Corrigé : changer la taille du texte de l'interface changeait aussi celle des noms des joueurs."
+     ],
+     "en": [
+      "Every module now has its own text size and font: player names, monster bars, player and target, party, action bars, chat, damage meter, info bar, minimap, maps, bags, dialogues, character sheet, alerts and Evincia addons. Changing one no longer changes the others.",
+      "New \"Text per module\" options page that gathers them; the same setting is also on each module's own page. A button resets every size.",
+      "Fixed: changing the interface text size also changed the player names' size."
+     ]
+    },
     {
      "v": "0.76.0",
      "d": "22/12/2026",
@@ -75,16 +89,6 @@
       "Clean monster bars: each bar shows the name above it and, if the monster is needed for one of your quests, the \"!\" marker right at the end of the bar. Level and percentage only appear on your target or under your mouse. The option is called \"Clean bars\" (Health bars): untick it to see everything everywhere.",
       "All bars at the same size, near or far: the game no longer shrinks them with distance, only your target grows.",
       "Bar and name range on WoW Forever: set to 45, the most the game accepts (asking for more made it shorter)."
-     ]
-    },
-    {
-     "v": "0.73.2",
-     "d": "22/12/2026",
-     "fr": [
-      "Barres des monstres lointains : le nom et la marque de quête restent affichés, pour savoir de quel monstre il s'agit et si tu en as besoin. Seuls le niveau et le pourcentage s'effacent au loin. Les barres lointaines sont aussi un peu moins réduites, pour que le nom reste lisible."
-     ],
-     "en": [
-      "Distant monster bars: the name and the quest marker stay visible, so you know which monster it is and whether you need it. Only the level and the percentage fade at a distance. Distant bars are also shrunk a little less, so the name stays readable."
      ]
     }
    ]
