@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.88.2",
+   "version": "0.88.3",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.88.2.zip",
-   "size": 2832813,
-   "sha256": "b78ad498fcd001b10ae674f802d0eee4b3e62446fe7590dd4a67a24ff35d2d22",
+   "file": "EvinciaUI-0.88.3.zip",
+   "size": 2833062,
+   "sha256": "6a047868e6eee98a29f0a2ac9a43e70ecb2a28ed7782a492c8790e90ca6bfa24",
    "changes": [
+    {
+     "v": "0.88.3",
+     "d": "22/12/2026",
+     "fr": [
+      "Sacs : le temps de recharge d'un objet (la pierre de foyer, par exemple) tient dans sa case."
+     ],
+     "en": [
+      "Bags: an item's cooldown time (the hearthstone, for instance) now fits inside its slot."
+     ]
+    },
     {
      "v": "0.88.2",
      "d": "22/12/2026",
@@ -547,17 +557,31 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.9.3",
+   "version": "4.10.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.9.3.zip",
-   "size": 1626764,
-   "sha256": "c3d8445d17d03ec2c83c5eeb48a9dc5f07294892077f92f62a7d567ebda16c21",
+   "file": "FarmCoach-4.10.0.zip",
+   "size": 1607105,
+   "sha256": "1642cd20b27896cdc9c783d92a47ac06ad31ca4db0530c81ff6988029782d2ea",
    "changes": [
+    {
+     "v": "4.10.0",
+     "d": "22/12/2026",
+     "fr": [
+      "Panneau « Vendre » : tout ce qui rapporte plus à l'HV que chez le marchand est maintenant proposé. Les gains de moins de 50 cuivres ou de moins de 20 % étaient écartés, et comptés à tort comme « mieux au marchand ». Ils sont en bas de la liste, en gris.",
+      "Survole la ligne d'état pour savoir pourquoi un objet n'est pas proposé, avec les deux prix (HV et marchand). Un clic remet les objets que tu avais masqués.",
+      "Plus de huit objets à vendre : la molette fait défiler la liste, et le total compte tout."
+     ],
+     "en": [
+      "\"Sell\" panel: everything worth more at the AH than at the vendor is now suggested. Gains under 50 copper or under 20% were left out, and wrongly counted as \"better at the vendor\". They sit at the bottom of the list, greyed.",
+      "Hover the status line to see why an item is not suggested, with both prices (AH and vendor). A click brings back the items you had hidden.",
+      "More than eight items to sell: the mouse wheel scrolls the list, and the total counts them all."
+     ]
+    },
     {
      "v": "4.9.3",
      "d": "21/12/2026",
