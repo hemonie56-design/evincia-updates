@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.89.1",
+   "version": "0.89.2",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.89.1.zip",
-   "size": 2836052,
-   "sha256": "4f5d457a22dd58b825442180cb456bb132999a0dea391dc9794c3415b550ab5d",
+   "file": "EvinciaUI-0.89.2.zip",
+   "size": 2836356,
+   "sha256": "2c7c8c0a3886324553f5e7d06f27ebeab34b32256e7c2df6c12fc4e80571580a",
    "changes": [
+    {
+     "v": "0.89.2",
+     "d": "22/12/2026",
+     "fr": [
+      "Barre de vie vivante : la case « Bulles dans la vie » est enfin respectée. Décochée, il n'y a plus ni bulles ni grains de lumière, sur tous les cadres. Tu aimais les bulles ? Coche-la (page Joueur et cible)."
+     ],
+     "en": [
+      "Living health bar: the \"Bubbles in the health\" box now works. Unticked, there are no more bubbles or specks of light, on every frame. You liked the bubbles? Tick it (Player and target page)."
+     ]
+    },
     {
      "v": "0.89.1",
      "d": "22/12/2026",
