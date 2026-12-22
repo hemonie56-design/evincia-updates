@@ -6,17 +6,33 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.89.3",
+   "version": "0.89.4",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.89.3.zip",
-   "size": 2837424,
-   "sha256": "b4b56db910d9ef2df28c99db65ededb4f835cd80cd096a32fde7b5852ea92060",
+   "file": "EvinciaUI-0.89.4.zip",
+   "size": 2838744,
+   "sha256": "6b0c4a3d1f0d5f729195a8a6f54ed224f255ed4ab55b6546d3799ef2b3720581",
    "changes": [
+    {
+     "v": "0.89.4",
+     "d": "22/12/2026",
+     "fr": [
+      "Cartes de groupe : un soin lancé sur un équipier n'apparaît plus aussi sur ta propre carte.",
+      "Cartes de groupe : un affaiblissement (Âme affaiblie, après un bouclier) ne s'affiche plus deux fois. Sur la grande carte de soigneur, les affaiblissements sont en bas à droite et ne cachent plus ton nom.",
+      "Dialogue et sacs superposés : la fenêtre ouverte en dernier passe entièrement devant. Leurs contenus se mélangeaient.",
+      "Fenêtre d'échange : elle garde l'habillage du jeu, le nôtre n'en couvrait que la moitié."
+     ],
+     "en": [
+      "Party cards: a heal cast on a teammate no longer also shows on your own card.",
+      "Party cards: a debuff (Weakened Soul, after a shield) no longer shows twice. On the large healer card, debuffs sit at the bottom right and no longer cover your name.",
+      "Overlapping dialogue and bags: the last window opened comes fully to the front. Their contents used to mix.",
+      "Trade window: it keeps the game's own look, ours only covered half of it."
+     ]
+    },
     {
      "v": "0.89.3",
      "d": "22/12/2026",
@@ -845,17 +861,27 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.11.4",
+   "version": "0.11.5",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.11.4.zip",
-   "size": 1068058,
-   "sha256": "004d7ba90c55dfa37197c71942dd12f94b37711118073a1be5a083c586cabee8",
+   "file": "CozyCamp-0.11.5.zip",
+   "size": 1068426,
+   "sha256": "dbb170023a407350796fd60966c1ad9655be84751973ed41db72730a231b5fd4",
    "changes": [
+    {
+     "v": "0.11.5",
+     "d": "22/12/2026",
+     "fr": [
+      "Objets de camp : la rangée se range après usage. Elle se ferme quand il n'y a plus rien à poser, ou 8 secondes après le dernier objet posé, et ne s'ouvre plus toute seule si tout est en recharge."
+     ],
+     "en": [
+      "Camp objects: the row tucks away after use. It closes when there is nothing left to place, or 8 seconds after the last object placed, and no longer opens by itself if everything is on cooldown."
+     ]
+    },
     {
      "v": "0.11.4",
      "d": "22/12/2026",
