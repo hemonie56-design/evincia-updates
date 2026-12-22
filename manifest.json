@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.86.1",
+   "version": "0.87.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.86.1.zip",
-   "size": 2701036,
-   "sha256": "2eb0a6d8cbf2051fd38f852efb0c5440405b8ee78d1f30c50acaceab2781120f",
+   "file": "EvinciaUI-0.87.0.zip",
+   "size": 2703011,
+   "sha256": "096946c34052ad044ed9a18e96fc0bf673791eb9b3bdb8b27683e6f24f203369",
    "changes": [
+    {
+     "v": "0.87.0",
+     "d": "22/12/2026",
+     "fr": [
+      "Barre d'impact et Tank Radar : en groupe, chaque ennemi porte son emblème d'aggro et la couleur de son état. Pour un tank : jusqu'à six ennemis, les plus urgents en haut (sur le soigneur, puis perdus, puis fragiles), avec le compte « Aggro 3/5 ». Une ligne s'éclaire quand un ennemi t'échappe."
+     ],
+     "en": [
+      "Impact bar and Tank Radar: in a group, each enemy wears its aggro emblem and the colour of its state. For a tank: up to six enemies, the most urgent on top (on the healer, then lost, then slipping), with an \"Aggro 3/5\" count. A line lights up when an enemy gets away."
+     ]
+    },
     {
      "v": "0.86.1",
      "d": "22/12/2026",
@@ -928,17 +938,27 @@
     "TankRadar"
    ],
    "name": "Tank Radar",
-   "version": "1.12.5",
+   "version": "1.13.0",
    "icon": "tankradar.png",
    "tagfr": "Tank",
    "tagen": "Tank",
    "col": "#8FB8FF",
    "fr": "La menace sur chaque monstre, d'un coup d'œil.",
    "en": "Threat on every mob, at a glance.",
-   "file": "TankRadar-1.12.5.zip",
-   "size": 143816,
-   "sha256": "87da7d8dcb06257c6289b7c480c7b60b85425608b9d89606b071de9283685e3b",
+   "file": "TankRadar-1.13.0.zip",
+   "size": 143835,
+   "sha256": "61edfadffd0f139ce0f1b5fa7910f50517694844f36302178a0f86cecd5cf09c",
    "changes": [
+    {
+     "v": "1.13.0",
+     "d": "22/12/2026",
+     "fr": [
+      "Tank Radar prête ses emblèmes à la barre d'impact d'Evincia UI : d'un seul regard, tu vois quels monstres tu tiens et lesquels t'échappent. Rien ne change si tu n'utilises pas cette barre."
+     ],
+     "en": [
+      "Tank Radar lends its emblems to Evincia UI's impact bar: at a glance, see which mobs you hold and which are getting away. Nothing changes if you don't use that bar."
+     ]
+    },
     {
      "v": "1.12.5",
      "d": "21/12/2026",
