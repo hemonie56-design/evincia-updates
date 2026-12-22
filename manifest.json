@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.81.0",
+   "version": "0.81.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.81.0.zip",
-   "size": 2715799,
-   "sha256": "b89f2613d5e759f211d76f4dead0da56ec13b850c62d12473fdf6bdb62faa309",
+   "file": "EvinciaUI-0.81.1.zip",
+   "size": 2716284,
+   "sha256": "2dca3e0331a3269070b3d24819e548ec222da265e80772615c288a2cd94f24d8",
    "changes": [
+    {
+     "v": "0.81.1",
+     "d": "22/12/2026",
+     "fr": [
+      "Fil des gains : corrigé, il n'affichait rien. Chaque ligne était retirée à l'instant même où elle arrivait.",
+      "Éditeur : le fil des gains montre des exemples tant que l'éditeur est ouvert."
+     ],
+     "en": [
+      "Gains feed: fixed, it showed nothing. Each line was removed the very moment it arrived.",
+      "Editor: the gains feed shows examples for as long as the editor is open."
+     ]
+    },
     {
      "v": "0.81.0",
      "d": "22/12/2026",
@@ -83,22 +95,6 @@
      "en": [
       "Fixed: changing the size or font of player names also changed the texts of DuoQuest and the other Evincia addons. Tuning a module now only touches that module.",
       "Fixed: texts that DuoQuest resizes itself no longer fall back to an old size."
-     ]
-    },
-    {
-     "v": "0.79.0",
-     "d": "22/12/2026",
-     "fr": [
-      "Barres d'action modernisées : cases arrondies et espacées, ombre douce, lueur à la couleur du thème au survol, à l'appui et quand un sort est actif. Les séparateurs et le fond d'origine du jeu disparaissent, et une case vide se fait discrète.",
-      "Raccourcis et quantités à la police de l'interface, plus nets. La barre d'expérience devient un trait fin sous les barres (survole-la pour le détail).",
-      "Le panneau de consommables prend les mêmes cases.",
-      "Réglage : page des barres, « Cases modernes ». Le style Fantasy peinte garde ses cadres."
-     ],
-     "en": [
-      "Modernised action bars: rounded, spaced slots with a soft shadow and a glow in the theme's colour on hover, on press and when a spell is active. The game's old dividers and slot background are gone, and an empty slot stays discreet.",
-      "Key bindings and counts use the interface font, sharper. The experience bar becomes a thin line under the bars (hover it for details).",
-      "The consumables panel uses the same slots.",
-      "Setting: bars page, \"Modern slots\". The Painted fantasy look keeps its frames."
      ]
     }
    ]
