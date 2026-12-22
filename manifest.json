@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.84.0",
+   "version": "0.85.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.84.0.zip",
-   "size": 2674700,
-   "sha256": "a733425d08930812ccfa520a613709781946db01c9f8cae4c5ce812a04fcac00",
+   "file": "EvinciaUI-0.85.0.zip",
+   "size": 2698675,
+   "sha256": "e50cf70849f46416deb73a2ebf4cac1348b5e4d0371c2ca970273895d1959e07",
    "changes": [
+    {
+     "v": "0.85.0",
+     "d": "22/12/2026",
+     "fr": [
+      "À l'essai, éteinte d'office : la barre d'impact. Une grande barre de vie pour ta cible, qui éclate à chaque coup et vole en morceaux quand elle meurt, les autres ennemis en petit dessous, et un compteur de combo. /eui impact pour l'allumer."
+     ],
+     "en": [
+      "On trial, off by default: the impact bar. A big health bar for your target that bursts on every hit and shatters when it dies, the other enemies small below, and a combo counter. /eui impact turns it on."
+     ]
+    },
     {
      "v": "0.84.0",
      "d": "22/12/2026",
