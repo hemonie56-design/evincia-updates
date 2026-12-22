@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.89.2",
+   "version": "0.89.3",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.89.2.zip",
-   "size": 2836356,
-   "sha256": "2c7c8c0a3886324553f5e7d06f27ebeab34b32256e7c2df6c12fc4e80571580a",
+   "file": "EvinciaUI-0.89.3.zip",
+   "size": 2837424,
+   "sha256": "b4b56db910d9ef2df28c99db65ededb4f835cd80cd096a32fde7b5852ea92060",
    "changes": [
+    {
+     "v": "0.89.3",
+     "d": "22/12/2026",
+     "fr": [
+      "Objets de quête : le contour lumineux du jeu est allumé avec la lueur de récolte (il est rendu à ton réglage si tu coupes l'option).",
+      "Objets de quête : bien plus d'objets sont reconnus et brillent quand tu t'approches, même si leur infobulle ne cite pas la quête."
+     ],
+     "en": [
+      "Quest objects: the game's own glowing outline is turned on along with the gathering glow (your setting comes back if you turn the option off).",
+      "Quest objects: many more objects are recognised and glow when you get close, even if their tooltip does not mention the quest."
+     ]
+    },
     {
      "v": "0.89.2",
      "d": "22/12/2026",
