@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.89.5",
+   "version": "0.90.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.89.5.zip",
-   "size": 2839851,
-   "sha256": "6925f118b6a8d32ae7d13d6a5e017dbf19b8bf958b7648f8cd841f582104fcd5",
+   "file": "EvinciaUI-0.90.0.zip",
+   "size": 2844584,
+   "sha256": "bb162a1c00051f472ac03aa6af507896fed9f316a3f94a456781d007d8cd9539",
    "changes": [
+    {
+     "v": "0.90.0",
+     "d": "23/12/2026",
+     "fr": [
+      "Tes DoT vont-ils le tuer ? Sur la vie de ta cible, une zone claire montre les dégâts que tes DoT vont encore faire. Si sa vie s'arrête dans la zone, ils suffisent, et une tête de mort violette s'allume à droite de son cadre. Pour toutes les classes à DoT ou saignements ; réglage dans Options > Combat.",
+      "Les dégâts viennent de l'infobulle, puis des coups vraiment vus. /eui dot dit ce qui est compté."
+     ],
+     "en": [
+      "Will your DoTs kill it? On your target's health, a light area shows the damage your DoTs still have to deal. If its health ends inside the area, they are enough, and a violet skull lights up right of its frame. For every class with DoTs or bleeds; setting in Options > Combat.",
+      "Damage comes from the tooltip, then from the hits actually seen. /eui dot tells what is counted."
+     ]
+    },
     {
      "v": "0.89.5",
      "d": "22/12/2026",
@@ -1597,17 +1609,29 @@
     "WildHeart"
    ],
    "name": "Wild Heart",
-   "version": "0.1.0",
+   "version": "0.2.0",
    "icon": "wildheart.png",
    "tagfr": "Druide",
    "tagen": "Druid",
    "col": "#FFB46B",
    "fr": "Innervation et Renaissance depuis l'ours, sur une touche, sans cibler.",
    "en": "Innervate and Rebirth from Bear Form, on one key, no target needed.",
-   "file": "WildHeart-0.1.0.zip",
-   "size": 138096,
-   "sha256": "d820a094ebd44457ae2cc29829a65bdd1fc4c18cfab6ee07fa0c9bebc72afabe",
+   "file": "WildHeart-0.2.0.zip",
+   "size": 142007,
+   "sha256": "9e1895a8b7119d8a2fb654be1b26b3c715c258c53f8281991c34c8608e9fecc1",
    "changes": [
+    {
+     "v": "0.2.0",
+     "d": "23/12/2026",
+     "fr": [
+      "Avant de changer de forme, tu vois ce que tu y aurais : la rage en ours et l'énergie en félin, selon ton talent Fureur. L'icône pâlit quand tu n'as pas assez de mana.",
+      "Alt + glisser pour déplacer. /coeur formes pour cacher ou montrer."
+     ],
+     "en": [
+      "Before you shift, see what you would have: rage in Bear Form and energy in Cat Form, based on your Furor talent. The icon fades when you lack the mana.",
+      "Alt + drag to move. /wildheart forms to hide or show."
+     ]
+    },
     {
      "v": "0.1.0",
      "d": "22/12/2026",
