@@ -6,17 +6,33 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.83.0",
+   "version": "0.84.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.83.0.zip",
-   "size": 2671824,
-   "sha256": "2fbf3cf16e34bc293caa1a0e6fc80359d299213055afb19a6e798bc7b03637b4",
+   "file": "EvinciaUI-0.84.0.zip",
+   "size": 2674700,
+   "sha256": "a733425d08930812ccfa520a613709781946db01c9f8cae4c5ce812a04fcac00",
    "changes": [
+    {
+     "v": "0.84.0",
+     "d": "22/12/2026",
+     "fr": [
+      "Talents conseillés : trois boutons, Leveling, Donjon et Raid. Chaque branche a le bon parcours pour chacun (35 parcours en tout).",
+      "La branche est en « Auto » : le conseil suit celle où tu as le plus de points. Tu peux en choisir une autre avec le bouton du bas. Un ancien choix ne reste plus coincé sur la mauvaise branche.",
+      "Druide : « félin » et « ours » sont séparés. Auto prend l'ours si ton rôle est tank dans Evincia.",
+      "Les numéros dans l'arbre sont plus lisibles."
+     ],
+     "en": [
+      "Suggested talents: three buttons, Leveling, Dungeon and Raid. Each tree has the right path for each (35 paths in all).",
+      "The tree is on \"Auto\": the advice follows the one with most of your points. The bottom button picks another. An old choice no longer stays stuck on the wrong tree.",
+      "Druid: \"cat\" and \"bear\" are separate. Auto picks the bear if your role is tank in Evincia.",
+      "The numbers in the tree are easier to read."
+     ]
+    },
     {
      "v": "0.83.0",
      "d": "22/12/2026",
