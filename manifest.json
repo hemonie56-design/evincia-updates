@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.75.1",
+   "version": "0.76.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.75.1.zip",
-   "size": 2675078,
-   "sha256": "4b1811346a1b21e1d8d2f7d7ce4103f31de179c9a6417c9d86571d111457f446",
+   "file": "EvinciaUI-0.76.0.zip",
+   "size": 2676245,
+   "sha256": "fe75fbf283d299cc2c19ac8655a76466d8989469a072d6fcfc522ee2f7b6d0b7",
    "changes": [
+    {
+     "v": "0.76.0",
+     "d": "22/12/2026",
+     "fr": [
+      "Options : les libellés longs ne passent plus sous les boutons. Selon la police et la taille du texte, ils rétrécissent un peu ou passent sur deux lignes. Même chose pour le texte des boutons. Un résultat de recherche coupé se lit en entier au survol.",
+      "Courrier : plus de bandeau sous la fenêtre. « Tout ouvrir » est entre « Préc. » et « Suivant » (clic droit : l'or seulement) et disparaît quand il n'y a rien à prendre. Le nombre de courriers et l'or s'affichent sous le titre."
+     ],
+     "en": [
+      "Options: long labels no longer run under the buttons. Depending on the font and text size, they shrink slightly or wrap onto two lines. Same for button text. A cut-off search result shows in full on mouseover.",
+      "Mail: no more strip below the window. \"Open all\" sits between \"Prev\" and \"Next\" (right-click: gold only) and disappears when there is nothing to take. The mail count and gold show under the title."
+     ]
+    },
     {
      "v": "0.75.1",
      "d": "22/12/2026",
@@ -73,16 +85,6 @@
      ],
      "en": [
       "Distant monster bars: the name and the quest marker stay visible, so you know which monster it is and whether you need it. Only the level and the percentage fade at a distance. Distant bars are also shrunk a little less, so the name stays readable."
-     ]
-    },
-    {
-     "v": "0.73.1",
-     "d": "22/12/2026",
-     "fr": [
-      "Récompenses de quête : un seul chevron par récompense, celui devant le pourcentage. L'icône reste libre."
-     ],
-     "en": [
-      "Quest rewards: a single chevron per reward, the one before the percentage. The icon stays clear."
      ]
     }
    ]
