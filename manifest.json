@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.85.1",
+   "version": "0.86.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.85.1.zip",
-   "size": 2699347,
-   "sha256": "a30ac8abbc3a4c94d3b1e09f4496f8ba6780fd59f27ec400f4e71174700af99d",
+   "file": "EvinciaUI-0.86.0.zip",
+   "size": 2700977,
+   "sha256": "a2fa6461e3fa2278dae34b77e82651d01407883a5216e61245ee0dbf08ccb874",
    "changes": [
+    {
+     "v": "0.86.0",
+     "d": "22/12/2026",
+     "fr": [
+      "Barre d'impact : elle a sa propre page dans les options, avec un grand bouton « Activer » tout en haut.",
+      "Barre d'impact : les affaiblissements de la cible s'affichent au-dessus de son nom, avec leur temps, en combat aussi. Au choix : tous, ou seulement les tiens."
+     ],
+     "en": [
+      "Impact bar: it has its own options page, with a big \"Turn on\" button at the very top.",
+      "Impact bar: the target's debuffs show above its name, with their time, in combat too. Your choice: all of them, or only yours."
+     ]
+    },
     {
      "v": "0.85.1",
      "d": "22/12/2026",
