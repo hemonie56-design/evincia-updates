@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.88.3",
+   "version": "0.89.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.88.3.zip",
-   "size": 2833062,
-   "sha256": "6a047868e6eee98a29f0a2ac9a43e70ecb2a28ed7782a492c8790e90ca6bfa24",
+   "file": "EvinciaUI-0.89.0.zip",
+   "size": 2835400,
+   "sha256": "75e8e66d394df1e8aeee06aafc2410f95366c9e35cf3c7532cd034ed5a91bee1",
    "changes": [
+    {
+     "v": "0.89.0",
+     "d": "22/12/2026",
+     "fr": [
+      "Au repos (auberge, capitale), de petits « z » s'envolent doucement du coin de ton cadre, à la place du carré jaune. Quitte le jeu complètement puis relance-le pour les voir."
+     ],
+     "en": [
+      "While resting (inn, capital city), little \"z\"s drift up from the corner of your frame, instead of the yellow square. Quit the game completely and start it again to see them."
+     ]
+    },
     {
      "v": "0.88.3",
      "d": "22/12/2026",
