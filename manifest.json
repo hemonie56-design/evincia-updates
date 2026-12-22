@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.88.0",
+   "version": "0.88.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.88.0.zip",
-   "size": 2832092,
-   "sha256": "b11f65f842fe102e743ab0f7ae1957797416239cda1bc57854aa2549389d1f53",
+   "file": "EvinciaUI-0.88.1.zip",
+   "size": 2832402,
+   "sha256": "c6b63a13af432d60334a58d473d8c9c5adaa693c5a38862ad17a57082d1f570f",
    "changes": [
+    {
+     "v": "0.88.1",
+     "d": "22/12/2026",
+     "fr": [
+      "Sacs : le niveau d'objet passe en bas de la case. Il était caché sous le chevron vert des améliorations.",
+      "Barre d'impact : le nom de l'équipier visé est écrit en blanc (rouge sur rouge, il ne se lisait pas), et la fissure des critiques est un peu plus petite.",
+      "Éditeur : le bouton « Mode Édition du jeu » ne recouvre plus les réglages d'opacité et ne dépasse plus du panneau."
+     ],
+     "en": [
+      "Bags: the item level moves to the bottom of the slot. It was hidden under the green upgrade chevron.",
+      "Impact bar: the targeted teammate's name is now white (red on red could not be read), and the crack on crits is a little smaller.",
+      "Editor: the \"Game's Edit Mode\" button no longer covers the opacity controls or sticks out of the panel."
+     ]
+    },
     {
      "v": "0.88.0",
      "d": "22/12/2026",
