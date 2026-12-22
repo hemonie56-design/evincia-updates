@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.88.1",
+   "version": "0.88.2",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.88.1.zip",
-   "size": 2832402,
-   "sha256": "c6b63a13af432d60334a58d473d8c9c5adaa693c5a38862ad17a57082d1f570f",
+   "file": "EvinciaUI-0.88.2.zip",
+   "size": 2832813,
+   "sha256": "b78ad498fcd001b10ae674f802d0eee4b3e62446fe7590dd4a67a24ff35d2d22",
    "changes": [
+    {
+     "v": "0.88.2",
+     "d": "22/12/2026",
+     "fr": [
+      "Éditeur : quand tu règles un élément, son voile de couleur disparaît et les autres s'estompent. Tu vois enfin le résultat en direct. Tout revient quand tu fermes la petite fenêtre.",
+      "Éclats de déclenchement : la lueur autour de l'icône se voit mieux."
+     ],
+     "en": [
+      "Editor: while you tune an element, its colour veil goes away and the others fade. You finally see the result live. Everything comes back when you close the small window.",
+      "Proc flares: the glow around the icon is easier to see."
+     ]
+    },
     {
      "v": "0.88.1",
      "d": "22/12/2026",
