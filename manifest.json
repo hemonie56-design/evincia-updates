@@ -6,17 +6,33 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.77.1",
+   "version": "0.78.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.77.1.zip",
-   "size": 2680550,
-   "sha256": "ce36ba0c87af081f281fad9f6ff07c3c0cc73d93d7c7befe52f9444975b3079f",
+   "file": "EvinciaUI-0.78.0.zip",
+   "size": 2682567,
+   "sha256": "046ab07909ba806a67c94c8849eb25cce4bf669084e8d5ee0906839b8eb15a4f",
    "changes": [
+    {
+     "v": "0.78.0",
+     "d": "22/12/2026",
+     "fr": [
+      "Tailles : « Taille de toute l'interface » agit maintenant sur tout : cadres, barres d'action, barres et noms au-dessus des têtes, minimap, infobulle, sacs, compteur de dégâts, dialogues et tes autres addons Evincia. « Texte de toute l'interface » fait pareil pour le texte.",
+      "Page « Tailles et textes » : chaque module se règle ensuite à part (taille, texte, police), en pourcentage du général. 100 % = comme le reste.",
+      "Bouton « Tout remettre à la taille d'origine » (pages Général, et Tailles et textes) : il remet toutes les tailles d'un coup, y compris celles faites à la main dans l'éditeur. Les places et les couleurs ne bougent pas.",
+      "Les réglages « Taille de la minimap », « Taille de mes addons Evincia » et « Taille générale » des barres de monstres sont remplacés par la colonne « Taille » de leur module."
+     ],
+     "en": [
+      "Sizes: \"Size of the whole interface\" now acts on everything: frames, action bars, bars and names above heads, minimap, tooltip, bags, damage meter, dialogues and your other Evincia addons. \"Text of the whole interface\" does the same for text.",
+      "\"Sizes and text\" page: each module is then tuned on its own (size, text, font), as a percentage of the general one. 100% = like the rest.",
+      "\"Reset every size\" button (General, and Sizes and text pages): restores every size at once, including those made by hand in the editor. Positions and colours do not move.",
+      "The \"Minimap size\", \"Size of my Evincia addons\" and monster bars \"Overall size\" settings are replaced by the \"Size\" column of their module."
+     ]
+    },
     {
      "v": "0.77.1",
      "d": "22/12/2026",
@@ -77,16 +93,6 @@
       "Medallion portrait: available in every theme (it only showed with the Fantasy theme, even when ticked). Outside Fantasy the ring takes the theme's accent colour.",
       "New \"In the medallion\" choice (Player and target): the face, or the class icon for players.",
       "\"Liquid\" health bar: the bright line at the end of the level is removed; the edge is the wave alone."
-     ]
-    },
-    {
-     "v": "0.74.1",
-     "d": "22/12/2026",
-     "fr": [
-      "Sacs : la fenêtre se déplace en la glissant directement à la souris (par son titre, son bord ou un espace vide entre les objets). Sa position est gardée."
-     ],
-     "en": [
-      "Bags: the window can be dragged directly with the mouse (by its title, its edge or an empty space between items). Its position is kept."
      ]
     }
    ]
