@@ -350,17 +350,31 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.28.0",
+   "version": "2.28.1",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.28.0.zip",
-   "size": 2361539,
-   "sha256": "386fb89ba57b2a024448ff4ef0d6188af4defdeecc7b04c9baf3290a776456c5",
+   "file": "DuoQuest-2.28.1.zip",
+   "size": 2361618,
+   "sha256": "2274adc7e5007c3b1f699b9305b2c62f3d11086d615aaf32f6523b0627591eb8",
    "changes": [
+    {
+     "v": "2.28.1",
+     "d": "22/12/2026",
+     "fr": [
+      "Barre du haut du suivi : les cinq icônes (pierre de foyer, plan de route, quêtes terminées, avancée par zone, options) sont redessinées dans un même style, à la même taille et bien alignées. Quitte le jeu complètement puis relance-le pour les voir.",
+      "Pierre de foyer : plus de gros « 48 m » par-dessus la barre. L'icône s'éteint pendant la recharge ; le temps restant est dans l'infobulle.",
+      "Suivi en duo : le trait de renommée passe sous le titre au lieu de le couper, et le blason est plus net."
+     ],
+     "en": [
+      "Tracker top bar: the five icons (hearthstone, route plan, completed quests, zone progress, options) are redrawn in one style, at one size and properly aligned. Quit the game completely and start it again to see them.",
+      "Hearthstone: no more big \"48 m\" over the bar. The icon dims while on cooldown; the time left is in the tooltip.",
+      "Duo tracker: the renown line now runs under the title instead of cutting through it, and the crest is sharper."
+     ]
+    },
     {
      "v": "2.28.0",
      "d": "22/12/2026",
