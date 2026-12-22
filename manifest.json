@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.79.2",
+   "version": "0.79.3",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.79.2.zip",
-   "size": 2704714,
-   "sha256": "7f490cf443f640b48eafaace1f10f7f240b7249cf1563674f03ec106ce19d71e",
+   "file": "EvinciaUI-0.79.3.zip",
+   "size": 2705239,
+   "sha256": "d431685905a9c6ac8ed5923a91ae6ecafd9cb55b8bd587354a328be96b9c00ff",
    "changes": [
+    {
+     "v": "0.79.3",
+     "d": "22/12/2026",
+     "fr": [
+      "Portrait de la cible : son anneau prend sa propre couleur (classe d'un joueur, vert amical, jaune neutre, rouge hostile) au lieu de celle de ton thème.",
+      "Options, Joueur et cible : ton portrait et celui de la cible s'affichent ou se masquent chacun de leur côté."
+     ],
+     "en": [
+      "Target portrait: its ring takes its own colour (a player's class, friendly green, neutral yellow, hostile red) instead of your theme's.",
+      "Options, Player and target: your portrait and the target's can be shown or hidden separately."
+     ]
+    },
     {
      "v": "0.79.2",
      "d": "22/12/2026",
@@ -87,20 +99,6 @@
      "en": [
       "Health bar: the white line at the end of the level is gone. It came from the absorb shield, which drew its edge even with no absorb at all.",
       "Portrait: the medallion now sits above the bar, which was cutting off the face. Level and percentage move clear of the ring, and your level is written in white to stay readable on the bar."
-     ]
-    },
-    {
-     "v": "0.77.0",
-     "d": "22/12/2026",
-     "fr": [
-      "Chaque module a maintenant sa propre taille de texte et sa propre police : noms des joueurs, barres des monstres, joueur et cible, groupe, barres d'action, discussion, compteur de dégâts, barre d'infos, minimap, cartes, sacs, dialogues, fiche du personnage, alertes et addons Evincia. Changer l'un ne change plus les autres.",
-      "Nouvelle page d'options « Textes par module » qui les réunit ; le même réglage se trouve aussi sur la page de chaque module. Un bouton remet toutes les tailles d'origine.",
-      "Corrigé : changer la taille du texte de l'interface changeait aussi celle des noms des joueurs."
-     ],
-     "en": [
-      "Every module now has its own text size and font: player names, monster bars, player and target, party, action bars, chat, damage meter, info bar, minimap, maps, bags, dialogues, character sheet, alerts and Evincia addons. Changing one no longer changes the others.",
-      "New \"Text per module\" options page that gathers them; the same setting is also on each module's own page. A button resets every size.",
-      "Fixed: changing the interface text size also changed the player names' size."
      ]
     }
    ]
