@@ -434,17 +434,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.28.1",
+   "version": "2.29.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.28.1.zip",
-   "size": 2361618,
-   "sha256": "2274adc7e5007c3b1f699b9305b2c62f3d11086d615aaf32f6523b0627591eb8",
+   "file": "DuoQuest-2.29.0.zip",
+   "size": 2368417,
+   "sha256": "482a48420c59705af9a7cd05fb7cf276c421112807ac0f0c18ea47fe0f5b425d",
    "changes": [
+    {
+     "v": "2.29.0",
+     "d": "22/12/2026",
+     "fr": [
+      "Carte et minimap : les repères utilisent maintenant les vraies icônes du jeu (crâne, tête de dragon, coffre, parchemin, sac, épées…), rondes, dans un même anneau de métal. Or pour les découvertes, argent pour les rares, bronze pour les coffres possibles, et la couleur de la quête pour ses objectifs. Quitte le jeu complètement puis relance-le pour les voir."
+     ],
+     "en": [
+      "Map and minimap: the markers now use the game's own icons (skull, dragon head, chest, scroll, bag, swords…), round, in one metal ring. Gold for discoveries, silver for rares, bronze for possible chests, and the quest's colour for its objectives. Quit the game completely and start it again to see them."
+     ]
+    },
     {
      "v": "2.28.1",
      "d": "22/12/2026",
