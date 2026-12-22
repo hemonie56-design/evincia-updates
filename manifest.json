@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.80.0",
+   "version": "0.81.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.80.0.zip",
-   "size": 2708762,
-   "sha256": "9d3ea5b6a2f2d009d9be2fcf3e6f9ba5e7ac4e406360899d1b85a10ffb0d0bfb",
+   "file": "EvinciaUI-0.81.0.zip",
+   "size": 2715799,
+   "sha256": "b89f2613d5e759f211d76f4dead0da56ec13b850c62d12473fdf6bdb62faa309",
    "changes": [
+    {
+     "v": "0.81.0",
+     "d": "22/12/2026",
+     "fr": [
+      "Éditeur : un clic sur un élément ouvre une petite fenêtre de réglages juste à côté (taille, largeur, texte, opacité, place au pixel, et ses réglages les plus utiles). Tout s'applique en direct, sans quitter l'éditeur.",
+      "Le bouton « Toutes les options » ouvre la page complète de l'élément ; « Remettre d'origine » lui rend sa place et sa taille."
+     ],
+     "en": [
+      "Editor: clicking an element opens a small settings window right beside it (size, width, text, opacity, pixel position, and its most useful settings). Everything applies live, without leaving the editor.",
+      "\"All options\" opens the element's full page; \"Reset\" gives it back its spot and size."
+     ]
+    },
     {
      "v": "0.80.0",
      "d": "22/12/2026",
@@ -87,22 +99,6 @@
       "Key bindings and counts use the interface font, sharper. The experience bar becomes a thin line under the bars (hover it for details).",
       "The consumables panel uses the same slots.",
       "Setting: bars page, \"Modern slots\". The Painted fantasy look keeps its frames."
-     ]
-    },
-    {
-     "v": "0.78.0",
-     "d": "22/12/2026",
-     "fr": [
-      "Tailles : « Taille de toute l'interface » agit maintenant sur tout : cadres, barres d'action, barres et noms au-dessus des têtes, minimap, infobulle, sacs, compteur de dégâts, dialogues et tes autres addons Evincia. « Texte de toute l'interface » fait pareil pour le texte.",
-      "Page « Tailles et textes » : chaque module se règle ensuite à part (taille, texte, police), en pourcentage du général. 100 % = comme le reste.",
-      "Bouton « Tout remettre à la taille d'origine » (pages Général, et Tailles et textes) : il remet toutes les tailles d'un coup, y compris celles faites à la main dans l'éditeur. Les places et les couleurs ne bougent pas.",
-      "Les réglages « Taille de la minimap », « Taille de mes addons Evincia » et « Taille générale » des barres de monstres sont remplacés par la colonne « Taille » de leur module."
-     ],
-     "en": [
-      "Sizes: \"Size of the whole interface\" now acts on everything: frames, action bars, bars and names above heads, minimap, tooltip, bags, damage meter, dialogues and your other Evincia addons. \"Text of the whole interface\" does the same for text.",
-      "\"Sizes and text\" page: each module is then tuned on its own (size, text, font), as a percentage of the general one. 100% = like the rest.",
-      "\"Reset every size\" button (General, and Sizes and text pages): restores every size at once, including those made by hand in the editor. Positions and colours do not move.",
-      "The \"Minimap size\", \"Size of my Evincia addons\" and monster bars \"Overall size\" settings are replaced by the \"Size\" column of their module."
      ]
     }
    ]
