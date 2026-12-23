@@ -797,17 +797,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.16.3",
+   "version": "4.16.4",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.16.3.zip",
-   "size": 1641667,
-   "sha256": "b70de79bad400cb3b68d565991e8ddd2863a9924376613f188bbb95853a5f5e6",
+   "file": "FarmCoach-4.16.4.zip",
+   "size": 1641950,
+   "sha256": "a408afe8d4a6018242d25cabde8c4b0565d69a8db61f0ae784fcdb7de1c9565b",
    "changes": [
+    {
+     "v": "4.16.4",
+     "d": "23/12/2026",
+     "fr": [
+      "Minicarte et radar : l'icône d'un point de récolte connu se place juste au-dessus de l'endroit, et non plus dessus. Le point jaune du pistage reste visible dessous : s'il est là, le filon ou la plante est bien présent."
+     ],
+     "en": [
+      "Minimap and radar: the icon of a known gathering spot now sits just above the place instead of on it. The yellow tracking dot stays visible underneath: if it is there, the node is really up."
+     ]
+    },
     {
      "v": "4.16.3",
      "d": "23/12/2026",
