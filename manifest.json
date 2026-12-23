@@ -787,17 +787,29 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.16.0",
+   "version": "4.16.1",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.16.0.zip",
-   "size": 1640516,
-   "sha256": "a26a6cbb680a38b029ea421997aefe8b77c93ba4ef45577de4ef29a57b8cc57c",
+   "file": "FarmCoach-4.16.1.zip",
+   "size": 1641068,
+   "sha256": "db14d6dd66b6af9700883cd81086ed59c15a697eda9033bf263e46aa037d61fb",
    "changes": [
+    {
+     "v": "4.16.1",
+     "d": "23/12/2026",
+     "fr": [
+      "Radar de farm : en le fermant, la minicarte retrouve sa forme. Avec Evincia UI, elle restait ronde dans son cadre carré.",
+      "Le bouton du radar reste dans le tiroir de boutons d'Evincia UI quand celle-ci l'y a rangé."
+     ],
+     "en": [
+      "Farm radar: closing it gives the minimap its shape back. With Evincia UI it stayed round inside its square frame.",
+      "The radar button stays in Evincia UI's button drawer when the interface has put it there."
+     ]
+    },
     {
      "v": "4.16.0",
      "d": "23/12/2026",
