@@ -1854,17 +1854,30 @@
     "BattleScars"
    ],
    "name": "Battle Scars",
-   "version": "0.2.2",
+   "version": "0.2.3",
    "icon": "battlescars.png",
    "tagfr": "Guerrier · BÊTA",
    "tagen": "Warrior · BETA",
    "col": "#C69B6D",
    "fr": "Besoin de retours · Chaque arme du guerrier écrit son histoire : victoires, cicatrices, némésis, rang.",
    "en": "Feedback wanted · Every warrior weapon writes its story: victories, scars, nemesis, rank.",
-   "file": "BattleScars-0.2.2.zip",
-   "size": 305602,
-   "sha256": "d84d9381d505a7f90643bdddabe9e9af5fcec716e2e551c83e2fbd221e0176c8",
+   "file": "BattleScars-0.2.3.zip",
+   "size": 306580,
+   "sha256": "4ee7c2b3426c8a4180e2a7b4b19ba973c9216ee11946cb3399698b93b5b2dcfc",
    "changes": [
+    {
+     "v": "0.2.3",
+     "d": "23/12/2026",
+     "fr": [
+      "Fiche du personnage : un petit bouton à gauche de tes armes ouvre le râtelier (`/scars bouton` pour le masquer).",
+      "L'arme est plus grande dans son cadre, et l'icône fantôme derrière le modèle a disparu.",
+      "« 1 arme » au lieu de « 1 armes »."
+     ],
+     "en": [
+      "Character sheet: a small button left of your weapons opens the rack (`/scars button` to hide it).",
+      "The weapon is larger in its frame, and the ghost icon behind the model is gone."
+     ]
+    },
     {
      "v": "0.2.2",
      "d": "23/12/2026",
