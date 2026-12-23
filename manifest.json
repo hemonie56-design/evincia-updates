@@ -1918,17 +1918,29 @@
     "BattleScars"
    ],
    "name": "Battle Scars",
-   "version": "0.3.2",
+   "version": "0.3.3",
    "icon": "battlescars.png",
    "tagfr": "Guerrier · BÊTA",
    "tagen": "Warrior · BETA",
    "col": "#C69B6D",
    "fr": "Besoin de retours · Chaque arme du guerrier écrit son histoire : victoires, cicatrices, némésis, rang.",
    "en": "Feedback wanted · Every warrior weapon writes its story: victories, scars, nemesis, rank.",
-   "file": "BattleScars-0.3.2.zip",
-   "size": 319919,
-   "sha256": "588cc6317d34c0d766f8966bdeaca626b55f809d9bd91e78dc8c7ce7bb695f24",
+   "file": "BattleScars-0.3.3.zip",
+   "size": 320240,
+   "sha256": "ffb2869e4313cb179a01a0710356d00c353c9c26a541883e0ecb91c2b4b79463",
    "changes": [
+    {
+     "v": "0.3.3",
+     "d": "23/12/2026",
+     "fr": [
+      "La fenêtre a un fond plein : on ne lit plus au travers les noms des personnages du monde ni la fiche du personnage.",
+      "Sur la fiche, le nom que tu as donné à l'arme ressort en doré, entre guillemets, devant son nom d'origine."
+     ],
+     "en": [
+      "The window has a solid background: world character names and the character sheet no longer show through.",
+      "On the sheet, the name you gave the weapon stands out in gold, in quotes, before its original name."
+     ]
+    },
     {
      "v": "0.3.2",
      "d": "23/12/2026",
