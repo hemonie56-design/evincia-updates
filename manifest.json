@@ -470,17 +470,29 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.29.1",
+   "version": "2.29.2",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.29.1.zip",
-   "size": 2368637,
-   "sha256": "256080722ea412fa296cfa6728e34bb0a7918b4bf5f2468f7fa89cf4e9077a4d",
+   "file": "DuoQuest-2.29.2.zip",
+   "size": 2369318,
+   "sha256": "3468c40309fab46b9169d14582e6be9764925b22bad0d610fe03d7c31ab9fb3f",
    "changes": [
+    {
+     "v": "2.29.2",
+     "d": "23/12/2026",
+     "fr": [
+      "Carte : les repères de quête qui tombent au même endroit s'écartent au lieu de se recouvrir.",
+      "Carte : l'anneau des rares est plus foncé, il ressort mieux sur la carte claire."
+     ],
+     "en": [
+      "Map: quest markers that land on the same spot now spread apart instead of covering each other.",
+      "Map: the ring of rares is darker and stands out better on the light map."
+     ]
+    },
     {
      "v": "2.29.1",
      "d": "23/12/2026",
