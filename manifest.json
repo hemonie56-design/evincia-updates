@@ -1800,17 +1800,27 @@
     "BattleScars"
    ],
    "name": "Battle Scars",
-   "version": "0.2.0",
+   "version": "0.2.1",
    "icon": "battlescars.png",
    "tagfr": "Guerrier",
    "tagen": "Warrior",
    "col": "#C69B6D",
    "fr": "Chaque arme du guerrier écrit son histoire : victoires, cicatrices, némésis, rang.",
    "en": "Every warrior weapon writes its story: victories, scars, nemesis, rank.",
-   "file": "BattleScars-0.2.0.zip",
-   "size": 35838,
-   "sha256": "f8c162b1c3913277159fb2fac126ea8300adcf79992f9b315b23abe8a37525a9",
+   "file": "BattleScars-0.2.1.zip",
+   "size": 36170,
+   "sha256": "5493dd56e73fdc168353915da2d6aa000f6e1bc3924f66f766b4235f6ad040a2",
    "changes": [
+    {
+     "v": "0.2.1",
+     "d": "23/12/2026",
+     "fr": [
+      "Infobulle de l'arme : le nom que tu lui as donné s'affiche en tête, entre guillemets, au-dessus de son nom d'origine."
+     ],
+     "en": [
+      "Weapon tooltip: the name you gave it shows at the top, in quotes, above its original name."
+     ]
+    },
     {
      "v": "0.2.0",
      "d": "23/12/2026",
