@@ -807,17 +807,29 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.17.2",
+   "version": "4.17.3",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.17.2.zip",
-   "size": 1646431,
-   "sha256": "956a508e6c0de86ec78e0db87ac288d8cea2b61187a84c813fd014033be86d51",
+   "file": "FarmCoach-4.17.3.zip",
+   "size": 1646921,
+   "sha256": "c26d03bed1da1b3b0fa6e041ac99ebaec3a77d30552ab1e4f3ee6906000ac1ca",
    "changes": [
+    {
+     "v": "4.17.3",
+     "d": "23/12/2026",
+     "fr": [
+      "À l'ouverture de l'HV, Farm Coach cherche d'abord le prix des objets de tes sacs, puis lit tout l'HV. Avant, le scan complet passait en premier et lisait du moins cher au plus cher : tes objets de valeur n'arrivaient dans la liste qu'à la fin.",
+      "Prix conseillé : par défaut au même prix que le moins cher, et non plus 1 cuivre en dessous. « 1 cuivre de moins » reste dans /fc options."
+     ],
+     "en": [
+      "When the AH opens, Farm Coach first looks up the items in your bags, then reads the whole AH. Before, the full scan ran first, cheapest to dearest, so your valuable items only reached the list at the end.",
+      "Suggested price: by default the same as the cheapest listing, no longer 1 copper below. \"1 copper less\" is still in /fc options."
+     ]
+    },
     {
      "v": "4.17.2",
      "d": "23/12/2026",
