@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.90.5",
+   "version": "0.90.6",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.90.5.zip",
-   "size": 2855322,
-   "sha256": "aa137755af7d420976cb8686cbfaac51162949940c1a65774a0aa3c1281f9529",
+   "file": "EvinciaUI-0.90.6.zip",
+   "size": 2855696,
+   "sha256": "9308603ccf4f703b1ccadf47ad57aed07d96544b0462938b2529a7e1c90ae6e4",
    "changes": [
+    {
+     "v": "0.90.6",
+     "d": "23/12/2026",
+     "fr": [
+      "Butin : la fenêtre de butin d'Evincia refonctionne. Depuis la réduction du récapitulatif « Ramassé », elle tombait en panne à chaque ouverture et laissait la place à celle du jeu, avec un message d'erreur.",
+      "Sacs : les compteurs des emplacements de sac (3/16…) se mettent à jour à chaque changement, et plus seulement à l'ouverture."
+     ],
+     "en": [
+      "Loot: Evincia's loot window works again. Since the \"Looted\" recap was made smaller, it failed every time it opened and handed over to the game's window, with an error message.",
+      "Bags: the bag slot counters (3/16…) update on every change, not only when the bags open."
+     ]
+    },
     {
      "v": "0.90.5",
      "d": "23/12/2026",
@@ -962,17 +974,27 @@
     "TightLines"
    ],
    "name": "Tight Lines",
-   "version": "0.11.4",
+   "version": "0.11.5",
    "icon": "tightlines.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La pêche en un geste, et tout un jeu par-dessus.",
    "en": "Fishing in one gesture, with a whole game on top.",
-   "file": "TightLines-0.11.4.zip",
-   "size": 3840777,
-   "sha256": "96794d7852f6239265c6a3856c52924d6b198d455643adc5a7a61d5b7c32194c",
+   "file": "TightLines-0.11.5.zip",
+   "size": 3765145,
+   "sha256": "82992869cf6e3fc2a0362cd84cd508d66c11e3f0a25c41a09a0b3ba63520e9ce",
    "changes": [
+    {
+     "v": "0.11.5",
+     "d": "23/12/2026",
+     "fr": [
+      "Lancer au double-clic : la souris n'est plus libérée pendant la seconde où le lancer est armé. Le lancer part plus sûrement."
+     ],
+     "en": [
+      "Double-click cast: the mouse is no longer released during the second the cast is armed. The cast fires more reliably."
+     ]
+    },
     {
      "v": "0.11.4",
      "d": "19/12/2026",
@@ -1067,17 +1089,27 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.11.5",
+   "version": "0.11.6",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.11.5.zip",
-   "size": 1068426,
-   "sha256": "dbb170023a407350796fd60966c1ad9655be84751973ed41db72730a231b5fd4",
+   "file": "CozyCamp-0.11.6.zip",
+   "size": 1068574,
+   "sha256": "43e87a5dde19984b61604230e074743f3d5696f2bb24a7adb88b09fd455aa1ca",
    "changes": [
+    {
+     "v": "0.11.6",
+     "d": "23/12/2026",
+     "fr": [
+      "Feu de camp : le compte à rebours ne se relance plus quand ton bonus de camp dure encore plus de 30 minutes. Cette règle existait mais ne s'appliquait jamais."
+     ],
+     "en": [
+      "Campfire: the countdown no longer restarts while your camp bonus still has more than 30 minutes left. The rule existed but never applied."
+     ]
+    },
     {
      "v": "0.11.5",
      "d": "22/12/2026",
@@ -1170,17 +1202,27 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.14.1",
+   "version": "0.14.2",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.14.1.zip",
-   "size": 1043947,
-   "sha256": "4aeabe8ad63b219146ced6a85e9182e7636d2804612cb6c8d601c90e7fbf8d08",
+   "file": "ScenicRoute-0.14.2.zip",
+   "size": 1021139,
+   "sha256": "71fe082ba6d85665dc3693d5691f10c46f13b973a1a5a394ecc69a16a281ac97",
    "changes": [
+    {
+     "v": "0.14.2",
+     "d": "23/12/2026",
+     "fr": [
+      "Météo : l'annonce d'un changement de temps et le relevé du climat de chaque zone fonctionnent enfin. Le suivi ne démarrait jamais."
+     ],
+     "en": [
+      "Weather: the weather-change notice and the per-zone climate log finally work. The watcher never started."
+     ]
+    },
     {
      "v": "0.14.1",
      "d": "21/12/2026",
@@ -1854,17 +1896,29 @@
     "BattleScars"
    ],
    "name": "Battle Scars",
-   "version": "0.3.1",
+   "version": "0.3.2",
    "icon": "battlescars.png",
    "tagfr": "Guerrier · BÊTA",
    "tagen": "Warrior · BETA",
    "col": "#C69B6D",
    "fr": "Besoin de retours · Chaque arme du guerrier écrit son histoire : victoires, cicatrices, némésis, rang.",
    "en": "Feedback wanted · Every warrior weapon writes its story: victories, scars, nemesis, rank.",
-   "file": "BattleScars-0.3.1.zip",
-   "size": 319635,
-   "sha256": "807831d3ccacc98c3a8f8c30fa9ba5f0cb0c19561085b0eaddd99662a3e611d6",
+   "file": "BattleScars-0.3.2.zip",
+   "size": 319919,
+   "sha256": "588cc6317d34c0d766f8966bdeaca626b55f809d9bd91e78dc8c7ce7bb695f24",
    "changes": [
+    {
+     "v": "0.3.2",
+     "d": "23/12/2026",
+     "fr": [
+      "Correction : une erreur s'affichait au chargement sur un personnage qui n'est pas guerrier.",
+      "Plus sûr : aucune erreur d'un événement de combat ne peut remonter à l'écran."
+     ],
+     "en": [
+      "Fix: an error appeared at load on a character that is not a warrior.",
+      "Safer: no combat event error can reach the screen."
+     ]
+    },
     {
      "v": "0.3.1",
      "d": "23/12/2026",
