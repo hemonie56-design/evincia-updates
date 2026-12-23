@@ -1800,17 +1800,29 @@
     "BattleScars"
    ],
    "name": "Battle Scars",
-   "version": "0.1.0",
+   "version": "0.2.0",
    "icon": "battlescars.png",
    "tagfr": "Guerrier",
    "tagen": "Warrior",
    "col": "#C69B6D",
    "fr": "Chaque arme du guerrier écrit son histoire : victoires, cicatrices, némésis, rang.",
    "en": "Every warrior weapon writes its story: victories, scars, nemesis, rank.",
-   "file": "BattleScars-0.1.0.zip",
-   "size": 33219,
-   "sha256": "6e04b6312c8139cb621236240c82495fcdd89d23bb3fd813d3201762479fed45",
+   "file": "BattleScars-0.2.0.zip",
+   "size": 35838,
+   "sha256": "f8c162b1c3913277159fb2fac126ea8300adcf79992f9b315b23abe8a37525a9",
    "changes": [
+    {
+     "v": "0.2.0",
+     "d": "23/12/2026",
+     "fr": [
+      "Le râtelier devient un album, comme un bestiaire : chaque arme a sa carte avec son modèle en 3D, son rang et ses victoires. Un clic ouvre sa fiche, avec l'arme qui tourne, ses chiffres et ses cicatrices.",
+      "L'arme de main gauche a aussi son histoire, quand tu combats avec deux armes. Les armes à deux mains étaient déjà suivies : la fiche dit maintenant le type de l'arme."
+     ],
+     "en": [
+      "The rack becomes an album, like a bestiary: every weapon has its card with its 3D model, rank and victories. A click opens its sheet, with the weapon turning, its numbers and its scars.",
+      "Your off-hand weapon now has its story too, when you fight with two weapons. Two-handed weapons were already tracked: the sheet now tells the weapon's type."
+     ]
+    },
     {
      "v": "0.1.0",
      "d": "23/12/2026",
