@@ -807,17 +807,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.16.5",
+   "version": "4.16.6",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.16.5.zip",
-   "size": 1642903,
-   "sha256": "78de4d6e01513d798098f20f644a4ae624949cfa14df5af6d232ee5a4b7627cd",
+   "file": "FarmCoach-4.16.6.zip",
+   "size": 1643191,
+   "sha256": "e5b44c9071993d1968b2a10e502e11ce351f3ee922a1e0c38eb56f59694709d7",
    "changes": [
+    {
+     "v": "4.16.6",
+     "d": "23/12/2026",
+     "fr": [
+      "Vendre à l'HV : le scan des sacs ne reste plus bloqué quand un panneau de vente ou d'achat est ouvert. Les objets sans prix connu arrivent enfin dans la liste, même pendant que tu vends."
+     ],
+     "en": [
+      "Sell at the AH: the bag scan no longer stalls while a sell or buy panel is open. Items with no known price finally reach the list, even while you are selling."
+     ]
+    },
     {
      "v": "4.16.5",
      "d": "23/12/2026",
