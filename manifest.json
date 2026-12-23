@@ -2139,9 +2139,9 @@
   "FilRouge"
  ],
  "updater": {
-  "version": "2.2.0",
+  "version": "2.3.2",
   "file": "EvinciaUpdater.exe",
-  "sha256": "87684b2d3011250a028b9b32a247c9230e19942999676b5f2efb1d753edabb56"
+  "sha256": "6ef2ff1ae528002131f49132c9516d5bd477d57de57fe5bc0b9b1b793490936d"
  },
  "published": "22/12/2026"
 }
