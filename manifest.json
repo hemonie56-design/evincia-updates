@@ -1854,17 +1854,27 @@
     "BattleScars"
    ],
    "name": "Battle Scars",
-   "version": "0.2.3",
+   "version": "0.2.4",
    "icon": "battlescars.png",
    "tagfr": "Guerrier · BÊTA",
    "tagen": "Warrior · BETA",
    "col": "#C69B6D",
    "fr": "Besoin de retours · Chaque arme du guerrier écrit son histoire : victoires, cicatrices, némésis, rang.",
    "en": "Feedback wanted · Every warrior weapon writes its story: victories, scars, nemesis, rank.",
-   "file": "BattleScars-0.2.3.zip",
-   "size": 306580,
-   "sha256": "4ee7c2b3426c8a4180e2a7b4b19ba973c9216ee11946cb3399698b93b5b2dcfc",
+   "file": "BattleScars-0.2.4.zip",
+   "size": 306784,
+   "sha256": "0bf9472bc6f41eb6cfb3a08521f6054463787ce3afdadeaf7a5eb22f3d579faa",
    "changes": [
+    {
+     "v": "0.2.4",
+     "d": "23/12/2026",
+     "fr": [
+      "Si le jeu n'a aucun modèle pour une arme, son icône revient après un instant au lieu de laisser un cadre vide."
+     ],
+     "en": [
+      "If the game has no model for a weapon, its icon comes back after a moment instead of leaving an empty frame."
+     ]
+    },
     {
      "v": "0.2.3",
      "d": "23/12/2026",
