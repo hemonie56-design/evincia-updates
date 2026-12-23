@@ -807,17 +807,29 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.18.2",
+   "version": "4.19.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.18.2.zip",
-   "size": 1652900,
-   "sha256": "dc10d775372fdcf6ffad0ddd93952b832b6e2056e7776c8821e3f3239d8e8d60",
+   "file": "FarmCoach-4.19.0.zip",
+   "size": 1656508,
+   "sha256": "4a578e41807943c81ed18d086946c406607f2a39a85c843f9b35f8f9e6442861",
    "changes": [
+    {
+     "v": "4.19.0",
+     "d": "23/12/2026",
+     "fr": [
+      "Fenêtre de métier : sous la recette choisie, Farm Coach affiche le prix des composants, la vente à l'HV et le gain ou la perte.",
+      "Fenêtre de métier : un panneau à droite liste ce qui rapporte à fabriquer pour ce métier, avec la plus-value. Clic : la recette s'affiche. Maj+clic : composants manquants dans les Courses."
+     ],
+     "en": [
+      "Profession window: under the selected recipe, Farm Coach shows the materials' price, the AH sale and the gain or loss.",
+      "Profession window: a panel on the right lists what is worth crafting for this profession, with the gain. Click: the recipe is shown. Shift-click: missing materials to Shopping."
+     ]
+    },
     {
      "v": "4.18.2",
      "d": "23/12/2026",
