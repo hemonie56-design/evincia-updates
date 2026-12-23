@@ -407,17 +407,29 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.5.4",
+   "version": "2.6.0",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.5.4.zip",
-   "size": 579364,
-   "sha256": "d49efa7b36fee90b2ad278d14fe53bb880388dfad2068c16a43c7eb75518a906",
+   "file": "Evincia-2.6.0.zip",
+   "size": 581315,
+   "sha256": "e9b842d3ed85cd5a66297c4975cd185bcd86deddb356fa139c6b25299f56096d",
    "changes": [
+    {
+     "v": "2.6.0",
+     "d": "23/12/2026",
+     "fr": [
+      "Écran épuré : `/ev calme` range d'un coup les panneaux secondaires (objectifs du Carnet, suivi du Fil Rouge, fenêtre de Farm Coach) et ne montre le compteur de dégâts qu'en combat. La même commande remet tout comme avant. Le suivi des quêtes et la minicarte ne bougent pas.",
+      "Petit écran (1440 pixels de large ou moins) : à la toute première installation, l'écran épuré s'applique d'office, avec une ligne pour le dire. Une installation existante n'est jamais modifiée."
+     ],
+     "en": [
+      "Calm screen: `/ev calm` tucks away the secondary panels in one go (Journal goals, Red Thread tracker, Farm Coach window) and shows the damage meter only in combat. The same command brings everything back. The quest tracker and minimap stay put.",
+      "Small screen (1440 pixels wide or less): on the very first install, the calm screen applies by itself, with one line to say so. An existing install is never changed."
+     ]
+    },
     {
      "v": "2.5.4",
      "d": "23/12/2026",
