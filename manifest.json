@@ -807,17 +807,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.17.1",
+   "version": "4.17.2",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.17.1.zip",
-   "size": 1645641,
-   "sha256": "e353c9cf02dc9be4aedf07e22d75065ce56a481f62098a04f31b5defc6a29786",
+   "file": "FarmCoach-4.17.2.zip",
+   "size": 1646431,
+   "sha256": "956a508e6c0de86ec78e0db87ac288d8cea2b61187a84c813fd014033be86d51",
    "changes": [
+    {
+     "v": "4.17.2",
+     "d": "23/12/2026",
+     "fr": [
+      "`/fc diag` : affiche ce que le jeu laisse lire sur les métiers et la banque. Sert à préparer les fonctions de métier ; ne change rien."
+     ],
+     "en": [
+      "`/fc diag`: prints what the game lets addons read about professions and the bank. Groundwork for the profession features; changes nothing."
+     ]
+    },
     {
      "v": "4.17.1",
      "d": "23/12/2026",
