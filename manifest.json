@@ -385,17 +385,27 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.5.3",
+   "version": "2.5.4",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.5.3.zip",
-   "size": 562012,
-   "sha256": "8c1c46b0541c6eee542a01ab045968979d86d18b43424686ad72fc00eb6e07e0",
+   "file": "Evincia-2.5.4.zip",
+   "size": 579364,
+   "sha256": "d49efa7b36fee90b2ad278d14fe53bb880388dfad2068c16a43c7eb75518a906",
    "changes": [
+    {
+     "v": "2.5.4",
+     "d": "23/12/2026",
+     "fr": [
+      "Battle Scars a sa vraie icône peinte dans la liste des addons."
+     ],
+     "en": [
+      "Battle Scars gets its real painted icon in the addon list."
+     ]
+    },
     {
      "v": "2.5.3",
      "d": "23/12/2026",
@@ -1834,17 +1844,29 @@
     "BattleScars"
    ],
    "name": "Battle Scars",
-   "version": "0.2.1",
+   "version": "0.2.2",
    "icon": "battlescars.png",
    "tagfr": "Guerrier · BÊTA",
    "tagen": "Warrior · BETA",
    "col": "#C69B6D",
    "fr": "Besoin de retours · Chaque arme du guerrier écrit son histoire : victoires, cicatrices, némésis, rang.",
    "en": "Feedback wanted · Every warrior weapon writes its story: victories, scars, nemesis, rank.",
-   "file": "BattleScars-0.2.1.zip",
-   "size": 36170,
-   "sha256": "5493dd56e73fdc168353915da2d6aa000f6e1bc3924f66f766b4235f6ad040a2",
+   "file": "BattleScars-0.2.2.zip",
+   "size": 305602,
+   "sha256": "d84d9381d505a7f90643bdddabe9e9af5fcec716e2e551c83e2fbd221e0176c8",
    "changes": [
+    {
+     "v": "0.2.2",
+     "d": "23/12/2026",
+     "fr": [
+      "Nouvelle icône peinte de l'addon.",
+      "Râtelier : chaque carte et la fiche d'une arme ont un fond peint, un vrai râtelier d'armurerie derrière l'arme."
+     ],
+     "en": [
+      "New painted addon icon.",
+      "Rack: each card and the weapon sheet get a painted background, a real armory rack behind the weapon."
+     ]
+    },
     {
      "v": "0.2.1",
      "d": "23/12/2026",
