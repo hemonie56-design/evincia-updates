@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.90.2",
+   "version": "0.90.3",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.90.2.zip",
-   "size": 2845485,
-   "sha256": "536668cf0ac8847ca0e1b5fa2d62f3ab371cf26077f1959f57a57b25b11bf74e",
+   "file": "EvinciaUI-0.90.3.zip",
+   "size": 2846100,
+   "sha256": "611620e90b2719b744ce86f9361258c35880acad16ae0b73c9934001ff89f56f",
    "changes": [
+    {
+     "v": "0.90.3",
+     "d": "23/12/2026",
+     "fr": [
+      "Guerrier Fureur : le conseiller d'équipement sait qu'il peut tenir une arme à deux mains dans chaque main. Une arme à deux mains est comparée à la moins bonne de ses deux armes, et non plus aux deux à la fois.",
+      "L'alerte « armes à l'envers » marche aussi avec deux armes à deux mains : la plus forte va en main droite."
+     ],
+     "en": [
+      "Fury warrior: the gear advisor knows he can hold a two-handed weapon in each hand. A two-handed weapon is compared with the weaker of his two weapons, no longer with both at once.",
+      "The \"weapons the wrong way round\" alert also works with two two-handed weapons: the stronger one goes in the main hand."
+     ]
+    },
     {
      "v": "0.90.2",
      "d": "23/12/2026",
