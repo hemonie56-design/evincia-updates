@@ -807,17 +807,35 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.17.3",
+   "version": "4.18.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.17.3.zip",
-   "size": 1646921,
-   "sha256": "c26d03bed1da1b3b0fa6e041ac99ebaec3a77d30552ab1e4f3ee6906000ac1ca",
+   "file": "FarmCoach-4.18.0.zip",
+   "size": 1652548,
+   "sha256": "46105284c42620b8bfdf81e14f56e8323b4eb045dab55d24527896f26827c9c6",
    "changes": [
+    {
+     "v": "4.18.0",
+     "d": "23/12/2026",
+     "fr": [
+      "Nouvel onglet « Métiers » (ou /fc metiers) : ce qui rapporte à fabriquer. Ouvre ta fenêtre de métier une fois, Farm Coach lit tes recettes dans le jeu, puis compare le prix des composants à celui de l'objet fini.",
+      "Tes sacs et ta banque sont comptés : « tu peux en faire 3 », sinon ce qu'il reste à acheter. Bouton pour ne voir que ce qui est faisable tout de suite.",
+      "Maj+clic sur une recette : les composants manquants vont dans ta liste de courses. Clic : l'objet est cherché à l'HV.",
+      "Les composants vendus par un marchand (fils, teintures, fioles) sont comptés à son prix, corrigé tout seul quand tu ouvres un marchand.",
+      "Rien n'est fabriqué ni acheté à ta place. Désactivable dans /fc options."
+     ],
+     "en": [
+      "New \"Crafts\" tab (or /fc crafts): what is worth crafting. Open your profession window once, Farm Coach reads your recipes from the game, then compares the materials' price with the finished item's.",
+      "Your bags and bank are counted: \"you can make 3\", otherwise what is left to buy. A button shows only what you can craft right now.",
+      "Shift-click a recipe: the missing materials go to your shopping list. Click: the item is looked up at the AH.",
+      "Materials sold by a vendor (thread, dye, vials) are counted at the vendor price, corrected by itself when you open a vendor.",
+      "Nothing is crafted or bought for you. Can be turned off in /fc options."
+     ]
+    },
     {
      "v": "4.17.3",
      "d": "23/12/2026",
