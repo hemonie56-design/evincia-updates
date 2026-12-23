@@ -699,17 +699,29 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.10.1",
+   "version": "4.11.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.10.1.zip",
-   "size": 1607513,
-   "sha256": "e196dd88f17126b5cf2120f87bb008a5796f5c967631c54255c9027c3820b425",
+   "file": "FarmCoach-4.11.0.zip",
+   "size": 1610326,
+   "sha256": "b32e1b4d052caac55ef46649b29da2a2db4ce7a8e240547ebca51a1f64553ed5",
    "changes": [
+    {
+     "v": "4.11.0",
+     "d": "23/12/2026",
+     "fr": [
+      "Double pistage : mineur et herboriste, Farm Coach alterne tout seul entre les herbes et les gisements pendant que tu avances. Coupé par défaut : /fc double, ou la case dans Options > Addons > Farm Coach. /fc double 6 règle le rythme (2 à 30 secondes).",
+      "Il ne change rien en combat, à l'arrêt, pendant une récolte ou un butin, en ville ni en instance, et respecte un autre pistage choisi à la main."
+     ],
+     "en": [
+      "Dual tracking: as a miner and herbalist, Farm Coach alternates on its own between herbs and minerals while you move. Off by default: /fc double, or the box in Options > AddOns > Farm Coach. /fc double 6 sets the pace (2 to 30 seconds).",
+      "It changes nothing in combat, when standing still, while gathering or looting, in cities or instances, and respects another tracking you picked by hand."
+     ]
+    },
     {
      "v": "4.10.1",
      "d": "22/12/2026",
