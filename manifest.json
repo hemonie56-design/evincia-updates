@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.90.0",
+   "version": "0.90.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.90.0.zip",
-   "size": 2844584,
-   "sha256": "bb162a1c00051f472ac03aa6af507896fed9f316a3f94a456781d007d8cd9539",
+   "file": "EvinciaUI-0.90.1.zip",
+   "size": 2845321,
+   "sha256": "258aab33e8b9abed803fdf860fddb296df2ea0e0b2deb30b7400484453b0d4e2",
    "changes": [
+    {
+     "v": "0.90.1",
+     "d": "23/12/2026",
+     "fr": [
+      "Barres des monstres : le jeu n'écrit plus leur nom une seconde fois en gros (rouge en combat, gris une fois morts) par-dessus nos barres. Case dans Options > Barres des monstres ; les PNJ amis gardent leur nom.",
+      "Barre d'impact : le compteur de combo ne reste plus seul à l'écran après la mort du dernier monstre.",
+      "Le retrait automatique des textes de combat figés (0.89.5) est retiré : il visait le mauvais texte."
+     ],
+     "en": [
+      "Mob bars: the game no longer writes their name a second time in large letters (red in combat, grey once dead) over our bars. Box in Options > Mob bars; friendly NPCs keep their name.",
+      "Impact bar: the combo counter no longer stays alone on screen after the last mob dies.",
+      "The automatic removal of stuck combat text (0.89.5) is gone: it targeted the wrong text."
+     ]
+    },
     {
      "v": "0.90.0",
      "d": "23/12/2026",
