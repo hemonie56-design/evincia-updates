@@ -1854,17 +1854,29 @@
     "BattleScars"
    ],
    "name": "Battle Scars",
-   "version": "0.3.0",
+   "version": "0.3.1",
    "icon": "battlescars.png",
    "tagfr": "Guerrier · BÊTA",
    "tagen": "Warrior · BETA",
    "col": "#C69B6D",
    "fr": "Besoin de retours · Chaque arme du guerrier écrit son histoire : victoires, cicatrices, némésis, rang.",
    "en": "Feedback wanted · Every warrior weapon writes its story: victories, scars, nemesis, rank.",
-   "file": "BattleScars-0.3.0.zip",
-   "size": 311577,
-   "sha256": "f8597d8a67245260b3cad736fa07c1ffbd1728cdeaf83570b6cb14da8cd427df",
+   "file": "BattleScars-0.3.1.zip",
+   "size": 319635,
+   "sha256": "807831d3ccacc98c3a8f8c30fa9ba5f0cb0c19561085b0eaddd99662a3e611d6",
    "changes": [
+    {
+     "v": "0.3.1",
+     "d": "23/12/2026",
+     "fr": [
+      "Histoires des armes : bien plus de phrases (124 origines, 40 passés, 30 traits de caractère), avec de l'humour et de l'héroïsme. Près de mille débuts d'histoire différents par type d'arme.",
+      "Les faits vécus changent de ton selon l'arme et ses exploits : boss tombés, créatures rares, défaites, némésis, paliers de victoires."
+     ],
+     "en": [
+      "Weapon stories: many more lines (124 origins, 40 pasts, 30 character traits), with humour and heroism. Close to a thousand different story openings per weapon type.",
+      "The lived facts change tone with the weapon and its deeds: bosses downed, rare creatures, defeats, nemesis, victory milestones."
+     ]
+    },
     {
      "v": "0.3.0",
      "d": "23/12/2026",
