@@ -699,17 +699,29 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.11.0",
+   "version": "4.12.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.11.0.zip",
-   "size": 1610326,
-   "sha256": "b32e1b4d052caac55ef46649b29da2a2db4ce7a8e240547ebca51a1f64553ed5",
+   "file": "FarmCoach-4.12.0.zip",
+   "size": 1614790,
+   "sha256": "6e78ae64f4417103b22500762095062da74b30661c5d240f09eee04c00519250",
    "changes": [
+    {
+     "v": "4.12.0",
+     "d": "23/12/2026",
+     "fr": [
+      "Mes filons et mes herbes sur la carte : chaque endroit où tu mines ou cueilles est noté, pour tous tes personnages. La carte du monde y pose l'icône de ce que tu as ramassé, avec le nombre de récoltes au survol.",
+      "/fc filons, ou la case dans Options > Addons > Farm Coach, pour cacher ou montrer. Alt + clic droit sur un point pour l'effacer."
+     ],
+     "en": [
+      "My veins and herbs on the map: every place where you mine or pick is recorded, for all your characters. The world map puts there the icon of what you gathered, with the number of gathers on hover.",
+      "/fc filons, or the box in Options > AddOns > Farm Coach, to hide or show. Alt + right-click a spot to remove it."
+     ]
+    },
     {
      "v": "4.11.0",
      "d": "23/12/2026",
