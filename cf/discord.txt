@@ -1,0 +1,15 @@
+**📦 Update · 23 Dec (evening)**
+**Evincia UI 0.90.8**: the "Will your DoTs kill it?" area is now purple, like its skull · loot window and bags fixed · gear advisor understands Fury warriors holding two two-handers · suggested talents for all nine classes.
+**Farm Coach 4.16.4**: the farm radar can be dragged, closed with a cross and opened from its own minimap button · icons of your known spots sit just above the place, so the yellow tracking dot stays visible when the node is really there.
+**DuoQuest 2.29.3**: quest data aligned with QuestieDB 1.1.16.
+**Cozy Camp 0.11.6 · Tight Lines 0.11.5 · Scenic Route 0.14.2 · Beast Mode 0.9.4**: bug fixes (Scenic Route weather notices work again).
+**Beta, feedback wanted**: Battle Scars, the warrior's weapon rack (3D view, your own name for each weapon, a story per weapon). In the Evincia Updater.
+On CurseForge (short review first) and in the Evincia Updater.
+
+**🇫🇷 Mise à jour · 23 déc. (soir)**
+**Evincia UI 0.90.8** : la zone « Tes DoT vont le tuer » est violette, comme sa tête · fenêtre de butin et sacs corrigés · le conseiller d'équipement comprend le guerrier Fureur à deux armes à deux mains · talents conseillés pour les neuf classes.
+**Farm Coach 4.16.4** : le radar de farm se déplace, se ferme d'une croix et s'ouvre depuis son bouton de minicarte · les icônes de tes points connus se placent juste au-dessus de l'endroit, le point jaune du pistage reste visible quand le filon est vraiment là.
+**DuoQuest 2.29.3** : quêtes alignées sur QuestieDB 1.1.16.
+**Cozy Camp 0.11.6 · Tight Lines 0.11.5 · Scenic Route 0.14.2 · Beast Mode 0.9.4** : corrections (les annonces météo de Scenic Route remarchent).
+**Bêta, retours bienvenus** : Battle Scars, le râtelier du guerrier (vue 3D, ton nom pour chaque arme, une histoire par arme). Dans l'Evincia Updater.
+Sur CurseForge (après une courte validation) et dans l'Evincia Updater.
