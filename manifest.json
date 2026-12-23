@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.90.6",
+   "version": "0.90.7",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.90.6.zip",
-   "size": 2855696,
-   "sha256": "9308603ccf4f703b1ccadf47ad57aed07d96544b0462938b2529a7e1c90ae6e4",
+   "file": "EvinciaUI-0.90.7.zip",
+   "size": 2855871,
+   "sha256": "74bd8914ce8d1dedfdc4c9122f4a0f18e014ed020ec3e246fabdbc3ca8ca19b1",
    "changes": [
+    {
+     "v": "0.90.7",
+     "d": "23/12/2026",
+     "fr": [
+      "Minicarte : le bouton du radar de Farm Coach n'est plus rangé dans le tiroir de boutons. Il reste sur le bord de la minicarte, à portée de clic."
+     ],
+     "en": [
+      "Minimap: Farm Coach's radar button is no longer tucked into the button drawer. It stays on the edge of the minimap, one click away."
+     ]
+    },
     {
      "v": "0.90.6",
      "d": "23/12/2026",
@@ -787,17 +797,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.16.1",
+   "version": "4.16.2",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.16.1.zip",
-   "size": 1641068,
-   "sha256": "db14d6dd66b6af9700883cd81086ed59c15a697eda9033bf263e46aa037d61fb",
+   "file": "FarmCoach-4.16.2.zip",
+   "size": 1641278,
+   "sha256": "3f13337dd0d80d0f97cf4a57d64f608c856798a7676a5300f7db4945a151ca63",
    "changes": [
+    {
+     "v": "4.16.2",
+     "d": "23/12/2026",
+     "fr": [
+      "Le bouton du radar se pose sur le bord gauche de la minicarte par défaut, et suit le contour d'une minicarte carrée quand on le glisse."
+     ],
+     "en": [
+      "The radar button sits on the left edge of the minimap by default, and follows the outline of a square minimap when dragged."
+     ]
+    },
     {
      "v": "4.16.1",
      "d": "23/12/2026",
