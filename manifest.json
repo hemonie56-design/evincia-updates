@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.90.4",
+   "version": "0.90.5",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.90.4.zip",
-   "size": 2854874,
-   "sha256": "761b9cca3feaef606c458755c0a21f711c714a25460edca5e0308b2df6107251",
+   "file": "EvinciaUI-0.90.5.zip",
+   "size": 2855322,
+   "sha256": "aa137755af7d420976cb8686cbfaac51162949940c1a65774a0aa3c1281f9529",
    "changes": [
+    {
+     "v": "0.90.5",
+     "d": "23/12/2026",
+     "fr": [
+      "Première connexion d'un personnage : la fenêtre « Tu joues… ? » d'Evincia ne vient plus se poser sur l'assistant d'installation. Elle attend qu'il soit fermé."
+     ],
+     "en": [
+      "First login on a character: Evincia's \"You play…?\" window no longer lands on top of the setup assistant. It waits until the assistant is closed."
+     ]
+    },
     {
      "v": "0.90.4",
      "d": "23/12/2026",
