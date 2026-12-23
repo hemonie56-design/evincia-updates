@@ -470,17 +470,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.29.0",
+   "version": "2.29.1",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.29.0.zip",
-   "size": 2368417,
-   "sha256": "482a48420c59705af9a7cd05fb7cf276c421112807ac0f0c18ea47fe0f5b425d",
+   "file": "DuoQuest-2.29.1.zip",
+   "size": 2368637,
+   "sha256": "256080722ea412fa296cfa6728e34bb0a7918b4bf5f2468f7fa89cf4e9077a4d",
    "changes": [
+    {
+     "v": "2.29.1",
+     "d": "23/12/2026",
+     "fr": [
+      "Carte : les objectifs « tuer » portent une épée. Les deux lames croisées blanches ressemblaient à une croix de fermeture."
+     ],
+     "en": [
+      "Map: \"kill\" objectives now show a sword. The two crossed white blades looked like a close button."
+     ]
+    },
     {
      "v": "2.29.0",
      "d": "22/12/2026",
