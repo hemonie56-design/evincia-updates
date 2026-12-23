@@ -1854,17 +1854,29 @@
     "BattleScars"
    ],
    "name": "Battle Scars",
-   "version": "0.2.4",
+   "version": "0.3.0",
    "icon": "battlescars.png",
    "tagfr": "Guerrier · BÊTA",
    "tagen": "Warrior · BETA",
    "col": "#C69B6D",
    "fr": "Besoin de retours · Chaque arme du guerrier écrit son histoire : victoires, cicatrices, némésis, rang.",
    "en": "Feedback wanted · Every warrior weapon writes its story: victories, scars, nemesis, rank.",
-   "file": "BattleScars-0.2.4.zip",
-   "size": 306784,
-   "sha256": "0bf9472bc6f41eb6cfb3a08521f6054463787ce3afdadeaf7a5eb22f3d579faa",
+   "file": "BattleScars-0.3.0.zip",
+   "size": 311577,
+   "sha256": "f8597d8a67245260b3cad736fa07c1ffbd1728cdeaf83570b6cb14da8cd427df",
    "changes": [
+    {
+     "v": "0.3.0",
+     "d": "23/12/2026",
+     "fr": [
+      "Chaque arme a sa petite histoire sur sa fiche : une légende propre à l'arme, puis ce que vous avez vécu ensemble (où tu l'as prise, son nom, ses victoires, sa proie préférée, sa némésis). Elle s'allonge avec le temps.",
+      "L'arme se regarde sous tous les angles : glisser pour la tourner et la basculer, clic droit pour la pencher, molette pour zoomer, double-clic pour la remettre droite."
+     ],
+     "en": [
+      "Every weapon gets its own short story on its sheet: a legend unique to the weapon, then what you lived through together (where you took it up, its name, its victories, its favourite prey, its nemesis). It grows over time.",
+      "Look at the weapon from every angle: drag to turn and tip it, right-click to tilt, wheel to zoom, double-click to reset."
+     ]
+    },
     {
      "v": "0.2.4",
      "d": "23/12/2026",
