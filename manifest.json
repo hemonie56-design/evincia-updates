@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.90.7",
+   "version": "0.90.8",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.90.7.zip",
-   "size": 2855871,
-   "sha256": "74bd8914ce8d1dedfdc4c9122f4a0f18e014ed020ec3e246fabdbc3ca8ca19b1",
+   "file": "EvinciaUI-0.90.8.zip",
+   "size": 2856042,
+   "sha256": "1fe0c92cf8f261b2a5be398de997a3b33cfc524f2a8725c5c993f58bf57fd010",
    "changes": [
+    {
+     "v": "0.90.8",
+     "d": "23/12/2026",
+     "fr": [
+      "« Tes DoT vont le tuer » : la zone sur la barre de vie est maintenant violette, comme la tête qui s'affiche quand ils suffisent. Elle se lit sur toutes les couleurs de barre."
+     ],
+     "en": [
+      "\"Your DoTs will kill it\": the area on the health bar is now purple, like the skull shown when they are enough. It reads on every bar colour."
+     ]
+    },
     {
      "v": "0.90.7",
      "d": "23/12/2026",
