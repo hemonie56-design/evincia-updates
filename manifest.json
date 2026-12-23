@@ -699,17 +699,31 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.12.0",
+   "version": "4.13.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.12.0.zip",
-   "size": 1614790,
-   "sha256": "6e78ae64f4417103b22500762095062da74b30661c5d240f09eee04c00519250",
+   "file": "FarmCoach-4.13.0.zip",
+   "size": 1631411,
+   "sha256": "ebf4012461b6a23f9cc03e18cf5713682ddcda134933256135d0ef1a6a2a39e2",
    "changes": [
+    {
+     "v": "4.13.0",
+     "d": "23/12/2026",
+     "fr": [
+      "Radar de farm : la minimap passe en grand au milieu de l'écran, autour de ton personnage, sans son fond. Il ne reste que les points de pistage et un cercle, et la souris passe à travers. /fc radar pour l'ouvrir ou le fermer.",
+      "/fc radar auto : il suit le mode farm (case dans Options > Addons > Farm Coach). /fc radar taille 700, /fc radar fond 20, /fc radar nord.",
+      "Quitte le jeu complètement puis relance-le pour voir le cercle."
+     ],
+     "en": [
+      "Farm radar: the minimap goes large in the middle of the screen, around your character, without its background. Only the tracking dots and a circle remain, and the mouse goes through. /fc radar to open or close it.",
+      "/fc radar auto: it follows farm mode (box in Options > AddOns > Farm Coach). /fc radar size 700, /fc radar back 20, /fc radar north.",
+      "Quit the game completely and start it again to see the circle."
+     ]
+    },
     {
      "v": "4.12.0",
      "d": "23/12/2026",
