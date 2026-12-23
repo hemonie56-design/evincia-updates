@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.90.1",
+   "version": "0.90.2",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.90.1.zip",
-   "size": 2845321,
-   "sha256": "258aab33e8b9abed803fdf860fddb296df2ea0e0b2deb30b7400484453b0d4e2",
+   "file": "EvinciaUI-0.90.2.zip",
+   "size": 2845485,
+   "sha256": "536668cf0ac8847ca0e1b5fa2d62f3ab371cf26077f1959f57a57b25b11bf74e",
    "changes": [
+    {
+     "v": "0.90.2",
+     "d": "23/12/2026",
+     "fr": [
+      "Barre d'impact : plus de portrait du monstre par défaut. Une case « Portrait du monstre » le remet (Options > Combat)."
+     ],
+     "en": [
+      "Impact bar: no mob portrait by default. A \"Mob portrait\" box brings it back (Options > Combat)."
+     ]
+    },
     {
      "v": "0.90.1",
      "d": "23/12/2026",
