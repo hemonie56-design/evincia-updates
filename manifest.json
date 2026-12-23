@@ -807,17 +807,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.19.1",
+   "version": "4.19.2",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.19.1.zip",
-   "size": 1656976,
-   "sha256": "e7553ba85a9a668da4bdcfed37fb92bf2a6849f83e0d39ea79577211a4a7d164",
+   "file": "FarmCoach-4.19.2.zip",
+   "size": 1657392,
+   "sha256": "cb6801ccfb29e85b29e4298d3c9a592009d98771315e3385abfc18a45e1fb9a0",
    "changes": [
+    {
+     "v": "4.19.2",
+     "d": "24/12/2026",
+     "fr": [
+      "Panneau des métiers : il dit pourquoi des recettes sont écartées (à perte, jamais vues à l'HV, sans prix de composant, en recharge)."
+     ],
+     "en": [
+      "Crafts panel: it says why recipes are left out (at a loss, never seen at the AH, no material price, on cooldown)."
+     ]
+    },
     {
      "v": "4.19.1",
      "d": "23/12/2026",
