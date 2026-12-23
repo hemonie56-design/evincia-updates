@@ -807,17 +807,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.17.0",
+   "version": "4.17.1",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.17.0.zip",
-   "size": 1645309,
-   "sha256": "30d382a1de2b5e5998af288bda48b1dd242859a5a302ea76a2e8b0794c83d5fd",
+   "file": "FarmCoach-4.17.1.zip",
+   "size": 1645641,
+   "sha256": "e353c9cf02dc9be4aedf07e22d75065ce56a481f62098a04f31b5defc6a29786",
    "changes": [
+    {
+     "v": "4.17.1",
+     "d": "23/12/2026",
+     "fr": [
+      "Scan complet automatique : à l'ouverture de l'HV, si le dernier scan complet a plus d'une heure, Farm Coach lit tous les prix de l'HV en une fois. Ta liste « à vendre » est complète tout de suite, sans attendre objet par objet."
+     ],
+     "en": [
+      "Automatic full scan: when the AH opens, if the last full scan is over an hour old, Farm Coach reads every AH price in one go. Your \"to sell\" list is complete right away instead of filling item by item."
+     ]
+    },
     {
      "v": "4.17.0",
      "d": "23/12/2026",
