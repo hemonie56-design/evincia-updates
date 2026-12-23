@@ -807,17 +807,31 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.16.6",
+   "version": "4.17.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.16.6.zip",
-   "size": 1643191,
-   "sha256": "e5b44c9071993d1968b2a10e502e11ce351f3ee922a1e0c38eb56f59694709d7",
+   "file": "FarmCoach-4.17.0.zip",
+   "size": 1645309,
+   "sha256": "30d382a1de2b5e5998af288bda48b1dd242859a5a302ea76a2e8b0794c83d5fd",
    "changes": [
+    {
+     "v": "4.17.0",
+     "d": "23/12/2026",
+     "fr": [
+      "Vendre à l'HV : mise en vente d'un seul clic. Cliquer une ligne met l'objet en vente tout de suite, au prix affiché et pour la durée choisie dans la fenêtre du jeu. Farm Coach n'écrit « mis en vente » que lorsque l'hôtel des ventes l'a confirmé.",
+      "Le choix t'est demandé au premier clic et se change dans /fc options : un seul clic, ou préparer la vente et valider toi-même comme avant.",
+      "Maj+clic : mettre en vente une seule unité."
+     ],
+     "en": [
+      "Sell at the AH: single-click posting. Clicking a row posts the item right away, at the price shown and for the duration chosen in the game's window. Farm Coach only says \"posted\" once the auction house has confirmed it.",
+      "You are asked on the first click, and it can be changed in /fc options: single click, or prepare the sale and confirm yourself as before.",
+      "Shift-click: post a single unit."
+     ]
+    },
     {
      "v": "4.16.6",
      "d": "23/12/2026",
