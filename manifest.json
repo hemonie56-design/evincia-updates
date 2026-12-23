@@ -699,17 +699,29 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.14.0",
+   "version": "4.15.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.14.0.zip",
-   "size": 1633076,
-   "sha256": "880d3f00f06be65fd01e5059bef6c74a59255a3931809bfda830d03c91a9d70f",
+   "file": "FarmCoach-4.15.0.zip",
+   "size": 1638249,
+   "sha256": "a7a518d1e480c9d755977905851c4ae1f8425f13659578862a01c2e2543f5eae",
    "changes": [
+    {
+     "v": "4.15.0",
+     "d": "23/12/2026",
+     "fr": [
+      "Nouvelle fenêtre d'options : tous les réglages au même endroit, rangés par thème (suivi, récolte, radar, sacs et vente, annonces). Cases à cocher et valeurs à régler, sans commande à retenir.",
+      "Pour l'ouvrir : le bouton « Options » de la fenêtre Farm Coach, /fc options, ou Options > Addons > Farm Coach. Les commandes /fc marchent toujours."
+     ],
+     "en": [
+      "New options window: every setting in one place, grouped by theme (tracking, gathering, radar, bags and selling, announcements). Tick boxes and values to adjust, no command to remember.",
+      "To open it: the \"Options\" button of the Farm Coach window, /fc options, or Options > AddOns > Farm Coach. The /fc commands still work."
+     ]
+    },
     {
      "v": "4.14.0",
      "d": "23/12/2026",
