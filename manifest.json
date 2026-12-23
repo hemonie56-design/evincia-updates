@@ -787,17 +787,31 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.15.0",
+   "version": "4.16.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.15.0.zip",
-   "size": 1638249,
-   "sha256": "a7a518d1e480c9d755977905851c4ae1f8425f13659578862a01c2e2543f5eae",
+   "file": "FarmCoach-4.16.0.zip",
+   "size": 1640516,
+   "sha256": "a26a6cbb680a38b029ea421997aefe8b77c93ba4ef45577de4ef29a57b8cc57c",
    "changes": [
+    {
+     "v": "4.16.0",
+     "d": "23/12/2026",
+     "fr": [
+      "Radar de farm : il se déplace. Une petite poignée « Radar » au bord du cercle se glisse à la souris ; clic droit dessus pour le remettre au centre. Sa place est gardée.",
+      "La croix de cette poignée referme le radar d'un clic : la minicarte reprend sa place normale.",
+      "Un bouton sur le bord de la minicarte ouvre le radar d'un clic (clic droit : les options). Il se glisse autour de la minicarte et se masque dans les options ou avec `/fc radar bouton`."
+     ],
+     "en": [
+      "Farm radar: it can be moved. Drag the small \"Radar\" handle on the edge of the circle; right-click it to put the radar back in the centre. Its place is remembered.",
+      "The cross on that handle closes the radar in one click: the minimap goes back to its normal place.",
+      "A button on the edge of the minimap opens the radar in one click (right-click: options). Drag it around the minimap; hide it in the options or with `/fc radar button`."
+     ]
+    },
     {
      "v": "4.15.0",
      "d": "23/12/2026",
