@@ -1590,17 +1590,27 @@
     "BeastMode"
    ],
    "name": "Beast Mode",
-   "version": "0.9.3",
+   "version": "0.9.4",
    "icon": "beastmode.png",
    "tagfr": "Chasseur",
    "tagen": "Hunter",
    "col": "#B8E07A",
    "fr": "Familier, munitions, bêtes à dompter, macros prêtes.",
    "en": "Pet, ammo, tameable beasts, ready-made macros.",
-   "file": "BeastMode-0.9.3.zip",
-   "size": 543288,
-   "sha256": "ffc00389e08fddd10248f065d72cf3fc6a0e150ddc8c35c646c612adbf129e2b",
+   "file": "BeastMode-0.9.4.zip",
+   "size": 537699,
+   "sha256": "7c755ebefb4fb4092278654f17cd154cac10d2fcb0c03c1c61a7d947125df6e2",
    "changes": [
+    {
+     "v": "0.9.4",
+     "d": "23/12/2026",
+     "fr": [
+      "Plus sûr en donjon : si le jeu masque le nom ou le niveau du familier, la fenêtre l'affiche sans erreur."
+     ],
+     "en": [
+      "Safer in dungeons: if the game hides the pet's name or level, the window shows it without an error."
+     ]
+    },
     {
      "v": "0.9.3",
      "d": "19/12/2026",
