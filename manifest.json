@@ -699,17 +699,29 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.13.0",
+   "version": "4.14.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.13.0.zip",
-   "size": 1631411,
-   "sha256": "ebf4012461b6a23f9cc03e18cf5713682ddcda134933256135d0ef1a6a2a39e2",
+   "file": "FarmCoach-4.14.0.zip",
+   "size": 1633076,
+   "sha256": "880d3f00f06be65fd01e5059bef6c74a59255a3931809bfda830d03c91a9d70f",
    "changes": [
+    {
+     "v": "4.14.0",
+     "d": "23/12/2026",
+     "fr": [
+      "Mes filons et mes herbes : ils s'affichent aussi sur la minimap, et sur le radar de farm.",
+      "Les points sont plus petits. /fc filons taille 8 règle leur taille (6 à 22), /fc filons minimap les retire de la minimap."
+     ],
+     "en": [
+      "My veins and herbs: they now also show on the minimap, and on the farm radar.",
+      "The spots are smaller. /fc filons size 8 sets their size (6 to 22), /fc filons minimap removes them from the minimap."
+     ]
+    },
     {
      "v": "4.13.0",
      "d": "23/12/2026",
