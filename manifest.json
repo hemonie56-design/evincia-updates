@@ -807,17 +807,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.18.1",
+   "version": "4.18.2",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.18.1.zip",
-   "size": 1652896,
-   "sha256": "7b3dd7c00c0a5714bea0e497615aaba760067903448dd4611f7b8472803e39bc",
+   "file": "FarmCoach-4.18.2.zip",
+   "size": 1652900,
+   "sha256": "dc10d775372fdcf6ffad0ddd93952b832b6e2056e7776c8821e3f3239d8e8d60",
    "changes": [
+    {
+     "v": "4.18.2",
+     "d": "23/12/2026",
+     "fr": [
+      "Le prix exact d'un objet (recherche de l'objet à l'HV) n'est plus remplacé par celui du scan complet, moins sûr et souvent plus bas. Des objets de valeur étaient classés à tort « mieux au marchand »."
+     ],
+     "en": [
+      "An item's exact price (from looking the item up) is no longer replaced by the full scan's price, which is less reliable and often lower. Valuable items were wrongly filed as \"better at the vendor\"."
+     ]
+    },
     {
      "v": "4.18.1",
      "d": "23/12/2026",
