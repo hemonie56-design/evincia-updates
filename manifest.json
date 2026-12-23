@@ -807,17 +807,29 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.16.4",
+   "version": "4.16.5",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.16.4.zip",
-   "size": 1641950,
-   "sha256": "a408afe8d4a6018242d25cabde8c4b0565d69a8db61f0ae784fcdb7de1c9565b",
+   "file": "FarmCoach-4.16.5.zip",
+   "size": 1642903,
+   "sha256": "78de4d6e01513d798098f20f644a4ae624949cfa14df5af6d232ee5a4b7627cd",
    "changes": [
+    {
+     "v": "4.16.5",
+     "d": "23/12/2026",
+     "fr": [
+      "Vendre à l'HV : au clic, la pile est cherchée dans tes sacs à l'instant même, et Farm Coach vérifie que l'objet est bien dans la case de vente avant d'écrire « vente préparée ». Si la pile n'y est plus, il le dit et la liste se met à jour.",
+      "Vendre à l'HV : le scan des sacs attend pendant que tu prépares une vente."
+     ],
+     "en": [
+      "Sell at the AH: on click, the stack is looked up in your bags right then, and Farm Coach checks the item really is in the sale slot before saying \"sale ready\". If the stack is gone, it says so and the list refreshes.",
+      "Sell at the AH: the bag scan waits while you prepare a sale."
+     ]
+    },
     {
      "v": "4.16.4",
      "d": "23/12/2026",
