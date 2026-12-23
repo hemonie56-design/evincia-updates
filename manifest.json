@@ -361,17 +361,27 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.5.2",
+   "version": "2.5.3",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.5.2.zip",
-   "size": 539588,
-   "sha256": "cd071a6ac4f0555a33c10a453ea80f27eff84aa8087f150465647cb1f3f0bf2f",
+   "file": "Evincia-2.5.3.zip",
+   "size": 562012,
+   "sha256": "8c1c46b0541c6eee542a01ab045968979d86d18b43424686ad72fc00eb6e07e0",
    "changes": [
+    {
+     "v": "2.5.3",
+     "d": "23/12/2026",
+     "fr": [
+      "Nouvel addon dans la famille : Battle Scars, pour le guerrier."
+     ],
+     "en": [
+      "New addon in the family: Battle Scars, for warriors."
+     ]
+    },
     {
      "v": "2.5.2",
      "d": "22/12/2026",
@@ -1780,6 +1790,45 @@
      ],
      "en": [
       "Prototype: Innervate and Rebirth from Bear or Cat Form, one key each, no target needed."
+     ]
+    }
+   ]
+  },
+  {
+   "folder": "BattleScars",
+   "folders": [
+    "BattleScars"
+   ],
+   "name": "Battle Scars",
+   "version": "0.1.0",
+   "icon": "battlescars.png",
+   "tagfr": "Guerrier",
+   "tagen": "Warrior",
+   "col": "#C69B6D",
+   "fr": "Chaque arme du guerrier écrit son histoire : victoires, cicatrices, némésis, rang.",
+   "en": "Every warrior weapon writes its story: victories, scars, nemesis, rank.",
+   "file": "BattleScars-0.1.0.zip",
+   "size": 33219,
+   "sha256": "6e04b6312c8139cb621236240c82495fcdd89d23bb3fd813d3201762479fed45",
+   "changes": [
+    {
+     "v": "0.1.0",
+     "d": "23/12/2026",
+     "fr": [
+      "Première version, pour le guerrier. Chaque arme tenue en main droite a son histoire : victoires, élites, rares, boss, niveaux passés ensemble, temps en main.",
+      "Cicatrices : les moments forts laissent une marque datée sur l'arme (ta mort avec elle, un rare, un boss, un combat seul contre plusieurs, des paliers de victoires).",
+      "Némésis : le monstre qui t'a tué avec elle est noté. Bats-le avec la même arme et la cicatrice devient une vengeance.",
+      "Rang (Recrue, Briscard, Vétéran, Héros, Légende) et titre gagné par ses exploits. Tu peux lui donner un nom : /scars nom Le nom.",
+      "L'infobulle de l'arme résume son histoire. /scars ouvre le râtelier, avec toutes tes armes, même celles que tu n'as plus.",
+      "Un adieu s'affiche quand une arme quitte tes sacs."
+     ],
+     "en": [
+      "First version, for warriors. Every weapon held in your main hand has its story: victories, elites, rares, bosses, levels gained together, time in hand.",
+      "Scars: big moments leave a dated mark on the weapon (your death with it, a rare, a boss, a fight alone against several, victory milestones).",
+      "Nemesis: the monster that killed you while you held it is recorded. Beat it with the same weapon and the scar becomes a revenge.",
+      "Rank (Recruit, Old Hand, Veteran, Hero, Legend) and a title earned by its deeds. You can name it: /scars name The name.",
+      "The weapon's tooltip sums up its story. /scars opens the rack, with all your weapons, even those you no longer have.",
+      "A farewell shows when a weapon leaves your bags."
      ]
     }
    ]
