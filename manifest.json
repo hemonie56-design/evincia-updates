@@ -821,17 +821,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.19.2",
+   "version": "4.19.3",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.19.2.zip",
-   "size": 1657392,
-   "sha256": "cb6801ccfb29e85b29e4298d3c9a592009d98771315e3385abfc18a45e1fb9a0",
+   "file": "FarmCoach-4.19.3.zip",
+   "size": 1657680,
+   "sha256": "51be25f82592254e4d539a1a66c3eb1c9300d1d4fe962d16f2f22e242b81f2cd",
    "changes": [
+    {
+     "v": "4.19.3",
+     "d": "24/12/2026",
+     "fr": [
+      "L'annonce « beau butin » se déclenche plus souvent : son seuil automatique est abaissé (1 po 10 au niveau 43 au lieu de 2 po 77). Il reste réglable : /fc pop 2 pour 2 po, /fc pop auto, /fc pop off."
+     ],
+     "en": [
+      "The \"nice loot\" pop-up triggers more often: its automatic threshold is lowered (1g 10s at level 43 instead of 2g 77s). Still adjustable: /fc pop 2 for 2g, /fc pop auto, /fc pop off."
+     ]
+    },
     {
      "v": "4.19.2",
      "d": "24/12/2026",
