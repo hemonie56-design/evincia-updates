@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.90.3",
+   "version": "0.90.4",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.90.3.zip",
-   "size": 2846100,
-   "sha256": "611620e90b2719b744ce86f9361258c35880acad16ae0b73c9934001ff89f56f",
+   "file": "EvinciaUI-0.90.4.zip",
+   "size": 2854874,
+   "sha256": "761b9cca3feaef606c458755c0a21f711c714a25460edca5e0308b2df6107251",
    "changes": [
+    {
+     "v": "0.90.4",
+     "d": "23/12/2026",
+     "fr": [
+      "Conseils de talents : guerrier, chasseur, chaman et mage arrivent. Les neuf classes ont maintenant un parcours pour chaque spécialisation, en montée de niveau et au niveau 60.",
+      "Talents revus avec les correctifs du jeu jusqu'au 23/12 : Volonté de fer du guerrier passe à 3 points. Aucun autre arbre n'a changé."
+     ],
+     "en": [
+      "Talent advice: warrior, hunter, shaman and mage join in. All nine classes now have a path for every specialization, for leveling and at level 60.",
+      "Talents reviewed against the game's hotfixes up to Dec 23: the warrior's Iron Will is now 3 points. No other tree changed."
+     ]
+    },
     {
      "v": "0.90.3",
      "d": "23/12/2026",
@@ -492,17 +504,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.29.2",
+   "version": "2.29.3",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.29.2.zip",
-   "size": 2369318,
-   "sha256": "3468c40309fab46b9169d14582e6be9764925b22bad0d610fe03d7c31ab9fb3f",
+   "file": "DuoQuest-2.29.3.zip",
+   "size": 2369633,
+   "sha256": "7f6e1589f85056db322f308f8fa00318f9ff2c0a8ddc88ed492880417f190cdd",
    "changes": [
+    {
+     "v": "2.29.3",
+     "d": "23/12/2026",
+     "fr": [
+      "Base de quêtes alignée sur QuestieDB 1.1.16 (22/12/2026) : 11 quêtes corrigées, dont Sabres corrompus à Gangrebois (le chaton à ramener est maintenant un objectif au bon endroit)."
+     ],
+     "en": [
+      "Quest database aligned with QuestieDB 1.1.16 (Dec 22, 2026): 11 quests fixed, including Corrupted Sabers in Felwood (the kitten to bring back is now an objective in the right place)."
+     ]
+    },
     {
      "v": "2.29.2",
      "d": "23/12/2026",
