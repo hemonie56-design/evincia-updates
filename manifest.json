@@ -807,17 +807,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.19.0",
+   "version": "4.19.1",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.19.0.zip",
-   "size": 1656508,
-   "sha256": "4a578e41807943c81ed18d086946c406607f2a39a85c843f9b35f8f9e6442861",
+   "file": "FarmCoach-4.19.1.zip",
+   "size": 1656976,
+   "sha256": "e7553ba85a9a668da4bdcfed37fb92bf2a6849f83e0d39ea79577211a4a7d164",
    "changes": [
+    {
+     "v": "4.19.1",
+     "d": "23/12/2026",
+     "fr": [
+      "Panneau des métiers : le petit carré entre les deux prix est remplacé par « coût … · vente … ». Fond opaque, au-dessus des autres panneaux, et il se déplace à la souris (sa place est retenue)."
+     ],
+     "en": [
+      "Crafts panel: the small square between the two prices is replaced by \"cost … · sale …\". Opaque background, above other panels, and it can be dragged (its place is remembered)."
+     ]
+    },
     {
      "v": "4.19.0",
      "d": "23/12/2026",
