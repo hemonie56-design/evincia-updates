@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.90.8",
+   "version": "0.91.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.90.8.zip",
-   "size": 2856042,
-   "sha256": "1fe0c92cf8f261b2a5be398de997a3b33cfc524f2a8725c5c993f58bf57fd010",
+   "file": "EvinciaUI-0.91.0.zip",
+   "size": 2860914,
+   "sha256": "0b1608ad27d963975c02858cad422ab15a3e5d5618a7be67e7e2b05659109fa9",
    "changes": [
+    {
+     "v": "0.91.0",
+     "d": "24/12/2026",
+     "fr": [
+      "Nouveau : la banque rangée par catégories, comme les sacs. Le coffre et tous les sacs de banque dans une seule fenêtre, objets identiques regroupés avec le total, emplacements libres comptés. Tes sacs s'ouvrent en même temps.",
+      "Clic droit pour déposer ou retirer, bouton « Trier », et bouton « Banque du jeu » pour acheter un emplacement de sac ou changer un sac de banque.",
+      "Désactivable dans les options (Sacs et butin)."
+     ],
+     "en": [
+      "New: the bank sorted into categories, like the bags. The vault and every bank bag in one window, identical items grouped with their total, free slots counted. Your bags open at the same time.",
+      "Right-click to deposit or withdraw, a \"Sort\" button, and a \"Game's bank\" button to buy a bag slot or swap a bank bag.",
+      "Can be turned off in the options (Bags and loot)."
+     ]
+    },
     {
      "v": "0.90.8",
      "d": "23/12/2026",
