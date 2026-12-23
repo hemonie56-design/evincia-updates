@@ -797,17 +797,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.16.2",
+   "version": "4.16.3",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.16.2.zip",
-   "size": 1641278,
-   "sha256": "3f13337dd0d80d0f97cf4a57d64f608c856798a7676a5300f7db4945a151ca63",
+   "file": "FarmCoach-4.16.3.zip",
+   "size": 1641667,
+   "sha256": "b70de79bad400cb3b68d565991e8ddd2863a9924376613f188bbb95853a5f5e6",
    "changes": [
+    {
+     "v": "4.16.3",
+     "d": "23/12/2026",
+     "fr": [
+      "Radar de farm : la loupe de pistage et les autres boutons accrochés à la minicarte ne la suivent plus au milieu de l'écran. Ils reviennent à la fermeture."
+     ],
+     "en": [
+      "Farm radar: the tracking magnifier and other buttons attached to the minimap no longer follow it to the middle of the screen. They come back when it closes."
+     ]
+    },
     {
      "v": "4.16.2",
      "d": "23/12/2026",
