@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.91.1",
+   "version": "0.91.2",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.91.1.zip",
-   "size": 2861310,
-   "sha256": "3c3ed49f5108074c97be2ac97868e24afd6cd4a61ae3af8db8e162d939931d4e",
+   "file": "EvinciaUI-0.91.2.zip",
+   "size": 2861622,
+   "sha256": "31a8c801161ae6c168bbf0c2838fbebeed54823219a6786c2f5d05d4a0a2eb7b",
    "changes": [
+    {
+     "v": "0.91.2",
+     "d": "24/12/2026",
+     "fr": [
+      "Courrier, « Tout ouvrir » : le total annoncé est juste. Il était lu trop tôt, avant que le jeu ait crédité tout l'or (une vente à 35 po annoncée « +47 pa »)."
+     ],
+     "en": [
+      "Mail, \"Open all\": the announced total is right. It was read too early, before the game had credited all the gold (a 35g sale announced as \"+47s\")."
+     ]
+    },
     {
      "v": "0.91.1",
      "d": "24/12/2026",
@@ -841,17 +851,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.19.5",
+   "version": "4.19.6",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.19.5.zip",
-   "size": 1658258,
-   "sha256": "9c43eccafa163ee60723ec4c339d66c4aae9429a262206058652ba483928e32d",
+   "file": "FarmCoach-4.19.6.zip",
+   "size": 1658604,
+   "sha256": "85aac7110dc8cf50643edd5e41d2f4be99df01dcfb0619c04dae9dbed5f42882",
    "changes": [
+    {
+     "v": "4.19.6",
+     "d": "24/12/2026",
+     "fr": [
+      "Radar de farm : à la fermeture, la minicarte revient tout de suite. Elle restait vide jusqu'à ce qu'on passe la souris dessus."
+     ],
+     "en": [
+      "Farm radar: when it closes, the minimap comes back right away. It stayed empty until you moved the mouse over it."
+     ]
+    },
     {
      "v": "4.19.5",
      "d": "24/12/2026",
