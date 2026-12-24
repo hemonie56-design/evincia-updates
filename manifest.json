@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.91.0",
+   "version": "0.91.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.91.0.zip",
-   "size": 2860914,
-   "sha256": "0b1608ad27d963975c02858cad422ab15a3e5d5618a7be67e7e2b05659109fa9",
+   "file": "EvinciaUI-0.91.1.zip",
+   "size": 2861310,
+   "sha256": "3c3ed49f5108074c97be2ac97868e24afd6cd4a61ae3af8db8e162d939931d4e",
    "changes": [
+    {
+     "v": "0.91.1",
+     "d": "24/12/2026",
+     "fr": [
+      "Banque : le nombre d'emplacements libres est juste (il en comptait 32 de trop). Le bouton « Trier » fonctionne aussi avec la nouvelle banque de Forever."
+     ],
+     "en": [
+      "Bank: the free slot count is right (it counted 32 too many). The \"Sort\" button also works with Forever's new bank."
+     ]
+    },
     {
      "v": "0.91.0",
      "d": "24/12/2026",
@@ -831,17 +841,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.19.4",
+   "version": "4.19.5",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.19.4.zip",
-   "size": 1657897,
-   "sha256": "81e1606b89ba8fd64060db638acdec9539136670e130195f4b4235c07ce0d3f4",
+   "file": "FarmCoach-4.19.5.zip",
+   "size": 1658258,
+   "sha256": "9c43eccafa163ee60723ec4c339d66c4aae9429a262206058652ba483928e32d",
    "changes": [
+    {
+     "v": "4.19.5",
+     "d": "24/12/2026",
+     "fr": [
+      "Métiers et vente : les prix de l'HV ne se perdent plus d'une connexion à l'autre. Farm Coach n'en gardait que 4000, moins que ce que lit un scan complet : après un changement de personnage, le panneau des métiers affichait « rien ne rapporte ». Refais un scan complet une fois pour retrouver tous les prix."
+     ],
+     "en": [
+      "Crafts and selling: AH prices are no longer lost from one login to the next. Farm Coach kept only 4000 of them, fewer than a full scan reads: after switching characters, the crafts panel said \"nothing pays\". Run a full scan once to get every price back."
+     ]
+    },
     {
      "v": "4.19.4",
      "d": "24/12/2026",
