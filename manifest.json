@@ -1552,17 +1552,29 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.14.2",
+   "version": "0.15.0",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.14.2.zip",
-   "size": 1021139,
-   "sha256": "71fe082ba6d85665dc3693d5691f10c46f13b973a1a5a394ecc69a16a281ac97",
+   "file": "ScenicRoute-0.15.0.zip",
+   "size": 1022401,
+   "sha256": "347649f6be36e72e936ceed73946417384111ccc8e40517210315f4ee538185d",
    "changes": [
+    {
+     "v": "0.15.0",
+     "d": "24/12/2026",
+     "fr": [
+      "Caméra de dialogue : le rapprochement et le recul sont beaucoup plus doux. La caméra glisse au lieu de bondir.",
+      "Nouveau, désactivé par défaut : caméra à l'épaule en combat. Elle se décale sur le côté à l'entrée en combat et revient à la sortie. À cocher dans les options, « Caméras et effets »."
+     ],
+     "en": [
+      "Dialogue camera: moving in and back out is much gentler. The camera glides instead of jumping.",
+      "New, off by default: over-the-shoulder camera in combat. It shifts to the side when combat starts and comes back when it ends. Tick it in the options, \"Cameras and effects\"."
+     ]
+    },
     {
      "v": "0.14.2",
      "d": "23/12/2026",
