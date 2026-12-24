@@ -6,17 +6,33 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.92.1",
+   "version": "0.93.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.92.1.zip",
-   "size": 2864810,
-   "sha256": "000d22ddf4495c13ee25389a62a9135e32f4aece9f55a515c7bbe8b2412b7a0e",
+   "file": "EvinciaUI-0.93.0.zip",
+   "size": 2870491,
+   "sha256": "21cc6b2d2d66de1851418d2a4e2738fdd9d48ab210ae858ce514500246a717c4",
    "changes": [
+    {
+     "v": "0.93.0",
+     "d": "24/12/2026",
+     "fr": [
+      "Nouveau : la barre de priorité. Tes sorts de combat dans l'ordre où les lancer, au centre entre ton cadre et celui de la cible. Les sorts lançables clignotent, le prochain est le plus gros.",
+      "Pré-remplie pour le prêtre (Ombre d'après les guides WoW Forever, liste de base pour Sacré et Discipline). Les autres classes arrivent ; en attendant la barre se remplit à la main.",
+      "« /eui prio » : glisse un sort du grimoire sur une case, clic droit pour la vider. Une liste par spécialisation. « /eui prio conseil » remet la liste conseillée.",
+      "Un sort à durée (Mot de l'ombre : Douleur…) ne clignote plus tant qu'il est compté posé sur ta cible. Rien n'est lancé à ta place."
+     ],
+     "en": [
+      "New: the priority bar. Your combat spells in casting order, centred between your frame and the target's. Castable spells blink, the next one is the biggest.",
+      "Pre-filled for priests (Shadow from the WoW Forever guides, a basic list for Holy and Discipline). Other classes are coming; until then you fill the bar by hand.",
+      "\"/eui prio\": drag a spell from the spellbook onto a slot, right-click to clear it. One list per spec. \"/eui prio reset\" restores the suggested list.",
+      "A spell with a duration (Shadow Word: Pain…) stops blinking while it counts as applied on your target. Nothing is cast for you."
+     ]
+    },
     {
      "v": "0.92.1",
      "d": "24/12/2026",
