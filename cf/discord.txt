@@ -1,15 +1,15 @@
-**📦 Update · 23 Dec (evening)**
-**Evincia UI 0.90.8**: the "Will your DoTs kill it?" area is now purple, like its skull · loot window and bags fixed · gear advisor understands Fury warriors holding two two-handers · suggested talents for all nine classes.
-**Farm Coach 4.16.4**: the farm radar can be dragged, closed with a cross and opened from its own minimap button · icons of your known spots sit just above the place, so the yellow tracking dot stays visible when the node is really there.
-**DuoQuest 2.29.3**: quest data aligned with QuestieDB 1.1.16.
-**Cozy Camp 0.11.6 · Tight Lines 0.11.5 · Scenic Route 0.14.2 · Beast Mode 0.9.4**: bug fixes (Scenic Route weather notices work again).
-**Beta, feedback wanted**: Battle Scars, the warrior's weapon rack (3D view, your own name for each weapon, a story per weapon). In the Evincia Updater.
-On CurseForge (short review first) and in the Evincia Updater.
+**📦 Update · 24 Dec**
+**Farm Coach 4.20.1**: one click posts an item at the AH · full AH scan · new **Crafts** tab and a panel beside your profession window: what is worth crafting, bags and bank counted · minimap button now outside the ring.
+**Evincia UI 0.93.2**: **bank sorted into categories** · **one layout per spec** · **priority bar**, castable spells blink (pre-filled for priests, /eui prio elsewhere) · mail total fixed.
+**Scenic Route 0.15.2**: gentle NPC camera · optional shoulder camera in combat.
+**All addons**: settings via "/command options" and Esc > Options > AddOns · real settings windows for the class addons.
+Also updated: Adventure Journal, DuoQuest, Tight Lines, Cozy Camp, Tank Radar, Mana Break, Beast Mode, Sticky Fingers, Battle Scars.
+Much of this is brand new: tell us what breaks. On CurseForge (after review) and in the Evincia Updater.
 
-**🇫🇷 Mise à jour · 23 déc. (soir)**
-**Evincia UI 0.90.8** : la zone « Tes DoT vont le tuer » est violette, comme sa tête · fenêtre de butin et sacs corrigés · le conseiller d'équipement comprend le guerrier Fureur à deux armes à deux mains · talents conseillés pour les neuf classes.
-**Farm Coach 4.16.4** : le radar de farm se déplace, se ferme d'une croix et s'ouvre depuis son bouton de minicarte · les icônes de tes points connus se placent juste au-dessus de l'endroit, le point jaune du pistage reste visible quand le filon est vraiment là.
-**DuoQuest 2.29.3** : quêtes alignées sur QuestieDB 1.1.16.
-**Cozy Camp 0.11.6 · Tight Lines 0.11.5 · Scenic Route 0.14.2 · Beast Mode 0.9.4** : corrections (les annonces météo de Scenic Route remarchent).
-**Bêta, retours bienvenus** : Battle Scars, le râtelier du guerrier (vue 3D, ton nom pour chaque arme, une histoire par arme). Dans l'Evincia Updater.
-Sur CurseForge (après une courte validation) et dans l'Evincia Updater.
+**🇫🇷 Mise à jour · 24 déc.**
+**Farm Coach 4.20.1** : un clic met un objet en vente à l'HV · scan complet · nouvel onglet **Métiers** et un panneau à côté de ta fenêtre de métier : ce qui rapporte à fabriquer, sacs et banque comptés · bouton de minicarte hors de l'anneau.
+**Evincia UI 0.93.2** : **banque rangée par catégories** · **une disposition par spé** · **barre de priorité**, les sorts lançables clignotent (pré-remplie pour le prêtre, /eui prio ailleurs) · total du courrier corrigé.
+**Scenic Route 0.15.2** : caméra douce devant les PNJ · caméra à l'épaule en combat, en option.
+**Tous les addons** : réglages par « /commande options » et Échap > Options > Addons · vraies fenêtres de réglages pour les addons de classe.
+Aussi mis à jour : Carnet d'Aventure, DuoQuest, Tight Lines, Cozy Camp, Tank Radar, Mana Break, Beast Mode, Sticky Fingers, Battle Scars.
+Beaucoup de neuf : dites-nous ce qui casse. Sur CurseForge (après validation) et dans l'Evincia Updater.
