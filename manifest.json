@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.91.2",
+   "version": "0.92.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.91.2.zip",
-   "size": 2861622,
-   "sha256": "31a8c801161ae6c168bbf0c2838fbebeed54823219a6786c2f5d05d4a0a2eb7b",
+   "file": "EvinciaUI-0.92.0.zip",
+   "size": 2863963,
+   "sha256": "d547c1f6c4ea269e5c3999408a1cba7dea11a9c490a8669288b53f2d361305f4",
    "changes": [
+    {
+     "v": "0.92.0",
+     "d": "24/12/2026",
+     "fr": [
+      "Nouveau : une disposition par spécialisation. Quand ta branche de talents dominante change (Sacré vers Ombre, par exemple), la place des cadres suit toute seule. Chaque spé garde ses propres places : ce que tu déplaces dans l'une y reste.",
+      "La première fois, une spé de soin reçoit la disposition « Soigneur », et tu la quittes en sortant du soin. Ensuite c'est ta propre disposition qui est remise.",
+      "Par personnage. Désactivable dans les options, au-dessus des profils."
+     ],
+     "en": [
+      "New: one layout per spec. When your dominant talent tree changes (Holy to Shadow, for instance), frame positions follow by themselves. Each spec keeps its own spots: what you move in one stays there.",
+      "The first time, a healing spec gets the \"Healer\" layout, and you leave it when you stop healing. After that your own layout is restored.",
+      "Per character. Can be turned off in the options, above the profiles."
+     ]
+    },
     {
      "v": "0.91.2",
      "d": "24/12/2026",
