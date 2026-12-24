@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.92.0",
+   "version": "0.92.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.92.0.zip",
-   "size": 2863963,
-   "sha256": "d547c1f6c4ea269e5c3999408a1cba7dea11a9c490a8669288b53f2d361305f4",
+   "file": "EvinciaUI-0.92.1.zip",
+   "size": 2864810,
+   "sha256": "000d22ddf4495c13ee25389a62a9135e32f4aece9f55a515c7bbe8b2412b7a0e",
    "changes": [
+    {
+     "v": "0.92.1",
+     "d": "24/12/2026",
+     "fr": [
+      "« /eui sortdiag » : un diagnostic qui affiche ce que le jeu laisse lire d'un sort en combat. Il ne change rien, il prépare la barre de priorité."
+     ],
+     "en": [
+      "\"/eui spelldiag\": a diagnostic that prints what the game lets an addon read about a spell in combat. It changes nothing, it prepares the priority bar."
+     ]
+    },
     {
      "v": "0.92.0",
      "d": "24/12/2026",
