@@ -732,17 +732,27 @@
     "CarnetAventure_Cartes"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.31.7",
+   "version": "12.31.8",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.31.7.zip",
-   "size": 36714970,
-   "sha256": "fefa67b37d62b786a730de29c324802e61a3c4a721d1058b139166781565e2a8",
+   "file": "CarnetAventure-12.31.8.zip",
+   "size": 36715406,
+   "sha256": "309bf7e93f031e680e70201256bd4c9527b3edf3f1ab77a0e97d5e44e6055563",
    "changes": [
+    {
+     "v": "12.31.8",
+     "d": "24/12/2026",
+     "fr": [
+      "Bouton de la minicarte : il se place maintenant à l'extérieur de l'anneau, quelle que soit la taille de la minicarte. Sur une grande minicarte il restait à l'intérieur et gênait les flèches de quête."
+     ],
+     "en": [
+      "Minimap button: it now sits outside the ring, whatever the minimap's size. On a large minimap it stayed inside and got in the way of the quest arrows."
+     ]
+    },
     {
      "v": "12.31.7",
      "d": "22/12/2026",
@@ -821,17 +831,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.19.3",
+   "version": "4.19.4",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.19.3.zip",
-   "size": 1657680,
-   "sha256": "51be25f82592254e4d539a1a66c3eb1c9300d1d4fe962d16f2f22e242b81f2cd",
+   "file": "FarmCoach-4.19.4.zip",
+   "size": 1657897,
+   "sha256": "81e1606b89ba8fd64060db638acdec9539136670e130195f4b4235c07ce0d3f4",
    "changes": [
+    {
+     "v": "4.19.4",
+     "d": "24/12/2026",
+     "fr": [
+      "Bouton de la minicarte : il se place maintenant à l'extérieur de l'anneau, quelle que soit la taille de la minicarte. Sur une grande minicarte il restait à l'intérieur et gênait les flèches de quête."
+     ],
+     "en": [
+      "Minimap button: it now sits outside the ring, whatever the minimap's size. On a large minimap it stayed inside and got in the way of the quest arrows."
+     ]
+    },
     {
      "v": "4.19.3",
      "d": "24/12/2026",
