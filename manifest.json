@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.93.1",
+   "version": "0.93.2",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.93.1.zip",
-   "size": 2873103,
-   "sha256": "49c44f04625edcf26669d942360f2e2e4048e1bac9f5600be8608a34c1c777a1",
+   "file": "EvinciaUI-0.93.2.zip",
+   "size": 2873353,
+   "sha256": "a3cd5cf82056a7869c7d5dca359d3e3eae0f59b37108995fd4219851148b8b7a",
    "changes": [
+    {
+     "v": "0.93.2",
+     "d": "24/12/2026",
+     "fr": [
+      "Précaution : l'addon ne réécrit plus la liste des commandes du jeu. La réécrire pouvait faire refuser au jeu des commandes protégées comme /reload ou /logout."
+     ],
+     "en": [
+      "Precaution: the addon no longer rewrites the game's command list. Rewriting it could make the game refuse protected commands such as /reload or /logout."
+     ]
+    },
     {
      "v": "0.93.1",
      "d": "24/12/2026",
@@ -511,17 +521,29 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.6.1",
+   "version": "2.6.2",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.6.1.zip",
-   "size": 583891,
-   "sha256": "6c2362755a4a4b43664ac9a83b1a3be0e46f657c968a9c21ba34c46b799f26f7",
+   "file": "Evincia-2.6.2.zip",
+   "size": 584197,
+   "sha256": "4b6836e483670c439e29f71999c33de0dce9ca5dade4cc321dd3e7549472b1c1",
    "changes": [
+    {
+     "v": "2.6.2",
+     "d": "24/12/2026",
+     "fr": [
+      "Le bouton « Options » apparaît maintenant pour tous les addons de la famille.",
+      "Précaution : l'addon ne réécrit plus la liste des commandes du jeu. La réécrire pouvait faire refuser au jeu des commandes protégées comme /reload ou /logout."
+     ],
+     "en": [
+      "The \"Options\" button now shows for every addon of the family.",
+      "Precaution: the addon no longer rewrites the game's command list. Rewriting it could make the game refuse protected commands such as /reload or /logout."
+     ]
+    },
     {
      "v": "2.6.1",
      "d": "24/12/2026",
@@ -662,17 +684,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.29.4",
+   "version": "2.29.5",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.29.4.zip",
-   "size": 2372323,
-   "sha256": "dfca1ce3375c4909553f905e6a7001940e74ffde582093a21ecf4c19c368edf7",
+   "file": "DuoQuest-2.29.5.zip",
+   "size": 2372699,
+   "sha256": "c4a0056cc2f0f2dc93f5b757b8d97188a76caa3e4d9484fff372a4cf6d6addbe",
    "changes": [
+    {
+     "v": "2.29.5",
+     "d": "24/12/2026",
+     "fr": [
+      "Précaution : l'addon ne réécrit plus la liste des commandes du jeu. La réécrire pouvait faire refuser au jeu des commandes protégées comme /reload ou /logout."
+     ],
+     "en": [
+      "Precaution: the addon no longer rewrites the game's command list. Rewriting it could make the game refuse protected commands such as /reload or /logout."
+     ]
+    },
     {
      "v": "2.29.4",
      "d": "24/12/2026",
@@ -822,17 +854,27 @@
     "CarnetAventure_Cartes"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.31.8",
+   "version": "12.31.9",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.31.8.zip",
-   "size": 36715406,
-   "sha256": "309bf7e93f031e680e70201256bd4c9527b3edf3f1ab77a0e97d5e44e6055563",
+   "file": "CarnetAventure-12.31.9.zip",
+   "size": 36715870,
+   "sha256": "b877074cddeb4b075678ed4dfd60ad5b4880d6044fd58ba88b8b37cbefdbd1a4",
    "changes": [
+    {
+     "v": "12.31.9",
+     "d": "24/12/2026",
+     "fr": [
+      "Précaution : l'addon ne réécrit plus la liste des commandes du jeu. La réécrire pouvait faire refuser au jeu des commandes protégées comme /reload ou /logout."
+     ],
+     "en": [
+      "Precaution: the addon no longer rewrites the game's command list. Rewriting it could make the game refuse protected commands such as /reload or /logout."
+     ]
+    },
     {
      "v": "12.31.8",
      "d": "24/12/2026",
@@ -921,17 +963,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.20.0",
+   "version": "4.20.1",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.20.0.zip",
-   "size": 1658739,
-   "sha256": "d16bcd9174352df1aa710b23855d652ca7ab4a956b60e72199c295bc367d64f3",
+   "file": "FarmCoach-4.20.1.zip",
+   "size": 1659003,
+   "sha256": "6c6ddcfe6f96c23a5141c75c29aa30eacaa773eb6f660bbaf1ceaffe408e29e0",
    "changes": [
+    {
+     "v": "4.20.1",
+     "d": "24/12/2026",
+     "fr": [
+      "Précaution : l'addon ne réécrit plus la liste des commandes du jeu. La réécrire pouvait faire refuser au jeu des commandes protégées comme /reload ou /logout."
+     ],
+     "en": [
+      "Precaution: the addon no longer rewrites the game's command list. Rewriting it could make the game refuse protected commands such as /reload or /logout."
+     ]
+    },
     {
      "v": "4.20.0",
      "d": "24/12/2026",
@@ -1364,17 +1416,27 @@
     "TightLines"
    ],
    "name": "Tight Lines",
-   "version": "0.12.0",
+   "version": "0.12.1",
    "icon": "tightlines.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La pêche en un geste, et tout un jeu par-dessus.",
    "en": "Fishing in one gesture, with a whole game on top.",
-   "file": "TightLines-0.12.0.zip",
-   "size": 3767810,
-   "sha256": "db8893d65811dd3e2d6f6978b65545e285ea1a5b2cd7089ba0dd355b92288372",
+   "file": "TightLines-0.12.1.zip",
+   "size": 3768080,
+   "sha256": "2b5d60e110bc204268d2fe28bba735ac6ad75f3b68a9f9b7229af99b5ba540ec",
    "changes": [
+    {
+     "v": "0.12.1",
+     "d": "24/12/2026",
+     "fr": [
+      "Précaution : l'addon ne réécrit plus la liste des commandes du jeu. La réécrire pouvait faire refuser au jeu des commandes protégées comme /reload ou /logout."
+     ],
+     "en": [
+      "Precaution: the addon no longer rewrites the game's command list. Rewriting it could make the game refuse protected commands such as /reload or /logout."
+     ]
+    },
     {
      "v": "0.12.0",
      "d": "24/12/2026",
@@ -1489,17 +1551,27 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.11.7",
+   "version": "0.11.8",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.11.7.zip",
-   "size": 1071120,
-   "sha256": "1e66cf8fb454b6dd0388b926e62cef1865978b53ff923bf0f4a2ac02f697fb35",
+   "file": "CozyCamp-0.11.8.zip",
+   "size": 1071393,
+   "sha256": "8090e1c3b18a94b0ed63676a9ec9762d8ee27bee07102e6d6f9b218dd4721e58",
    "changes": [
+    {
+     "v": "0.11.8",
+     "d": "24/12/2026",
+     "fr": [
+      "Précaution : l'addon ne réécrit plus la liste des commandes du jeu. La réécrire pouvait faire refuser au jeu des commandes protégées comme /reload ou /logout."
+     ],
+     "en": [
+      "Precaution: the addon no longer rewrites the game's command list. Rewriting it could make the game refuse protected commands such as /reload or /logout."
+     ]
+    },
     {
      "v": "0.11.7",
      "d": "24/12/2026",
@@ -1612,17 +1684,27 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.15.1",
+   "version": "0.15.2",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.15.1.zip",
-   "size": 1024947,
-   "sha256": "7ef97ce44950f3644e10643751ca427b24a88a4f84b06c8e5b8e27421060d8b7",
+   "file": "ScenicRoute-0.15.2.zip",
+   "size": 1025199,
+   "sha256": "04c5b97652e79827ec85246acdd6a8d4d1a72d95eea9b0daa55c37ea5d57a656",
    "changes": [
+    {
+     "v": "0.15.2",
+     "d": "24/12/2026",
+     "fr": [
+      "Précaution : l'addon ne réécrit plus la liste des commandes du jeu. La réécrire pouvait faire refuser au jeu des commandes protégées comme /reload ou /logout."
+     ],
+     "en": [
+      "Precaution: the addon no longer rewrites the game's command list. Rewriting it could make the game refuse protected commands such as /reload or /logout."
+     ]
+    },
     {
      "v": "0.15.1",
      "d": "24/12/2026",
@@ -1729,17 +1811,27 @@
     "RedThread"
    ],
    "name": "The Red Thread",
-   "version": "0.9.0",
+   "version": "0.9.1",
    "icon": "redthread.png",
    "tagfr": "BÊTA",
    "tagen": "BETA",
    "col": "#D8C08A",
    "fr": "Besoin de retours · Une enquête secrète à travers Azeroth, sur la vraie carte.",
    "en": "Feedback wanted · A secret investigation across Azeroth, on the real map.",
-   "file": "RedThread-0.9.0.zip",
-   "size": 1656972,
-   "sha256": "b55f2e6c5499c61ebfdc40f324a3e3e0112da7cd0eeaec051f8b53943864e89c",
+   "file": "RedThread-0.9.1.zip",
+   "size": 1657235,
+   "sha256": "c9c40fa994144a724f2bebb00b01af876176a7198030da65bfb7cca3b4a91bd7",
    "changes": [
+    {
+     "v": "0.9.1",
+     "d": "24/12/2026",
+     "fr": [
+      "Précaution : l'addon ne réécrit plus la liste des commandes du jeu. La réécrire pouvait faire refuser au jeu des commandes protégées comme /reload ou /logout."
+     ],
+     "en": [
+      "Precaution: the addon no longer rewrites the game's command list. Rewriting it could make the game refuse protected commands such as /reload or /logout."
+     ]
+    },
     {
      "v": "0.9.0",
      "d": "24/12/2026",
@@ -1828,17 +1920,27 @@
     "TankRadar"
    ],
    "name": "Tank Radar",
-   "version": "1.14.0",
+   "version": "1.14.1",
    "icon": "tankradar.png",
    "tagfr": "Tank",
    "tagen": "Tank",
    "col": "#8FB8FF",
    "fr": "La menace sur chaque monstre, d'un coup d'œil.",
    "en": "Threat on every mob, at a glance.",
-   "file": "TankRadar-1.14.0.zip",
-   "size": 154415,
-   "sha256": "b0443c96bac9b46d6827b513afb4d3e2417de829247c9264e54b57cf1fae2247",
+   "file": "TankRadar-1.14.1.zip",
+   "size": 154684,
+   "sha256": "65f7972ba9657494677f1d5c6977d0cb728964e543467b4919e93d61e3e78e9b",
    "changes": [
+    {
+     "v": "1.14.1",
+     "d": "24/12/2026",
+     "fr": [
+      "Précaution : l'addon ne réécrit plus la liste des commandes du jeu. La réécrire pouvait faire refuser au jeu des commandes protégées comme /reload ou /logout."
+     ],
+     "en": [
+      "Precaution: the addon no longer rewrites the game's command list. Rewriting it could make the game refuse protected commands such as /reload or /logout."
+     ]
+    },
     {
      "v": "1.14.0",
      "d": "24/12/2026",
@@ -1939,17 +2041,27 @@
     "ManaBreak"
    ],
    "name": "Mana Break",
-   "version": "1.10.2",
+   "version": "1.10.3",
    "icon": "manabreak.png",
    "tagfr": "Soigneur",
    "tagen": "Healer",
    "col": "#8FE0B0",
    "fr": "Un bouton : prévient le groupe et boit ta meilleure eau.",
    "en": "One button: tells the group and drinks your best water.",
-   "file": "ManaBreak-1.10.2.zip",
-   "size": 69599,
-   "sha256": "02337b61cb3b3df48fa888bb367d28a1594234adb72a28d8de425b6c09b7d8d4",
+   "file": "ManaBreak-1.10.3.zip",
+   "size": 69520,
+   "sha256": "58711540e23aa2580bf9806d3945a59bc8557b4236a452790abf1844691c1995",
    "changes": [
+    {
+     "v": "1.10.3",
+     "d": "24/12/2026",
+     "fr": [
+      "Précaution : l'addon ne réécrit plus la liste des commandes du jeu. La réécrire pouvait faire refuser au jeu des commandes protégées comme /reload ou /logout."
+     ],
+     "en": [
+      "Precaution: the addon no longer rewrites the game's command list. Rewriting it could make the game refuse protected commands such as /reload or /logout."
+     ]
+    },
     {
      "v": "1.10.2",
      "d": "19/12/2026",
@@ -2030,17 +2142,27 @@
     "BeastMode"
    ],
    "name": "Beast Mode",
-   "version": "0.9.4",
+   "version": "0.9.5",
    "icon": "beastmode.png",
    "tagfr": "Chasseur",
    "tagen": "Hunter",
    "col": "#B8E07A",
    "fr": "Familier, munitions, bêtes à dompter, macros prêtes.",
    "en": "Pet, ammo, tameable beasts, ready-made macros.",
-   "file": "BeastMode-0.9.4.zip",
-   "size": 537699,
-   "sha256": "7c755ebefb4fb4092278654f17cd154cac10d2fcb0c03c1c61a7d947125df6e2",
+   "file": "BeastMode-0.9.5.zip",
+   "size": 537964,
+   "sha256": "a0a7fa58b94721a29a1aa2e8722371f06aef7f34c0845cf0fe4f84275a845143",
    "changes": [
+    {
+     "v": "0.9.5",
+     "d": "24/12/2026",
+     "fr": [
+      "Précaution : l'addon ne réécrit plus la liste des commandes du jeu. La réécrire pouvait faire refuser au jeu des commandes protégées comme /reload ou /logout."
+     ],
+     "en": [
+      "Precaution: the addon no longer rewrites the game's command list. Rewriting it could make the game refuse protected commands such as /reload or /logout."
+     ]
+    },
     {
      "v": "0.9.4",
      "d": "23/12/2026",
@@ -2125,17 +2247,27 @@
     "StickyFingers"
    ],
    "name": "Sticky Fingers",
-   "version": "0.5.0",
+   "version": "0.5.1",
    "icon": "stickyfingers.png",
    "tagfr": "Voleur · BÊTA",
    "tagen": "Rogue · BETA",
    "col": "#FFE66B",
    "fr": "Besoin de retours · Le vol à la tire devient un métier : contrats et curiosités.",
    "en": "Feedback wanted · Pickpocketing becomes a trade: contracts and curios.",
-   "file": "StickyFingers-0.5.0.zip",
-   "size": 1710907,
-   "sha256": "a1c0df969d77aff4283dfee588105d8f013c388350b013d3263a807f5e28f69c",
+   "file": "StickyFingers-0.5.1.zip",
+   "size": 1711170,
+   "sha256": "18b2e7129378638869170d1f6b77cbae63ca5b4b0c9d660396e54f2ee7ffa89f",
    "changes": [
+    {
+     "v": "0.5.1",
+     "d": "24/12/2026",
+     "fr": [
+      "Précaution : l'addon ne réécrit plus la liste des commandes du jeu. La réécrire pouvait faire refuser au jeu des commandes protégées comme /reload ou /logout."
+     ],
+     "en": [
+      "Precaution: the addon no longer rewrites the game's command list. Rewriting it could make the game refuse protected commands such as /reload or /logout."
+     ]
+    },
     {
      "v": "0.5.0",
      "d": "24/12/2026",
@@ -2236,17 +2368,27 @@
     "FelPact"
    ],
    "name": "Fel Pact",
-   "version": "0.2.0",
+   "version": "0.2.1",
    "icon": "felpact.png",
    "tagfr": "Démoniste · BÊTA",
    "tagen": "Warlock · BETA",
    "col": "#C4A0FF",
    "fr": "Besoin de retours · Le grimoire vivant du démoniste : démons, âmes et pactes.",
    "en": "Feedback wanted · The warlock's living grimoire: demons, souls and pacts.",
-   "file": "FelPact-0.2.0.zip",
-   "size": 1613366,
-   "sha256": "5d502c9565e64b444d98ea1ad519ed4b310cc6349f8b7d7c302159d797e1dbda",
+   "file": "FelPact-0.2.1.zip",
+   "size": 1613641,
+   "sha256": "4e72b80bd34523db987b0b3cb8502f62df14acf89b2b7a6e2a72245d71a7faf8",
    "changes": [
+    {
+     "v": "0.2.1",
+     "d": "24/12/2026",
+     "fr": [
+      "Précaution : l'addon ne réécrit plus la liste des commandes du jeu. La réécrire pouvait faire refuser au jeu des commandes protégées comme /reload ou /logout."
+     ],
+     "en": [
+      "Precaution: the addon no longer rewrites the game's command list. Rewriting it could make the game refuse protected commands such as /reload or /logout."
+     ]
+    },
     {
      "v": "0.2.0",
      "d": "24/12/2026",
