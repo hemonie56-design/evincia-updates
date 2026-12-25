@@ -2745,6 +2745,41 @@
      ]
     }
    ]
+  },
+  {
+   "folder": "Firsthand",
+   "folders": [
+    "Firsthand"
+   ],
+   "name": "Firsthand",
+   "version": "0.1.0",
+   "icon": "firsthand.png",
+   "tagfr": "Première personne · BÊTA",
+   "tagen": "First person · BETA",
+   "col": "#B48CFF",
+   "fr": "Besoin de retours · Vois par les yeux de ton personnage : ses vrais bras, son arme, sa magie.",
+   "en": "Feedback wanted · See through your character's eyes: real arms, weapon and magic.",
+   "file": "Firsthand-0.1.0.zip",
+   "size": 95784,
+   "sha256": "d7c31be6afdf9768601e24e381aefb28b3dd404b74d6f104e0b144ce2b64ab61",
+   "changes": [
+    {
+     "v": "0.1.0",
+     "d": "25/12/2026",
+     "fr": [
+      "Première version d'essai. Zoome à fond (ou tape /firsthand) : tu vois par les yeux de ton personnage, avec ses vrais bras, ses gants et l'arme équipée.",
+      "Animations du jeu selon ce que tu fais : marche, course, garde, coups d'arme, incantations, sorts canalisés, tirs.",
+      "Magie dans les mains pendant les sorts : feu, givre, arcanes, ombre, sacré, nature, foudre, vie, lune. Traînée des coups d'arme.",
+      "« Placer les yeux » dans /firsthand options règle la vue, gardée pour chaque race."
+     ],
+     "en": [
+      "First test version. Scroll all the way in (or type /firsthand): you see through your character's eyes, with their real arms, gloves and equipped weapon.",
+      "Game animations that follow what you do: walking, running, guard, weapon swings, casting, channelling, shooting.",
+      "Magic in your hands while casting: fire, frost, arcane, shadow, holy, nature, lightning, life, moon. Weapon swing trails.",
+      "\"Place the eyes\" in /firsthand options adjusts the view, kept for each race."
+     ]
+    }
+   ]
   }
  ],
  "obsolete": [
