@@ -989,17 +989,33 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.20.1",
+   "version": "4.21.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.20.1.zip",
-   "size": 1659003,
-   "sha256": "6c6ddcfe6f96c23a5141c75c29aa30eacaa773eb6f660bbaf1ceaffe408e29e0",
+   "file": "FarmCoach-4.21.0.zip",
+   "size": 1663221,
+   "sha256": "9ae2756ca602195c367dae6589841be61c50b473a090d0043e88fda5e4b290cc",
    "changes": [
+    {
+     "v": "4.21.0",
+     "d": "25/12/2026",
+     "fr": [
+      "Métiers : nouveau bouton « Composants à l'HV » sous la recette choisie. Il prépare la liste de ce qui te manque et cherche le premier composant à l'hôtel des ventes. Aussi par clic droit sur une ligne du panneau « ce qui rapporte » et de l'onglet Métiers.",
+      "Courses : la liste d'une recette montre ce que tu as, ce qui manque et ce que ça coûte. Clique un composant pour le chercher, ou « Composant suivant » pour enchaîner. Choisis combien en fabriquer avec - et +.",
+      "Les composants vendus par un marchand sont signalés, et les achats encore dans ton courrier sont comptés.",
+      "Si l'HV est fermé, la liste s'ouvre toute seule à ta prochaine visite. Le bouton se coupe dans /fc options > Métiers."
+     ],
+     "en": [
+      "Crafts: new \"Materials at the AH\" button under the selected recipe. It prepares the list of what you are missing and looks up the first material at the auction house. Also with a right-click on a row of the \"worth crafting\" panel and of the Crafts tab.",
+      "Shopping: a recipe's list shows what you have, what is missing and what it costs. Click a material to look it up, or \"Next material\" to go on. Choose how many to craft with - and +.",
+      "Materials sold by a vendor are flagged, and purchases still in your mail are counted.",
+      "If the AH is closed, the list opens on your next visit. The button can be turned off in /fc options > Crafts."
+     ]
+    },
     {
      "v": "4.20.1",
      "d": "24/12/2026",
