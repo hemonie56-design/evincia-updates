@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.93.2",
+   "version": "0.93.3",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.93.2.zip",
-   "size": 2873353,
-   "sha256": "a3cd5cf82056a7869c7d5dca359d3e3eae0f59b37108995fd4219851148b8b7a",
+   "file": "EvinciaUI-0.93.3.zip",
+   "size": 2874083,
+   "sha256": "33479ceefd96450747024cd39e4bea195b7dfbe20e33b691880b1d0b05c85ecf",
    "changes": [
+    {
+     "v": "0.93.3",
+     "d": "25/12/2026",
+     "fr": [
+      "Écrans très définis (MacBook, 4K) : à la première installation, les barres d'action, la minimap, l'infobulle et les barres des monstres restaient à 80 % de leur taille, et « Ajuster à mon écran » ne les faisait pas regrossir. L'ajustement remet maintenant tout à la bonne taille, tout de suite.",
+      "L'assistant d'installation prend la taille conseillée pour ton écran : il n'est plus minuscule sur un écran très défini.",
+      "« Garder 100 % » dans l'assistant applique aussi la taille tout de suite."
+     ],
+     "en": [
+      "High-resolution screens (MacBook, 4K): on a first install the action bars, minimap, tooltip and nameplates stayed at 80% of their size, and \"Fit to my screen\" did not bring them back. Fitting now resizes everything at once.",
+      "The setup assistant uses the size suggested for your screen: it is no longer tiny on a high-resolution screen.",
+      "\"Keep 100%\" in the assistant also applies the size right away."
+     ]
+    },
     {
      "v": "0.93.2",
      "d": "24/12/2026",
