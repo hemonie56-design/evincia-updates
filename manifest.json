@@ -989,17 +989,43 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "4.21.0",
+   "version": "5.0.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-4.21.0.zip",
-   "size": 1663221,
-   "sha256": "9ae2756ca602195c367dae6589841be61c50b473a090d0043e88fda5e4b290cc",
+   "file": "FarmCoach-5.0.0.zip",
+   "size": 1736616,
+   "sha256": "a5cac9185dad60cb9cc18283802ce95d27ad08d6b7a5c3e0a6d75f96e463a972",
    "changes": [
+    {
+     "v": "5.0.0",
+     "d": "25/12/2026",
+     "fr": [
+      "Boucle de récolte (/fc boucle) : coche les herbes et les filons que tu veux, Farm Coach calcule un tour court entre leurs points d'apparition. Une flèche te mène d'arrêt en arrêt, le tracé est sur la carte du monde, la minicarte et le radar de farm. Un arrêt récolté est sauté le temps que ça repousse.",
+      "Les emplacements de toutes les herbes et de tous les filons sont fournis (24 000 points, données QuestieDB). La fenêtre classe aussi les zones selon tes métiers, ton niveau et les prix de l'HV. Temps par tour et record gardés.",
+      "Affaires : les objets vendus sous leur prix habituel, avec une note de confiance sur 100, et ceux qui valent plus cher dans l'autre hôtel des ventes (Blackwater ou ta faction).",
+      "HV Blackwater (Baie-du-Butin, Gadgetzan, Long-Guet) : ses prix sont gardés à part et sa commission de 15 % est comptée. Avant, ils se mélangeaient à ceux de ta faction.",
+      "Nouvel onglet « Bilan » : tes vraies ventes, tes achats et ce qui est revenu sans preneur, lus dans les courriers de l'HV. Le panneau « Vendre » dit combien tu en as déjà vendu, et à quel prix.",
+      "Métiers : une annonce isolée hors de prix ne fait plus passer une recette en tête ; elle est marquée « prix à vérifier » et passe à la fin. Le bouton « Vérifier » cherche le prix exact des 25 premières.",
+      "Métiers : « Monter le métier » classe tes recettes par coût d'un point de compétence. Dans la fenêtre de métier et dans l'onglet Métiers.",
+      "Composants : si tu sais fabriquer un composant pour moins cher que l'HV (un rouleau à partir d'étoffe), le coût en tient compte. Dans la liste, un clic droit le remplace par ses propres composants.",
+      "Rien n'est acheté, vendu ni fabriqué tout seul."
+     ],
+     "en": [
+      "Gathering loop (/fc loop): tick the herbs and veins you want, Farm Coach works out a short tour between their spawn spots. An arrow takes you from stop to stop, and the path is on the world map, the minimap and the farm radar. A gathered stop is skipped while it grows back.",
+      "The spots of all herbs and veins are included (24,000 spots, QuestieDB data). The window also ranks zones by your professions, your level and AH prices. Lap times and records are kept.",
+      "Deals: items listed below their usual price, with a trust score out of 100, and items worth more at the other auction house (Blackwater or your faction's).",
+      "Blackwater AH (Booty Bay, Gadgetzan, Everlook): its prices are kept separate and its 15% cut is counted. They used to be mixed with your faction's.",
+      "New \"Ledger\" tab: your real sales, purchases and unsold returns, read from AH mail. The \"Sell\" panel tells you how many you have already sold, and at what price.",
+      "Crafts: a lone overpriced listing no longer puts a recipe on top; it is marked \"price to check\" and moved to the end. The \"Check\" button looks up the exact price of the first 25.",
+      "Crafts: \"Level it up\" ranks your recipes by the cost of one skill point. In the profession window and in the Crafts tab.",
+      "Materials: if you can craft a material for less than the AH (a bolt from cloth), the cost takes it into account. In the list, a right-click swaps it for its own materials.",
+      "Nothing is bought, sold or crafted on its own."
+     ]
+    },
     {
      "v": "4.21.0",
      "d": "25/12/2026",
