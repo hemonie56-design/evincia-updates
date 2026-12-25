@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.93.3",
+   "version": "0.94.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.93.3.zip",
-   "size": 2874083,
-   "sha256": "33479ceefd96450747024cd39e4bea195b7dfbe20e33b691880b1d0b05c85ecf",
+   "file": "EvinciaUI-0.94.0.zip",
+   "size": 2875541,
+   "sha256": "b5fb3649dc596997a3b3a98f9693b7b83e1aa21f96b6f4c6c62436f38395d51f",
    "changes": [
+    {
+     "v": "0.94.0",
+     "d": "25/12/2026",
+     "fr": [
+      "MacBook à encoche : la barre d'infos peut laisser un vide au milieu de l'écran, là où se trouve la caméra, et ranger ses éléments de part et d'autre. À activer dans /eui > Barre d'infos, ou en tapant « /eui encoche ». Désactivé par défaut.",
+      "« /eui encoche » affiche aussi le réglage d'encoche du jeu quand il existe."
+     ],
+     "en": [
+      "Notched MacBook: the info bar can leave a gap in the middle of the screen, where the camera sits, and place its items on either side. Turn it on in /eui > Info bar, or type \"/eui notch\". Off by default.",
+      "\"/eui notch\" also shows the game's notch setting when there is one."
+     ]
+    },
     {
      "v": "0.93.3",
      "d": "25/12/2026",
