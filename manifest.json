@@ -6,17 +6,37 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.96.0",
+   "version": "0.97.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.96.0.zip",
-   "size": 3199083,
-   "sha256": "0a1831a7ba0aa12c1283301d6667c9c015f7cdc89f3d64df843aeef851000879",
+   "file": "EvinciaUI-0.97.0.zip",
+   "size": 3217361,
+   "sha256": "72cc2a617464b0dca062dc72ab3da3c07ccbc4e06b08aceb147f8a09e695e6a7",
    "changes": [
+    {
+     "v": "0.97.0",
+     "d": "26/12/2026",
+     "fr": [
+      "Un sort redevient prêt : son bouton éclate de lumière, avec la couleur et la matière de sa magie (braises, givre, ombre, feuilles, éclairs). Pour les recharges de 5 secondes et plus, durée réglable.",
+      "Un sort se déclenche (Fulgurance, Riposte, Exécution, Transe de l'ombre…) : un cadre de lumière et deux étincelles courent autour du bouton et de la pastille tant que le sort est disponible.",
+      "Nouveaux déclenchements suivis : Rafale (guerrier et chaman) et l'enchantement d'arme Croisé, sans son.",
+      "Barre de priorité : le premier sort à lancer porte la lumière de sa magie.",
+      "Le liquide animé arrive sur les cartes du groupe (pas en raid) et sur la barre d'énergie, de rage et de mana au centre.",
+      "Tout se règle ou se coupe dans les options, avec une version discrète et un bouton d'essai."
+     ],
+     "en": [
+      "A spell is ready again: its button bursts with light, in the colour and matter of its magic (embers, frost, shadow, leaves, lightning). For cooldowns of 5 seconds and more, adjustable.",
+      "A spell procs (Overpower, Riposte, Execute, Shadow Trance...): a frame of light and two sparks run around the button and the badge for as long as the spell is available.",
+      "New procs tracked: Flurry (warrior and shaman) and the Crusader weapon enchant, without sound.",
+      "Priority bar: the first spell to cast wears the light of its magic.",
+      "The animated liquid comes to party cards (not in raid) and to the energy, rage and mana bar in the centre.",
+      "Everything can be tuned or turned off in the options, with a subtle version and a test button."
+     ]
+    },
     {
      "v": "0.96.0",
      "d": "26/12/2026",
@@ -1043,17 +1063,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "5.0.0",
+   "version": "5.1.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-5.0.0.zip",
-   "size": 1736616,
-   "sha256": "a5cac9185dad60cb9cc18283802ce95d27ad08d6b7a5c3e0a6d75f96e463a972",
+   "file": "FarmCoach-5.1.0.zip",
+   "size": 1751627,
+   "sha256": "4cb082f997474ff052b834583b1d6ed3cf7b5b93cb9fd6777618b2b589145450",
    "changes": [
+    {
+     "v": "5.1.0",
+     "d": "26/12/2026",
+     "fr": [
+      "Pluie d'or : quand tu ramasses un butin de valeur, des pièces jaillissent derrière l'annonce « Beau butin ». Plus il vaut cher, plus il en tombe. À couper dans les options, avec un bouton d'essai."
+     ],
+     "en": [
+      "Gold rain: when you loot something valuable, coins burst out behind the \"Nice drop\" alert. The more it is worth, the more coins fall. Can be turned off in the options, with a test button."
+     ]
+    },
     {
      "v": "5.0.0",
      "d": "25/12/2026",
