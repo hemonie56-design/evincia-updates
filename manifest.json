@@ -990,19 +990,19 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.31.0",
+   "version": "2.31.1",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.31.0.zip",
-   "size": 2393143,
-   "sha256": "693998e23cfce20e433ccf3351b6330ff820f88e3020b1ce3888839bf54881b9",
+   "file": "DuoQuest-2.31.1.zip",
+   "size": 2394004,
+   "sha256": "e68c4c71cd94de5c25f154dd5670f445a4e52fe5a6286cccbe6c961cfcc3bcd8",
    "changes": [
     {
-     "v": "2.31.0",
+     "v": "2.31.1",
      "d": "26/12/2026",
      "fr": [
       "Plan de route refait. L'ordre des arrêts et l'endroit de chaque objectif sont maintenant choisis ensemble. Avant, l'endroit était fixé d'abord et l'ordre ensuite, d'où des allers-retours. Le calcul est aussi plus rapide.",
