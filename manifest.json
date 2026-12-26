@@ -990,17 +990,35 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.31.1",
+   "version": "2.31.2",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.31.1.zip",
-   "size": 2394004,
-   "sha256": "e68c4c71cd94de5c25f154dd5670f445a4e52fe5a6286cccbe6c961cfcc3bcd8",
+   "file": "DuoQuest-2.31.2.zip",
+   "size": 2395552,
+   "sha256": "a4ba1d4ea11bf2c5743d38b88dd4762427130b2562b3f62114506a98ef6d5a6b",
    "changes": [
+    {
+     "v": "2.31.2",
+     "d": "26/12/2026",
+     "fr": [
+      "Plan de route vérifié dans 49 zones, pour les deux factions et tous les niveaux, avec un joueur simulé qui suit la flèche. Les défauts trouvés sont corrigés ci-dessous.",
+      "Le plan finit la zone avant de partir : les quêtes de plusieurs endroits sont jugées ensemble. Avant, il pouvait t'envoyer dans une autre zone alors qu'il restait des quêtes à ton niveau sur place.",
+      "Plus de plan vide quand il reste des quêtes à prendre. Celles qui se passent ailleurs (livraisons, objectifs dans une autre zone) sont proposées en dernier, quand il n'y a plus rien d'autre à faire.",
+      "À partir du niveau 10, les quêtes à prendre peuvent avoir des monstres deux niveaux au-dessus de toi, avec un détour plus court. Avant le niveau 10, un seul niveau.",
+      "Élites : une quête élite trop haute n'est plus proposée faute de mieux, et « élite » est indiqué dans la liste des quêtes mises de côté."
+     ],
+     "en": [
+      "Route plan checked in 49 zones, for both factions and all levels, with a simulated player following the arrow. The problems found are fixed below.",
+      "The plan finishes the zone before leaving: quests from several places are judged together. It could send you to another zone while quests at your level were still available here.",
+      "No more empty plan while there are quests to pick up. Those that take place elsewhere (deliveries, objectives in another zone) are suggested last, when nothing else is left.",
+      "From level 10, quests to pick up can have mobs two levels above you, with a shorter detour. Below level 10, one level only.",
+      "Elites: an elite quest that is too high is no longer suggested as a last resort, and \"elite\" is shown in the list of quests set aside."
+     ]
+    },
     {
      "v": "2.31.1",
      "d": "26/12/2026",
