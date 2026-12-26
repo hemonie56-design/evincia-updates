@@ -6,17 +6,33 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.94.0",
+   "version": "0.95.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.94.0.zip",
-   "size": 2875541,
-   "sha256": "b5fb3649dc596997a3b3a98f9693b7b83e1aa21f96b6f4c6c62436f38395d51f",
+   "file": "EvinciaUI-0.95.0.zip",
+   "size": 2913657,
+   "sha256": "88a48523902d8e63011049f6921d8ff3342a043085d0558a5030de530dc9ec77",
    "changes": [
+    {
+     "v": "0.95.0",
+     "d": "26/12/2026",
+     "fr": [
+      "Barre d'incantation : des effets selon la magie du sort. Braises, flocons, volutes d'ombre, feuilles, éclairs, étincelles et runes, avec une pointe lumineuse, un éclat quand le sort part et des débris rouges s'il est interrompu. Pour toi et pour ta cible.",
+      "La barre prend la couleur de la magie. Réglages dans /eui > Combat : effets complets, discrets ou aucun, couleur, et un bouton pour les voir sans rien lancer.",
+      "Corrigé : « Icône du sort », « Temps restant » et « Incantation liquide » s'appliquent tout de suite.",
+      "Corrigé : un sort réussi un peu en avance ne s'affiche plus « Interrompu »."
+     ],
+     "en": [
+      "Cast bar: effects that follow the spell's magic. Embers, snowflakes, shadow wisps, leaves, lightning, sparks and runes, with a glowing tip, a burst when the spell goes off and red debris when it is interrupted. For you and your target.",
+      "The bar takes the color of the magic. Settings in /eui > Combat: full, subtle or no effects, color, and a button to preview them without casting.",
+      "Fixed: \"Spell icon\", \"Time left\" and \"Liquid cast bar\" now apply right away.",
+      "Fixed: a spell that lands slightly early no longer shows \"Interrupted\"."
+     ]
+    },
     {
      "v": "0.94.0",
      "d": "25/12/2026",
