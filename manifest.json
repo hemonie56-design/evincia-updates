@@ -6,17 +6,35 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.98.2",
+   "version": "0.99.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.98.2.zip",
-   "size": 3252332,
-   "sha256": "4aee3f3794f7fec241df341b2791c343a5c4532ca20330e8514a16d044b9274f",
+   "file": "EvinciaUI-0.99.0.zip",
+   "size": 3253716,
+   "sha256": "c1500fdc06c995fafa1559a3d1733e4e577d3ebb5eadfda47d59f9c7681dcbc1",
    "changes": [
+    {
+     "v": "0.99.0",
+     "d": "26/12/2026",
+     "fr": [
+      "Première installation : les barres de vie des monstres sont allumées d'office. Les modèles « Tank » et « Dégâts » les allument aussi (avant, ils les réglaient sans les allumer). Une installation existante garde ses réglages.",
+      "Première installation : plus d'icônes grises pour les consommables que tu n'as pas, et le compteur de dégâts s'affiche en combat ou en groupe (nouveau choix dans Options > Compteur de dégâts).",
+      "Quand tu te cibles toi-même, la barre d'incantation de la cible et la « cible de la cible » ne répètent plus ce que ton cadre montre déjà.",
+      "Niveau d'un personnage ami en blanc : la couleur de danger est gardée pour ce que tu peux attaquer.",
+      "Visite guidée mise à jour."
+     ],
+     "en": [
+      "First install: mob health bars are on from the start. The \"Tank\" and \"Damage\" presets turn them on too (before, they tuned them without turning them on). An existing install keeps its settings.",
+      "First install: no more grey icons for consumables you do not have, and the damage meter shows in combat or in a group (new choice in Options > Damage meter).",
+      "When you target yourself, the target cast bar and the target of target no longer repeat what your own frame already shows.",
+      "Level of a friendly character in white: the danger colour is kept for what you can attack.",
+      "Guided tour updated."
+     ]
+    },
     {
      "v": "0.98.2",
      "d": "26/12/2026",
