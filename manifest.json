@@ -6,17 +6,39 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.0",
+   "version": "0.99.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.0.zip",
-   "size": 3253716,
-   "sha256": "c1500fdc06c995fafa1559a3d1733e4e577d3ebb5eadfda47d59f9c7681dcbc1",
+   "file": "EvinciaUI-0.99.1.zip",
+   "size": 3259070,
+   "sha256": "0206d3f3b31158920baeebf829fed66ad4bec83898b28bddf1659127f64ec07e",
    "changes": [
+    {
+     "v": "0.99.1",
+     "d": "26/12/2026",
+     "fr": [
+      "Cadre du focus : une deuxième cible à surveiller, avec sa vie, tes affaiblissements et son incantation. Maj + clic sur ta cible pour la choisir, Maj + clic sur le focus pour l'effacer (ou /focus). Déplaçable avec /eui bouger.",
+      "Cadres de boss au style de l'interface, avec leurs incantations et tes affaiblissements.",
+      "Incantations de la cible, du focus et des boss : un voile gris couvre celles qui ne peuvent pas être interrompues.",
+      "Cartes de groupe et de raid : ce que tu peux dissiper et les autres affaiblissements s'affichent maintenant pendant le combat. Le jeu interdit aux addons de les lire à ce moment-là : c'est lui qui les dessine sur nos cartes.",
+      "Druide : ton mana reste visible sous ton cadre, en ours et en félin.",
+      "Marques de raid (crâne, croix…) sur la cible, le focus, les boss et les cartes de groupe.",
+      "Focus, boss et mana du druide se désactivent dans Options > Joueur et cible."
+     ],
+     "en": [
+      "Focus frame: a second target to watch, with its health, your debuffs and its cast. Shift + click your target to set it, Shift + click the focus to clear it (or /focus). Movable with /eui move.",
+      "Boss frames in the interface style, with their casts and your debuffs.",
+      "Target, focus and boss casts: a grey veil covers those that cannot be interrupted.",
+      "Party and raid cards: what you can dispel and the other debuffs now show during combat. The game forbids addons from reading them then: it draws them itself on our cards.",
+      "Druid: your mana stays visible under your frame, in bear and cat form.",
+      "Raid markers (skull, cross…) on the target, the focus, the bosses and the party cards.",
+      "Focus, bosses and druid mana can be turned off in Options > Player and target."
+     ]
+    },
     {
      "v": "0.99.0",
      "d": "26/12/2026",
