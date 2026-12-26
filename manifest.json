@@ -2661,7 +2661,9 @@
  "obsolete": [
   "Bivouac",
   "BonnePeche",
-  "FilRouge"
+  "FilRouge",
+  "RedThread",
+  "Firsthand"
  ],
  "updater": {
   "version": "2.3.2",
