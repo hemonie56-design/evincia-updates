@@ -6,17 +6,33 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.97.1",
+   "version": "0.98.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.97.1.zip",
-   "size": 3217767,
-   "sha256": "db7c4f40b734912e2450c95c49b082172197a420af2f59f5c473b60a9b0bea26",
+   "file": "EvinciaUI-0.98.0.zip",
+   "size": 3251342,
+   "sha256": "f89fd82f0486f670f8882fe7268936dec5e4db2e573afe2696694456c60e3f82",
    "changes": [
+    {
+     "v": "0.98.0",
+     "d": "26/12/2026",
+     "fr": [
+      "Barre de récolte animée. Minage : une pioche frappe en rythme, la roche vole et la barre se fissure. Cueillette : des fleurs éclosent le long de la barre et leurs pétales s'envolent.",
+      "Dépeçage : un couteau entaille, le poil vole et le cuir se recoud derrière la lame. Pêche : un bouchon flotte au bout de la barre, avec des bulles et une gerbe d'eau à la fin.",
+      "À couper dans les options de la barre d'incantation, avec un bouton pour voir les quatre.",
+      "Lueur des filons, des coffres et des objets de quête : plus de cercle coloré qui clignote au pied de l'objet."
+     ],
+     "en": [
+      "Animated gathering bar. Mining: a pickaxe strikes in rhythm, rock flies and the bar cracks. Herb gathering: flowers bloom along the bar and their petals fly away.",
+      "Skinning: a knife slashes, fur flies and the leather is stitched up behind the blade. Fishing: a bobber floats at the end of the bar, with bubbles and a splash at the end.",
+      "Can be turned off in the cast bar options, with a button to see all four.",
+      "Glow of ore veins, chests and quest objects: no more coloured circle blinking at the foot of the object."
+     ]
+    },
     {
      "v": "0.97.1",
      "d": "26/12/2026",
@@ -1878,17 +1894,33 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.15.2",
+   "version": "0.16.0",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.15.2.zip",
-   "size": 1025199,
-   "sha256": "04c5b97652e79827ec85246acdd6a8d4d1a72d95eea9b0daa55c37ea5d57a656",
+   "file": "ScenicRoute-0.16.0.zip",
+   "size": 1027667,
+   "sha256": "2fa1c9edd477f111d5df37c6f4954221198e8df30abfd3bd2ef6fc734d156be3",
    "changes": [
+    {
+     "v": "0.16.0",
+     "d": "26/12/2026",
+     "fr": [
+      "Caméra à l'épaule en combat, refaite : elle se rapproche, se décale franchement et cadre plus bas pour voir devant toi. Le décalage suit la molette.",
+      "Nouveaux réglages (onglet Moments) : distance, décalage, épaule gauche ou droite, cadrage bas, caméra tournée vers la cible, épaule aussi hors combat, et un bouton pour essayer.",
+      "La caméra revient exactement à ta distance après un combat ou un dialogue. Elle finissait un peu plus près à chaque fois.",
+      "Réglages : un texte trop long passe à la ligne au lieu de sortir de la fenêtre."
+     ],
+     "en": [
+      "Over-the-shoulder combat camera, rebuilt: it moves in, shifts clearly to the side and frames lower so you see ahead. The shift follows the mouse wheel.",
+      "New settings (Moments tab): distance, shift, left or right shoulder, low framing, camera turned towards the target, shoulder view out of combat too, and a button to try it.",
+      "The camera returns exactly to your distance after a fight or a dialogue. It ended up slightly closer each time.",
+      "Settings: a text that is too long wraps instead of leaving the window."
+     ]
+    },
     {
      "v": "0.15.2",
      "d": "24/12/2026",
