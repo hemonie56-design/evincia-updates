@@ -547,17 +547,27 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.6.2",
+   "version": "2.6.3",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.6.2.zip",
-   "size": 584197,
-   "sha256": "4b6836e483670c439e29f71999c33de0dce9ca5dade4cc321dd3e7549472b1c1",
+   "file": "Evincia-2.6.3.zip",
+   "size": 596158,
+   "sha256": "5bd9d7eafe4655edbe0e780ad9386822b513affbb5799dbd485f855c3a5e6841",
    "changes": [
+    {
+     "v": "2.6.3",
+     "d": "26/12/2026",
+     "fr": [
+      "Firsthand (la première personne) apparaît dans la fenêtre de la famille."
+     ],
+     "en": [
+      "Firsthand (first person) now shows in the family window."
+     ]
+    },
     {
      "v": "2.6.2",
      "d": "24/12/2026",
@@ -2752,17 +2762,27 @@
     "Firsthand"
    ],
    "name": "Firsthand",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "icon": "firsthand.png",
    "tagfr": "Première personne · BÊTA",
    "tagen": "First person · BETA",
    "col": "#B48CFF",
    "fr": "Besoin de retours · Vois par les yeux de ton personnage : ses vrais bras, son arme, sa magie.",
    "en": "Feedback wanted · See through your character's eyes: real arms, weapon and magic.",
-   "file": "Firsthand-0.1.0.zip",
-   "size": 95784,
-   "sha256": "d7c31be6afdf9768601e24e381aefb28b3dd404b74d6f104e0b144ce2b64ab61",
+   "file": "Firsthand-0.1.1.zip",
+   "size": 96195,
+   "sha256": "ada6b6ea96424df9e242825560a0d2263ffdcd06e02fb376d3a2d48dc001fbf3",
    "changes": [
+    {
+     "v": "0.1.1",
+     "d": "26/12/2026",
+     "fr": [
+      "/firsthand ouvre la vue même si le jeu ne dit pas que la caméra est arrivée au plus près. La détection du zoom à fond est moins stricte."
+     ],
+     "en": [
+      "/firsthand opens the view even if the game does not report the camera as fully zoomed in. Detecting the full zoom is less strict."
+     ]
+    },
     {
      "v": "0.1.0",
      "d": "25/12/2026",
