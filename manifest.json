@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.4",
+   "version": "0.99.5",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.4.zip",
-   "size": 3302886,
-   "sha256": "605063be4cb5ca9db055d5939e0d633a946a6e55a7c43fb5174208f063d972dd",
+   "file": "EvinciaUI-0.99.5.zip",
+   "size": 3304251,
+   "sha256": "7b7ed2a64bda72801deae8c14df19261f5a0eed455268bef4bb9af8f6f104c60",
    "changes": [
+    {
+     "v": "0.99.5",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : les boutons affichés suivent la manette branchée (Xbox, Steam Deck, PlayStation, Nintendo) et changent tout seuls si tu en changes. Une même place fait toujours la même action.",
+      "Page « Manette » : on peut choisir les boutons à afficher, si la manette se fait passer pour une autre (Steam, DS4Windows)."
+     ],
+     "en": [
+      "Gamepad: the buttons shown follow the connected gamepad (Xbox, Steam Deck, PlayStation, Nintendo) and change by themselves if you switch. The same spot always does the same thing.",
+      "\"Gamepad\" page: you can choose which buttons to show, if the gamepad poses as another one (Steam, DS4Windows)."
+     ]
+    },
     {
      "v": "0.99.4",
      "d": "26/12/2026",
@@ -729,17 +741,27 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.6.6",
+   "version": "2.6.7",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.6.6.zip",
-   "size": 601525,
-   "sha256": "49d11a4f1a21b28b0b3dceabe5545a88c67cece3052039eb0f6a61a68f9e718d",
+   "file": "Evincia-2.6.7.zip",
+   "size": 602563,
+   "sha256": "3f9b9b4682eadded962ac195d3a2e6c92dfd278db18f1bca5e8f5868042d844f",
    "changes": [
+    {
+     "v": "2.6.7",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : les boutons affichés suivent la manette branchée (Xbox, Steam Deck, PlayStation, Nintendo) et changent tout seuls si tu en changes. Une même place fait toujours la même action."
+     ],
+     "en": [
+      "Gamepad: the buttons shown follow the connected gamepad (Xbox, Steam Deck, PlayStation, Nintendo) and change by themselves if you switch. The same spot always does the same thing."
+     ]
+    },
     {
      "v": "2.6.6",
      "d": "26/12/2026",
@@ -1251,17 +1273,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "5.1.4",
+   "version": "5.1.5",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-5.1.4.zip",
-   "size": 1761239,
-   "sha256": "e3286d909229558dbe64dfb5dfea1012b0cdc1a376229f2a0519e0dfea1aa5ef",
+   "file": "FarmCoach-5.1.5.zip",
+   "size": 1762282,
+   "sha256": "e0fc40625832239664159913df2d1a6a96dae8c3e2aaaacedfaf99e276009466",
    "changes": [
+    {
+     "v": "5.1.5",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : les boutons affichés suivent la manette branchée (Xbox, Steam Deck, PlayStation, Nintendo) et changent tout seuls si tu en changes. Une même place fait toujours la même action."
+     ],
+     "en": [
+      "Gamepad: the buttons shown follow the connected gamepad (Xbox, Steam Deck, PlayStation, Nintendo) and change by themselves if you switch. The same spot always does the same thing."
+     ]
+    },
     {
      "v": "5.1.4",
      "d": "26/12/2026",
