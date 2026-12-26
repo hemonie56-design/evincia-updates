@@ -6,17 +6,33 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.1",
+   "version": "0.99.2",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.1.zip",
-   "size": 3259070,
-   "sha256": "0206d3f3b31158920baeebf829fed66ad4bec83898b28bddf1659127f64ec07e",
+   "file": "EvinciaUI-0.99.2.zip",
+   "size": 3267387,
+   "sha256": "3f462097f32e6b2131f37ab6cc9aa47936a104c338c7f2dde8cc99a0006b62d7",
    "changes": [
+    {
+     "v": "0.99.2",
+     "d": "26/12/2026",
+     "fr": [
+      "Barre de priorité : elle est maintenant pré-remplie pour les neuf classes et leurs branches, d'après plusieurs guides de WoW Forever (décembre 2026). Un sort pas encore appris est sauté. Le druide a une liste par forme : félin, ours, et sa branche. Ta liste personnelle n'est pas touchée (/eui prio pour la changer, /eui prio conseil pour la liste conseillée).",
+      "Barre de priorité : elle tient compte des points de combo (une technique de finition attend 4 points) et des effets sur toi (sceaux, Débiter, Bouclier de foudre), même en changeant de cible.",
+      "Rythme des coups d'arme : une barre fine sous la barre d'énergie, qui se remplit jusqu'à ton prochain coup automatique. Deux armes, tir automatique et baguette compris. Allumée d'office pour le guerrier, le paladin, le voleur, le chasseur, le chaman et le druide ; visible seulement en combat. Options > Combat.",
+      "Butin de groupe : la fenêtre « Besoin / Cupidité » prend le style de l'interface et montre ce que l'objet t'apporterait. Elle se déplace avec l'éditeur."
+     ],
+     "en": [
+      "Priority bar: now pre-filled for all nine classes and their specs, from several WoW Forever guides (December 2026). A spell you have not learned yet is skipped. Druids get one list per form: cat, bear, and their spec. Your own list is left alone (/eui prio to change it, /eui prio reset for the suggested list).",
+      "Priority bar: it takes combo points into account (a finisher waits for 4 points) and effects on you (seals, Slice and Dice, Lightning Shield), even when you change target.",
+      "Weapon swing timer: a thin bar under the energy bar, filling until your next auto attack. Dual wield, auto shot and wands included. On by default for warriors, paladins, rogues, hunters, shamans and druids; only visible in combat. Options > Combat.",
+      "Group loot: the \"Need / Greed\" window takes the interface style and shows what the item would bring you. It moves with the editor."
+     ]
+    },
     {
      "v": "0.99.1",
      "d": "26/12/2026",
