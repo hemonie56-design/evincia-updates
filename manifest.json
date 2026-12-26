@@ -6,17 +6,35 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.95.0",
+   "version": "0.96.0",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.95.0.zip",
-   "size": 2913657,
-   "sha256": "88a48523902d8e63011049f6921d8ff3342a043085d0558a5030de530dc9ec77",
+   "file": "EvinciaUI-0.96.0.zip",
+   "size": 3199083,
+   "sha256": "0a1831a7ba0aa12c1283301d6667c9c015f7cdc89f3d64df843aeef851000879",
    "changes": [
+    {
+     "v": "0.96.0",
+     "d": "26/12/2026",
+     "fr": [
+      "Le liquide des barres est refait à neuf : un vrai fluide qui tourbillonne et se transforme, un bord découpé par des vagues et arrondi, du volume et un reflet de verre. Pour la vie, le mana et la barre d'incantation.",
+      "Un coup ou un soin secoue le liquide : les vagues grossissent, le courant s'emballe et une onde remonte la barre. Un sort lancé ou interrompu aussi.",
+      "« Vivante », « Sang liquide » et « Liquide aux couleurs » deviennent un seul style, « Liquide animé ». Ta couleur est gardée. Plus de crête en zigzag au bout de la barre.",
+      "Les barres très claires (prêtre) ont un aspect nacré au lieu d'un blanc uni.",
+      "Nouvelles images : quitte le jeu complètement puis relance-le, un /reload ne suffit pas."
+     ],
+     "en": [
+      "The liquid in the bars is rebuilt from scratch: a real fluid that swirls and changes, an edge shaped by waves and rounded, volume and a glass reflection. For health, mana and the cast bar.",
+      "A hit or a heal shakes the liquid: waves grow, the current speeds up and a ripple travels back along the bar. So does a spell going off or being interrupted.",
+      "\"Alive\", \"Liquid blood\" and \"Liquid, coloured\" become one style, \"Animated liquid\". Your colour is kept. No more zigzag crest at the end of the bar.",
+      "Very light bars (priest) look pearly instead of plain white.",
+      "New images: quit the game completely and start it again, a /reload is not enough."
+     ]
+    },
     {
      "v": "0.95.0",
      "d": "26/12/2026",
