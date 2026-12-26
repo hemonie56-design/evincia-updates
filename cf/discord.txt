@@ -1,15 +1,6 @@
-**📦 Update · 24 Dec**
-**Farm Coach 4.20.1**: one click posts an item at the AH · full AH scan · new **Crafts** tab and a panel beside your profession window: what is worth crafting, bags and bank counted · minimap button now outside the ring.
-**Evincia UI 0.93.2**: **bank sorted into categories** · **one layout per spec** · **priority bar**, castable spells blink (pre-filled for priests, /eui prio elsewhere) · mail total fixed.
-**Scenic Route 0.15.2**: gentle NPC camera · optional shoulder camera in combat.
-**All addons**: settings via "/command options" and Esc > Options > AddOns · real settings windows for the class addons.
-Also updated: Adventure Journal, DuoQuest, Tight Lines, Cozy Camp, Tank Radar, Mana Break, Beast Mode, Sticky Fingers, Battle Scars.
-Much of this is brand new: tell us what breaks. On CurseForge (after review) and in the Evincia Updater.
-
-**🇫🇷 Mise à jour · 24 déc.**
-**Farm Coach 4.20.1** : un clic met un objet en vente à l'HV · scan complet · nouvel onglet **Métiers** et un panneau à côté de ta fenêtre de métier : ce qui rapporte à fabriquer, sacs et banque comptés · bouton de minicarte hors de l'anneau.
-**Evincia UI 0.93.2** : **banque rangée par catégories** · **une disposition par spé** · **barre de priorité**, les sorts lançables clignotent (pré-remplie pour le prêtre, /eui prio ailleurs) · total du courrier corrigé.
-**Scenic Route 0.15.2** : caméra douce devant les PNJ · caméra à l'épaule en combat, en option.
-**Tous les addons** : réglages par « /commande options » et Échap > Options > Addons · vraies fenêtres de réglages pour les addons de classe.
-Aussi mis à jour : Carnet d'Aventure, DuoQuest, Tight Lines, Cozy Camp, Tank Radar, Mana Break, Beast Mode, Sticky Fingers, Battle Scars.
-Beaucoup de neuf : dites-nous ce qui casse. Sur CurseForge (après validation) et dans l'Evincia Updater.
+**📦 Update · 26 Dec**
+**Evincia UI 0.98.2**: **animated gathering bars** (pickaxe, flowers, knife, bobber) · **spell effects** on the cast bar, on ready spells and on procs · liquid bars rebuilt · MacBook notch and high-resolution screens.
+**Farm Coach 5.1.3**: **gathering loop** (/fc loop) with every herb and vein spot · radar arrow showing where you are · deals, Blackwater AH prices, sales ledger, recipe materials at the AH · each character sees only its own professions.
+**Scenic Route 0.17.0**: new **combat camera**, pulls back for groups and bosses, slightly over the shoulder (/scenic > Moments).
+**DuoQuest 2.29.7**: drag the green "Turn in" arrow anywhere. **Cozy Camp 0.11.10**: the diamond reminds you to refresh your camp bonus.
+New images: quit the game completely, then restart. On CurseForge (after review) and in the Evincia Updater.

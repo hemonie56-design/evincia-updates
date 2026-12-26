@@ -1,0 +1,6 @@
+**🇫🇷 Mise à jour · 26 déc.**
+**Evincia UI 0.98.2** : **barres de récolte animées** (pioche, fleurs, couteau, bouchon) · **effets de sorts** sur la barre d'incantation, les sorts prêts et les procs · barres liquides refaites · encoche des MacBook et écrans très définis.
+**Farm Coach 5.1.3** : **boucle de récolte** (/fc boucle) avec tous les emplacements d'herbes et de filons · flèche de position sur le radar · affaires, prix de l'HV Blackwater, bilan des ventes, composants d'une recette à l'HV · chaque personnage ne voit que ses métiers.
+**Scenic Route 0.17.0** : nouvelle **caméra de combat**, elle recule face aux groupes et aux boss, un peu à l'épaule (/scenic > Moments).
+**DuoQuest 2.29.7** : la flèche verte « Rendre » se déplace où tu veux. **Cozy Camp 0.11.10** : le losange te rappelle de relancer ton bonus de camp.
+Nouvelles images : ferme complètement le jeu, puis relance-le. Sur CurseForge (après validation) et dans l'Evincia Updater.
