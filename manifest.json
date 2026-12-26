@@ -1894,17 +1894,31 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.16.0",
+   "version": "0.17.0",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.16.0.zip",
-   "size": 1027667,
-   "sha256": "2fa1c9edd477f111d5df37c6f4954221198e8df30abfd3bd2ef6fc734d156be3",
+   "file": "ScenicRoute-0.17.0.zip",
+   "size": 1029361,
+   "sha256": "956e7a958f7f02f5dcb289b3dd5b52074238c587f23193a70902417ef2f3a4ba",
    "changes": [
+    {
+     "v": "0.17.0",
+     "d": "26/12/2026",
+     "fr": [
+      "Caméra de combat, nouveau style par défaut « recul » : elle s'éloigne pour montrer tout le combat, un peu décalée à l'épaule, comme dans les RPG d'action récents.",
+      "Elle recule encore quand d'autres ennemis arrivent, et davantage face à une élite ou un boss, puis se rapproche doucement. En intérieur, elle recule très peu.",
+      "Une molette pendant le combat reprend la main. « Collée à l'épaule » et « ma distance » restent au choix."
+     ],
+     "en": [
+      "Combat camera, new default style \"pull back\": it moves away to show the whole fight, slightly over the shoulder, as in recent action RPGs.",
+      "It moves further back when more enemies join, and more so against an elite or a boss, then comes closer gently. Indoors, it barely moves back.",
+      "Using the mouse wheel during the fight takes over. \"Close to shoulder\" and \"my distance\" remain available."
+     ]
+    },
     {
      "v": "0.16.0",
      "d": "26/12/2026",
