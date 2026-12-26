@@ -1,0 +1,11 @@
+**📦 Update · 26 Dec, evening**
+🎮 **Gamepad support in every addon**: in WoW Forever's gamepad mode, all our windows can be navigated with the D-pad. Buttons shown match your controller (Xbox, PlayStation, Nintendo, Steam Deck).
+**Evincia UI 0.99.8**: focus and boss frames · dispels visible in combat · priority bar pre-filled for all nine classes · weapon swing timer · **"One life" mode** for Hardcore · simple options page · redrawn pickaxe and skinning knife · water ripples on your bobber.
+**DuoQuest 2.30.0**: collapsed zones stay collapsed · right-click a zone to hide it · resize the tracker from its corner · see the game's blue quest area under our icons · one gamepad button casts the next missing buff.
+Gamepad support is brand new: tell us how it feels! New images: quit the game completely, then restart. In the Evincia Updater now, on CurseForge as soon as each file is approved.
+
+**🇫🇷 Mise à jour · 26 déc., soir**
+🎮 **La manette dans tous les addons** : dans le mode manette de WoW Forever, toutes nos fenêtres se parcourent à la croix. Les boutons affichés sont ceux de ta manette (Xbox, PlayStation, Nintendo, Steam Deck).
+**Evincia UI 0.99.8** : cadres de focus et de boss · dissipations visibles en combat · barre de priorité pré-remplie pour les neuf classes · rythme des coups d'arme · **mode « Une seule vie »** pour le Hardcore · page d'options simple · pioche et couteau redessinés · ronds dans l'eau autour du bouchon.
+**DuoQuest 2.30.0** : les zones repliées le restent · clic droit sur une zone pour la cacher · taille du suivi réglable par le coin · la zone bleue du jeu visible sous nos icônes · un bouton de manette lance le prochain buff manquant.
+La manette est toute neuve : dites-nous ce que vous en pensez ! Nouvelles images : ferme complètement le jeu, puis relance-le. Déjà dans l'Evincia Updater, sur CurseForge dès que chaque fichier est validé.
