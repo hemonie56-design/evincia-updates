@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.6",
+   "version": "0.99.7",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.6.zip",
-   "size": 3365566,
-   "sha256": "9dce28dc849043aa409064fb583513cbca54bf0892bca7e0e11cf3eb21ccc9ba",
+   "file": "EvinciaUI-0.99.7.zip",
+   "size": 3370011,
+   "sha256": "7e675b95ff41ff0f47af19636e84a0cf62f4dbbbcaa091b3e73652001bb3d7fb",
    "changes": [
+    {
+     "v": "0.99.7",
+     "d": "26/12/2026",
+     "fr": [
+      "Barre d'incantation : un sort retardé par un coup reçu garde la couleur de sa magie. Avant, elle repassait à la couleur de ta classe.",
+      "Cible : les effets affichés sous son cadre (tes DoT, par exemple) ne passent plus derrière ta barre d'incantation. Quand les deux se touchent, la rangée commence juste après la barre.",
+      "En combat, deux petites épées sur le coin de ton cadre remplacent le carré rouge posé sur ta vie. Elles se retirent dans les options."
+     ],
+     "en": [
+      "Cast bar: a spell pushed back by a hit keeps its magic's colour. It used to fall back to your class colour.",
+      "Target: the effects shown under its frame (your DoTs, for instance) no longer slip behind your cast bar. When the two touch, the row starts right after the bar.",
+      "In combat, two small swords on the corner of your frame replace the red square that sat on your health. They can be turned off in the options."
+     ]
+    },
     {
      "v": "0.99.6",
      "d": "26/12/2026",
