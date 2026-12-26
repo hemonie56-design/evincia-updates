@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.5",
+   "version": "0.99.6",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.5.zip",
-   "size": 3304251,
-   "sha256": "7b7ed2a64bda72801deae8c14df19261f5a0eed455268bef4bb9af8f6f104c60",
+   "file": "EvinciaUI-0.99.6.zip",
+   "size": 3365566,
+   "sha256": "9dce28dc849043aa409064fb583513cbca54bf0892bca7e0e11cf3eb21ccc9ba",
    "changes": [
+    {
+     "v": "0.99.6",
+     "d": "26/12/2026",
+     "fr": [
+      "Pêche : la cible rouge autour du bouchon disparaît. À la place, de fins ronds clairs partent du bouchon, posés sur l'eau, avec quelques petits reflets. Couleur et effet restent au choix dans Récolte."
+     ],
+     "en": [
+      "Fishing: the red target around the bobber is gone. Instead, thin pale ripples spread from the bobber on the water, with a few small glints. Colour and effect can still be chosen in Gathering."
+     ]
+    },
     {
      "v": "0.99.5",
      "d": "26/12/2026",
