@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.7",
+   "version": "0.99.8",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.7.zip",
-   "size": 3370011,
-   "sha256": "7e675b95ff41ff0f47af19636e84a0cf62f4dbbbcaa091b3e73652001bb3d7fb",
+   "file": "EvinciaUI-0.99.8.zip",
+   "size": 3423627,
+   "sha256": "5104f58c5f668012a23f3601563d261bd989a4e5b90a7b4cc8862844f171485c",
    "changes": [
+    {
+     "v": "0.99.8",
+     "d": "26/12/2026",
+     "fr": [
+      "Minage : nouvelle pioche en acier forgé, bois et cuir. Elle a du poids : elle monte en douceur, s'arrête un instant, s'abat de plus en plus vite et vibre au choc.",
+      "Dépeçage : nouveau couteau à lame courbe, et un geste entièrement refait. La lame glisse d'un va-et-vient continu au bout de la barre, sans à-coup ; un reflet court le long de l'acier, puis elle s'envole à la fin."
+     ],
+     "en": [
+      "Mining: a new pickaxe in forged steel, wood and leather. It has weight: it rises smoothly, hangs for a moment, falls faster and faster and shudders on impact.",
+      "Skinning: a new curved knife, and the whole motion redone. The blade glides back and forth at the end of the bar in one continuous movement; a glint runs along the steel, then it sweeps away at the end."
+     ]
+    },
     {
      "v": "0.99.7",
      "d": "26/12/2026",
