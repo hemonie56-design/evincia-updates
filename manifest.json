@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.98.0",
+   "version": "0.98.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.98.0.zip",
-   "size": 3251342,
-   "sha256": "f89fd82f0486f670f8882fe7268936dec5e4db2e573afe2696694456c60e3f82",
+   "file": "EvinciaUI-0.98.1.zip",
+   "size": 3252189,
+   "sha256": "b631e7138a5e673b862b8cc5e7f4ea2f16dc4c21835e6de6c0aab97bb08f1972",
    "changes": [
+    {
+     "v": "0.98.1",
+     "d": "26/12/2026",
+     "fr": [
+      "Or du compte et temps par niveau : deux personnages de même prénom ne partagent plus la même fiche. La classe est affichée à côté du nom."
+     ],
+     "en": [
+      "Account gold and time per level: two characters with the same first name no longer share one entry. The class is shown next to the name."
+     ]
+    },
     {
      "v": "0.98.0",
      "d": "26/12/2026",
@@ -627,17 +637,27 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.6.4",
+   "version": "2.6.5",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.6.4.zip",
-   "size": 595926,
-   "sha256": "d5c318a7f4fdb0bf0a4e535cf714c06f35b2e0c613e3d089653888827906990b",
+   "file": "Evincia-2.6.5.zip",
+   "size": 596489,
+   "sha256": "5a21a84dbb103b1893733dac30b60b1c930d3b5b165e125c8053eb33fdbe621d",
    "changes": [
+    {
+     "v": "2.6.5",
+     "d": "26/12/2026",
+     "fr": [
+      "Le rôle (tank, soigneur, dégâts) est propre à chaque personnage, même quand deux d'entre eux portent le même prénom. Tes choix d'addons sont gardés."
+     ],
+     "en": [
+      "The role (tank, healer, damage) belongs to each character, even when two share the same first name. Your addon choices are kept."
+     ]
+    },
     {
      "v": "2.6.4",
      "d": "26/12/2026",
@@ -810,17 +830,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.29.6",
+   "version": "2.29.7",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.29.6.zip",
-   "size": 2373590,
-   "sha256": "0484259178419119af5e2e01ddcecf46680cd4248dcd3bff45a9ae8cb49e87ca",
+   "file": "DuoQuest-2.29.7.zip",
+   "size": 2374125,
+   "sha256": "2727e025b655b091dc8d0c540f95d5e35381edbc4818c39633da87490f6806ad",
    "changes": [
+    {
+     "v": "2.29.7",
+     "d": "26/12/2026",
+     "fr": [
+      "Livres trouvés, marchands de recettes et rangs de sorts : deux personnages de même prénom ne partagent plus leurs données. Rien n'est perdu."
+     ],
+     "en": [
+      "Books found, recipe vendors and spell ranks: two characters with the same first name no longer share their data. Nothing is lost."
+     ]
+    },
     {
      "v": "2.29.6",
      "d": "26/12/2026",
@@ -1099,17 +1129,29 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "5.1.1",
+   "version": "5.1.2",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-5.1.1.zip",
-   "size": 1754570,
-   "sha256": "2b5de5e44625a4311e66f80af7137d3c4916df4f700f6250239cb9d099746e47",
+   "file": "FarmCoach-5.1.2.zip",
+   "size": 1755788,
+   "sha256": "0f04d475d074a942482db117c39384e716bc103b92d96fd357ecb7ed091b9aa9",
    "changes": [
+    {
+     "v": "5.1.2",
+     "d": "26/12/2026",
+     "fr": [
+      "Métiers : seuls les métiers du personnage connecté sont montrés. Deux personnages de même prénom partageaient leurs recettes ; chacun retrouve les siennes, et un métier abandonné disparaît.",
+      "Or du compte : chaque personnage a sa ligne, avec sa classe, même quand les prénoms sont identiques."
+     ],
+     "en": [
+      "Crafts: only the professions of the current character are shown. Two characters with the same first name shared their recipes; each gets its own back, and a dropped profession disappears.",
+      "Account gold: each character has its own line, with its class, even when first names are identical."
+     ]
+    },
     {
      "v": "5.1.1",
      "d": "26/12/2026",
@@ -1749,17 +1791,27 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.11.9",
+   "version": "0.11.10",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.11.9.zip",
-   "size": 1071882,
-   "sha256": "df8ad88918b5af77343dfa84e4be21a312b5e8d4eab08ac981abf4cde916576f",
+   "file": "CozyCamp-0.11.10.zip",
+   "size": 1072079,
+   "sha256": "179d2a5064a55f4d9fddaba30256b15270b4ae8b74815ebed5e883de15d6ea8f",
    "changes": [
+    {
+     "v": "0.11.10",
+     "d": "26/12/2026",
+     "fr": [
+      "« Ce personnage a un sac de couchage » n'est plus partagé entre deux personnages de même prénom."
+     ],
+     "en": [
+      "\"This character has a sleeping bag\" is no longer shared between two characters with the same first name."
+     ]
+    },
     {
      "v": "0.11.9",
      "d": "26/12/2026",
