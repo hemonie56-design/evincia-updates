@@ -990,17 +990,35 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.29.8",
+   "version": "2.30.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.29.8.zip",
-   "size": 2379138,
-   "sha256": "a5e4f2de6ba7394a831c40883738f1af569b7e0adc6eb7dd94d332a420e552bb",
+   "file": "DuoQuest-2.30.0.zip",
+   "size": 2385430,
+   "sha256": "2bb587103c5f328f2976d52afbda9133209677326144b79e7ab79a289ed4f61c",
    "changes": [
+    {
+     "v": "2.30.0",
+     "d": "26/12/2026",
+     "fr": [
+      "Suivi : une zone repliée à la main le reste, même après un changement de zone ou une reconnexion. Avant, chaque changement de zone rouvrait tout.",
+      "Suivi : clic droit sur le nom d'une zone pour la cacher entièrement (donjons, champs de bataille…). Elle revient toute seule quand tu y es, et une ligne en bas permet de revoir les zones cachées.",
+      "Suivi : tire le coin en bas à droite pour régler la largeur et la hauteur (clic droit : taille automatique). La hauteur maximale compte maintenant aussi les lignes de zone : avec beaucoup de zones repliées, le suivi la dépassait.",
+      "Carte et minimap : clic droit sur une quête du suivi pour que le jeu dessine sa zone bleue. Avec « Laisser voir la zone bleue » (bouton DuoQuest en bas à gauche de la carte), ses icônes deviennent de petits points et les autres objectifs s'effacent un peu.",
+      "Manette : un bouton lance le prochain buff manquant, sans curseur. Par défaut LT + R3, si ce raccourci est libre ; il s'affiche sur l'icône et se change dans les options. Il n'est pris que hors combat, quand un buff manque."
+     ],
+     "en": [
+      "Tracker: a zone you collapse by hand stays collapsed, even after changing zones or logging back in. Every zone change used to reopen everything.",
+      "Tracker: right-click a zone name to hide it completely (dungeons, battlegrounds…). It comes back by itself when you are there, and a line at the bottom lets you see the hidden zones.",
+      "Tracker: drag the bottom-right corner to set width and height (right-click: automatic size). The maximum height now counts the zone lines too: with many collapsed zones, the tracker went past it.",
+      "Map and minimap: right-click a quest in the tracker to have the game draw its blue area. With \"Keep the blue area visible\" (DuoQuest button at the bottom left of the map), its icons become small dots and other objectives fade a little.",
+      "Gamepad: one button casts the next missing buff, no cursor needed. LT + R3 by default, if that shortcut is free; it shows on the icon and can be changed in the options. It is only taken out of combat, while a buff is missing."
+     ]
+    },
     {
      "v": "2.29.8",
      "d": "26/12/2026",
