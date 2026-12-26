@@ -1208,17 +1208,27 @@
     "CarnetAventure_Cartes"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.31.10",
+   "version": "12.31.11",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.31.10.zip",
-   "size": 36720912,
-   "sha256": "ba50d6c3a06714675d00de0bbfeb72b4226cb8f74512f2510fef902ec163110f",
+   "file": "CarnetAventure-12.31.11.zip",
+   "size": 36721939,
+   "sha256": "897457f9be4461952ed4bab918d0c1a77829ad5a640dff5b156894c8a0a43870",
    "changes": [
+    {
+     "v": "12.31.11",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : les boutons affichés suivent la manette branchée (Xbox, Steam Deck, PlayStation, Nintendo) et changent tout seuls si tu en changes. Une même place fait toujours la même action."
+     ],
+     "en": [
+      "Gamepad: the buttons shown follow the connected gamepad (Xbox, Steam Deck, PlayStation, Nintendo) and change by themselves if you switch. The same spot always does the same thing."
+     ]
+    },
     {
      "v": "12.31.10",
      "d": "26/12/2026",
@@ -1886,17 +1896,27 @@
     "TightLines"
    ],
    "name": "Tight Lines",
-   "version": "0.12.2",
+   "version": "0.12.3",
    "icon": "tightlines.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La pêche en un geste, et tout un jeu par-dessus.",
    "en": "Fishing in one gesture, with a whole game on top.",
-   "file": "TightLines-0.12.2.zip",
-   "size": 3773113,
-   "sha256": "cc4b7756b485d86856fcf8d09f4c7db2146dc6d502fd1a5c5b9ebf779f2fa6cf",
+   "file": "TightLines-0.12.3.zip",
+   "size": 3774151,
+   "sha256": "302e461f3984569a4321d49f50b6dcdcecb057ef35f99a62d61ac97d7390923a",
    "changes": [
+    {
+     "v": "0.12.3",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : les boutons affichés suivent la manette branchée (Xbox, Steam Deck, PlayStation, Nintendo) et changent tout seuls si tu en changes. Une même place fait toujours la même action."
+     ],
+     "en": [
+      "Gamepad: the buttons shown follow the connected gamepad (Xbox, Steam Deck, PlayStation, Nintendo) and change by themselves if you switch. The same spot always does the same thing."
+     ]
+    },
     {
      "v": "0.12.2",
      "d": "26/12/2026",
@@ -2031,17 +2051,27 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.11.11",
+   "version": "0.11.12",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.11.11.zip",
-   "size": 1077099,
-   "sha256": "6046cb8f63e758aff9aa0f75a618f3183de21f32d4c2018329158559375586fb",
+   "file": "CozyCamp-0.11.12.zip",
+   "size": 1078143,
+   "sha256": "aac88629bc38d8745f2c6e63d5d3b5a1fd133dc7691740b1069f074eac64b7e2",
    "changes": [
+    {
+     "v": "0.11.12",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : les boutons affichés suivent la manette branchée (Xbox, Steam Deck, PlayStation, Nintendo) et changent tout seuls si tu en changes. Une même place fait toujours la même action."
+     ],
+     "en": [
+      "Gamepad: the buttons shown follow the connected gamepad (Xbox, Steam Deck, PlayStation, Nintendo) and change by themselves if you switch. The same spot always does the same thing."
+     ]
+    },
     {
      "v": "0.11.11",
      "d": "26/12/2026",
@@ -2196,17 +2226,27 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.17.1",
+   "version": "0.17.2",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.17.1.zip",
-   "size": 1034389,
-   "sha256": "94060a3ae5d52757dd45fb8af42875a9ab0c2c339097eb6b05086f0ac7bc80b7",
+   "file": "ScenicRoute-0.17.2.zip",
+   "size": 1035419,
+   "sha256": "132abdc187878fd6a275319500ea90dbfadc4c7f608a11605308e4205389086a",
    "changes": [
+    {
+     "v": "0.17.2",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : les boutons affichés suivent la manette branchée (Xbox, Steam Deck, PlayStation, Nintendo) et changent tout seuls si tu en changes. Une même place fait toujours la même action."
+     ],
+     "en": [
+      "Gamepad: the buttons shown follow the connected gamepad (Xbox, Steam Deck, PlayStation, Nintendo) and change by themselves if you switch. The same spot always does the same thing."
+     ]
+    },
     {
      "v": "0.17.1",
      "d": "26/12/2026",
@@ -2363,17 +2403,27 @@
     "TankRadar"
    ],
    "name": "Tank Radar",
-   "version": "1.14.2",
+   "version": "1.14.3",
    "icon": "tankradar.png",
    "tagfr": "Tank",
    "tagen": "Tank",
    "col": "#8FB8FF",
    "fr": "La menace sur chaque monstre, d'un coup d'œil.",
    "en": "Threat on every mob, at a glance.",
-   "file": "TankRadar-1.14.2.zip",
-   "size": 159718,
-   "sha256": "69be3a6f2a1176e0e40e73b1ff558ab8cdcc7ee39cf2c0e8beed2f58d6e7d63a",
+   "file": "TankRadar-1.14.3.zip",
+   "size": 160761,
+   "sha256": "f3c60fc1cdf9c6fd8bd16b44608c289b3ce636970e14069ff14132b445677d94",
    "changes": [
+    {
+     "v": "1.14.3",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : les boutons affichés suivent la manette branchée (Xbox, Steam Deck, PlayStation, Nintendo) et changent tout seuls si tu en changes. Une même place fait toujours la même action."
+     ],
+     "en": [
+      "Gamepad: the buttons shown follow the connected gamepad (Xbox, Steam Deck, PlayStation, Nintendo) and change by themselves if you switch. The same spot always does the same thing."
+     ]
+    },
     {
      "v": "1.14.2",
      "d": "26/12/2026",
@@ -2494,17 +2544,27 @@
     "ManaBreak"
    ],
    "name": "Mana Break",
-   "version": "1.10.4",
+   "version": "1.10.5",
    "icon": "manabreak.png",
    "tagfr": "Soigneur",
    "tagen": "Healer",
    "col": "#8FE0B0",
    "fr": "Un bouton : prévient le groupe et boit ta meilleure eau.",
    "en": "One button: tells the group and drinks your best water.",
-   "file": "ManaBreak-1.10.4.zip",
-   "size": 74551,
-   "sha256": "76aa14129392b7405fb6cc8f5f5ebfdf80416aaf56972982d9cf82119a34d680",
+   "file": "ManaBreak-1.10.5.zip",
+   "size": 75599,
+   "sha256": "9e2e4d3143314e150d9729c9b663d6afb327fc8835ba4317141ab3d745a4f31e",
    "changes": [
+    {
+     "v": "1.10.5",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : les boutons affichés suivent la manette branchée (Xbox, Steam Deck, PlayStation, Nintendo) et changent tout seuls si tu en changes. Une même place fait toujours la même action."
+     ],
+     "en": [
+      "Gamepad: the buttons shown follow the connected gamepad (Xbox, Steam Deck, PlayStation, Nintendo) and change by themselves if you switch. The same spot always does the same thing."
+     ]
+    },
     {
      "v": "1.10.4",
      "d": "26/12/2026",
@@ -2605,17 +2665,27 @@
     "BeastMode"
    ],
    "name": "Beast Mode",
-   "version": "0.9.6",
+   "version": "0.9.7",
    "icon": "beastmode.png",
    "tagfr": "Chasseur",
    "tagen": "Hunter",
    "col": "#B8E07A",
    "fr": "Familier, munitions, bêtes à dompter, macros prêtes.",
    "en": "Pet, ammo, tameable beasts, ready-made macros.",
-   "file": "BeastMode-0.9.6.zip",
-   "size": 542992,
-   "sha256": "c746a21f3ec6a2774733e39ba78388ce38d7b5eecf27fbbd5ae0747a20249c97",
+   "file": "BeastMode-0.9.7.zip",
+   "size": 544035,
+   "sha256": "312be52dfdc104d5fcf34c4d847555dc7462abe1be8281911ab1d5965ae69901",
    "changes": [
+    {
+     "v": "0.9.7",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : les boutons affichés suivent la manette branchée (Xbox, Steam Deck, PlayStation, Nintendo) et changent tout seuls si tu en changes. Une même place fait toujours la même action."
+     ],
+     "en": [
+      "Gamepad: the buttons shown follow the connected gamepad (Xbox, Steam Deck, PlayStation, Nintendo) and change by themselves if you switch. The same spot always does the same thing."
+     ]
+    },
     {
      "v": "0.9.6",
      "d": "26/12/2026",
@@ -2720,17 +2790,27 @@
     "StickyFingers"
    ],
    "name": "Sticky Fingers",
-   "version": "0.5.2",
+   "version": "0.5.3",
    "icon": "stickyfingers.png",
    "tagfr": "Voleur · BÊTA",
    "tagen": "Rogue · BETA",
    "col": "#FFE66B",
    "fr": "Besoin de retours · Le vol à la tire devient un métier : contrats et curiosités.",
    "en": "Feedback wanted · Pickpocketing becomes a trade: contracts and curios.",
-   "file": "StickyFingers-0.5.2.zip",
-   "size": 1716230,
-   "sha256": "1eadc91f8d9f070aa3cd3bd1a09787bf23ffbb690a98f43974d3a4234e7a2a4f",
+   "file": "StickyFingers-0.5.3.zip",
+   "size": 1717278,
+   "sha256": "1b9cf6de6768565d9896965f96004a17300af5d841ee53cb1d51a1fc3a3ae469",
    "changes": [
+    {
+     "v": "0.5.3",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : les boutons affichés suivent la manette branchée (Xbox, Steam Deck, PlayStation, Nintendo) et changent tout seuls si tu en changes. Une même place fait toujours la même action."
+     ],
+     "en": [
+      "Gamepad: the buttons shown follow the connected gamepad (Xbox, Steam Deck, PlayStation, Nintendo) and change by themselves if you switch. The same spot always does the same thing."
+     ]
+    },
     {
      "v": "0.5.2",
      "d": "26/12/2026",
@@ -2851,17 +2931,27 @@
     "FelPact"
    ],
    "name": "Fel Pact",
-   "version": "0.2.2",
+   "version": "0.2.3",
    "icon": "felpact.png",
    "tagfr": "Démoniste · BÊTA",
    "tagen": "Warlock · BETA",
    "col": "#C4A0FF",
    "fr": "Besoin de retours · Le grimoire vivant du démoniste : démons, âmes et pactes.",
    "en": "Feedback wanted · The warlock's living grimoire: demons, souls and pacts.",
-   "file": "FelPact-0.2.2.zip",
-   "size": 1618687,
-   "sha256": "102a3225e47346290b74f7de4ac10693522fa00a50eab4cb8126550517742a4f",
+   "file": "FelPact-0.2.3.zip",
+   "size": 1619736,
+   "sha256": "1a2756ca05472dbebdf60e0ab534f9da2bb7364e5704bef2a36dcc9903b28ee6",
    "changes": [
+    {
+     "v": "0.2.3",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : les boutons affichés suivent la manette branchée (Xbox, Steam Deck, PlayStation, Nintendo) et changent tout seuls si tu en changes. Une même place fait toujours la même action."
+     ],
+     "en": [
+      "Gamepad: the buttons shown follow the connected gamepad (Xbox, Steam Deck, PlayStation, Nintendo) and change by themselves if you switch. The same spot always does the same thing."
+     ]
+    },
     {
      "v": "0.2.2",
      "d": "26/12/2026",
@@ -2940,17 +3030,27 @@
     "WildHeart"
    ],
    "name": "Wild Heart",
-   "version": "0.3.1",
+   "version": "0.3.2",
    "icon": "wildheart.png",
    "tagfr": "Druide · BÊTA",
    "tagen": "Druid · BETA",
    "col": "#FFB46B",
    "fr": "Besoin de retours · Innervation et Renaissance depuis l'ours, sur une touche, sans cibler.",
    "en": "Feedback wanted · Innervate and Rebirth from Bear Form, on one key, no target needed.",
-   "file": "WildHeart-0.3.1.zip",
-   "size": 150141,
-   "sha256": "18dea39dd156c0e10c35d8773047d08c294a46ce7947e07c69ae8af5107b3181",
+   "file": "WildHeart-0.3.2.zip",
+   "size": 151197,
+   "sha256": "46c451ff8615fa544dd27b7f7704ddb38aea5eb88c437bb65fd35ffd94045ace",
    "changes": [
+    {
+     "v": "0.3.2",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : les boutons affichés suivent la manette branchée (Xbox, Steam Deck, PlayStation, Nintendo) et changent tout seuls si tu en changes. Une même place fait toujours la même action."
+     ],
+     "en": [
+      "Gamepad: the buttons shown follow the connected gamepad (Xbox, Steam Deck, PlayStation, Nintendo) and change by themselves if you switch. The same spot always does the same thing."
+     ]
+    },
     {
      "v": "0.3.1",
      "d": "26/12/2026",
@@ -3033,17 +3133,27 @@
     "BattleScars"
    ],
    "name": "Battle Scars",
-   "version": "0.4.1",
+   "version": "0.4.2",
    "icon": "battlescars.png",
    "tagfr": "Guerrier · BÊTA",
    "tagen": "Warrior · BETA",
    "col": "#C69B6D",
    "fr": "Besoin de retours · Chaque arme du guerrier écrit son histoire : victoires, cicatrices, némésis, rang.",
    "en": "Feedback wanted · Every warrior weapon writes its story: victories, scars, nemesis, rank.",
-   "file": "BattleScars-0.4.1.zip",
-   "size": 328310,
-   "sha256": "d65b2808c6aea809047270e9db7979e55e61dfd1fa978785906b803536e7e2b5",
+   "file": "BattleScars-0.4.2.zip",
+   "size": 329374,
+   "sha256": "d8e60c4e1d1527e4eb7d421ad4f6cdceecf4d59793d406f9847c6aa800c9b19b",
    "changes": [
+    {
+     "v": "0.4.2",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : les boutons affichés suivent la manette branchée (Xbox, Steam Deck, PlayStation, Nintendo) et changent tout seuls si tu en changes. Une même place fait toujours la même action."
+     ],
+     "en": [
+      "Gamepad: the buttons shown follow the connected gamepad (Xbox, Steam Deck, PlayStation, Nintendo) and change by themselves if you switch. The same spot always does the same thing."
+     ]
+    },
     {
      "v": "0.4.1",
      "d": "26/12/2026",
