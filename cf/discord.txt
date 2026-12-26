@@ -1,6 +1,6 @@
 **📦 Update · 26 Dec**
 **Evincia UI 0.98.2**: **animated gathering bars** (pickaxe, flowers, knife, bobber) · **spell effects** on the cast bar, on ready spells and on procs · liquid bars rebuilt · MacBook notch and high-resolution screens.
 **Farm Coach 5.1.3**: **gathering loop** (/fc loop) with every herb and vein spot · radar arrow showing where you are · deals, Blackwater AH prices, sales ledger, recipe materials at the AH · each character sees only its own professions.
-**Scenic Route 0.17.0**: new **combat camera**, pulls back for groups and bosses, slightly over the shoulder (/scenic > Moments).
+**Scenic Route 0.17.0**: new optional **combat camera**, pulls back for groups and bosses, slightly over the shoulder (/scenic > Moments).
 **DuoQuest 2.29.7**: drag the green "Turn in" arrow anywhere. **Cozy Camp 0.11.10**: the diamond reminds you to refresh your camp bonus.
-New images: quit the game completely, then restart. On CurseForge (after review) and in the Evincia Updater.
+New images: quit the game completely, then restart. On CurseForge and in the Evincia Updater.
