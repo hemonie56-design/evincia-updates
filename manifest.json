@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.3",
+   "version": "0.99.4",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.3.zip",
-   "size": 3295510,
-   "sha256": "0656fad746eb90d704a5402613de14129038ea15f5d4d436c9a3cde0d69553a5",
+   "file": "EvinciaUI-0.99.4.zip",
+   "size": 3302886,
+   "sha256": "605063be4cb5ca9db055d5939e0d633a946a6e55a7c43fb5174208f063d972dd",
    "changes": [
+    {
+     "v": "0.99.4",
+     "d": "26/12/2026",
+     "fr": [
+      "Mode manette de WoW Forever : Evincia UI s'y adapte. Elle laisse au jeu ses barres d'action, sa fenêtre de butin, sa carte et ses cadres de raid, faits pour la manette, et habille le reste.",
+      "À la manette, nos fenêtres se parcourent à la croix comme celles du jeu : A choisit, X utilise, équipe ou vend, B ferme, LB et RB changent d'onglet ou font défiler. Un rappel des boutons s'affiche sous la fenêtre. En combat, la croix revient toujours au personnage.",
+      "Nouvelle page d'options « Manette ». Passer du clavier à la manette en cours de jeu propose de recharger l'écran."
+     ],
+     "en": [
+      "WoW Forever's gamepad mode: Evincia UI adapts to it. It leaves the game its action bars, loot window, map and raid frames, which are made for the gamepad, and dresses the rest.",
+      "With a gamepad, our windows can be navigated with the D-pad like the game's: A selects, X uses, equips or sells, B closes, LB and RB change tab or scroll. A button reminder shows under the window. In combat the D-pad always goes back to the character.",
+      "New \"Gamepad\" options page. Switching between keyboard and gamepad while playing offers to reload the screen."
+     ]
+    },
     {
      "v": "0.99.3",
      "d": "26/12/2026",
@@ -715,17 +729,27 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.6.5",
+   "version": "2.6.6",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.6.5.zip",
-   "size": 596489,
-   "sha256": "5a21a84dbb103b1893733dac30b60b1c930d3b5b165e125c8053eb33fdbe621d",
+   "file": "Evincia-2.6.6.zip",
+   "size": 601525,
+   "sha256": "49d11a4f1a21b28b0b3dceabe5545a88c67cece3052039eb0f6a61a68f9e718d",
    "changes": [
+    {
+     "v": "2.6.6",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : dans le mode manette de WoW Forever, les fenêtres de l'addon se parcourent à la croix (A choisir, X utiliser, B fermer, LB et RB onglets ou défilement). En combat, la croix revient au personnage."
+     ],
+     "en": [
+      "Gamepad: in WoW Forever's gamepad mode, the addon's windows can be navigated with the D-pad (A select, X use, B close, LB and RB tabs or scroll). In combat the D-pad goes back to the character."
+     ]
+    },
     {
      "v": "2.6.5",
      "d": "26/12/2026",
@@ -908,17 +932,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.29.7",
+   "version": "2.29.8",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.29.7.zip",
-   "size": 2374125,
-   "sha256": "2727e025b655b091dc8d0c540f95d5e35381edbc4818c39633da87490f6806ad",
+   "file": "DuoQuest-2.29.8.zip",
+   "size": 2379138,
+   "sha256": "a5e4f2de6ba7394a831c40883738f1af569b7e0adc6eb7dd94d332a420e552bb",
    "changes": [
+    {
+     "v": "2.29.8",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : dans le mode manette de WoW Forever, les fenêtres de l'addon se parcourent à la croix (A choisir, X utiliser, B fermer, LB et RB onglets ou défilement). En combat, la croix revient au personnage."
+     ],
+     "en": [
+      "Gamepad: in WoW Forever's gamepad mode, the addon's windows can be navigated with the D-pad (A select, X use, B close, LB and RB tabs or scroll). In combat the D-pad goes back to the character."
+     ]
+    },
     {
      "v": "2.29.7",
      "d": "26/12/2026",
@@ -1098,17 +1132,27 @@
     "CarnetAventure_Cartes"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.31.9",
+   "version": "12.31.10",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.31.9.zip",
-   "size": 36715870,
-   "sha256": "b877074cddeb4b075678ed4dfd60ad5b4880d6044fd58ba88b8b37cbefdbd1a4",
+   "file": "CarnetAventure-12.31.10.zip",
+   "size": 36720912,
+   "sha256": "ba50d6c3a06714675d00de0bbfeb72b4226cb8f74512f2510fef902ec163110f",
    "changes": [
+    {
+     "v": "12.31.10",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : dans le mode manette de WoW Forever, les fenêtres de l'addon se parcourent à la croix (A choisir, X utiliser, B fermer, LB et RB onglets ou défilement). En combat, la croix revient au personnage."
+     ],
+     "en": [
+      "Gamepad: in WoW Forever's gamepad mode, the addon's windows can be navigated with the D-pad (A select, X use, B close, LB and RB tabs or scroll). In combat the D-pad goes back to the character."
+     ]
+    },
     {
      "v": "12.31.9",
      "d": "24/12/2026",
@@ -1207,17 +1251,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "5.1.3",
+   "version": "5.1.4",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-5.1.3.zip",
-   "size": 1756120,
-   "sha256": "e663896438e55ed06740f78114c67eecf019cda560bdbcbbcd498c1e5848eedd",
+   "file": "FarmCoach-5.1.4.zip",
+   "size": 1761239,
+   "sha256": "e3286d909229558dbe64dfb5dfea1012b0cdc1a376229f2a0519e0dfea1aa5ef",
    "changes": [
+    {
+     "v": "5.1.4",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : dans le mode manette de WoW Forever, les fenêtres de l'addon se parcourent à la croix (A choisir, X utiliser, B fermer, LB et RB onglets ou défilement). En combat, la croix revient au personnage."
+     ],
+     "en": [
+      "Gamepad: in WoW Forever's gamepad mode, the addon's windows can be navigated with the D-pad (A select, X use, B close, LB and RB tabs or scroll). In combat the D-pad goes back to the character."
+     ]
+    },
     {
      "v": "5.1.3",
      "d": "26/12/2026",
@@ -1746,17 +1800,27 @@
     "TightLines"
    ],
    "name": "Tight Lines",
-   "version": "0.12.1",
+   "version": "0.12.2",
    "icon": "tightlines.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La pêche en un geste, et tout un jeu par-dessus.",
    "en": "Fishing in one gesture, with a whole game on top.",
-   "file": "TightLines-0.12.1.zip",
-   "size": 3768080,
-   "sha256": "2b5d60e110bc204268d2fe28bba735ac6ad75f3b68a9f9b7229af99b5ba540ec",
+   "file": "TightLines-0.12.2.zip",
+   "size": 3773113,
+   "sha256": "cc4b7756b485d86856fcf8d09f4c7db2146dc6d502fd1a5c5b9ebf779f2fa6cf",
    "changes": [
+    {
+     "v": "0.12.2",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : dans le mode manette de WoW Forever, les fenêtres de l'addon se parcourent à la croix (A choisir, X utiliser, B fermer, LB et RB onglets ou défilement). En combat, la croix revient au personnage."
+     ],
+     "en": [
+      "Gamepad: in WoW Forever's gamepad mode, the addon's windows can be navigated with the D-pad (A select, X use, B close, LB and RB tabs or scroll). In combat the D-pad goes back to the character."
+     ]
+    },
     {
      "v": "0.12.1",
      "d": "24/12/2026",
@@ -1881,17 +1945,27 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.11.10",
+   "version": "0.11.11",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.11.10.zip",
-   "size": 1072079,
-   "sha256": "179d2a5064a55f4d9fddaba30256b15270b4ae8b74815ebed5e883de15d6ea8f",
+   "file": "CozyCamp-0.11.11.zip",
+   "size": 1077099,
+   "sha256": "6046cb8f63e758aff9aa0f75a618f3183de21f32d4c2018329158559375586fb",
    "changes": [
+    {
+     "v": "0.11.11",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : dans le mode manette de WoW Forever, les fenêtres de l'addon se parcourent à la croix (A choisir, X utiliser, B fermer, LB et RB onglets ou défilement). En combat, la croix revient au personnage."
+     ],
+     "en": [
+      "Gamepad: in WoW Forever's gamepad mode, the addon's windows can be navigated with the D-pad (A select, X use, B close, LB and RB tabs or scroll). In combat the D-pad goes back to the character."
+     ]
+    },
     {
      "v": "0.11.10",
      "d": "26/12/2026",
@@ -2036,17 +2110,27 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.17.0",
+   "version": "0.17.1",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.17.0.zip",
-   "size": 1029361,
-   "sha256": "956e7a958f7f02f5dcb289b3dd5b52074238c587f23193a70902417ef2f3a4ba",
+   "file": "ScenicRoute-0.17.1.zip",
+   "size": 1034389,
+   "sha256": "94060a3ae5d52757dd45fb8af42875a9ab0c2c339097eb6b05086f0ac7bc80b7",
    "changes": [
+    {
+     "v": "0.17.1",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : dans le mode manette de WoW Forever, les fenêtres de l'addon se parcourent à la croix (A choisir, X utiliser, B fermer, LB et RB onglets ou défilement). En combat, la croix revient au personnage."
+     ],
+     "en": [
+      "Gamepad: in WoW Forever's gamepad mode, the addon's windows can be navigated with the D-pad (A select, X use, B close, LB and RB tabs or scroll). In combat the D-pad goes back to the character."
+     ]
+    },
     {
      "v": "0.17.0",
      "d": "26/12/2026",
@@ -2193,17 +2277,27 @@
     "TankRadar"
    ],
    "name": "Tank Radar",
-   "version": "1.14.1",
+   "version": "1.14.2",
    "icon": "tankradar.png",
    "tagfr": "Tank",
    "tagen": "Tank",
    "col": "#8FB8FF",
    "fr": "La menace sur chaque monstre, d'un coup d'œil.",
    "en": "Threat on every mob, at a glance.",
-   "file": "TankRadar-1.14.1.zip",
-   "size": 154684,
-   "sha256": "65f7972ba9657494677f1d5c6977d0cb728964e543467b4919e93d61e3e78e9b",
+   "file": "TankRadar-1.14.2.zip",
+   "size": 159718,
+   "sha256": "69be3a6f2a1176e0e40e73b1ff558ab8cdcc7ee39cf2c0e8beed2f58d6e7d63a",
    "changes": [
+    {
+     "v": "1.14.2",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : dans le mode manette de WoW Forever, les fenêtres de l'addon se parcourent à la croix (A choisir, X utiliser, B fermer, LB et RB onglets ou défilement). En combat, la croix revient au personnage."
+     ],
+     "en": [
+      "Gamepad: in WoW Forever's gamepad mode, the addon's windows can be navigated with the D-pad (A select, X use, B close, LB and RB tabs or scroll). In combat the D-pad goes back to the character."
+     ]
+    },
     {
      "v": "1.14.1",
      "d": "24/12/2026",
@@ -2314,17 +2408,27 @@
     "ManaBreak"
    ],
    "name": "Mana Break",
-   "version": "1.10.3",
+   "version": "1.10.4",
    "icon": "manabreak.png",
    "tagfr": "Soigneur",
    "tagen": "Healer",
    "col": "#8FE0B0",
    "fr": "Un bouton : prévient le groupe et boit ta meilleure eau.",
    "en": "One button: tells the group and drinks your best water.",
-   "file": "ManaBreak-1.10.3.zip",
-   "size": 69520,
-   "sha256": "58711540e23aa2580bf9806d3945a59bc8557b4236a452790abf1844691c1995",
+   "file": "ManaBreak-1.10.4.zip",
+   "size": 74551,
+   "sha256": "76aa14129392b7405fb6cc8f5f5ebfdf80416aaf56972982d9cf82119a34d680",
    "changes": [
+    {
+     "v": "1.10.4",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : dans le mode manette de WoW Forever, les fenêtres de l'addon se parcourent à la croix (A choisir, X utiliser, B fermer, LB et RB onglets ou défilement). En combat, la croix revient au personnage."
+     ],
+     "en": [
+      "Gamepad: in WoW Forever's gamepad mode, the addon's windows can be navigated with the D-pad (A select, X use, B close, LB and RB tabs or scroll). In combat the D-pad goes back to the character."
+     ]
+    },
     {
      "v": "1.10.3",
      "d": "24/12/2026",
@@ -2415,17 +2519,27 @@
     "BeastMode"
    ],
    "name": "Beast Mode",
-   "version": "0.9.5",
+   "version": "0.9.6",
    "icon": "beastmode.png",
    "tagfr": "Chasseur",
    "tagen": "Hunter",
    "col": "#B8E07A",
    "fr": "Familier, munitions, bêtes à dompter, macros prêtes.",
    "en": "Pet, ammo, tameable beasts, ready-made macros.",
-   "file": "BeastMode-0.9.5.zip",
-   "size": 537964,
-   "sha256": "a0a7fa58b94721a29a1aa2e8722371f06aef7f34c0845cf0fe4f84275a845143",
+   "file": "BeastMode-0.9.6.zip",
+   "size": 542992,
+   "sha256": "c746a21f3ec6a2774733e39ba78388ce38d7b5eecf27fbbd5ae0747a20249c97",
    "changes": [
+    {
+     "v": "0.9.6",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : dans le mode manette de WoW Forever, les fenêtres de l'addon se parcourent à la croix (A choisir, X utiliser, B fermer, LB et RB onglets ou défilement). En combat, la croix revient au personnage."
+     ],
+     "en": [
+      "Gamepad: in WoW Forever's gamepad mode, the addon's windows can be navigated with the D-pad (A select, X use, B close, LB and RB tabs or scroll). In combat the D-pad goes back to the character."
+     ]
+    },
     {
      "v": "0.9.5",
      "d": "24/12/2026",
@@ -2520,17 +2634,27 @@
     "StickyFingers"
    ],
    "name": "Sticky Fingers",
-   "version": "0.5.1",
+   "version": "0.5.2",
    "icon": "stickyfingers.png",
    "tagfr": "Voleur · BÊTA",
    "tagen": "Rogue · BETA",
    "col": "#FFE66B",
    "fr": "Besoin de retours · Le vol à la tire devient un métier : contrats et curiosités.",
    "en": "Feedback wanted · Pickpocketing becomes a trade: contracts and curios.",
-   "file": "StickyFingers-0.5.1.zip",
-   "size": 1711170,
-   "sha256": "18b2e7129378638869170d1f6b77cbae63ca5b4b0c9d660396e54f2ee7ffa89f",
+   "file": "StickyFingers-0.5.2.zip",
+   "size": 1716230,
+   "sha256": "1eadc91f8d9f070aa3cd3bd1a09787bf23ffbb690a98f43974d3a4234e7a2a4f",
    "changes": [
+    {
+     "v": "0.5.2",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : dans le mode manette de WoW Forever, les fenêtres de l'addon se parcourent à la croix (A choisir, X utiliser, B fermer, LB et RB onglets ou défilement). En combat, la croix revient au personnage."
+     ],
+     "en": [
+      "Gamepad: in WoW Forever's gamepad mode, the addon's windows can be navigated with the D-pad (A select, X use, B close, LB and RB tabs or scroll). In combat the D-pad goes back to the character."
+     ]
+    },
     {
      "v": "0.5.1",
      "d": "24/12/2026",
@@ -2641,17 +2765,27 @@
     "FelPact"
    ],
    "name": "Fel Pact",
-   "version": "0.2.1",
+   "version": "0.2.2",
    "icon": "felpact.png",
    "tagfr": "Démoniste · BÊTA",
    "tagen": "Warlock · BETA",
    "col": "#C4A0FF",
    "fr": "Besoin de retours · Le grimoire vivant du démoniste : démons, âmes et pactes.",
    "en": "Feedback wanted · The warlock's living grimoire: demons, souls and pacts.",
-   "file": "FelPact-0.2.1.zip",
-   "size": 1613641,
-   "sha256": "4e72b80bd34523db987b0b3cb8502f62df14acf89b2b7a6e2a72245d71a7faf8",
+   "file": "FelPact-0.2.2.zip",
+   "size": 1618687,
+   "sha256": "102a3225e47346290b74f7de4ac10693522fa00a50eab4cb8126550517742a4f",
    "changes": [
+    {
+     "v": "0.2.2",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : dans le mode manette de WoW Forever, les fenêtres de l'addon se parcourent à la croix (A choisir, X utiliser, B fermer, LB et RB onglets ou défilement). En combat, la croix revient au personnage."
+     ],
+     "en": [
+      "Gamepad: in WoW Forever's gamepad mode, the addon's windows can be navigated with the D-pad (A select, X use, B close, LB and RB tabs or scroll). In combat the D-pad goes back to the character."
+     ]
+    },
     {
      "v": "0.2.1",
      "d": "24/12/2026",
@@ -2720,17 +2854,27 @@
     "WildHeart"
    ],
    "name": "Wild Heart",
-   "version": "0.3.0",
+   "version": "0.3.1",
    "icon": "wildheart.png",
    "tagfr": "Druide · BÊTA",
    "tagen": "Druid · BETA",
    "col": "#FFB46B",
    "fr": "Besoin de retours · Innervation et Renaissance depuis l'ours, sur une touche, sans cibler.",
    "en": "Feedback wanted · Innervate and Rebirth from Bear Form, on one key, no target needed.",
-   "file": "WildHeart-0.3.0.zip",
-   "size": 145080,
-   "sha256": "6d33e54bf229e7b597d20558c2117b44315acaff0a1d9d1cf1165fbae2856510",
+   "file": "WildHeart-0.3.1.zip",
+   "size": 150141,
+   "sha256": "18dea39dd156c0e10c35d8773047d08c294a46ce7947e07c69ae8af5107b3181",
    "changes": [
+    {
+     "v": "0.3.1",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : dans le mode manette de WoW Forever, les fenêtres de l'addon se parcourent à la croix (A choisir, X utiliser, B fermer, LB et RB onglets ou défilement). En combat, la croix revient au personnage."
+     ],
+     "en": [
+      "Gamepad: in WoW Forever's gamepad mode, the addon's windows can be navigated with the D-pad (A select, X use, B close, LB and RB tabs or scroll). In combat the D-pad goes back to the character."
+     ]
+    },
     {
      "v": "0.3.0",
      "d": "24/12/2026",
@@ -2803,17 +2947,27 @@
     "BattleScars"
    ],
    "name": "Battle Scars",
-   "version": "0.4.0",
+   "version": "0.4.1",
    "icon": "battlescars.png",
    "tagfr": "Guerrier · BÊTA",
    "tagen": "Warrior · BETA",
    "col": "#C69B6D",
    "fr": "Besoin de retours · Chaque arme du guerrier écrit son histoire : victoires, cicatrices, némésis, rang.",
    "en": "Feedback wanted · Every warrior weapon writes its story: victories, scars, nemesis, rank.",
-   "file": "BattleScars-0.4.0.zip",
-   "size": 323273,
-   "sha256": "e2e627ad2a93f349f6b56347b5f72bd66fe575b0f7b165a548adf43f43fac226",
+   "file": "BattleScars-0.4.1.zip",
+   "size": 328310,
+   "sha256": "d65b2808c6aea809047270e9db7979e55e61dfd1fa978785906b803536e7e2b5",
    "changes": [
+    {
+     "v": "0.4.1",
+     "d": "26/12/2026",
+     "fr": [
+      "Manette : dans le mode manette de WoW Forever, les fenêtres de l'addon se parcourent à la croix (A choisir, X utiliser, B fermer, LB et RB onglets ou défilement). En combat, la croix revient au personnage."
+     ],
+     "en": [
+      "Gamepad: in WoW Forever's gamepad mode, the addon's windows can be navigated with the D-pad (A select, X use, B close, LB and RB tabs or scroll). In combat the D-pad goes back to the character."
+     ]
+    },
     {
      "v": "0.4.0",
      "d": "24/12/2026",
