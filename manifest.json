@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.97.0",
+   "version": "0.97.1",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.97.0.zip",
-   "size": 3217361,
-   "sha256": "72cc2a617464b0dca062dc72ab3da3c07ccbc4e06b08aceb147f8a09e695e6a7",
+   "file": "EvinciaUI-0.97.1.zip",
+   "size": 3217767,
+   "sha256": "db7c4f40b734912e2450c95c49b082172197a420af2f59f5c473b60a9b0bea26",
    "changes": [
+    {
+     "v": "0.97.1",
+     "d": "26/12/2026",
+     "fr": [
+      "Les fenêtres des autres addons déplacées directement à la souris (le suivi de DuoQuest, par exemple) gardent leur place après une reconnexion. L'interface les remettait à une ancienne position. Leur haut reste fixe quand la liste s'allonge."
+     ],
+     "en": [
+      "Windows of the other addons moved directly with the mouse (the DuoQuest tracker, for example) keep their place after reconnecting. The interface was putting them back at an old position. Their top stays put when the list grows."
+     ]
+    },
     {
      "v": "0.97.0",
      "d": "26/12/2026",
@@ -784,17 +794,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.29.5",
+   "version": "2.29.6",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.29.5.zip",
-   "size": 2372699,
-   "sha256": "c4a0056cc2f0f2dc93f5b757b8d97188a76caa3e4d9484fff372a4cf6d6addbe",
+   "file": "DuoQuest-2.29.6.zip",
+   "size": 2373590,
+   "sha256": "0484259178419119af5e2e01ddcecf46680cd4248dcd3bff45a9ae8cb49e87ca",
    "changes": [
+    {
+     "v": "2.29.6",
+     "d": "26/12/2026",
+     "fr": [
+      "La flèche verte « Rendre » et la flèche de balise se déplacent à la souris et gardent leur place. Clic droit : retour à leur place d'origine. « Verrouiller la boussole » les verrouille aussi."
+     ],
+     "en": [
+      "The green \"Turn in\" arrow and the beacon arrow can be dragged with the mouse and keep their place. Right-click: back to their original spot. \"Lock the compass\" locks them too."
+     ]
+    },
     {
      "v": "2.29.5",
      "d": "24/12/2026",
@@ -1063,17 +1083,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "5.1.0",
+   "version": "5.1.1",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-5.1.0.zip",
-   "size": 1751627,
-   "sha256": "4cb082f997474ff052b834583b1d6ed3cf7b5b93cb9fd6777618b2b589145450",
+   "file": "FarmCoach-5.1.1.zip",
+   "size": 1754570,
+   "sha256": "2b5de5e44625a4311e66f80af7137d3c4916df4f700f6250239cb9d099746e47",
    "changes": [
+    {
+     "v": "5.1.1",
+     "d": "26/12/2026",
+     "fr": [
+      "Radar de farm : une flèche dorée au centre du cercle montre où tu es et où tu regardes. Taille et affichage réglables dans les options."
+     ],
+     "en": [
+      "Farm radar: a golden arrow at the centre of the circle shows where you are and where you are looking. Size and display can be set in the options."
+     ]
+    },
     {
      "v": "5.1.0",
      "d": "26/12/2026",
@@ -1703,17 +1733,29 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.11.8",
+   "version": "0.11.9",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.11.8.zip",
-   "size": 1071393,
-   "sha256": "8090e1c3b18a94b0ed63676a9ec9762d8ee27bee07102e6d6f9b218dd4721e58",
+   "file": "CozyCamp-0.11.9.zip",
+   "size": 1071882,
+   "sha256": "df8ad88918b5af77343dfa84e4be21a312b5e8d4eab08ac981abf4cde916576f",
    "changes": [
+    {
+     "v": "0.11.9",
+     "d": "26/12/2026",
+     "fr": [
+      "Près d'un feu, le losange du camp revient dès que ton bonus a perdu plus de 10 minutes, avec le temps restant et « relance-le ». Il attendait qu'il reste moins de 30 minutes.",
+      "Avoir posé un objet de camp ne cache plus le losange : la recharge d'une heure porte sur la pose d'un objet, pas sur le bonus."
+     ],
+     "en": [
+      "By a fire, the camp diamond comes back as soon as your bonus has lost more than 10 minutes, with the time left and \"refresh it\". It used to wait until less than 30 minutes were left.",
+      "Having placed a camp object no longer hides the diamond: the one-hour cooldown is about placing an object, not about the bonus."
+     ]
+    },
     {
      "v": "0.11.8",
      "d": "24/12/2026",
