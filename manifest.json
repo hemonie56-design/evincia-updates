@@ -990,17 +990,39 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.30.0",
+   "version": "2.31.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.30.0.zip",
-   "size": 2385430,
-   "sha256": "2bb587103c5f328f2976d52afbda9133209677326144b79e7ab79a289ed4f61c",
+   "file": "DuoQuest-2.31.0.zip",
+   "size": 2393143,
+   "sha256": "693998e23cfce20e433ccf3351b6330ff820f88e3020b1ce3888839bf54881b9",
    "changes": [
+    {
+     "v": "2.31.0",
+     "d": "26/12/2026",
+     "fr": [
+      "Plan de route refait. L'ordre des arrêts et l'endroit de chaque objectif sont maintenant choisis ensemble. Avant, l'endroit était fixé d'abord et l'ordre ensuite, d'où des allers-retours. Le calcul est aussi plus rapide.",
+      "Niveau réel : le plan compte le niveau des monstres, plus seulement celui de la quête. Une quête 9 avec des monstres 10 n'est plus proposée au niveau 7. Le plan garde deux niveaux d'écart au plus avec les monstres (moins pour les élites) et met le reste de côté.",
+      "Quêtes à prendre : chacune doit valoir son détour (la prendre, la faire, la rendre). Fini la traversée de la zone pour une seule quête quand il reste de quoi faire à côté. Trois quêtes au même village sont jugées ensemble.",
+      "Quêtes possibles à plusieurs endroits (kobolds, loups…) : le plan prend l'endroit qui tombe sur ta route. Avant, il les gardait toujours pour la fin et passait devant sans s'arrêter.",
+      "Flèche : elle ne change plus de cible pendant que tu marches vers une étape.",
+      "Plan : quand les monstres sont plus forts que la quête ne le dit, leur niveau est écrit en orange.",
+      "Avec Questie installé : une quête à prendre avec des objectifs passait pour une simple course."
+     ],
+     "en": [
+      "Route plan rebuilt. The order of stops and the place of each objective are now chosen together. The place used to be fixed first and the order afterwards, which caused back-and-forth trips. The calculation is also faster.",
+      "Real level: the plan looks at mob levels, no longer only at the quest level. A level 9 quest with level 10 mobs is no longer suggested at level 7. The plan keeps at most two levels of difference with mobs (less for elites) and sets the rest aside.",
+      "Quests to pick up: each one must be worth its detour (pick up, do, turn in). No more crossing the zone for a single quest when there is still plenty to do nearby. Three quests in the same village are judged together.",
+      "Quests that can be done in several places (kobolds, wolves…): the plan picks the place on your way. It used to always keep them for last and walk right past them.",
+      "Arrow: it no longer changes target while you walk to a stop.",
+      "Plan: when mobs are stronger than the quest suggests, their level is written in orange.",
+      "With Questie installed: a quest to pick up that had objectives was treated as a simple errand."
+     ]
+    },
     {
      "v": "2.30.0",
      "d": "26/12/2026",
