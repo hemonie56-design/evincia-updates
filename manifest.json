@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.2",
+   "version": "0.99.3",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.2.zip",
-   "size": 3267387,
-   "sha256": "3f462097f32e6b2131f37ab6cc9aa47936a104c338c7f2dde8cc99a0006b62d7",
+   "file": "EvinciaUI-0.99.3.zip",
+   "size": 3295510,
+   "sha256": "0656fad746eb90d704a5402613de14129038ea15f5d4d436c9a3cde0d69553a5",
    "changes": [
+    {
+     "v": "0.99.3",
+     "d": "26/12/2026",
+     "fr": [
+      "Options : une page « En bref » rassemble l'essentiel (rôle, taille, style, combat, quotidien) en une quinzaine de réglages. Une nouvelle installation s'ouvre en vue simple ; le bouton « Tous les réglages » montre le reste. La recherche fouille toujours tout.",
+      "Nouveau mode « Une seule vie », pour les personnages Hardcore et tous ceux qui veulent rester en vie : bord de l'écran rouge et sorts de survie près de toi quand la vie baisse, cible dangereuse, région trop haute, plus d'air sous l'eau, départ sans potion ni bandage, passage en JcJ. Chaque alerte se coche à part. Éteint par défaut ; il s'allume seul si le jeu dit que le personnage est Hardcore."
+     ],
+     "en": [
+      "Options: an \"In short\" page gathers the essentials (role, size, style, combat, everyday) in about fifteen settings. A new install opens in simple view; the \"All settings\" button shows the rest. Search always looks through everything.",
+      "New \"One life\" mode, for Hardcore characters and anyone who wants to stay alive: red screen edge and survival spells near you when health drops, dangerous target, zone too high, out of air soon, leaving without potion or bandage, PvP flag. Each alert has its own box. Off by default; it turns itself on if the game says the character is Hardcore."
+     ]
+    },
     {
      "v": "0.99.2",
      "d": "26/12/2026",
