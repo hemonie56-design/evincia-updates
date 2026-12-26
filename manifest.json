@@ -547,17 +547,27 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.6.3",
+   "version": "2.6.4",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.6.3.zip",
-   "size": 596158,
-   "sha256": "5bd9d7eafe4655edbe0e780ad9386822b513affbb5799dbd485f855c3a5e6841",
+   "file": "Evincia-2.6.4.zip",
+   "size": 595926,
+   "sha256": "d5c318a7f4fdb0bf0a4e535cf714c06f35b2e0c613e3d089653888827906990b",
    "changes": [
+    {
+     "v": "2.6.4",
+     "d": "26/12/2026",
+     "fr": [
+      "The Red Thread et Firsthand ne sont plus proposés dans la fenêtre de la famille."
+     ],
+     "en": [
+      "The Red Thread and Firsthand are no longer offered in the family window."
+     ]
+    },
     {
      "v": "2.6.3",
      "d": "26/12/2026",
@@ -1884,115 +1894,6 @@
    ]
   },
   {
-   "folder": "RedThread",
-   "folders": [
-    "RedThread"
-   ],
-   "name": "The Red Thread",
-   "version": "0.9.1",
-   "icon": "redthread.png",
-   "tagfr": "BÊTA",
-   "tagen": "BETA",
-   "col": "#D8C08A",
-   "fr": "Besoin de retours · Une enquête secrète à travers Azeroth, sur la vraie carte.",
-   "en": "Feedback wanted · A secret investigation across Azeroth, on the real map.",
-   "file": "RedThread-0.9.1.zip",
-   "size": 1657235,
-   "sha256": "c9c40fa994144a724f2bebb00b01af876176a7198030da65bfb7cca3b4a91bd7",
-   "changes": [
-    {
-     "v": "0.9.1",
-     "d": "24/12/2026",
-     "fr": [
-      "Précaution : l'addon ne réécrit plus la liste des commandes du jeu. La réécrire pouvait faire refuser au jeu des commandes protégées comme /reload ou /logout."
-     ],
-     "en": [
-      "Precaution: the addon no longer rewrites the game's command list. Rewriting it could make the game refuse protected commands such as /reload or /logout."
-     ]
-    },
-    {
-     "v": "0.9.0",
-     "d": "24/12/2026",
-     "fr": [
-      "Nouveau : une vraie fenêtre de réglages, par rubriques, à la place des commandes à taper. « /fil options », ou Échap > Options > Addons."
-     ],
-     "en": [
-      "New: a real settings window, by section, instead of typed commands. \"/fil options\", or Esc > Options > AddOns."
-     ]
-    },
-    {
-     "v": "0.8.4",
-     "d": "19/12/2026",
-     "fr": [
-      "Correction, la vraie cette fois, du message « RedThread a été bloqué à cause d'une action qui n'est utilisable que par l'IU de Blizzard ». Sur WoW Forever, le journal de combat est réservé au jeu, et The Red Thread s'y abonnait sans vérifier. Il ne le fait plus ; les victoires sont comptées par le message d'expérience et la mort de ta cible."
-     ],
-     "en": [
-      "Fixed, for real this time, the \"RedThread has been blocked from an action only available to the Blizzard UI\" message. On WoW Forever the combat log is reserved for the game, and The Red Thread subscribed to it without checking. It no longer does; kills are counted from the experience message and your target's death."
-     ]
-    },
-    {
-     "v": "0.8.3",
-     "d": "19/12/2026",
-     "fr": [
-      "Correction du message « RedThread a été bloqué à cause d'une action qui n'est utilisable que par l'IU de Blizzard », qui s'affichait en combat (monstre tué, niveau gagné). Les repères de l'addon sur la carte du monde ne passent plus par le mécanisme officiel de la carte, qui en était la cause ; ils s'affichent comme avant."
-     ],
-     "en": [
-      "Fixed the \"RedThread has been blocked from an action only available to the Blizzard UI\" message that showed in combat (mob killed, level gained). The addon's world map markers no longer go through the map's official mechanism, which caused it; they look the same as before."
-     ]
-    },
-    {
-     "v": "0.8.2",
-     "d": "19/12/2026",
-     "fr": [
-      "Correction : le message « RedThread a été bloqué à cause d'une action qui n'est utilisable que par l'IU de Blizzard » ne s'affiche plus en combat. Il venait des épingles de l'addon sur la carte du monde."
-     ],
-     "en": [
-      "Fix: the \"RedThread has been blocked from an action only available to the Blizzard UI\" message no longer shows in combat. It came from the addon's pins on the world map."
-     ]
-    },
-    {
-     "v": "0.8.1",
-     "d": "19/12/2026",
-     "fr": [
-      "La première lettre attend son tour : avec d'autres addons Evincia, elle ne s'ouvre plus par-dessus leurs fenêtres d'accueil (deux fenêtres au plus par connexion).",
-      "En donjon, le suivi se range tout seul et revient à la sortie.",
-      "Le suivi se place par défaut plus bas, sous celui du Carnet d'Aventure, au lieu de le recouvrir. Si tu l'avais déjà déplacé, il garde ta place."
-     ],
-     "en": [
-      "The first letter waits its turn: with other Evincia addons, it no longer opens on top of their welcome windows (two windows at most per login).",
-      "In dungeons, the tracker tucks itself away and comes back when you leave.",
-      "The tracker's default spot is lower, below the Carnet d'Aventure's tracker instead of covering it. If you had already moved it, it keeps your spot."
-     ]
-    },
-    {
-     "v": "0.8.0",
-     "d": "17/12/2026",
-     "fr": [
-      "Décisions jouées en jeu : « Montrer le sceau au premier garde » t'envoie vraiment voir un garde (approche-toi d'un garde ou d'une sentinelle et cible-le) ; la suite du récit n'arrive qu'à ce moment-là. Même chose à la fin de l'acte pour porter le manifeste à la garde de Hurlevent ou d'Orgrimmar. Tu peux changer d'avis avec « Décider » tant que tu n'y es pas allé.",
-      "Journal : tourne les pages ! En relisant une page du récit, « < » et « > » passent à la page d'avant ou d'après. La toute première lettre est désormais la première page du récit.",
-      "Journal : une ligne de récit trop longue ne déborde plus sur la colonne de l'enquête."
-     ],
-     "en": [
-      "Decisions played in the world: \"Show the seal to the first guard\" really sends you to a guard (walk up to a guard or a sentinel and target them); the story goes on only then. Same at the end of the act to take the manifest to the Stormwind or Orgrimmar guard. You can change your mind with \"Decide\" until you have gone.",
-      "Journal: turn the pages! When reading a story page again, \"<\" and \">\" go to the previous or next page. The very first letter is now the first page of the story.",
-      "Journal: a long story line no longer spills over the investigation column."
-     ]
-    },
-    {
-     "v": "0.7.4",
-     "d": "17/12/2026",
-     "fr": [
-      "Bouton sur la minicarte (le sceau noir) : clic pour rouvrir le suivi, clic droit pour le journal, Maj + clic pour le point sur la carte. Au survol, ton objectif du moment. Glisse-le pour le déplacer ; /fil bouton pour le cacher ou le remettre.",
-      "/fil aide liste toutes les commandes."
-     ],
-     "en": [
-      "Minimap button (the black seal): click to reopen the tracker, right-click for the journal, Shift + click for the map waypoint. Hover to see your current objective. Drag it to move it; /fil button to hide or show it.",
-      "/fil help lists every command."
-     ]
-    }
-   ]
-  },
-  {
    "folder": "TankRadar",
    "folders": [
     "TankRadar"
@@ -2752,51 +2653,6 @@
       "Rank (Recruit, Old Hand, Veteran, Hero, Legend) and a title earned by its deeds. You can name it: /scars name The name.",
       "The weapon's tooltip sums up its story. /scars opens the rack, with all your weapons, even those you no longer have.",
       "A farewell shows when a weapon leaves your bags."
-     ]
-    }
-   ]
-  },
-  {
-   "folder": "Firsthand",
-   "folders": [
-    "Firsthand"
-   ],
-   "name": "Firsthand",
-   "version": "0.1.1",
-   "icon": "firsthand.png",
-   "tagfr": "Première personne · BÊTA",
-   "tagen": "First person · BETA",
-   "col": "#B48CFF",
-   "fr": "Besoin de retours · Vois par les yeux de ton personnage : ses vrais bras, son arme, sa magie.",
-   "en": "Feedback wanted · See through your character's eyes: real arms, weapon and magic.",
-   "file": "Firsthand-0.1.1.zip",
-   "size": 96195,
-   "sha256": "ada6b6ea96424df9e242825560a0d2263ffdcd06e02fb376d3a2d48dc001fbf3",
-   "changes": [
-    {
-     "v": "0.1.1",
-     "d": "26/12/2026",
-     "fr": [
-      "/firsthand ouvre la vue même si le jeu ne dit pas que la caméra est arrivée au plus près. La détection du zoom à fond est moins stricte."
-     ],
-     "en": [
-      "/firsthand opens the view even if the game does not report the camera as fully zoomed in. Detecting the full zoom is less strict."
-     ]
-    },
-    {
-     "v": "0.1.0",
-     "d": "25/12/2026",
-     "fr": [
-      "Première version d'essai. Zoome à fond (ou tape /firsthand) : tu vois par les yeux de ton personnage, avec ses vrais bras, ses gants et l'arme équipée.",
-      "Animations du jeu selon ce que tu fais : marche, course, garde, coups d'arme, incantations, sorts canalisés, tirs.",
-      "Magie dans les mains pendant les sorts : feu, givre, arcanes, ombre, sacré, nature, foudre, vie, lune. Traînée des coups d'arme.",
-      "« Placer les yeux » dans /firsthand options règle la vue, gardée pour chaque race."
-     ],
-     "en": [
-      "First test version. Scroll all the way in (or type /firsthand): you see through your character's eyes, with their real arms, gloves and equipped weapon.",
-      "Game animations that follow what you do: walking, running, guard, weapon swings, casting, channelling, shooting.",
-      "Magic in your hands while casting: fire, frost, arcane, shadow, holy, nature, lightning, life, moon. Weapon swing trails.",
-      "\"Place the eyes\" in /firsthand options adjusts the view, kept for each race."
      ]
     }
    ]
