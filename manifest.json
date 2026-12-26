@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.98.1",
+   "version": "0.98.2",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.98.1.zip",
-   "size": 3252189,
-   "sha256": "b631e7138a5e673b862b8cc5e7f4ea2f16dc4c21835e6de6c0aab97bb08f1972",
+   "file": "EvinciaUI-0.98.2.zip",
+   "size": 3252332,
+   "sha256": "4aee3f3794f7fec241df341b2791c343a5c4532ca20330e8514a16d044b9274f",
    "changes": [
+    {
+     "v": "0.98.2",
+     "d": "26/12/2026",
+     "fr": [
+      "Lueur des plantes : les lucioles sont vraiment vertes (ou de la couleur choisie). Elles paraissaient blanches."
+     ],
+     "en": [
+      "Herb glow: the fireflies are really green (or the colour you chose). They looked white."
+     ]
+    },
     {
      "v": "0.98.1",
      "d": "26/12/2026",
@@ -1129,17 +1139,29 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "5.1.2",
+   "version": "5.1.3",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-5.1.2.zip",
-   "size": 1755788,
-   "sha256": "0f04d475d074a942482db117c39384e716bc103b92d96fd357ecb7ed091b9aa9",
+   "file": "FarmCoach-5.1.3.zip",
+   "size": 1756120,
+   "sha256": "e663896438e55ed06740f78114c67eecf019cda560bdbcbbcd498c1e5848eedd",
    "changes": [
+    {
+     "v": "5.1.3",
+     "d": "26/12/2026",
+     "fr": [
+      "Panneau de l'hôtel des ventes : fond plus opaque, les noms des joueurs ne se lisent plus à travers.",
+      "Options : un texte trop long passe à la ligne au lieu d'être coupé."
+     ],
+     "en": [
+      "Auction house panel: more opaque background, player names no longer show through.",
+      "Options: a text that is too long wraps instead of being cut."
+     ]
+    },
     {
      "v": "5.1.2",
      "d": "26/12/2026",
