@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.18",
+   "version": "0.99.19",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.18.zip",
-   "size": 3456505,
-   "sha256": "c743602eda94a12f944cf541424cb5fb3d4fc2a28430badfea2e8a7430adc96a",
+   "file": "EvinciaUI-0.99.19.zip",
+   "size": 3458790,
+   "sha256": "a164e8f905c3a8a489fa6f1aa903457c65de4aa5def9f2851f1034a5865300e1",
    "changes": [
+    {
+     "v": "0.99.19",
+     "d": "27/12/2026",
+     "fr": [
+      "Barres des monstres : tu choisis la couleur du liseré de ta cible (et de ses flèches), et un liseré de couleur pour tous les autres monstres, avec son épaisseur.",
+      "Rugissement démoralisant, Rugissement provocateur et les cris du guerrier s'affichent sur chaque monstre proche touché, plus seulement sur ta cible.",
+      "Tes effets et leurs cumuls restent affichés sur un monstre quand tu changes de cible, même en combat quand le jeu cache son identité."
+     ],
+     "en": [
+      "Mob bars: pick the colour of your target's border (and its arrows), and a coloured border for all other mobs, with its thickness.",
+      "Demoralizing Roar, Challenging Roar and the warrior's shouts show on every nearby mob, no longer only on your target.",
+      "Your effects and their stacks stay shown on a mob when you switch targets, even in combat when the game hides its identity."
+     ]
+    },
     {
      "v": "0.99.18",
      "d": "27/12/2026",
