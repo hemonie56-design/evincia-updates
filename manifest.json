@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.24",
+   "version": "0.99.25",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.24.zip",
-   "size": 4156175,
-   "sha256": "1d88213aed1dff1565356011f7a9975ce6af259da89c103a88e068fd93fd2a0e",
+   "file": "EvinciaUI-0.99.25.zip",
+   "size": 4147110,
+   "sha256": "e7bb4eb0cd50ac0acb712711fa32e93962b82c8c5cbc72600d3f45ceb01c7a96",
    "changes": [
+    {
+     "v": "0.99.25",
+     "d": "27/12/2026",
+     "fr": [
+      "Bateaux et zeppelins : retirés. La carte des prochains passages, ses réglages et ses horaires enregistrés disparaissent, et rien n'est plus partagé avec le groupe ou la guilde."
+     ],
+     "en": [
+      "Boats and zeppelins: removed. The next departures card, its settings and its saved timings are gone, and nothing is shared with the group or guild any more."
+     ]
+    },
     {
      "v": "0.99.24",
      "d": "27/12/2026",
