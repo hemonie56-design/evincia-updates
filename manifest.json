@@ -6,17 +6,37 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.8",
+   "version": "0.99.9",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.8.zip",
-   "size": 3423627,
-   "sha256": "5104f58c5f668012a23f3601563d261bd989a4e5b90a7b4cc8862844f171485c",
+   "file": "EvinciaUI-0.99.9.zip",
+   "size": 3441108,
+   "sha256": "321bd7dad49d3cc62c91a35c0b908bba3d6b1d4c9bf150a939684a1cfce6ab4c",
    "changes": [
+    {
+     "v": "0.99.9",
+     "d": "27/12/2026",
+     "fr": [
+      "Barre de priorité entièrement refaite. Le prochain sort est en grand, avec sa touche ; les suivants arrivent en file et glissent quand tu lances. Elle suit ta branche de talents, ta forme de druide, et passe toute seule en version « plusieurs ennemis ».",
+      "Barre de priorité : en combat, elle ne propose plus un sort encore en recharge.",
+      "Barre de priorité : une rangée pour tes gros sorts, une icône quand la cible peut être interrompue, un voile rouge hors de portée et bleu s'il manque de la ressource. L'ancienne liste fixe reste au choix. Module à activer dans les options.",
+      "Talents : une feuille de route à côté de l'arbre montre tout le parcours, talent par talent, avec le niveau où le prendre et le prochain grand talent. Le niveau est aussi écrit sous chaque talent.",
+      "Talents : quand tu as un point à dépenser, un petit rappel dit lequel prendre et pourquoi. Il ne dépense jamais rien à ta place.",
+      "Lueur de récolte : la portée demandée au jeu passe de 15 à 30 m, et se règle de 10 à 45 m. La page Récolte affiche la vraie distance à laquelle tes récoltes ont brillé."
+     ],
+     "en": [
+      "Priority bar rebuilt from scratch. The next spell is shown large, with its key; the following ones queue up and slide as you cast. It follows your talent tree and druid form, and switches to its \"several enemies\" version by itself.",
+      "Priority bar: in combat it no longer suggests a spell that is still on cooldown.",
+      "Priority bar: a row for your big cooldowns, an icon when the target can be interrupted, a red tint out of range and a blue one when short on resource. The old fixed list is still available. The module is enabled in the options.",
+      "Talents: a road map next to the tree shows the whole path, talent by talent, with the level to take each one and the next major talent. The level is also written under each talent.",
+      "Talents: when you have a point to spend, a small reminder tells you which one to take and why. It never spends anything for you.",
+      "Gathering glow: the range asked from the game goes from 15 to 30 yd, adjustable from 10 to 45. The Gathering page shows the real distance at which your nodes have glowed."
+     ]
+    },
     {
      "v": "0.99.8",
      "d": "26/12/2026",
@@ -1389,17 +1409,31 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "5.1.5",
+   "version": "5.1.6",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-5.1.5.zip",
-   "size": 1762282,
-   "sha256": "e0fc40625832239664159913df2d1a6a96dae8c3e2aaaacedfaf99e276009466",
+   "file": "FarmCoach-5.1.6.zip",
+   "size": 1764545,
+   "sha256": "5f567730aef1c219396f90950bc6d5463619d6494eb530a4ccf93a09efc9f23e",
    "changes": [
+    {
+     "v": "5.1.6",
+     "d": "27/12/2026",
+     "fr": [
+      "Minimap et radar : les récoltes connues sont maintenant un cercle vide (vert pour une plante, orange pour un filon), avec l'icône à côté. Le point jaune du jeu se voit au milieu du cercle : la récolte est là. Cercle vide : elle n'a pas repoussé.",
+      "Une icône ne passe plus par-dessus la récolte voisine.",
+      "Le jeu ne cherche qu'une sorte à la fois : les cercles de l'autre sorte s'effacent un peu, pour ne pas croire qu'ils sont vides."
+     ],
+     "en": [
+      "Minimap and radar: known nodes are now a hollow circle (green for a herb, orange for a vein), with the icon beside it. The game's yellow dot shows inside the circle: the node is up. Empty circle: it has not respawned.",
+      "An icon no longer covers the neighbouring node.",
+      "The game only tracks one kind at a time: circles of the other kind fade a little, so they are not mistaken for empty ones."
+     ]
+    },
     {
      "v": "5.1.5",
      "d": "26/12/2026",
