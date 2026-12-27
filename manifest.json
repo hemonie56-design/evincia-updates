@@ -1665,17 +1665,33 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "5.3.1",
+   "version": "5.4.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-5.3.1.zip",
-   "size": 1786351,
-   "sha256": "6aaaa7dabeb7de8701ba516080e11785a29c9973e2a9300a8e5b32bb6aa9b01b",
+   "file": "FarmCoach-5.4.0.zip",
+   "size": 1792176,
+   "sha256": "359cbe81f22630237839176f95e9185770dd9560c0997124f0c74f90be616f81",
    "changes": [
+    {
+     "v": "5.4.0",
+     "d": "27/12/2026",
+     "fr": [
+      "Fini les fenêtres partout. À l'HV, chez un marchand ou sur un métier, plus rien ne s'ouvre tout seul : un onglet « Farm Coach » sous la fenêtre du jeu dit ce qu'il a trouvé (« 6 à vendre », « monter le métier »). Un clic ouvre le panneau, un autre le ferme.",
+      "Le panneau est collé au bord de la fenêtre du jeu, du côté où il y a de la place, et la suit. Un seul à la fois : en ouvrir un referme l'autre.",
+      "Les grandes fenêtres de Farm Coach (principale, où farmer, coach, boucle, options) ne s'empilent plus : en ouvrir une ferme la précédente.",
+      "Les trois panneaux ont le même aspect. Options, « Panneaux à côté des fenêtres du jeu » : avec l'onglet, comme je l'ai laissé, ou toujours ouvert."
+     ],
+     "en": [
+      "No more windows everywhere. At the AH, at a vendor or on a profession, nothing opens on its own any more: a \"Farm Coach\" tab under the game's window says what it found (\"6 to sell\", \"level it up\"). One click opens the panel, another closes it.",
+      "The panel is attached to the edge of the game's window, on the side with room, and follows it. Only one at a time: opening one closes the other.",
+      "Farm Coach's large windows (main, where to farm, coach, loop, options) no longer stack: opening one closes the previous one.",
+      "The three panels share the same look. Options, \"Panels next to the game's windows\": with the tab, as I left it, or always open."
+     ]
+    },
     {
      "v": "5.3.1",
      "d": "27/12/2026",
