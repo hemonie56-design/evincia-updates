@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.13",
+   "version": "0.99.14",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.13.zip",
-   "size": 3446293,
-   "sha256": "50a00b1cccf65902aa9e823235bfc21991c5141d2d3f6378a4e303de09840e59",
+   "file": "EvinciaUI-0.99.14.zip",
+   "size": 3449524,
+   "sha256": "2622f164698104bfe13d14a47b7c93366b78c97887051f84cbc7f6f202524da4",
    "changes": [
+    {
+     "v": "0.99.14",
+     "d": "27/12/2026",
+     "fr": [
+      "Éditeur : chaque barre d'action a maintenant sa propre poignée, et la barre d'expérience aussi. Glisse, change la taille ou le nombre de boutons d'une seule, les autres ne bougent pas. Clic droit : elle revient à sa place. « En un seul bloc » reste possible dans ses réglages.",
+      "Cadre du joueur : la barre de mana, d'énergie ou de rage se cache (toujours, ou le mana seulement), s'épaissit, ou se place à part avec sa propre poignée. Celle de la cible se cache aussi.",
+      "Éditeur : les barres de rage et d'énergie prévues de Wild Heart s'y placent."
+     ],
+     "en": [
+      "Editor: every action bar now has its own handle, and so does the experience bar. Drag, resize or change the button count of one, the others do not move. Right-click: it goes back to its spot. \"As one block\" is still available in its settings.",
+      "Player frame: the mana, energy or rage bar can be hidden (always, or mana only), made thicker, or placed on its own with its own handle. The target's can be hidden too.",
+      "Editor: Wild Heart's predicted rage and energy bars can be placed there."
+     ]
+    },
     {
      "v": "0.99.13",
      "d": "27/12/2026",
@@ -3228,17 +3242,27 @@
     "WildHeart"
    ],
    "name": "Wild Heart",
-   "version": "0.3.2",
+   "version": "0.4.0",
    "icon": "wildheart.png",
    "tagfr": "Druide · BÊTA",
    "tagen": "Druid · BETA",
    "col": "#FFB46B",
    "fr": "Besoin de retours · Innervation et Renaissance depuis l'ours, sur une touche, sans cibler.",
    "en": "Feedback wanted · Innervate and Rebirth from Bear Form, on one key, no target needed.",
-   "file": "WildHeart-0.3.2.zip",
-   "size": 151197,
-   "sha256": "46c451ff8615fa544dd27b7f7704ddb38aea5eb88c437bb65fd35ffd94045ace",
+   "file": "WildHeart-0.4.0.zip",
+   "size": 151962,
+   "sha256": "cea73ade6c3e86f206cb50e4f1d3fc7cc2344e3ea11955d1650c9bda708b3d2c",
    "changes": [
+    {
+     "v": "0.4.0",
+     "d": "27/12/2026",
+     "fr": [
+      "Les deux barres « rage en ours » et « énergie en félin » ne s'affichent plus qu'en combat. Dans les réglages : en combat, toujours ou jamais, avec une explication de ce qu'elles disent."
+     ],
+     "en": [
+      "The two bars \"rage as a bear\" and \"energy as a cat\" now only show in combat. In the settings: in combat, always or never, with an explanation of what they mean."
+     ]
+    },
     {
      "v": "0.3.2",
      "d": "26/12/2026",
