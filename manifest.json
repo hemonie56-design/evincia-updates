@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.17",
+   "version": "0.99.18",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.17.zip",
-   "size": 3455444,
-   "sha256": "79f574fb76840e315e7cd9c884c3a4703a32ea2983194ee78e8401710d9d3e14",
+   "file": "EvinciaUI-0.99.18.zip",
+   "size": 3456505,
+   "sha256": "c743602eda94a12f944cf541424cb5fb3d4fc2a28430badfea2e8a7430adc96a",
    "changes": [
+    {
+     "v": "0.99.18",
+     "d": "27/12/2026",
+     "fr": [
+      "Tes effets sur la cible, druide : Lacérer (avec son nombre de cumuls), Hibernation et l'immobilisation de Charge farouche en ours sont maintenant suivis.",
+      "Durées justes selon le rang pour Sonner, Sarments et Hibernation, et selon le talent Splendeur de la nature pour Éclat lunaire et Essaim d'insectes.",
+      "« Tes DoT vont le tuer » compte aussi Lacérer et Traquenard. Guerrier : Fracasser armure affiche ses cumuls."
+     ],
+     "en": [
+      "Your effects on the target, druid: Lacerate (with its stack count), Hibernate and the root from Feral Charge in bear form are now tracked.",
+      "Correct durations by rank for Bash, Entangling Roots and Hibernate, and with the Nature's Splendor talent for Moonfire and Insect Swarm.",
+      "\"Your DoTs will kill it\" also counts Lacerate and Pounce. Warrior: Sunder Armor shows its stacks."
+     ]
+    },
     {
      "v": "0.99.17",
      "d": "27/12/2026",
