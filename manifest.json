@@ -990,17 +990,29 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.31.2",
+   "version": "2.31.3",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.31.2.zip",
-   "size": 2395552,
-   "sha256": "a4ba1d4ea11bf2c5743d38b88dd4762427130b2562b3f62114506a98ef6d5a6b",
+   "file": "DuoQuest-2.31.3.zip",
+   "size": 2397169,
+   "sha256": "5fe8e05d8f571933a99fcd79f33cf81b391a7d2325075242cdc1278c78782820",
    "changes": [
+    {
+     "v": "2.31.3",
+     "d": "27/12/2026",
+     "fr": [
+      "Manette : le bouton qui lance le prochain buff manquant passe de LT + R3 à RB + croix haut. En mode manette de WoW Forever, LT + R3 envoyait un ping. Merci au joueur qui nous l'a signalé.",
+      "Manette : dans les options, tu choisis la direction de la croix (haut, droite, bas ou gauche). Le raccourci suit tes réglages du jeu si tu as échangé LB et RB, ou la croix et les boutons."
+     ],
+     "en": [
+      "Gamepad: the button that casts the next missing buff moves from LT + R3 to RB + D-pad up. In WoW Forever's gamepad mode, LT + R3 sent a ping. Thanks to the player who reported it.",
+      "Gamepad: in the options you can pick the D-pad direction (up, right, down or left). The shortcut follows your game settings if you swapped LB and RB, or the D-pad and the face buttons."
+     ]
+    },
     {
      "v": "2.31.2",
      "d": "26/12/2026",
