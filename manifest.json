@@ -3300,17 +3300,29 @@
     "WildHeart"
    ],
    "name": "Wild Heart",
-   "version": "0.4.0",
+   "version": "0.4.1",
    "icon": "wildheart.png",
    "tagfr": "Druide · BÊTA",
    "tagen": "Druid · BETA",
    "col": "#FFB46B",
    "fr": "Besoin de retours · Innervation et Renaissance depuis l'ours, sur une touche, sans cibler.",
    "en": "Feedback wanted · Innervate and Rebirth from Bear Form, on one key, no target needed.",
-   "file": "WildHeart-0.4.0.zip",
-   "size": 151962,
-   "sha256": "cea73ade6c3e86f206cb50e4f1d3fc7cc2344e3ea11955d1650c9bda708b3d2c",
+   "file": "WildHeart-0.4.1.zip",
+   "size": 152889,
+   "sha256": "77f980eaddc15fe89df8f7f37e25a887fbbb5f3d78a3e6ce2c7eead1fb804cd6",
    "changes": [
+    {
+     "v": "0.4.1",
+     "d": "27/12/2026",
+     "fr": [
+      "Renaissance s'adapte aux graines de tes sacs : le rang le plus haut dont tu as la graine part tout seul. Avant, le bouton restait gris si tu n'avais pas la graine de ton meilleur rang.",
+      "Le bouton écrit le rang et le nombre de graines, et son infobulle montre la graine de chaque rang."
+     ],
+     "en": [
+      "Rebirth adapts to the seeds in your bags: the highest rank you have a seed for is used. The button used to stay grey if you lacked the seed for your best rank.",
+      "The button shows the rank and the number of seeds, and its tooltip lists the seed for each rank."
+     ]
+    },
     {
      "v": "0.4.0",
      "d": "27/12/2026",
