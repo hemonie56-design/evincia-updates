@@ -6,17 +6,35 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.12",
+   "version": "0.99.13",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.12.zip",
-   "size": 3443686,
-   "sha256": "ff7418176c6a347c493205cffd9dae03084ead584f7ba06e74bb9270f117ba23",
+   "file": "EvinciaUI-0.99.13.zip",
+   "size": 3446293,
+   "sha256": "50a00b1cccf65902aa9e823235bfc21991c5141d2d3f6378a4e303de09840e59",
    "changes": [
+    {
+     "v": "0.99.13",
+     "d": "27/12/2026",
+     "fr": [
+      "Barre de priorité, voleur et druide farouche : en camouflage, elle propose maintenant une vraie ouverture. Assassinat : Garrot. Combat : Coup bas, ou Garrot sur une élite ou un boss. Finesse : Préméditation, puis Embuscade. Druide : Ravage, sinon Lambeau. Les sorts suivants montrent la suite du combat.",
+      "Barre de priorité : si le jeu répond « tu dois être derrière », elle passe à une ouverture qui marche de face, ou affiche « passe derrière ». Ton ouverture préférée se choisit dans les options.",
+      "Barre de priorité, voleur Finesse : Embuscade est proposée quand un talent la rend possible hors camouflage.",
+      "Éditeur : les éléments désactivés n'y apparaissent plus, et rien ne reste à l'écran quand tu le fermes (les sorts de « Une seule vie » restaient affichés).",
+      "Barre d'impact : « Voir un essai » la montre sans l'activer."
+     ],
+     "en": [
+      "Priority bar, rogue and feral druid: from stealth it now suggests a real opener. Assassination: Garrote. Combat: Cheap Shot, or Garrote on an elite or a boss. Subtlety: Premeditation, then Ambush. Druid: Ravage, otherwise Shred. The next icons show how the fight goes on.",
+      "Priority bar: if the game says you must be behind the target, it switches to an opener that works from the front, or shows \"get behind\". Your favourite opener can be chosen in the options.",
+      "Priority bar, Subtlety rogue: Ambush is suggested when a talent makes it usable out of stealth.",
+      "Editor: disabled elements no longer show up, and nothing stays on screen when you close it (\"One life\" spells used to remain).",
+      "Impact bar: \"Show a preview\" shows it without turning it on."
+     ]
+    },
     {
      "v": "0.99.12",
      "d": "27/12/2026",
