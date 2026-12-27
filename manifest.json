@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.22",
+   "version": "0.99.23",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.22.zip",
-   "size": 3762197,
-   "sha256": "f2b851d81ab8d8b7fedbcd83bbbc5fb4d4778cf880a86ee9f6683cf786035596",
+   "file": "EvinciaUI-0.99.23.zip",
+   "size": 3763446,
+   "sha256": "33954bd04753ab073d4441ee41ff04524642da53068cb7b9ea450819fef5def2",
    "changes": [
+    {
+     "v": "0.99.23",
+     "d": "27/12/2026",
+     "fr": [
+      "Ma barre de mana, d'énergie ou de rage : elle peut se mettre sous mon cadre, sans rien prendre à la vie. Son épaisseur (jusqu'à 50) et sa largeur se règlent, et le chiffre grandit avec elle.",
+      "Le chiffre sur cette barre s'affiche ou se cache. La hauteur de la barre d'énergie au centre et du mana en ours et en félin se règlent aussi.",
+      "Barre de souffle : elle retrouve sa taille quand on la remet à zéro dans l'éditeur."
+     ],
+     "en": [
+      "My mana, energy or rage bar: it can sit under my frame, without taking room from the health. Its thickness (up to 50) and width can be set, and the number grows with it.",
+      "The number on that bar can be shown or hidden. The height of the middle energy bar and of the mana in bear and cat form can be set too.",
+      "Breath bar: it gets its size back when reset in the editor."
+     ]
+    },
     {
      "v": "0.99.22",
      "d": "27/12/2026",
