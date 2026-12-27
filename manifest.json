@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.20",
+   "version": "0.99.21",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.20.zip",
-   "size": 3460047,
-   "sha256": "25bf98492589138f2feff94ce97776f2cff83f2e1f27c304f41f40c1c98782d8",
+   "file": "EvinciaUI-0.99.21.zip",
+   "size": 3461431,
+   "sha256": "03f42f6557957029d8dc6ef8fa22fae28176f6b5c0377525faaf0ea3cb7a7476",
    "changes": [
+    {
+     "v": "0.99.21",
+     "d": "27/12/2026",
+     "fr": [
+      "Fenêtre de quête : « Donjon » ou « Raid » est écrit en bleu devant les quêtes concernées, et le nom du donjon s'affiche sous le titre.",
+      "Tes affaiblissements : la taille du temps restant se règle, séparément sur la barre du monstre et sur le cadre de la cible. La taille des icônes sous le cadre de la cible aussi."
+     ],
+     "en": [
+      "Quest window: \"Dungeon\" or \"Raid\" is written in blue on the quests concerned, and the dungeon's name shows under the title.",
+      "Your debuffs: the size of the time left can be set, separately on the mob's bar and on the target frame. So can the size of the icons under the target frame."
+     ]
+    },
     {
      "v": "0.99.20",
      "d": "27/12/2026",
@@ -1156,17 +1168,29 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.31.7",
+   "version": "2.32.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.31.7.zip",
-   "size": 2400455,
-   "sha256": "115300868a5d6e9189cdabd54a98d3e5f402d151c1df133f9d3ae62848091ba9",
+   "file": "DuoQuest-2.32.0.zip",
+   "size": 2407435,
+   "sha256": "559dc2b6b5e9bcb053930aa955e109897e049b8af4492c3928b41061a8baa0e1",
    "changes": [
+    {
+     "v": "2.32.0",
+     "d": "27/12/2026",
+     "fr": [
+      "Carte : les icônes gardent une taille lisible quelle que soit l'échelle de l'interface. Avec une interface réduite, elles devenaient si petites que la carte semblait vide.",
+      "Quêtes de donjon et de raid : une petite porte d'instance s'affiche au coin du « ! » ou du « ? », et l'infobulle donne le nom du donjon."
+     ],
+     "en": [
+      "Map: icons keep a readable size whatever the interface scale. With a reduced interface they became so small that the map looked empty.",
+      "Dungeon and raid quests: a small instance gate shows at the corner of the \"!\" or \"?\", and the tooltip gives the dungeon's name."
+     ]
+    },
     {
      "v": "2.31.7",
      "d": "27/12/2026",
