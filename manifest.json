@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.9",
+   "version": "0.99.10",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.9.zip",
-   "size": 3441108,
-   "sha256": "321bd7dad49d3cc62c91a35c0b908bba3d6b1d4c9bf150a939684a1cfce6ab4c",
+   "file": "EvinciaUI-0.99.10.zip",
+   "size": 3441180,
+   "sha256": "a5f5c4abc64906a93ed17e59c0082c540cf05bc2ad6045ce327cbba3029445cf",
    "changes": [
+    {
+     "v": "0.99.10",
+     "d": "27/12/2026",
+     "fr": [
+      "Le nouveau panneau « À vendre ici » de Farm Coach prend le style de l'interface."
+     ],
+     "en": [
+      "Farm Coach's new \"To sell here\" panel takes on the interface's style."
+     ]
+    },
     {
      "v": "0.99.9",
      "d": "27/12/2026",
@@ -1409,17 +1419,33 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "5.1.6",
+   "version": "5.2.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-5.1.6.zip",
-   "size": 1764545,
-   "sha256": "5f567730aef1c219396f90950bc6d5463619d6494eb530a4ccf93a09efc9f23e",
+   "file": "FarmCoach-5.2.0.zip",
+   "size": 1772023,
+   "sha256": "28da779699d67a10b984489e451d710df66589919bc038eba1614dd423e50a9f",
    "changes": [
+    {
+     "v": "5.2.0",
+     "d": "27/12/2026",
+     "fr": [
+      "Nouveau : « À vendre ici », chez le marchand. Un petit panneau s'ouvre à côté de sa fenêtre avec ce que tes sacs peuvent lui vendre. Il coche d'avance les objets gris et l'équipement qui n'est pas mieux que le tien ; pour le reste, c'est toi qui coches. Un bouton vend la sélection.",
+      "Ce qui vaut plus à l'hôtel des ventes n'est pas proposé : le panneau dit combien d'objets garder, et ce que tu y gagnes.",
+      "12 piles au plus par clic, la taille de l'onglet « Rachat » : une erreur se rattrape. Clic droit sur un objet : ne jamais le vendre.",
+      "S'éteint dans les options (Sacs) ou avec /fc marchand off."
+     ],
+     "en": [
+      "New: \"To sell here\", at the vendor. A small panel opens next to the vendor window with what your bags can sell. Grey items and gear no better than yours are ticked in advance; you tick the rest yourself. One button sells the selection.",
+      "Items worth more at the auction house are not suggested: the panel says how many to keep, and what you gain.",
+      "At most 12 stacks per click, the size of the \"Buyback\" tab: a mistake can be undone. Right-click an item: never sell it.",
+      "Can be turned off in the options (Bags) or with /fc vendor off."
+     ]
+    },
     {
      "v": "5.1.6",
      "d": "27/12/2026",
