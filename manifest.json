@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.21",
+   "version": "0.99.22",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.21.zip",
-   "size": 3461431,
-   "sha256": "03f42f6557957029d8dc6ef8fa22fae28176f6b5c0377525faaf0ea3cb7a7476",
+   "file": "EvinciaUI-0.99.22.zip",
+   "size": 3762197,
+   "sha256": "f2b851d81ab8d8b7fedbcd83bbbc5fb4d4778cf880a86ee9f6683cf786035596",
    "changes": [
+    {
+     "v": "0.99.22",
+     "d": "27/12/2026",
+     "fr": [
+      "Barre de souffle : un casque de scaphandrier, une bulle d'air qui rétrécit et des algues. Elle passe à l'orange sous un quart, au rouge à la fin. La fatigue en haute mer a la sienne. Elle se déplace dans l'éditeur, et `/eui souffle` la montre.",
+      "Barre de monture : un fer à cheval galope et laisse ses empreintes. Loups et fauves laissent des pattes, raptors et mécanotrotteurs des griffes, kodos et béliers des sabots.",
+      "Bateaux et zeppelins : près d'un quai, une petite carte donne le prochain passage. L'horaire se relève tout seul quand tu fais la traversée, ou d'un clic quand il part, et se partage avec ton groupe et ta guilde. `/eui bateaux` montre toutes les lignes."
+     ],
+     "en": [
+      "Breath bar: a diving helmet, a shrinking air bubble and seaweed. It turns orange below a quarter, red near the end. Fatigue at sea gets its own. Move it in the editor; `/eui breath` shows it.",
+      "Mount bar: a horseshoe gallops and leaves its prints. Wolves and cats leave paws, raptors and mechanostriders claws, kodos and rams hooves.",
+      "Boats and zeppelins: near a dock, a small card gives the next departure. Timings are taken by themselves when you ride, or with one click as it leaves, and are shared with your group and guild. `/eui boats` lists every route."
+     ]
+    },
     {
      "v": "0.99.21",
      "d": "27/12/2026",
