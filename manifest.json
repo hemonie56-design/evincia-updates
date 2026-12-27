@@ -1116,17 +1116,29 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.31.5",
+   "version": "2.31.6",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.31.5.zip",
-   "size": 2398982,
-   "sha256": "0bcd02397581f0c4a0585d1b628b49d55ce491c89f785733a6aa288447ef1c21",
+   "file": "DuoQuest-2.31.6.zip",
+   "size": 2400442,
+   "sha256": "a3730b6eeffb32f0eb7ee1c6d6a46d3c084d2a22b92bd87d222105110fe83c32",
    "changes": [
+    {
+     "v": "2.31.6",
+     "d": "27/12/2026",
+     "fr": [
+      "Carte : si un autre addon cache les repères de quête, DuoQuest les repose aussitôt, et une erreur de dessin ne laisse plus la carte vide sans rien dire.",
+      "Nouvelle commande /duo carte : elle dit pourquoi des quêtes manquent sur la carte (réglage coupé, Questie présent, erreur)."
+     ],
+     "en": [
+      "Map: if another addon hides the quest markers, DuoQuest puts them back at once, and a drawing error no longer leaves the map silently empty.",
+      "New command /duo map: it tells why quests are missing from the map (setting off, Questie present, error)."
+     ]
+    },
     {
      "v": "2.31.5",
      "d": "27/12/2026",
