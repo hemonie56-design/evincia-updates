@@ -6,17 +6,33 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.10",
+   "version": "0.99.11",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.10.zip",
-   "size": 3441180,
-   "sha256": "a5f5c4abc64906a93ed17e59c0082c540cf05bc2ad6045ce327cbba3029445cf",
+   "file": "EvinciaUI-0.99.11.zip",
+   "size": 3443171,
+   "sha256": "08ece5fd1d06f298cff29f52b51a6a1646304afd78351775354944cecb1c013f",
    "changes": [
+    {
+     "v": "0.99.11",
+     "d": "27/12/2026",
+     "fr": [
+      "Changement de spécialisation : seuls les cadres de combat changent de place (joueur, cible, groupe, incantation, barres). Le compteur de dégâts, les sacs, l'or et les fenêtres gardent la leur. Une place perdue par un ancien changement de spé est reprise.",
+      "Changement de spécialisation : la disposition n'est plus échangée par erreur à la connexion, quand le jeu n'a pas encore donné tous les talents.",
+      "Suivis de quêtes et du Carnet : ils sont tenus par leur coin haut gauche. Leur titre ne bouge plus quand leur hauteur change.",
+      "Compteur de dégâts : posé au-dessus du suivi DuoQuest, il montre les lignes qui tiennent au lieu de passer par-dessus."
+     ],
+     "en": [
+      "Changing spec: only combat frames change place (player, target, group, cast, bars). The damage meter, bags, gold and windows keep theirs. A place lost in an earlier spec change is brought back.",
+      "Changing spec: the layout is no longer swapped by mistake at login, before the game has given every talent.",
+      "Quest and Journal trackers: they are held by their top left corner. Their title no longer moves when their height changes.",
+      "Damage meter: placed above the DuoQuest tracker, it shows the rows that fit instead of covering it."
+     ]
+    },
     {
      "v": "0.99.10",
      "d": "27/12/2026",
@@ -1020,17 +1036,29 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.31.3",
+   "version": "2.31.4",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.31.3.zip",
-   "size": 2397169,
-   "sha256": "5fe8e05d8f571933a99fcd79f33cf81b391a7d2325075242cdc1278c78782820",
+   "file": "DuoQuest-2.31.4.zip",
+   "size": 2397867,
+   "sha256": "81fdfb75523d6cb5c0f6fceec2c0b7cd79bb131e6b612c1e6924d5aa7bbd61bb",
    "changes": [
+    {
+     "v": "2.31.4",
+     "d": "27/12/2026",
+     "fr": [
+      "Suivi des quêtes : avec Evincia UI, son titre ne monte et ne descend plus quand la liste s'allonge ou se replie. Il reste où tu l'as posé.",
+      "Suivi en hauteur automatique : il s'arrête au bas de l'écran, ou juste au-dessus du compteur de dégâts d'Evincia UI."
+     ],
+     "en": [
+      "Quest tracker: with Evincia UI, its title no longer moves up or down when the list grows or folds. It stays where you put it.",
+      "Tracker with automatic height: it stops at the bottom of the screen, or just above Evincia UI's damage meter."
+     ]
+    },
     {
      "v": "2.31.3",
      "d": "27/12/2026",
