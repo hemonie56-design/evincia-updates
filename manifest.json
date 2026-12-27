@@ -1210,17 +1210,39 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.32.0",
+   "version": "2.33.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.32.0.zip",
-   "size": 2407435,
-   "sha256": "559dc2b6b5e9bcb053930aa955e109897e049b8af4492c3928b41061a8baa0e1",
+   "file": "DuoQuest-2.33.0.zip",
+   "size": 2469893,
+   "sha256": "9a8c981fd2093766cdf32869aebc142cb204c27fdb89b6ce0bae0039033f701a",
    "changes": [
+    {
+     "v": "2.33.0",
+     "d": "27/12/2026",
+     "fr": [
+      "Donjons et raids sur la carte : un portail à chaque entrée, nouveaux donjons de Forever compris, avec le niveau conseillé écrit dessous (vert : à ton niveau, orange : bientôt, rouge : trop haut, gris : dépassé). Ils se voient aussi sur la carte du continent.",
+      "Quêtes de donjon : le portail porte le nombre de tes quêtes à faire dedans. Passe la souris dessus pour les voir avec leur avancée, et celles à prendre avant d'y aller. Clic : flèche vers l'entrée.",
+      "Nouvelles icônes de carte, plus grandes et plus nettes : « ! » et « ? » dorés, une pastille de couleur par quête avec une épée (tuer), un sac (butin), une main (ramasser) ou un engrenage (utiliser).",
+      "Une seule icône par endroit au lieu d'une par monstre ; de petits points montrent les endroits exacts.",
+      "Quête en cours sans lieu connu : la position donnée par le jeu, sinon un « ? » gris chez la personne à qui la rendre. Avant, elle n'apparaissait nulle part.",
+      "Rares, coffres, recettes et livres : dessins simples, plus petits, sous les quêtes.",
+      "Bouton de filtre de la carte : trois choix en plus (donjons et raids, petits points, anciennes icônes rondes). Quitte le jeu complètement puis relance-le pour voir les nouvelles icônes."
+     ],
+     "en": [
+      "Dungeons and raids on the map: a portal at each entrance, new Forever dungeons included, with the recommended level written below (green: your level, orange: soon, red: too high, grey: outleveled). They also show on the continent map.",
+      "Dungeon quests: the portal shows how many of your quests are done inside. Hover it to see them with their progress, and the ones to pick up first. Click: arrow to the entrance.",
+      "New map icons, bigger and clearer: golden \"!\" and \"?\", one coloured badge per quest with a sword (kill), a bag (loot), a hand (pick up) or a gear (use).",
+      "One icon per place instead of one per monster; small dots show the exact spots.",
+      "Quest in progress with no known place: the position given by the game, or a grey \"?\" at the person you turn it in to. It used to show nowhere.",
+      "Rares, chests, recipes and books: simple drawings, smaller, below the quests.",
+      "Map filter button: three more choices (dungeons and raids, small dots, old round icons). Quit the game completely and start it again to see the new icons."
+     ]
+    },
     {
      "v": "2.32.0",
      "d": "27/12/2026",
