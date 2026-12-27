@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.19",
+   "version": "0.99.20",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.19.zip",
-   "size": 3458790,
-   "sha256": "a164e8f905c3a8a489fa6f1aa903457c65de4aa5def9f2851f1034a5865300e1",
+   "file": "EvinciaUI-0.99.20.zip",
+   "size": 3460047,
+   "sha256": "25bf98492589138f2feff94ce97776f2cff83f2e1f27c304f41f40c1c98782d8",
    "changes": [
+    {
+     "v": "0.99.20",
+     "d": "27/12/2026",
+     "fr": [
+      "Recharges au centre de l'écran : en combat, seuls les sorts vraiment en recharge s'affichent, sur une ligne. Les sorts prêts et ceux qui n'ont pas de recharge ne s'étalent plus au-dessus des barres.",
+      "La ligne passe au-dessus des cartes du groupe si elles sont au même endroit."
+     ],
+     "en": [
+      "Cooldowns in the middle of the screen: in combat, only spells really on cooldown show, on one line. Ready spells and those with no cooldown no longer spread above your bars.",
+      "The line moves above the group cards when they are in the same place."
+     ]
+    },
     {
      "v": "0.99.19",
      "d": "27/12/2026",
@@ -2373,17 +2385,31 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.11.12",
+   "version": "0.11.13",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.11.12.zip",
-   "size": 1078143,
-   "sha256": "aac88629bc38d8745f2c6e63d5d3b5a1fd133dc7691740b1069f074eac64b7e2",
+   "file": "CozyCamp-0.11.13.zip",
+   "size": 1141654,
+   "sha256": "3a91972702fabbc351cd668e5f169f45107e0a5e81129f1affd28b8793e32b04",
    "changes": [
+    {
+     "v": "0.11.13",
+     "d": "27/12/2026",
+     "fr": [
+      "Losange du repas : à la fin du bonus, il revient même sans plat dans tes sacs (« plus de plat ») si tu as eu « Bien nourri » dans la journée. Avant, il disparaissait pour de bon.",
+      "Nouvelle option « Le garder affiché, avec le temps qui reste » (/cozy repas).",
+      "Le compte des 10 secondes s'affiche aussi quand tu manges ton dernier plat, et un plat mal reconnu est retenu dès qu'il te donne le bonus."
+     ],
+     "en": [
+      "Meal diamond: when the bonus ends, it comes back even with no meal in your bags (\"no meal left\") if you were Well Fed in the last day. It used to vanish for good.",
+      "New option \"Keep it shown, with the time left\" (/cozy meal).",
+      "The 10-second countdown also shows when you eat your last meal, and a meal that was not recognised is remembered once it gives you the bonus."
+     ]
+    },
     {
      "v": "0.11.12",
      "d": "26/12/2026",
