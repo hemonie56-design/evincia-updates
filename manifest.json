@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.14",
+   "version": "0.99.15",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.14.zip",
-   "size": 3449524,
-   "sha256": "2622f164698104bfe13d14a47b7c93366b78c97887051f84cbc7f6f202524da4",
+   "file": "EvinciaUI-0.99.15.zip",
+   "size": 3453123,
+   "sha256": "79d25536e77c7093857610dc04b7d2338e6d191eb8be61f0d4fc2fb771aad21c",
    "changes": [
+    {
+     "v": "0.99.15",
+     "d": "27/12/2026",
+     "fr": [
+      "Fenêtres d'options : une seule à la fois pour tous les addons Evincia. La fenêtre qu'on ouvre ou qu'on clique passe devant les autres.",
+      "Compteur de dégâts : nouveau mode test, avec 5 ou 20 joueurs fictifs (bouton dans ses options, ou /eui test). Il s'arrête au premier vrai combat, et rien n'est envoyé au groupe. L'éditeur montre aussi le compteur rempli.",
+      "Compteur de dégâts : la durée n'affiche plus « 71487:31 » quand aucun combat n'est enregistré. Au-delà d'une heure, elle s'écrit en heures."
+     ],
+     "en": [
+      "Options windows: only one at a time for all Evincia addons. The window you open or click comes in front of the others.",
+      "Damage meter: new test mode, with 5 or 20 fake players (button in its options, or /eui test). It stops at the first real fight, and nothing is sent to the group. The editor also shows the meter filled.",
+      "Damage meter: the duration no longer shows \"71487:31\" when no fight is recorded. Past one hour, it is written in hours."
+     ]
+    },
     {
      "v": "0.99.14",
      "d": "27/12/2026",
@@ -1078,17 +1092,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.31.4",
+   "version": "2.31.5",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.31.4.zip",
-   "size": 2397867,
-   "sha256": "81fdfb75523d6cb5c0f6fceec2c0b7cd79bb131e6b612c1e6924d5aa7bbd61bb",
+   "file": "DuoQuest-2.31.5.zip",
+   "size": 2398982,
+   "sha256": "0bcd02397581f0c4a0585d1b628b49d55ce491c89f785733a6aa288447ef1c21",
    "changes": [
+    {
+     "v": "2.31.5",
+     "d": "27/12/2026",
+     "fr": [
+      "Fenêtres d'options : ouvrir celles d'un autre addon Evincia ferme celles de DuoQuest, et l'inverse. Elles ne se mélangent plus à l'écran."
+     ],
+     "en": [
+      "Options windows: opening those of another Evincia addon closes DuoQuest's, and the other way round. They no longer mix on screen."
+     ]
+    },
     {
      "v": "2.31.4",
      "d": "27/12/2026",
@@ -1489,17 +1513,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "5.3.0",
+   "version": "5.3.1",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-5.3.0.zip",
-   "size": 1785335,
-   "sha256": "031684ba768c337906b1db593dd69690cac65ec41d18564b79859dc04eeca0bb",
+   "file": "FarmCoach-5.3.1.zip",
+   "size": 1786351,
+   "sha256": "6aaaa7dabeb7de8701ba516080e11785a29c9973e2a9300a8e5b32bb6aa9b01b",
    "changes": [
+    {
+     "v": "5.3.1",
+     "d": "27/12/2026",
+     "fr": [
+      "Fenêtres d'options : ouvrir celles d'un autre addon Evincia ferme celles de Farm Coach, et l'inverse. Elles ne se mélangent plus à l'écran."
+     ],
+     "en": [
+      "Options windows: opening those of another Evincia addon closes Farm Coach's, and the other way round. They no longer mix on screen."
+     ]
+    },
     {
      "v": "5.3.0",
      "d": "27/12/2026",
