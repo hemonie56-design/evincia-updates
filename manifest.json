@@ -1524,17 +1524,29 @@
     "CarnetAventure_Cartes"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.31.11",
+   "version": "12.31.12",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.31.11.zip",
-   "size": 36721939,
-   "sha256": "897457f9be4461952ed4bab918d0c1a77829ad5a640dff5b156894c8a0a43870",
+   "file": "CarnetAventure-12.31.12.zip",
+   "size": 36724778,
+   "sha256": "6da1dba79cbc3b5bf8fea6785c7abc1523e9046416fdef09636f75c3cd115e3f",
    "changes": [
+    {
+     "v": "12.31.12",
+     "d": "27/12/2026",
+     "fr": [
+      "Cadres peints du suivi (ossements, or, lames, givre, fêtes…) : les coins et les bords sont enfin à la même échelle et se rejoignent, sur les 23 cadres. Le fond du suivi ne passe plus par-dessus les ornements, et les traits et losanges du thème ne traversent plus leurs coins.",
+      "Bouton du Carnet (et ses voisins) : l'icône est ronde et centrée dans son anneau. Le bouton et le compagnon se posent à côté du cadre peint, pas dessus."
+     ],
+     "en": [
+      "Painted tracker frames (bones, gold, blades, frost, holidays…): corners and edges are finally at the same scale and join up, on all 23 frames. The tracker's background no longer covers the ornaments, and the theme's lines and diamonds no longer cross their corners.",
+      "Journal button (and its neighbors): the icon is round and centered in its ring. The button and the pet sit next to the painted frame, not on top of it."
+     ]
+    },
     {
      "v": "12.31.11",
      "d": "26/12/2026",
