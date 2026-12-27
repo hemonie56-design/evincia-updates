@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.15",
+   "version": "0.99.16",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.15.zip",
-   "size": 3453123,
-   "sha256": "79d25536e77c7093857610dc04b7d2338e6d191eb8be61f0d4fc2fb771aad21c",
+   "file": "EvinciaUI-0.99.16.zip",
+   "size": 3454586,
+   "sha256": "65f8ea57977afbeb1bdaa40b23f00d932f534fada0b34ae857b3962461bab66b",
    "changes": [
+    {
+     "v": "0.99.16",
+     "d": "27/12/2026",
+     "fr": [
+      "Barres d'action : nouveau réglage « Sens », dans l'éditeur et dans les options : horizontale, verticale, 2 rangées, 2 colonnes ou carré. Une barre mise debout se pose à côté de la pile, les autres ne bougent pas ; recouchée, elle reprend sa place.",
+      "Éditeur : les barres 4 à 8 ont aussi leur poignée. Evincia UI ne les prend en main que si tu y touches ; clic droit : elles sont rendues au jeu."
+     ],
+     "en": [
+      "Action bars: new \"Direction\" setting, in the editor and in the options: horizontal, vertical, 2 rows, 2 columns or square. A bar turned upright goes next to the stack, the others do not move; laid flat again, it returns to its spot.",
+      "Editor: bars 4 to 8 have their own handle too. Evincia UI only takes them over if you touch them; right-click: they go back to the game."
+     ]
+    },
     {
      "v": "0.99.15",
      "d": "27/12/2026",
