@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.11",
+   "version": "0.99.12",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.11.zip",
-   "size": 3443171,
-   "sha256": "08ece5fd1d06f298cff29f52b51a6a1646304afd78351775354944cecb1c013f",
+   "file": "EvinciaUI-0.99.12.zip",
+   "size": 3443686,
+   "sha256": "ff7418176c6a347c493205cffd9dae03084ead584f7ba06e74bb9270f117ba23",
    "changes": [
+    {
+     "v": "0.99.12",
+     "d": "27/12/2026",
+     "fr": [
+      "Fenêtres du jeu : l'habillage n'efface plus le fond des panneaux que d'autres addons posent à côté (Farm Coach, Crafter's Journal). Ils devenaient transparents et illisibles près de la fenêtre de métier."
+     ],
+     "en": [
+      "Game windows: the skin no longer erases the background of panels other addons attach to them (Farm Coach, Crafter's Journal). They turned transparent and unreadable next to the profession window."
+     ]
+    },
     {
      "v": "0.99.11",
      "d": "27/12/2026",
@@ -1447,17 +1457,35 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "5.2.0",
+   "version": "5.3.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-5.2.0.zip",
-   "size": 1772023,
-   "sha256": "28da779699d67a10b984489e451d710df66589919bc038eba1614dd423e50a9f",
+   "file": "FarmCoach-5.3.0.zip",
+   "size": 1785335,
+   "sha256": "031684ba768c337906b1db593dd69690cac65ec41d18564b79859dc04eeca0bb",
    "changes": [
+    {
+     "v": "5.3.0",
+     "d": "27/12/2026",
+     "fr": [
+      "Marchand : le panneau est refait, en trois parties. « À acheter ici » montre les composants qu'il vend et qui manquent à ton métier ou à tes Courses, un clic achète la quantité. « À vendre ici » a un bouton « Tout cocher ». « Vaut plus à l'HV » liste ces objets avec les deux prix, au lieu de seulement les compter.",
+      "Marchand : un objet qui ne rapporte que quelques cuivres de plus à l'HV est proposé à la vente sur place.",
+      "Métiers : nouvelle page « Monter le métier ». Barre de niveau, objectif réglable, étapes au moins cher, composants à trouver et bouton « Fabriquer ». Ce que l'entraîneur enseigne ensuite est rappelé après une visite chez lui.",
+      "Les panneaux du marchand et du métier sont toujours opaques.",
+      "Ces panneaux sont traduits en allemand et en espagnol."
+     ],
+     "en": [
+      "Vendor: the panel is redone, in three parts. \"To buy here\" shows the materials it sells that your profession or Shopping list needs, one click buys the amount. \"To sell here\" has a \"Tick all\" button. \"Worth more at the AH\" lists those items with both prices, instead of only counting them.",
+      "Vendor: an item worth only a few coppers more at the AH is offered for sale on the spot.",
+      "Professions: new \"Level it up\" page. Skill bar, adjustable goal, cheapest steps, materials to find and a \"Craft\" button. What the trainer teaches next is shown once you have visited one.",
+      "The vendor and profession panels are always opaque.",
+      "These panels are translated into German and Spanish."
+     ]
+    },
     {
      "v": "5.2.0",
      "d": "27/12/2026",
