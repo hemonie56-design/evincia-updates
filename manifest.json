@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.16",
+   "version": "0.99.17",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.16.zip",
-   "size": 3454586,
-   "sha256": "65f8ea57977afbeb1bdaa40b23f00d932f534fada0b34ae857b3962461bab66b",
+   "file": "EvinciaUI-0.99.17.zip",
+   "size": 3455444,
+   "sha256": "79f574fb76840e315e7cd9c884c3a4703a32ea2983194ee78e8401710d9d3e14",
    "changes": [
+    {
+     "v": "0.99.17",
+     "d": "27/12/2026",
+     "fr": [
+      "Druide : une seule barre de ressource, dans ton cadre. Elle suit la forme : mana en humanoïde, rage en ours, énergie en félin, avec le chiffre dessus. Le mana sous le cadre et la barre du centre ne s'affichent plus en double. « Trois barres » reste possible dans les options et dans l'éditeur.",
+      "Voleur et guerrier : le même choix existe, pour ne garder que la barre du cadre."
+     ],
+     "en": [
+      "Druid: a single resource bar, in your frame. It follows your form: mana as a humanoid, rage as a bear, energy as a cat, with the number on it. The mana under the frame and the middle bar no longer show on top of it. \"Three bars\" is still available in the options and the editor.",
+      "Rogue and warrior: the same choice exists, to keep only the frame's bar."
+     ]
+    },
     {
      "v": "0.99.16",
      "d": "27/12/2026",
