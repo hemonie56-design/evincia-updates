@@ -1,12 +1,6 @@
 **📦 Update · 27 Dec**
-**Evincia UI 0.99.23**
-⛵ **Boats and zeppelins**: near a dock, see when the next one leaves. Ride it once, or click as it leaves, and your group and guild get the timing too.
-🐴 **New animated bars**: breath (diving helmet, air bubble) and mount (a galloping horseshoe).
-🔢 **Priority bar rebuilt** for all nine classes, with openers from stealth, and a **talent road map**.
-🧩 Every action bar moves and turns on its own · mana, energy or rage bar where you want it, any size · mob border colours, debuff timer size, shouts shown on every nearby mob.
-**DuoQuest 2.32.0**
-🧭 **Route plan rebuilt**: far fewer back-and-forth trips, mobs' real level taken into account, checked in 49 zones.
-🏰 Dungeon quests marked on the map · icons readable at any interface scale · gamepad shortcut no longer pings (RB + D-pad up).
-**Farm Coach 5.3.1**: new vendor panel (sell, keep for the AH, buy) · profession leveling page.
-**Tight Lines 0.12.4** · **Cozy Camp 0.11.13** · **Wild Heart 0.4.1** (Updater only): fixes.
-New images: quit the game completely, then restart. In the Evincia Updater now, on CurseForge as soon as each file is approved. Thanks for your reports!
+**Evincia UI 0.99.23**: ⛵ boat and zeppelin times near the docks (ride once or click as it leaves, shared with group and guild) · 🐴 animated mount and breath bars · priority bar rebuilt for all nine classes, with openers from stealth · talent road map · every action bar moves on its own · mana, energy or rage bar any place, any size · debuff timer size, mob border colours.
+**DuoQuest 2.32.0**: 🧭 route plan rebuilt, far fewer back-and-forth trips, checked in 49 zones · 🏰 dungeon quests marked · icons readable at any interface scale · gamepad shortcut no longer pings (RB + D-pad up).
+**Farm Coach 5.3.1**: vendor panel (sell, keep for the AH, buy) · profession leveling page.
+Fixes: Tight Lines 0.12.4, Cozy Camp 0.11.13, Wild Heart 0.4.1 (Updater only).
+Quit the game completely, then restart. In the Evincia Updater now, on CurseForge once approved.
