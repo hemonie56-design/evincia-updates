@@ -1982,17 +1982,29 @@
     "TightLines"
    ],
    "name": "Tight Lines",
-   "version": "0.12.3",
+   "version": "0.12.4",
    "icon": "tightlines.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La pêche en un geste, et tout un jeu par-dessus.",
    "en": "Fishing in one gesture, with a whole game on top.",
-   "file": "TightLines-0.12.3.zip",
-   "size": 3774151,
-   "sha256": "302e461f3984569a4321d49f50b6dcdcecb057ef35f99a62d61ac97d7390923a",
+   "file": "TightLines-0.12.4.zip",
+   "size": 3775179,
+   "sha256": "3886c391381ec6592fc704d2c36f1f89b7eb2a7977159e09ce2cbd679edb9110",
    "changes": [
+    {
+     "v": "0.12.4",
+     "d": "27/12/2026",
+     "fr": [
+      "Carte : les bancs en pierre et en bois ne sont plus pris pour des bancs de poissons. Même correction pour les débris et les épaves posés à terre. Les faux repères déjà notés s'effacent à la connexion, les vrais restent.",
+      "Alt + clic droit sur un repère de banc : l'effacer."
+     ],
+     "en": [
+      "Map: stone and wooden benches (French game) are no longer taken for fishing pools. Same fix for debris and wreckage lying on land, and for the \"Schools of Arcane Magic\" books. False marks already saved are removed when you log in; real ones stay.",
+      "Alt + right-click on a pool mark: remove it."
+     ]
+    },
     {
      "v": "0.12.3",
      "d": "26/12/2026",
