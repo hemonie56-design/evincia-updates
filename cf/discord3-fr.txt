@@ -1,0 +1,12 @@
+**🇫🇷 Mise à jour · 27 déc.**
+**Evincia UI 0.99.23**
+⛵ **Bateaux et zeppelins** : près d'un quai, tu vois quand part le prochain. Prends-le une fois, ou clique quand il part, et ton groupe et ta guilde ont l'horaire aussi.
+🐴 **Nouvelles barres animées** : le souffle (casque de scaphandrier, bulle d'air) et la monture (un fer à cheval au galop).
+🔢 **Barre de priorité refaite** pour les neuf classes, avec les ouvertures en camouflage, et une **feuille de route des talents**.
+🧩 Chaque barre d'action se déplace et se tourne seule · barre de mana, d'énergie ou de rage où tu veux, à ta taille · couleur du liseré des monstres, taille du temps sur les affaiblissements, cris affichés sur chaque monstre proche.
+**DuoQuest 2.32.0**
+🧭 **Plan de route refait** : beaucoup moins d'allers-retours, vrai niveau des monstres pris en compte, vérifié dans 49 zones.
+🏰 Quêtes de donjon marquées sur la carte · icônes lisibles à toute échelle · le raccourci manette n'envoie plus de ping (RB + croix haut).
+**Farm Coach 5.3.1** : panneau chez le marchand (vendre, garder pour l'HV, acheter) · page pour monter un métier.
+**Tight Lines 0.12.4** · **Cozy Camp 0.11.13** · **Wild Heart 0.4.1** (Updater seulement) : corrections.
+Nouvelles images : ferme complètement le jeu, puis relance-le. Déjà dans l'Evincia Updater, sur CurseForge dès que chaque fichier est validé. Merci pour vos retours !
