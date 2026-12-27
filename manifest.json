@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.25",
+   "version": "0.99.26",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.25.zip",
-   "size": 4147110,
-   "sha256": "e7bb4eb0cd50ac0acb712711fa32e93962b82c8c5cbc72600d3f45ceb01c7a96",
+   "file": "EvinciaUI-0.99.26.zip",
+   "size": 4147908,
+   "sha256": "4e03e0e5e7a60fe61e0d3a1607403a128a07100edb7e40d21ab14a45da44a142",
    "changes": [
+    {
+     "v": "0.99.26",
+     "d": "27/12/2026",
+     "fr": [
+      "Talents conseillés : avec la double spécialisation, chaque jeu de talents garde sa propre voie. Avant, une voie choisie pour l'un s'affichait aussi sur l'autre.",
+      "Tête violette (tes DoT vont tuer la cible) : elle ne couvre plus le nom de la cible de la cible quand les deux cadres sont côte à côte."
+     ],
+     "en": [
+      "Suggested talents: with dual specialization, each talent set keeps its own path. Before, a path picked for one also showed on the other.",
+      "Purple skull (your DoTs will kill the target): it no longer covers the target of target's name when the two frames sit side by side."
+     ]
+    },
     {
      "v": "0.99.25",
      "d": "27/12/2026",
@@ -1007,17 +1019,27 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.6.7",
+   "version": "2.6.8",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.6.7.zip",
-   "size": 602563,
-   "sha256": "3f9b9b4682eadded962ac195d3a2e6c92dfd278db18f1bca5e8f5868042d844f",
+   "file": "Evincia-2.6.8.zip",
+   "size": 603485,
+   "sha256": "4451d0a7a4a89702afe043c03ea80bf14e36664cc0c05ce7061ffeb7cd32c1f4",
    "changes": [
+    {
+     "v": "2.6.8",
+     "d": "27/12/2026",
+     "fr": [
+      "Petite retouche : l'option de rangement des boutons ne cite plus un addon retiré."
+     ],
+     "en": [
+      "Small fix: the button tidying option no longer mentions a removed addon."
+     ]
+    },
     {
      "v": "2.6.7",
      "d": "26/12/2026",
