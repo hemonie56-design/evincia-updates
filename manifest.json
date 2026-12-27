@@ -6,17 +6,31 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.23",
+   "version": "0.99.24",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.23.zip",
-   "size": 3763446,
-   "sha256": "33954bd04753ab073d4441ee41ff04524642da53068cb7b9ea450819fef5def2",
+   "file": "EvinciaUI-0.99.24.zip",
+   "size": 4156175,
+   "sha256": "1d88213aed1dff1565356011f7a9975ce6af259da89c103a88e068fd93fd2a0e",
    "changes": [
+    {
+     "v": "0.99.24",
+     "d": "27/12/2026",
+     "fr": [
+      "Nouveau : une barre de création animée pour chaque métier. Le marteau du forgeron frappe le métal qui rougit, le creuset verse la fonte, le poinçon perce et lace le cuir, l'aiguille file, les engrenages s'emboîtent, la fiole bout et change de couleur, la baguette trace des signes, la poêle fait sauter le morceau, la bande se déroule. Chaque réussite a son bouquet.",
+      "Réglages, Barre d'incantation : une case pour les couper, et « Voir les barres de création » pour les essayer sans rien fabriquer.",
+      "Fabriquer un couteau à dépecer n'affiche plus la barre de dépeçage."
+     ],
+     "en": [
+      "New: an animated crafting bar for every profession. The blacksmith's hammer strikes glowing metal, the crucible pours, the awl pierces and laces the leather, the needle runs its thread, gears mesh, the flask boils and changes color, the rod draws glyphs, the pan tosses its morsel, the bandage unrolls. Each success has its own finish.",
+      "Settings, Cast bar: a box to turn them off, and \"Show the crafting bars\" to try them without crafting anything.",
+      "Crafting a skinning knife no longer shows the skinning bar."
+     ]
+    },
     {
      "v": "0.99.23",
      "d": "27/12/2026",
