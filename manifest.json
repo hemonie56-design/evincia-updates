@@ -1099,17 +1099,35 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.10.2",
+   "version": "2.11.0",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.10.2.zip",
-   "size": 4226366,
-   "sha256": "405266037ae8b73c29381bf003e7ab8e9a49fb91a11c1eadaa50dda60d8c152a",
+   "file": "Evincia-2.11.0.zip",
+   "size": 5115482,
+   "sha256": "4d8138856096e6caf1c2c73b2f5289079cd4409bd607872b4a1ff0f97cbdfe7e",
    "changes": [
+    {
+     "v": "2.11.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Bibliothèque : de vrais livres. Dos ronds, pages visibles sur le dessus, épaisseurs et hauteurs différentes, et de vieux livres pour remplir les étagères.",
+      "Les plaques dorées laissent place à des plaques de cuir bordeaux, et à de petites étiquettes de bibliothèque sous les médaillons.",
+      "Un signet de soie rouge dépasse des pages quand un livre a du nouveau.",
+      "La note écrite à la plume est de nouveau à la bonne taille et bien alignée.",
+      "Nouvelles images : ferme complètement le jeu avant de le relancer."
+     ],
+     "en": [
+      "Library: real books. Rounded spines, visible pages on top, varied thickness and height, and old books to fill the shelves.",
+      "The gold plates give way to burgundy leather plates, and small library labels under the medallions.",
+      "A red silk bookmark sticks out of the pages when a book has something new.",
+      "The handwritten note is back to the right size and properly aligned.",
+      "New artwork: fully close the game before starting it again."
+     ]
+    },
     {
      "v": "2.10.2",
      "d": "28/12/2026",
@@ -2188,17 +2206,27 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet : le Livre",
-   "version": "0.7.0",
+   "version": "0.7.1",
    "icon": "carnet.png",
    "tagfr": "Carnet · BÊTA",
    "tagen": "Journal · BETA",
    "col": "#D8C08A",
    "fr": "Besoin de retours · Le nouveau look du Carnet en un seul livre (/livre). A besoin du Carnet d'Aventure.",
    "en": "Feedback wanted · The Journal's new look as one single book (/book). Needs the Adventure Journal.",
-   "file": "CarnetAventure_Livre-0.7.0.zip",
-   "size": 11640931,
-   "sha256": "9e72e9e4b0225de4d3eb805c4f6c76394fae38424121b45d9f846c121180cfa0",
+   "file": "CarnetAventure_Livre-0.7.1.zip",
+   "size": 11641509,
+   "sha256": "c862e8b5a789070dfa226ce0363cb337b3e4f7870b345856ad752feaf3df47b9",
    "changes": [
+    {
+     "v": "0.7.1",
+     "d": "28/12/2026",
+     "fr": [
+      "Textes à la plume et titres : la bonne taille et le bon alignement, quelle que soit l'échelle de la fenêtre."
+     ],
+     "en": [
+      "Handwritten texts and titles: right size and alignment, whatever the window scale."
+     ]
+    },
     {
      "v": "0.7.0",
      "d": "28/12/2026",
@@ -3610,17 +3638,27 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.20.3",
+   "version": "0.20.4",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.20.3.zip",
-   "size": 3524073,
-   "sha256": "a7776a3a6ee5ffe6f823294a2c76f2dcc7e813408118ec69ad38351c61e8ddba",
+   "file": "ScenicRoute-0.20.4.zip",
+   "size": 3524432,
+   "sha256": "328cb630595d84f226116267fef46e70c51c0c9e26bee114bc6596745b417fee",
    "changes": [
+    {
+     "v": "0.20.4",
+     "d": "28/12/2026",
+     "fr": [
+      "Les noms de régions et de villes écrits à la plume sont centrés, quelle que soit l'échelle de ton interface."
+     ],
+     "en": [
+      "Handwritten region and city names are centred, whatever your interface scale."
+     ]
+    },
     {
      "v": "0.20.3",
      "d": "28/12/2026",
