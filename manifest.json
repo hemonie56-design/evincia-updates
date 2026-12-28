@@ -6,17 +6,33 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.33",
+   "version": "0.99.34",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.33.zip",
-   "size": 6103769,
-   "sha256": "01b8d7fcee173d3890a1a3ba415b4fab822b84726a20ae88cb0acc9a70ef7243",
+   "file": "EvinciaUI-0.99.34.zip",
+   "size": 6106661,
+   "sha256": "e008cb1a1fdb4e06920034f54ed90cc37610ee19e1d97058cb2dac4feac5afa3",
    "changes": [
+    {
+     "v": "0.99.34",
+     "d": "28/12/2026",
+     "fr": [
+      "Banque et sacs rangés par catégories : poser un objet sur un autre ne les échange plus. Pose-le n'importe où dans la fenêtre : il complète d'abord une pile du même objet, et le reste prend une case libre.",
+      "Banque : un bouton « 1+ » / « 1·1 » comme dans les sacs, pour voir les piles regroupées ou une par une. La banque garde son propre choix.",
+      "Piles séparées : posée juste sur une pile du même objet, elle la complète et le reste ne bouge pas.",
+      "Correction : le total d'une case groupée retombait au nombre de sa première pile à chaque temps de recharge ou objet pris en main."
+     ],
+     "en": [
+      "Bank and bags sorted by category: dropping an item on another no longer swaps them. Drop it anywhere in the window: it fills a stack of the same item first, and the rest takes a free slot.",
+      "Bank: a \"1+\" / \"1·1\" button like the bags, to see stacks grouped or one by one. The bank keeps its own choice.",
+      "Separate stacks: dropped right on a stack of the same item, it fills that one and the rest stays put.",
+      "Fix: the total of a grouped cell fell back to its first stack's count on every cooldown or item picked up."
+     ]
+    },
     {
      "v": "0.99.33",
      "d": "28/12/2026",
