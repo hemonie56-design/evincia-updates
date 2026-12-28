@@ -1975,17 +1975,27 @@
     "CarnetAventure_Cartes"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.32.2",
+   "version": "12.32.3",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.32.2.zip",
-   "size": 37540227,
-   "sha256": "9ae8784685e82d7395382ea8e6742540f8d381decd732731ffc7c328f936e2cf",
+   "file": "CarnetAventure-12.32.3.zip",
+   "size": 37540459,
+   "sha256": "7eb5d26576dd8a44696af4f7745e8e73427fea41588f842c5ce93b8120054836",
    "changes": [
+    {
+     "v": "12.32.3",
+     "d": "28/12/2026",
+     "fr": [
+      "Suivi à l'écran : les expéditions en route n'y sont plus. Il n'en parle que quand un compagnon est revenu, ou quand tu peux en envoyer un."
+     ],
+     "en": [
+      "On-screen tracker: expeditions under way are no longer listed. It only mentions them when a companion is back, or when you can send one."
+     ]
+    },
     {
      "v": "12.32.2",
      "d": "28/12/2026",
@@ -2206,17 +2216,27 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet : le Livre",
-   "version": "0.7.1",
+   "version": "0.7.2",
    "icon": "carnet.png",
    "tagfr": "Carnet · BÊTA",
    "tagen": "Journal · BETA",
    "col": "#D8C08A",
    "fr": "Besoin de retours · Le nouveau look du Carnet en un seul livre (/livre). A besoin du Carnet d'Aventure.",
    "en": "Feedback wanted · The Journal's new look as one single book (/book). Needs the Adventure Journal.",
-   "file": "CarnetAventure_Livre-0.7.1.zip",
-   "size": 11641509,
-   "sha256": "c862e8b5a789070dfa226ce0363cb337b3e4f7870b345856ad752feaf3df47b9",
+   "file": "CarnetAventure_Livre-0.7.2.zip",
+   "size": 11641620,
+   "sha256": "73b39b8ae51f6871f34e42d07e4cf600e956a8a04403566fc99ce6a0d242bda8",
    "changes": [
+    {
+     "v": "0.7.2",
+     "d": "28/12/2026",
+     "fr": [
+      "La page du jour garde la liste complète des expéditions, même si le suivi à l'écran ne la montre plus."
+     ],
+     "en": [
+      "The daily page keeps the full expedition list, even though the on-screen tracker no longer shows it."
+     ]
+    },
     {
      "v": "0.7.1",
      "d": "28/12/2026",
