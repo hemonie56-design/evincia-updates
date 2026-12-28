@@ -1069,17 +1069,31 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.7.1",
+   "version": "2.8.0",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.7.1.zip",
-   "size": 1623751,
-   "sha256": "4beef9574ce0a117620e23f377d476cf3654b434b3d0703437aca4afa11df3f4",
+   "file": "Evincia-2.8.0.zip",
+   "size": 2202999,
+   "sha256": "e5ab6096a5508df44539926bd90d7e77f798d56d7c6ba90c4b1474d99a565be0",
    "changes": [
+    {
+     "v": "2.8.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Ma semaine : une page illustrée qui raconte tes sept jours (temps de jeu, niveaux, quêtes, boss, kilomètres, or…), ton coin préféré et ton grand moment, avec ton niveau sur le sceau de cire. Bouton dans la bibliothèque, ou /ev semaine.",
+      "« Prendre la photo » efface l'interface et enregistre la page dans le dossier Screenshots, prête à partager. Aucun nom d'autre joueur n'y figure.",
+      "La semaine commence le lundi. Celle d'avant reste lisible, et la bibliothèque te prévient quand elle est prête. Le compteur démarre avec cette version."
+     ],
+     "en": [
+      "My week: an illustrated page that tells your seven days (time played, levels, quests, bosses, kilometres, gold…), your favourite place and your big moment, with your level on the wax seal. Button in the library, or /ev week.",
+      "\"Take the picture\" hides the interface and saves the page in the Screenshots folder, ready to share. No other player's name appears on it.",
+      "The week starts on Monday. The previous one stays readable, and the library tells you when it is ready. Counting starts with this version."
+     ]
+    },
     {
      "v": "2.7.1",
      "d": "28/12/2026",
@@ -1316,17 +1330,31 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.36.1",
+   "version": "2.37.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.36.1.zip",
-   "size": 3412979,
-   "sha256": "fb376014178361c0df3d247297c72e711543fe40477c183a88545fa8589b44e9",
+   "file": "DuoQuest-2.37.0.zip",
+   "size": 4917584,
+   "sha256": "681cf2fe1593e160403170a5ec36d21f2303c4c33d1ded301bbdd15217ef7a2c",
    "changes": [
+    {
+     "v": "2.37.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Chaque donjon a maintenant son aquarelle : 18 peintures en tête de fiche, avec des braises sur la lave, des lucioles dans les cavernes ou des bougies vertes, et une vignette dans la liste.",
+      "Vos souvenirs de donjon et de boss portent l'image de l'endroit où ils ont eu lieu.",
+      "Un redémarrage complet du jeu est nécessaire pour voir les dessins."
+     ],
+     "en": [
+      "Every dungeon now has its watercolour: 18 paintings at the top of the page, with embers over the lava, fireflies in the caverns or green candles, and a thumbnail in the list.",
+      "Your dungeon and boss memories carry the picture of the place where they happened.",
+      "A full game restart is needed to see the artwork."
+     ]
+    },
     {
      "v": "2.36.1",
      "d": "28/12/2026",
@@ -2013,17 +2041,29 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "6.0.1",
+   "version": "6.1.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-6.0.1.zip",
-   "size": 2715145,
-   "sha256": "a820e4f77090f4f41da80900d0cc557f25f33a9dbca95629047832e155de5e0e",
+   "file": "FarmCoach-6.1.0.zip",
+   "size": 3196001,
+   "sha256": "4c52402cc2145e248801384fd028b054e82a0ca6d45d075abe3139587f19d94c",
    "changes": [
+    {
+     "v": "6.1.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Page Métiers : chaque métier a son illustration, douze en tout, dans la liste et en grand sur la page de droite.",
+      "Un redémarrage complet du jeu est nécessaire pour voir les dessins."
+     ],
+     "en": [
+      "Professions page: every profession has its illustration, twelve in all, in the list and in large on the right page.",
+      "A full game restart is needed to see the artwork."
+     ]
+    },
     {
      "v": "6.0.1",
      "d": "28/12/2026",
@@ -2861,17 +2901,33 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.11.13",
+   "version": "0.12.0",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.11.13.zip",
-   "size": 1141654,
-   "sha256": "3a91972702fabbc351cd668e5f169f45107e0a5e81129f1affd28b8793e32b04",
+   "file": "CozyCamp-0.12.0.zip",
+   "size": 2220166,
+   "sha256": "f3a60291fb9d917e390c845aadfdd99202a68727beb6e025e027da315e7e5dd7",
    "changes": [
+    {
+     "v": "0.12.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Le campement : /cozy ouvre une clairière peinte et vivante qui montre où tu en es. Le feu brûle et éclaire tout quand tu es au camp, la marmite fume quand tu es bien nourri, les étoiles scintillent.",
+      "Ce qui te manque luit doucement : clique la marmite pour manger, le feu pour t'asseoir, les couchages ou le sac à dos pour tes objets de camp, la lanterne pour les réglages.",
+      "En bas, trois étiquettes : repas, couchage, feu de camp, avec le temps restant. Dans le ciel, ton bonus d'expérience du moment.",
+      "Les losanges ne changent pas. Réglages : /cozy options, ou une case pour que /cozy les ouvre comme avant. Un redémarrage complet du jeu est nécessaire pour voir les dessins."
+     ],
+     "en": [
+      "The camp: /cozy opens a painted, living clearing that shows where you stand. The fire burns and lights everything when you are at camp, the pot steams when you are well fed, the stars twinkle.",
+      "What you are missing glows softly: click the pot to eat, the fire to sit down, the bedrolls or the backpack for your camp objects, the lantern for the settings.",
+      "Below, three labels: meal, bedroll, campfire, with the time left. In the sky, your current experience bonus.",
+      "The diamonds do not change. Settings: /cozy options, or a checkbox so that /cozy opens them as before. A full game restart is needed to see the artwork."
+     ]
+    },
     {
      "v": "0.11.13",
      "d": "27/12/2026",
@@ -3050,17 +3106,27 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.19.0",
+   "version": "0.19.1",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.19.0.zip",
-   "size": 3420654,
-   "sha256": "20fb863662c28a1f9f80cd90c1d1b6895174448386898d71db20fe56ff1a5bf2",
+   "file": "ScenicRoute-0.19.1.zip",
+   "size": 3420756,
+   "sha256": "ea689bda2f9934b0a40fba36577f60f11786c98a5342f046b0492fed418a0c57",
    "changes": [
+    {
+     "v": "0.19.1",
+     "d": "28/12/2026",
+     "fr": [
+      "L'album prête ses paysages à la nouvelle page « Ma semaine » d'Evincia."
+     ],
+     "en": [
+      "The album lends its landscapes to Evincia's new \"My week\" page."
+     ]
+    },
     {
      "v": "0.19.0",
      "d": "28/12/2026",
