@@ -1945,17 +1945,27 @@
     "CarnetAventure_Cartes"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.32.0",
+   "version": "12.32.1",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.32.0.zip",
-   "size": 37540081,
-   "sha256": "ecc438ef4fd42a50e86b38a504713adf3d6af22260f02cd62509c627eefaecd8",
+   "file": "CarnetAventure-12.32.1.zip",
+   "size": 37540040,
+   "sha256": "a2d4fe4af26d0bb965104f6abad6e33081baccc45d7b0e931532dea4114116fe",
    "changes": [
+    {
+     "v": "12.32.1",
+     "d": "28/12/2026",
+     "fr": [
+      "Option « Barre d'onglets complète » retirée : elle ne faisait plus rien."
+     ],
+     "en": [
+      "Removed the \"Full tab bar\" option: it no longer did anything."
+     ]
+    },
     {
      "v": "12.32.0",
      "d": "28/12/2026",
@@ -3261,17 +3271,33 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.14.0",
+   "version": "0.14.1",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.14.0.zip",
-   "size": 5471610,
-   "sha256": "c8aab126426d2f3fb503ec233f4b43be7493e92366f04115cc76448febd95cbd",
+   "file": "CozyCamp-0.14.1.zip",
+   "size": 5473007,
+   "sha256": "a9fd0cf5d81e83cf2c9ac99f8fe139bf4a235a345d61036782cadfe7ad939818",
    "changes": [
+    {
+     "v": "0.14.1",
+     "d": "28/12/2026",
+     "fr": [
+      "Peinture plus épurée : elle n'écrit plus que ce qu'il te reste à faire. Les temps d'attente (repas, couchage, feu) se lisent en bas, sur les étiquettes.",
+      "Le bonus d'expérience est passé dans le coin, le ciel est libre.",
+      "Les capes ont une vraie teinte de laine, avec des plis plus marqués.",
+      "Un voyageur ne porte plus que le nom d'un joueur vraiment proche de toi, jamais celui d'un membre de guilde connecté ailleurs."
+     ],
+     "en": [
+      "Cleaner painting: it only shows what is left to do. Waiting times (meal, bedroll, fire) are on the labels below.",
+      "The experience bonus moved to the corner, leaving the sky clear.",
+      "Cloaks now look like dyed wool, with deeper folds.",
+      "A traveller only borrows the name of a player who is really near you, never a guild member who is elsewhere."
+     ]
+    },
     {
      "v": "0.14.0",
      "d": "28/12/2026",
