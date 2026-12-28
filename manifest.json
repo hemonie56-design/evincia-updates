@@ -1069,17 +1069,27 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.8.0",
+   "version": "2.8.1",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.8.0.zip",
-   "size": 2202999,
-   "sha256": "e5ab6096a5508df44539926bd90d7e77f798d56d7c6ba90c4b1474d99a565be0",
+   "file": "Evincia-2.8.1.zip",
+   "size": 2203350,
+   "sha256": "dae4db3a3149ef061b875f7362aa87e3c7f7bf02683f712936acff6a082d7352",
    "changes": [
+    {
+     "v": "2.8.1",
+     "d": "28/12/2026",
+     "fr": [
+      "Livre : les longs titres rapetissent pour tenir en entier au lieu d'être coupés par « … »."
+     ],
+     "en": [
+      "Book: long titles shrink to fit in full instead of being cut with \"…\"."
+     ]
+    },
     {
      "v": "2.8.0",
      "d": "28/12/2026",
@@ -1330,17 +1340,39 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.37.0",
+   "version": "2.38.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.37.0.zip",
-   "size": 4917584,
-   "sha256": "681cf2fe1593e160403170a5ec36d21f2303c4c33d1ded301bbdd15217ef7a2c",
+   "file": "DuoQuest-2.38.0.zip",
+   "size": 5215177,
+   "sha256": "dff82c10900d9d60ef9e315f5b9a12d8053bf1a4abc6a426cd11c1813eddb381",
    "changes": [
+    {
+     "v": "2.38.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Fiche de quête : un clic sur une quête, dans n'importe quelle page du livre, ouvre son histoire à gauche et sa carte à droite. Un clic droit pose directement la flèche.",
+      "Dans le récit, les personnages, les créatures, les objets et les lieux sont en couleur : clique dessus, la carte s'en approche et tu vois à quoi ils ressemblent, où ils sont, et sur qui se trouve l'objet demandé.",
+      "« Voir sur la grande carte » ouvre la carte du monde avec un repère lumineux sur le personnage ou l'endroit. Pour une quête de donjon : le personnage qui la donne, ou l'entrée du donjon.",
+      "Les suites de quêtes se suivent point par point au bas de la fiche, et le récit d'une quête déjà ouverte reste lisible après l'avoir rendue.",
+      "Les réglages sont maintenant dans le livre, rangés par sujet, au lieu d'une fenêtre par-dessus.",
+      "Titres de quêtes en entier, noms dans ta langue au lieu de l'anglais, « à rendre » dit à qui et où, étapes de la route qui ne se recouvrent plus, et souvenirs remplis même quand tu joues seul.",
+      "Un redémarrage complet du jeu est nécessaire."
+     ],
+     "en": [
+      "Quest page: click a quest on any page of the book to open its story on the left and its map on the right. A right-click sets the arrow straight away.",
+      "In the story, characters, creatures, items and places are coloured: click one and the map moves in on it, showing what it looks like, where it is, and who carries the item you need.",
+      "\"Show on the big map\" opens the world map with a glowing marker on the character or place. For a dungeon quest: whoever gives it, or the dungeon entrance.",
+      "Quest chains are laid out step by step at the bottom of the page, and the story of a quest you opened stays readable after you turn it in.",
+      "The settings are now inside the book, sorted by topic, instead of a window on top of it.",
+      "Full quest titles, names in your language instead of English, \"to turn in\" says who and where, route stops no longer overlap, and memories are filled in even when you play solo.",
+      "A full game restart is needed."
+     ]
+    },
     {
      "v": "2.37.0",
      "d": "28/12/2026",
@@ -1948,17 +1980,27 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet : le Livre",
-   "version": "0.4.0",
+   "version": "0.4.1",
    "icon": "carnet.png",
    "tagfr": "Carnet · BÊTA",
    "tagen": "Journal · BETA",
    "col": "#D8C08A",
    "fr": "Besoin de retours · Le nouveau look du Carnet en un seul livre (/livre). A besoin du Carnet d'Aventure.",
    "en": "Feedback wanted · The Journal's new look as one single book (/book). Needs the Adventure Journal.",
-   "file": "CarnetAventure_Livre-0.4.0.zip",
-   "size": 8076208,
-   "sha256": "8692f190810d4b00b8d2756ac60241f9a68f381b10940c12ea470109e854704f",
+   "file": "CarnetAventure_Livre-0.4.1.zip",
+   "size": 8076321,
+   "sha256": "02ecc41e4249e2ecbea7a49b86af2fd2b4a2b28f012a2c7e131672b896d62f33",
    "changes": [
+    {
+     "v": "0.4.1",
+     "d": "28/12/2026",
+     "fr": [
+      "Livre : les longs titres rapetissent pour tenir en entier au lieu d'être coupés par « … »."
+     ],
+     "en": [
+      "Book: long titles shrink to fit in full instead of being cut with \"…\"."
+     ]
+    },
     {
      "v": "0.4.0",
      "d": "28/12/2026",
@@ -2041,17 +2083,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "6.1.0",
+   "version": "6.1.1",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-6.1.0.zip",
-   "size": 3196001,
-   "sha256": "4c52402cc2145e248801384fd028b054e82a0ca6d45d075abe3139587f19d94c",
+   "file": "FarmCoach-6.1.1.zip",
+   "size": 3196337,
+   "sha256": "d755d18c22f470956288f2ad099c2fddc6b87d40d4ca11b69c8d61dfdeca4ccb",
    "changes": [
+    {
+     "v": "6.1.1",
+     "d": "28/12/2026",
+     "fr": [
+      "Livre : les longs titres rapetissent pour tenir en entier au lieu d'être coupés par « … »."
+     ],
+     "en": [
+      "Book: long titles shrink to fit in full instead of being cut with \"…\"."
+     ]
+    },
     {
      "v": "6.1.0",
      "d": "28/12/2026",
@@ -2716,17 +2768,27 @@
     "TightLines"
    ],
    "name": "Tight Lines",
-   "version": "0.13.0",
+   "version": "0.13.1",
    "icon": "tightlines.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La pêche en un geste, et tout un jeu par-dessus.",
    "en": "Fishing in one gesture, with a whole game on top.",
-   "file": "TightLines-0.13.0.zip",
-   "size": 7307278,
-   "sha256": "15a53eb113e741614c7027b18e4049df54ecc900fcf79236da1eb455afbd0841",
+   "file": "TightLines-0.13.1.zip",
+   "size": 7308104,
+   "sha256": "a66721087f048e7e40cc29e72cb5be1bf79efb78615e3cb5ec46b10b1b5da845",
    "changes": [
+    {
+     "v": "0.13.1",
+     "d": "28/12/2026",
+     "fr": [
+      "Livre : les longs titres rapetissent pour tenir en entier au lieu d'être coupés par « … »."
+     ],
+     "en": [
+      "Book: long titles shrink to fit in full instead of being cut with \"…\"."
+     ]
+    },
     {
      "v": "0.13.0",
      "d": "28/12/2026",
@@ -2901,17 +2963,27 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.12.0",
+   "version": "0.12.1",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.12.0.zip",
-   "size": 2220166,
-   "sha256": "f3a60291fb9d917e390c845aadfdd99202a68727beb6e025e027da315e7e5dd7",
+   "file": "CozyCamp-0.12.1.zip",
+   "size": 2220495,
+   "sha256": "2dd444c9592e0b0f1f4710e610244d12e99a4ea86d16fff739a6a76bafb6cd74",
    "changes": [
+    {
+     "v": "0.12.1",
+     "d": "28/12/2026",
+     "fr": [
+      "Livre : les longs titres rapetissent pour tenir en entier au lieu d'être coupés par « … »."
+     ],
+     "en": [
+      "Book: long titles shrink to fit in full instead of being cut with \"…\"."
+     ]
+    },
     {
      "v": "0.12.0",
      "d": "28/12/2026",
@@ -3106,17 +3178,27 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.19.1",
+   "version": "0.19.2",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.19.1.zip",
-   "size": 3420756,
-   "sha256": "ea689bda2f9934b0a40fba36577f60f11786c98a5342f046b0492fed418a0c57",
+   "file": "ScenicRoute-0.19.2.zip",
+   "size": 3421092,
+   "sha256": "994153d4551218919cbfe2d5f58b84bd0d8313f7764f0cb761d0efcb6d5d4a42",
    "changes": [
+    {
+     "v": "0.19.2",
+     "d": "28/12/2026",
+     "fr": [
+      "Livre : les longs titres rapetissent pour tenir en entier au lieu d'être coupés par « … »."
+     ],
+     "en": [
+      "Book: long titles shrink to fit in full instead of being cut with \"…\"."
+     ]
+    },
     {
      "v": "0.19.1",
      "d": "28/12/2026",
@@ -3597,17 +3679,27 @@
     "BeastMode"
    ],
    "name": "Beast Mode",
-   "version": "0.10.0",
+   "version": "0.10.1",
    "icon": "beastmode.png",
    "tagfr": "Chasseur",
    "tagen": "Hunter",
    "col": "#B8E07A",
    "fr": "Familier, munitions, bêtes à dompter, macros prêtes.",
    "en": "Pet, ammo, tameable beasts, ready-made macros.",
-   "file": "BeastMode-0.10.0.zip",
-   "size": 2804817,
-   "sha256": "e53d271c976a2679e7af13eb7a26560504c7100d793ca0cebe9b13b25e2ee93a",
+   "file": "BeastMode-0.10.1.zip",
+   "size": 2805161,
+   "sha256": "ea0b0dc84efe3c9bae5abf5f8a9dd53bf407b242f91f6fceb42faa5f81db1e29",
    "changes": [
+    {
+     "v": "0.10.1",
+     "d": "28/12/2026",
+     "fr": [
+      "Livre : les longs titres rapetissent pour tenir en entier au lieu d'être coupés par « … »."
+     ],
+     "en": [
+      "Book: long titles shrink to fit in full instead of being cut with \"…\"."
+     ]
+    },
     {
      "v": "0.10.0",
      "d": "28/12/2026",
@@ -3738,17 +3830,27 @@
     "StickyFingers"
    ],
    "name": "Sticky Fingers",
-   "version": "0.6.2",
+   "version": "0.6.3",
    "icon": "stickyfingers.png",
    "tagfr": "Voleur · BÊTA",
    "tagen": "Rogue · BETA",
    "col": "#FFE66B",
    "fr": "Besoin de retours · Le vol à la tire devient un métier : contrats et curiosités.",
    "en": "Feedback wanted · Pickpocketing becomes a trade: contracts and curios.",
-   "file": "StickyFingers-0.6.2.zip",
-   "size": 2447708,
-   "sha256": "25d217f77773e3ba77c4d0e5bacb17960f899c93aff5e5fabec8c8d93d284d97",
+   "file": "StickyFingers-0.6.3.zip",
+   "size": 2448060,
+   "sha256": "84b1e8e54639feeb99ec3d7b68838c8b28ae3c99252313817adb3b2e4264bcbe",
    "changes": [
+    {
+     "v": "0.6.3",
+     "d": "28/12/2026",
+     "fr": [
+      "Livre : les longs titres rapetissent pour tenir en entier au lieu d'être coupés par « … »."
+     ],
+     "en": [
+      "Book: long titles shrink to fit in full instead of being cut with \"…\"."
+     ]
+    },
     {
      "v": "0.6.2",
      "d": "28/12/2026",
@@ -3916,17 +4018,27 @@
     "FelPact"
    ],
    "name": "Fel Pact",
-   "version": "0.3.3",
+   "version": "0.3.4",
    "icon": "felpact.png",
    "tagfr": "Démoniste · BÊTA",
    "tagen": "Warlock · BETA",
    "col": "#C4A0FF",
    "fr": "Besoin de retours · Le grimoire vivant du démoniste : démons, âmes et pactes.",
    "en": "Feedback wanted · The warlock's living grimoire: demons, souls and pacts.",
-   "file": "FelPact-0.3.3.zip",
-   "size": 1972467,
-   "sha256": "28b68ecdb120bfba08fc2d3bae536f74c1c13226fe4167d73157d4f9f44a8d87",
+   "file": "FelPact-0.3.4.zip",
+   "size": 1972827,
+   "sha256": "5ffccad61a750589af617959be8bb8b79062a1fdc9c819fa0da96fd64106629d",
    "changes": [
+    {
+     "v": "0.3.4",
+     "d": "28/12/2026",
+     "fr": [
+      "Livre : les longs titres rapetissent pour tenir en entier au lieu d'être coupés par « … »."
+     ],
+     "en": [
+      "Book: long titles shrink to fit in full instead of being cut with \"…\"."
+     ]
+    },
     {
      "v": "0.3.3",
      "d": "28/12/2026",
@@ -4187,17 +4299,27 @@
     "BattleScars"
    ],
    "name": "Battle Scars",
-   "version": "0.5.2",
+   "version": "0.5.3",
    "icon": "battlescars.png",
    "tagfr": "Guerrier · BÊTA",
    "tagen": "Warrior · BETA",
    "col": "#C69B6D",
    "fr": "Besoin de retours · Chaque arme du guerrier écrit son histoire : victoires, cicatrices, némésis, rang.",
    "en": "Feedback wanted · Every warrior weapon writes its story: victories, scars, nemesis, rank.",
-   "file": "BattleScars-0.5.2.zip",
-   "size": 1197323,
-   "sha256": "0364816afbcf8ae06729c5a427f3736ee996b78ddfac9671f7234763902f755f",
+   "file": "BattleScars-0.5.3.zip",
+   "size": 1197429,
+   "sha256": "80ca14c18dd860d6d640b81973f028db114827b4c4db1e614a1c6312839dd097",
    "changes": [
+    {
+     "v": "0.5.3",
+     "d": "28/12/2026",
+     "fr": [
+      "Livre : les longs titres rapetissent pour tenir en entier au lieu d'être coupés par « … »."
+     ],
+     "en": [
+      "Book: long titles shrink to fit in full instead of being cut with \"…\"."
+     ]
+    },
     {
      "v": "0.5.2",
      "d": "28/12/2026",
