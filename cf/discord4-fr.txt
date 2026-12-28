@@ -1,0 +1,15 @@
+**🇫🇷 Grosse mise à jour · 28 déc.**
+Tes addons deviennent des livres ! De vraies pages, des marque-pages et un « Quoi faire maintenant ? », sans rien régler. Les anciennes fenêtres sont toujours là.
+
+**DuoQuest 2.38.3** : 📖 un livre pour deux · fiches de quête avec histoire et carte · 🏰 une page par donjon et raid, des portails sur la carte du monde · vos souvenirs.
+**Farm Coach 6.2.2** : tout dans un seul livre · un Herbier de 28 herbes et 10 filons · un seul panneau de vente au lieu de plusieurs fenêtres.
+**Scenic Route 0.20.2** : 🖼️ un album de voyage, une carte postale par belvédère · ton aventure défile pendant ton absence · titres écrits à la plume.
+**Tight Lines 0.13.3** : 🐟 un journal de bord avec un hublot vivant.
+**Beast Mode 0.10.2** : 🐾 17 familles à collectionner.
+**Sticky Fingers 0.6.4** et **Battle Scars 0.5.4** : le carnet du voleur et la salle d'armes, refaits.
+**Cozy Camp 0.12.2** : 🔥 /cozy ouvre un campement vivant.
+**Carnet d'Aventure 12.32.0** : 24 nouveaux portraits, et plus de 2 200 créatures avec le bon.
+**Evincia UI 0.99.30** : la même interface sur tous tes personnages · barres de fabrication et de voyage animées · horaires des bateaux retirés, pas assez fiables.
+Correction : noms russes lisibles partout (Tank Radar 1.14.4 aussi).
+
+Ferme complètement le jeu, puis relance-le. Déjà dans l'Evincia Updater, sur CurseForge après validation.

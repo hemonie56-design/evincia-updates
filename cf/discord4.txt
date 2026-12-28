@@ -1,0 +1,15 @@
+**📦 Big update · 28 Dec**
+Your addons are becoming books! Real pages, bookmarks and a "What to do now?", with nothing to set up. The old windows are still there.
+
+**DuoQuest 2.38.3**: 📖 a book for two · quest pages with story and map · 🏰 a page per dungeon and raid, portals on the world map · shared memories.
+**Farm Coach 6.2.2**: everything in one book · Herbarium with 28 herbs and 10 veins · one selling panel instead of several windows.
+**Scenic Route 0.20.2**: 🖼️ travel album with a postcard per viewpoint · your adventure plays out while you are away · titles written with a quill.
+**Tight Lines 0.13.3**: 🐟 a logbook with a living porthole.
+**Beast Mode 0.10.2**: 🐾 17 families to collect.
+**Sticky Fingers 0.6.4** and **Battle Scars 0.5.4**: the thief's ledger and the armoury, redone.
+**Cozy Camp 0.12.2**: 🔥 /cozy opens a living camp.
+**Adventure Journal 12.32.0**: 24 new portraits, and over 2,200 creatures with the right one.
+**Evincia UI 0.99.30**: same interface on all your characters · animated crafting and travel bars · boat times removed, not reliable enough.
+Fix: Russian names readable everywhere (Tank Radar 1.14.4 too).
+
+Quit the game completely, then restart. In the Evincia Updater now, on CurseForge once approved.
