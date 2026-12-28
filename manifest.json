@@ -1069,17 +1069,27 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.7.0",
+   "version": "2.7.1",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.7.0.zip",
-   "size": 1622969,
-   "sha256": "732bd0084e73a9053b083850578b771f7a9a7e36581129f678139784b9c19a3a",
+   "file": "Evincia-2.7.1.zip",
+   "size": 1623751,
+   "sha256": "4beef9574ce0a117620e23f377d476cf3654b434b3d0703437aca4afa11df3f4",
    "changes": [
+    {
+     "v": "2.7.1",
+     "d": "28/12/2026",
+     "fr": [
+      "Bibliothèque : Beast Mode et Scenic Route ont maintenant leur livre sur l'étagère, et leurs idées dans « Ce soir ». Les livres se resserrent un peu quand il y en a beaucoup."
+     ],
+     "en": [
+      "Library: Beast Mode and Scenic Route now have their book on the shelf, and their ideas in \"Tonight\". Books tighten up a little when there are many."
+     ]
+    },
     {
      "v": "2.7.0",
      "d": "28/12/2026",
@@ -3040,17 +3050,33 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.18.0",
+   "version": "0.19.0",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.18.0.zip",
-   "size": 1315036,
-   "sha256": "40b359d8668b6ed1c38831c308de4f80eafa2f3a1c6a0398ccbab71196a9f3cd",
+   "file": "ScenicRoute-0.19.0.zip",
+   "size": 3420654,
+   "sha256": "20fb863662c28a1f9f80cd90c1d1b6895174448386898d71db20fe56ff1a5bf2",
    "changes": [
+    {
+     "v": "0.19.0",
+     "d": "28/12/2026",
+     "fr": [
+      "L'album de voyage : /scenic (ou un clic sur le médaillon météo) ouvre un album relié de lin. Chaque belvédère trouvé y colle sa carte postale peinte, avec le cachet de la poste et la date. Ceux qui manquent restent en sépia.",
+      "En route : la zone où tu es, les belvédères tout près avec leur distance et une flèche, et la balade, la carte postale ou le plan propre en un clic.",
+      "Où aller ? : toutes les zones, la vraie carte du jeu avec les belvédères dessus. Et « Ton aventure » : tes chiffres et tes records, illustrés.",
+      "Les réglages n'ont pas bougé : signet Réglages ou /scenic options. Un redémarrage complet du jeu est nécessaire pour voir les dessins."
+     ],
+     "en": [
+      "The travel album: /scenic (or a click on the weather medallion) opens a linen-bound album. Every viewpoint you find sticks its painted postcard in it, with a postmark and the date. The missing ones stay in sepia.",
+      "On the road: the zone you are in, the viewpoints close by with their distance and an arrow, and the stroll, postcard or clean shot in one click.",
+      "Where to go: every zone, with the game's real map and the viewpoints on it. And \"Your adventure\": your numbers and records, illustrated.",
+      "Settings have not moved: Settings bookmark or /scenic options. A full game restart is needed to see the artwork."
+     ]
+    },
     {
      "v": "0.18.0",
      "d": "28/12/2026",
@@ -3505,17 +3531,33 @@
     "BeastMode"
    ],
    "name": "Beast Mode",
-   "version": "0.9.7",
+   "version": "0.10.0",
    "icon": "beastmode.png",
    "tagfr": "Chasseur",
    "tagen": "Hunter",
    "col": "#B8E07A",
    "fr": "Familier, munitions, bêtes à dompter, macros prêtes.",
    "en": "Pet, ammo, tameable beasts, ready-made macros.",
-   "file": "BeastMode-0.9.7.zip",
-   "size": 544035,
-   "sha256": "312be52dfdc104d5fcf34c4d847555dc7462abe1be8281911ab1d5965ae69901",
+   "file": "BeastMode-0.10.0.zip",
+   "size": 2804817,
+   "sha256": "e53d271c976a2679e7af13eb7a26560504c7100d793ca0cebe9b13b25e2ee93a",
    "changes": [
+    {
+     "v": "0.10.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Le carnet de piste : /bm ouvre maintenant un vrai livre relié en pelage, dans la même famille que les autres. Ton familier en 3D, son humeur, sa loyauté, son expérience, et « Que faire maintenant ? » avec ce qui compte (le nourrir, dépenser ses points, refaire des munitions, la bête rare du coin).",
+      "Les 17 familles peintes à la main, à collectionner : une ombre tant que tu n'en as pas croisé, en couleurs ensuite, avec un tampon quand tu en as dompté une. Pour chacune : ce qu'elle mange, ses techniques, et où en trouver, avec une flèche.",
+      "Sur la piste (les bêtes notées par zone et les bêtes de légende), Dressage, Carquois et gamelle, Macros à poser en un clic.",
+      "L'ancienne fenêtre reste là : /bm detail, ou une option pour la garder par défaut. Un redémarrage complet du jeu est nécessaire pour voir les dessins."
+     ],
+     "en": [
+      "The tracking notebook: /bm now opens a real fur-bound book, in the same family as the others. Your pet in 3D, its mood, loyalty and experience, and \"What to do now?\" with what matters (feed it, spend its points, restock ammo, the rare beast nearby).",
+      "The 17 families as painted plates to collect: a shadow until you meet one, then in colour, with a stamp once you have tamed one. For each: what it eats, its abilities, and where to find one, with an arrow.",
+      "On the trail (beasts noted per zone and legendary beasts), Training, Quiver and bowl, Macros placed in one click.",
+      "The old window is still there: /bm detail, or an option to keep it by default. A full game restart is needed to see the artwork."
+     ]
+    },
     {
      "v": "0.9.7",
      "d": "26/12/2026",
