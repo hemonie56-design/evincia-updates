@@ -6,17 +6,35 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.29",
+   "version": "0.99.30",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.29.zip",
-   "size": 6094024,
-   "sha256": "6a4d00d91ca0c2f04b46576c73de6701c6edf31809b8ec2174dec376bdfbd35d",
+   "file": "EvinciaUI-0.99.30.zip",
+   "size": 6100659,
+   "sha256": "fe9b13d0b44fb011991bda924af7d56754fdc5637ef54327eb7a40708ba83dba",
    "changes": [
+    {
+     "v": "0.99.30",
+     "d": "28/12/2026",
+     "fr": [
+      "La même interface sur tous tes personnages. Le profil était déjà commun ; Evincia UI partage maintenant aussi la disposition du mode Édition du jeu et les barres d'action affichées, que le jeu garde par personnage.",
+      "Un nouveau personnage est prêt tout de suite. Un personnage déjà réglé autrement est d'abord interrogé : la même, celle-ci partout, ou le laisser ainsi.",
+      "Options, « Ce personnage a la même interface que les autres » : décoche pour lui donner ses propres réglages.",
+      "Soigneur : sa disposition ne déborde plus sur tes autres personnages.",
+      "Deux personnages du même prénom ne partagent plus la même fiche de profil."
+     ],
+     "en": [
+      "The same interface on all your characters. The profile was already shared; Evincia UI now also shares the game's Edit Mode layout and which action bars are shown, which the game keeps per character.",
+      "A new character is ready right away. One that is already set up differently is asked first: the same, this one everywhere, or leave it as is.",
+      "Options, \"This character has the same interface as the others\": untick to give it its own settings.",
+      "Healer: its layout no longer spills over onto your other characters.",
+      "Two characters with the same first name no longer share one profile entry."
+     ]
+    },
     {
      "v": "0.99.29",
      "d": "28/12/2026",
@@ -1069,17 +1087,29 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.8.1",
+   "version": "2.8.2",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.8.1.zip",
-   "size": 2203350,
-   "sha256": "dae4db3a3149ef061b875f7362aa87e3c7f7bf02683f712936acff6a082d7352",
+   "file": "Evincia-2.8.2.zip",
+   "size": 2203747,
+   "sha256": "6279c8a1a8855d0c56eafceaef27a3c90ac9b30f14287b982c884433ad9a96f8",
    "changes": [
+    {
+     "v": "2.8.2",
+     "d": "28/12/2026",
+     "fr": [
+      "Un nouveau personnage reprend les addons allumés ou éteints sur les autres.",
+      "Bibliothèque : le nom des livres s'affiche en entier."
+     ],
+     "en": [
+      "A new character takes over the addons turned on or off on the others.",
+      "Library: book names show in full."
+     ]
+    },
     {
      "v": "2.8.1",
      "d": "28/12/2026",
@@ -2796,17 +2826,27 @@
     "TightLines"
    ],
    "name": "Tight Lines",
-   "version": "0.13.1",
+   "version": "0.13.2",
    "icon": "tightlines.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La pêche en un geste, et tout un jeu par-dessus.",
    "en": "Fishing in one gesture, with a whole game on top.",
-   "file": "TightLines-0.13.1.zip",
-   "size": 7308104,
-   "sha256": "a66721087f048e7e40cc29e72cb5be1bf79efb78615e3cb5ec46b10b1b5da845",
+   "file": "TightLines-0.13.2.zip",
+   "size": 7308290,
+   "sha256": "27db220e64509b82c30bf31e590deb7a6f7787b7ad314b6860905c2d1c81c4a6",
    "changes": [
+    {
+     "v": "0.13.2",
+     "d": "28/12/2026",
+     "fr": [
+      "La place du ponton et du bouton est la même sur tous tes personnages."
+     ],
+     "en": [
+      "The dock and button positions are the same on all your characters."
+     ]
+    },
     {
      "v": "0.13.1",
      "d": "28/12/2026",
