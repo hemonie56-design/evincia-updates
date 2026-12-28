@@ -1292,17 +1292,32 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.34.0",
+   "version": "2.35.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.34.0.zip",
-   "size": 2542566,
-   "sha256": "2a6893600e6f8d6a55e0937565496f5838149221b9d8a0ce8b0f19cd855cbdbc",
+   "file": "DuoQuest-2.35.0.zip",
+   "size": 2554635,
+   "sha256": "d477160487f32eaf047cef9ae690c7109450622b1868416238fb5fae1bf89918",
    "changes": [
+    {
+     "v": "2.35.0",
+     "d": "28/12/2026",
+     "fr": [
+      "FR",
+      "Nouvel onglet « Donjons » (/duo donjons) : pour chaque donjon et raid, tes quêtes à rendre, en cours, à prendre avant d'y aller, à prendre sur place, à débloquer, et celles qui attendent ton niveau, avec le donneur, la zone et ce que ton partenaire a déjà.",
+      "« Aller les chercher » : la flèche te mène d'un donneur à l'autre, puis à l'entrée.",
+      "Quête à débloquer : un clic montre toute la chaîne. Clic droit sur un portail de la carte : les quêtes de ce donjon."
+     ],
+     "en": [
+      "New \"Dungeons\" tab (/duo dungeons): for every dungeon and raid, your quests to turn in, in progress, to pick up first, to pick up inside, to unlock, and those waiting for your level, with the giver, the zone and what your partner already has.",
+      "\"Go get them\": the arrow takes you from one giver to the next, then to the entrance.",
+      "Locked quest: one click shows the whole chain. Right-click a map portal: that dungeon's quests."
+     ]
+    },
     {
      "v": "2.34.0",
      "d": "28/12/2026",
@@ -3513,17 +3528,34 @@
     "StickyFingers"
    ],
    "name": "Sticky Fingers",
-   "version": "0.5.3",
+   "version": "0.6.0",
    "icon": "stickyfingers.png",
    "tagfr": "Voleur · BÊTA",
    "tagen": "Rogue · BETA",
    "col": "#FFE66B",
    "fr": "Besoin de retours · Le vol à la tire devient un métier : contrats et curiosités.",
    "en": "Feedback wanted · Pickpocketing becomes a trade: contracts and curios.",
-   "file": "StickyFingers-0.5.3.zip",
-   "size": 1717278,
-   "sha256": "1b9cf6de6768565d9896965f96004a17300af5d841ee53cb1d51a1fc3a3ae469",
+   "file": "StickyFingers-0.6.0.zip",
+   "size": 2389857,
+   "sha256": "1882c37a09173a8f83e29ff1d15b43c5c3d94ef8b5e6a9f3c4665ca8601fecdb",
    "changes": [
+    {
+     "v": "0.6.0",
+     "d": "28/12/2026",
+     "fr": [
+      "FR",
+      "Le carnet du voleur devient un vrai livre ouvert : cuir noir, papier taché, signets, pages qui se courbent en tournant.",
+      "La vitrine occupe toute la double page : les curiosités sont presque deux fois plus grandes, et une trouvaille prend sa place sous tes yeux.",
+      "Repérage : tes meilleures cibles, tes zones les plus rentables et tes sept derniers jours sur la même double page.",
+      "Corrigé : l'icône de l'annonce « Vitrine complète ! ». Les sommes n'affichent plus « 0 pc »."
+     ],
+     "en": [
+      "The thief's ledger is now a real open book: black leather, stained paper, bookmarks, pages that bend as they turn.",
+      "The showcase fills the whole double page: curiosities are almost twice as big, and a new find takes its place before your eyes.",
+      "Casing: your best targets, your most profitable zones and your last seven days on the same double page.",
+      "Fixed: the icon of the \"Showcase complete!\" notice. Amounts no longer show \"0c\"."
+     ]
+    },
     {
      "v": "0.5.3",
      "d": "26/12/2026",
@@ -3654,17 +3686,32 @@
     "FelPact"
    ],
    "name": "Fel Pact",
-   "version": "0.2.3",
+   "version": "0.3.0",
    "icon": "felpact.png",
    "tagfr": "Démoniste · BÊTA",
    "tagen": "Warlock · BETA",
    "col": "#C4A0FF",
    "fr": "Besoin de retours · Le grimoire vivant du démoniste : démons, âmes et pactes.",
    "en": "Feedback wanted · The warlock's living grimoire: demons, souls and pacts.",
-   "file": "FelPact-0.2.3.zip",
-   "size": 1619736,
-   "sha256": "1a2756ca05472dbebdf60e0ab534f9da2bb7364e5704bef2a36dcc9903b28ee6",
+   "file": "FelPact-0.3.0.zip",
+   "size": 1911913,
+   "sha256": "25b5974cf5cf4b2fa425528eab514a2c6d041deb6333453ef4c087bb3fd86638",
    "changes": [
+    {
+     "v": "0.3.0",
+     "d": "28/12/2026",
+     "fr": [
+      "FR",
+      "Le grimoire devient un vrai livre ouvert : cuir violet, parchemin brûlé, signets, pages qui se courbent en tournant (molette ou coins de page).",
+      "Une double page par démon : son portrait, le fil de votre lien, et trois pages de sa vie cachetées à la cire tant que le lien n'est pas assez fort. Une page qui s'ouvre s'écrit sous tes yeux.",
+      "Pactes du jour sous sceau de cire, âmes remarquables et dernières récoltes sur leurs propres pages. Le livre se déplace et retient sa place."
+     ],
+     "en": [
+      "The grimoire is now a real open book: violet leather, burnt parchment, bookmarks, pages that bend as they turn (mouse wheel or page corners).",
+      "A double page for each demon: its portrait, the thread of your bond, and three pages of its life sealed with wax until the bond is strong enough. A page that opens writes itself before your eyes.",
+      "Daily pacts under wax seals, notable souls and latest harvest on their own pages. The book can be moved and remembers its place."
+     ]
+    },
     {
      "v": "0.2.3",
      "d": "26/12/2026",
@@ -3878,17 +3925,32 @@
     "BattleScars"
    ],
    "name": "Battle Scars",
-   "version": "0.4.2",
+   "version": "0.5.0",
    "icon": "battlescars.png",
    "tagfr": "Guerrier · BÊTA",
    "tagen": "Warrior · BETA",
    "col": "#C69B6D",
    "fr": "Besoin de retours · Chaque arme du guerrier écrit son histoire : victoires, cicatrices, némésis, rang.",
    "en": "Feedback wanted · Every warrior weapon writes its story: victories, scars, nemesis, rank.",
-   "file": "BattleScars-0.4.2.zip",
-   "size": 329374,
-   "sha256": "d8e60c4e1d1527e4eb7d421ad4f6cdceecf4d59793d406f9847c6aa800c9b19b",
+   "file": "BattleScars-0.5.0.zip",
+   "size": 1145843,
+   "sha256": "c8ac049281b27692498419fe2fab65024ac17664535f3edda54892abd50cd6dc",
    "changes": [
+    {
+     "v": "0.5.0",
+     "d": "28/12/2026",
+     "fr": [
+      "FR",
+      "Le râtelier est une vraie salle d'armes : quatre travées de pierre et de bois, une plaque de fer sous chaque arme avec son grade et une entaille par cicatrice. L'arme en main est en pleine lumière, celles que tu n'as plus restent dans l'ombre.",
+      "La fiche s'écrit sur une peau tannée : les cinq grades sur un fil, son histoire, et toutes ses cicatrices (molette pour remonter le temps).",
+      "Nouvelle cicatrice : l'annonce est une plaque de fer que trois coups balafrent. Elle se range avec les autres annonces Evincia, au lieu de passer dessus."
+     ],
+     "en": [
+      "The rack is now a real armoury: four bays of stone and wood, an iron plate under each weapon with its rank and one notch per scar. The weapon in hand is in full light, those you no longer own stay in the shadows.",
+      "The sheet is written on tanned hide: the five ranks on a thread, its story, and all its scars (mouse wheel to go back in time).",
+      "New scar: the notice is an iron plate slashed by three strokes. It lines up with other Evincia notices instead of covering them."
+     ]
+    },
     {
      "v": "0.4.2",
      "d": "26/12/2026",
