@@ -2535,17 +2535,29 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "6.2.3",
+   "version": "6.3.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-6.2.3.zip",
-   "size": 3162962,
-   "sha256": "fafd767fc92f001ea26354021f48df12e99301327d594919acac10ae1f981313",
+   "file": "FarmCoach-6.3.0.zip",
+   "size": 3166837,
+   "sha256": "944325892fdaade5a9517d81ebeee9fc70476143bb68b5b100d35ace1296bab7",
    "changes": [
+    {
+     "v": "6.3.0",
+     "d": "29/12/2026",
+     "fr": [
+      "Vente à l'HV : tu choisis combien vendre. Le bouton à droite de chaque ligne (« Tout (87) ») ouvre une petite fenêtre : un nombre à taper, 1, 5, 10, tout, ou des piles (1 × 20, 2 × 20…). Elle affiche ce que tu recevras.",
+      "Le choix est retenu pour l'objet jusqu'à la fin de ta session : pour vendre pile après pile, il suffit de recliquer sur la ligne."
+     ],
+     "en": [
+      "Selling at the AH: you choose how many to sell. The button on the right of each row (\"All (87)\") opens a small window: type a number, pick 1, 5, 10, all, or stacks (1 × 20, 2 × 20…). It shows what you will get.",
+      "Your choice is remembered for that item until you log out: to sell stack after stack, just click the row again."
+     ]
+    },
     {
      "v": "6.2.3",
      "d": "28/12/2026",
