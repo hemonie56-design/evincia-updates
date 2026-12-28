@@ -3354,17 +3354,27 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.19.3",
+   "version": "0.19.4",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.19.3.zip",
-   "size": 3421872,
-   "sha256": "1e3fc3490671ebda672a1f711c7eecee2a0b4615927340cc90e6948675a9e459",
+   "file": "ScenicRoute-0.19.4.zip",
+   "size": 3421934,
+   "sha256": "74811414196db7ee668e45937eb394ec8d7939b9e319473f24dc94a283663538",
    "changes": [
+    {
+     "v": "0.19.4",
+     "d": "28/12/2026",
+     "fr": [
+      "L'annonce d'un belvédère ne passe plus par-dessus la bibliothèque et les livres ouverts."
+     ],
+     "en": [
+      "The viewpoint notice no longer covers the library or open books."
+     ]
+    },
     {
      "v": "0.19.3",
      "d": "28/12/2026",
