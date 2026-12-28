@@ -3728,17 +3728,27 @@
     "FelPact"
    ],
    "name": "Fel Pact",
-   "version": "0.3.1",
+   "version": "0.3.2",
    "icon": "felpact.png",
    "tagfr": "Démoniste · BÊTA",
    "tagen": "Warlock · BETA",
    "col": "#C4A0FF",
    "fr": "Besoin de retours · Le grimoire vivant du démoniste : démons, âmes et pactes.",
    "en": "Feedback wanted · The warlock's living grimoire: demons, souls and pacts.",
-   "file": "FelPact-0.3.1.zip",
-   "size": 1971800,
-   "sha256": "2e67592645cdd6fa7bd215422106bb24fd962abbc0fb4f4f5e01e7166fc7059a",
+   "file": "FelPact-0.3.2.zip",
+   "size": 1971855,
+   "sha256": "288ebeb149de620c0f779ea32ceeb53ad0b09d8a09330dc6e6b8b5b5000ec110",
    "changes": [
+    {
+     "v": "0.3.2",
+     "d": "28/12/2026",
+     "fr": [
+      "Marcheur du Vide : fumée plus légère, on le voit mieux."
+     ],
+     "en": [
+      "Voidwalker: lighter smoke, easier to see him."
+     ]
+    },
     {
      "v": "0.3.1",
      "d": "28/12/2026",
