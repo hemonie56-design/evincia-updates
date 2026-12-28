@@ -3261,17 +3261,37 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.12.2",
+   "version": "0.13.0",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.12.2.zip",
-   "size": 2221289,
-   "sha256": "2bf31e07298c8be1d22cd5284522986582287e2d087081310036aeb78ff2e6f4",
+   "file": "CozyCamp-0.13.0.zip",
+   "size": 4247783,
+   "sha256": "aa7f11e958c585f8b0fbd48fb1370a37efa60b3c25a7c7de7b3bb86e218924a6",
    "changes": [
+    {
+     "v": "0.13.0",
+     "d": "28/12/2026",
+     "fr": [
+      "La peinture du campement est vivante : 18 visiteurs passent au hasard pendant que tu manges, te réchauffes ou dors (renard, hérisson, cerf, grand-duc, voyageur à la lanterne, barde, murloc curieux…). Un clic pour les saluer.",
+      "Tu apparais assis près du feu ou couché dans ton sac, à la couleur de ta classe, et ton groupe s'assoit autour du feu avec toi.",
+      "Une petite icône de camp apparaît quand tu t'assois près d'un feu, manges ou te couches : un clic et tu passes sur la peinture. Elle se referme quand tu te lèves. Glisse l'icône où tu veux, clic droit pour ne plus la voir.",
+      "L'attente s'écrit sur la peinture : repas, feu, sac de couchage, et ce qu'il te reste à faire.",
+      "Deux options : l'icône du campement, et passer tout seul sur la peinture (éteinte au départ).",
+      "Nouvelles images : ferme complètement le jeu avant de le relancer."
+     ],
+     "en": [
+      "The camp painting is alive: 18 visitors drop by at random while you eat, keep warm or sleep (fox, hedgehog, deer, owl, a traveller with a lantern, a bard, a curious murloc…). Click to say hello.",
+      "You appear seated by the fire or asleep in your bedroll, in your class colour, and your group sits around the fire with you.",
+      "A small camp icon appears when you sit by a fire, eat or lie down: one click switches to the painting, which closes when you get up. Drag the icon anywhere, right-click to stop showing it.",
+      "Waiting times are written on the painting: meal, fire, bedroll, and what is left to do.",
+      "Two options: the camp icon, and switching to the painting on its own (off by default).",
+      "New artwork: fully close the game before starting it again."
+     ]
+    },
     {
      "v": "0.12.2",
      "d": "28/12/2026",
