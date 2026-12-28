@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.34",
+   "version": "0.99.35",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.34.zip",
-   "size": 6106661,
-   "sha256": "e008cb1a1fdb4e06920034f54ed90cc37610ee19e1d97058cb2dac4feac5afa3",
+   "file": "EvinciaUI-0.99.35.zip",
+   "size": 6106908,
+   "sha256": "c9f4a867e29de6b4f556ade2abdaa8bbdbeac918f21f92f5235fe1d0ac68b5d5",
    "changes": [
+    {
+     "v": "0.99.35",
+     "d": "28/12/2026",
+     "fr": [
+      "Sacs et banque, piles regroupées : un même objet ne se retrouve plus dans deux cases, le nombre d'emplacements libres ne s'efface plus, et une pile ramassée en combat compte tout de suite dans le total.",
+      "Dans « Nouveautés », deux pièces d'équipement au même nom restent séparées : elles peuvent être différentes."
+     ],
+     "en": [
+      "Bags and bank, grouped stacks: the same item no longer shows in two cells, the number of free slots no longer vanishes, and a stack looted in combat counts in the total right away.",
+      "Under \"New\", two pieces of gear with the same name stay separate: they can be different."
+     ]
+    },
     {
      "v": "0.99.34",
      "d": "28/12/2026",
@@ -3417,17 +3429,29 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.15.1",
+   "version": "0.15.2",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.15.1.zip",
-   "size": 5480196,
-   "sha256": "619dd7c5913a842b7393d501e0df5f1c45c5f1d5070c1b6d853cd9963f9999f5",
+   "file": "CozyCamp-0.15.2.zip",
+   "size": 5480662,
+   "sha256": "efdafc4ff8d2c1c3943c493418a961bb20c7aa24dad71187e923d43de2c1dfb5",
    "changes": [
+    {
+     "v": "0.15.2",
+     "d": "28/12/2026",
+     "fr": [
+      "L'icône du campement n'apparaît plus que lorsque tu t'assois près d'un vrai feu de camp. Manger, t'asseoir ou te coucher ailleurs ne l'affiche plus.",
+      "Le losange du camp : loin d'un feu, s'asseoir ne lance plus le compte « reste assis »."
+     ],
+     "en": [
+      "The camp icon now only shows when you sit by a real campfire. Eating, sitting or lying down elsewhere no longer brings it up.",
+      "Camp diamond: away from a fire, sitting down no longer starts the \"stay seated\" countdown."
+     ]
+    },
     {
      "v": "0.15.1",
      "d": "28/12/2026",
