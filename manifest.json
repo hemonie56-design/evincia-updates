@@ -1069,17 +1069,31 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.6.8",
+   "version": "2.7.0",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.6.8.zip",
-   "size": 603485,
-   "sha256": "4451d0a7a4a89702afe043c03ea80bf14e36664cc0c05ce7061ffeb7cd32c1f4",
+   "file": "Evincia-2.7.0.zip",
+   "size": 1622969,
+   "sha256": "732bd0084e73a9053b083850578b771f7a9a7e36581129f678139784b9c19a3a",
    "changes": [
+    {
+     "v": "2.7.0",
+     "d": "28/12/2026",
+     "fr": [
+      "La bibliothèque : le médaillon ouvre une étagère avec tous tes livres Evincia et, dessous, tes autres addons. Un clic sort le livre. Un ruban brille quand il y a du nouveau.",
+      "La feuille « Ce soir » (ou « Ce matin », selon l'heure) : les sept choses les plus utiles à faire maintenant, tirées de DuoQuest, Farm Coach, Tight Lines et du Carnet. Un clic et c'est parti.",
+      "Clic droit sur le médaillon, ou /ev addons : la fenêtre pour choisir ses addons et le rôle du personnage. /ev fixe : bibliothèque sans animation."
+     ],
+     "en": [
+      "The library: the medallion opens a shelf with all your Evincia books and, below, your other addons. One click takes the book out. A ribbon glows when there is something new.",
+      "The \"Tonight\" sheet (or \"This morning\", depending on the hour): the seven most useful things to do now, from DuoQuest, Farm Coach, Tight Lines and the Journal. One click and you're off.",
+      "Right-click the medallion, or /ev addons: the window to choose your addons and this character's role. /ev still: library without animation."
+     ]
+    },
     {
      "v": "2.6.8",
      "d": "27/12/2026",
@@ -1292,17 +1306,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.36.0",
+   "version": "2.36.1",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.36.0.zip",
-   "size": 3411601,
-   "sha256": "61b48e07ae7e703c770e3646c70523fd03b5f260de7cac3edfa158656b5d646b",
+   "file": "DuoQuest-2.36.1.zip",
+   "size": 3412979,
+   "sha256": "fb376014178361c0df3d247297c72e711543fe40477c183a88545fa8589b44e9",
    "changes": [
+    {
+     "v": "2.36.1",
+     "d": "28/12/2026",
+     "fr": [
+      "Le livre se range dans la bibliothèque Evincia et donne ses lignes à la feuille « Ce soir ». Un seul livre Evincia ouvert à la fois."
+     ],
+     "en": [
+      "The book sits in the Evincia library and feeds its \"Tonight\" sheet. Only one Evincia book open at a time."
+     ]
+    },
     {
      "v": "2.36.0",
      "d": "28/12/2026",
@@ -1979,17 +2003,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "6.0.0",
+   "version": "6.0.1",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-6.0.0.zip",
-   "size": 2713549,
-   "sha256": "30cffc75575b28db7473ad545639c8d136c949bbfea8993187e591a4f278235e",
+   "file": "FarmCoach-6.0.1.zip",
+   "size": 2715145,
+   "sha256": "a820e4f77090f4f41da80900d0cc557f25f33a9dbca95629047832e155de5e0e",
    "changes": [
+    {
+     "v": "6.0.1",
+     "d": "28/12/2026",
+     "fr": [
+      "Rangé dans la bibliothèque Evincia (clic sur le médaillon). Un seul livre Evincia ouvert à la fois, et un bouton pour revenir à l'étagère."
+     ],
+     "en": [
+      "Sits in the Evincia library (click the medallion). Only one Evincia book open at a time, with a button to go back to the shelf."
+     ]
+    },
     {
      "v": "6.0.0",
      "d": "28/12/2026",
@@ -2632,17 +2666,35 @@
     "TightLines"
    ],
    "name": "Tight Lines",
-   "version": "0.12.4",
+   "version": "0.13.0",
    "icon": "tightlines.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La pêche en un geste, et tout un jeu par-dessus.",
    "en": "Fishing in one gesture, with a whole game on top.",
-   "file": "TightLines-0.12.4.zip",
-   "size": 3775179,
-   "sha256": "3886c391381ec6592fc704d2c36f1f89b7eb2a7977159e09ce2cbd679edb9110",
+   "file": "TightLines-0.13.0.zip",
+   "size": 7307278,
+   "sha256": "15a53eb113e741614c7027b18e4049df54ecc900fcf79236da1eb455afbd0841",
    "changes": [
+    {
+     "v": "0.13.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Le carnet devient un journal de bord : cuir bleu mangé par le sel, six signets, rien à régler.",
+      "À bord : un hublot où l'eau monte et descend avec la marée, les poissons fabuleux qui mordent ici passent derrière la vitre, et « Que faire maintenant ? ».",
+      "Fabuleux : un poisson par page, détouré, qui nage pour de vrai. Ceux qui te manquent restent une ombre. Une réglette montre ton record.",
+      "Mes prises, Les eaux, Contrats, Le métier : tout l'ancien carnet, rangé. Clique sur une espèce pour ne voir que ses prises.",
+      "L'ancien carnet reste là : /tight detail, ou l'option « Ouvrir l'ancien carnet au lieu du livre »."
+     ],
+     "en": [
+      "The log becomes a logbook: salt-worn blue leather, six bookmarks, nothing to set up.",
+      "On deck: a porthole where the water rises and falls with the tide, the fabled fish biting here swim behind the glass, and \"What to do now?\".",
+      "Fabled: one fish per page, cut out and really swimming. The ones you miss stay a shadow. A ruler shows your record.",
+      "My catches, The waters, Contracts, The craft: the whole old log, tidied up. Click a species to see only its catches.",
+      "The old log is still there: /tight detail, or the option \"Open the old log instead of the book\"."
+     ]
+    },
     {
      "v": "0.12.4",
      "d": "27/12/2026",
@@ -3578,17 +3630,27 @@
     "StickyFingers"
    ],
    "name": "Sticky Fingers",
-   "version": "0.6.1",
+   "version": "0.6.2",
    "icon": "stickyfingers.png",
    "tagfr": "Voleur · BÊTA",
    "tagen": "Rogue · BETA",
    "col": "#FFE66B",
    "fr": "Besoin de retours · Le vol à la tire devient un métier : contrats et curiosités.",
    "en": "Feedback wanted · Pickpocketing becomes a trade: contracts and curios.",
-   "file": "StickyFingers-0.6.1.zip",
-   "size": 2447090,
-   "sha256": "6c9fb8f9cdd970d2cc81bb9595fd7dafdd3e29f198f87d507c204da142c14ad2",
+   "file": "StickyFingers-0.6.2.zip",
+   "size": 2447708,
+   "sha256": "25d217f77773e3ba77c4d0e5bacb17960f899c93aff5e5fabec8c8d93d284d97",
    "changes": [
+    {
+     "v": "0.6.2",
+     "d": "28/12/2026",
+     "fr": [
+      "Rangé dans la bibliothèque Evincia (clic sur le médaillon). Un seul livre Evincia ouvert à la fois, et un bouton pour revenir à l'étagère."
+     ],
+     "en": [
+      "Sits in the Evincia library (click the medallion). Only one Evincia book open at a time, with a button to go back to the shelf."
+     ]
+    },
     {
      "v": "0.6.1",
      "d": "28/12/2026",
@@ -3746,17 +3808,27 @@
     "FelPact"
    ],
    "name": "Fel Pact",
-   "version": "0.3.2",
+   "version": "0.3.3",
    "icon": "felpact.png",
    "tagfr": "Démoniste · BÊTA",
    "tagen": "Warlock · BETA",
    "col": "#C4A0FF",
    "fr": "Besoin de retours · Le grimoire vivant du démoniste : démons, âmes et pactes.",
    "en": "Feedback wanted · The warlock's living grimoire: demons, souls and pacts.",
-   "file": "FelPact-0.3.2.zip",
-   "size": 1971855,
-   "sha256": "288ebeb149de620c0f779ea32ceeb53ad0b09d8a09330dc6e6b8b5b5000ec110",
+   "file": "FelPact-0.3.3.zip",
+   "size": 1972467,
+   "sha256": "28b68ecdb120bfba08fc2d3bae536f74c1c13226fe4167d73157d4f9f44a8d87",
    "changes": [
+    {
+     "v": "0.3.3",
+     "d": "28/12/2026",
+     "fr": [
+      "Rangé dans la bibliothèque Evincia (clic sur le médaillon). Un seul livre Evincia ouvert à la fois, et un bouton pour revenir à l'étagère."
+     ],
+     "en": [
+      "Sits in the Evincia library (click the medallion). Only one Evincia book open at a time, with a button to go back to the shelf."
+     ]
+    },
     {
      "v": "0.3.2",
      "d": "28/12/2026",
@@ -4007,17 +4079,27 @@
     "BattleScars"
    ],
    "name": "Battle Scars",
-   "version": "0.5.1",
+   "version": "0.5.2",
    "icon": "battlescars.png",
    "tagfr": "Guerrier · BÊTA",
    "tagen": "Warrior · BETA",
    "col": "#C69B6D",
    "fr": "Besoin de retours · Chaque arme du guerrier écrit son histoire : victoires, cicatrices, némésis, rang.",
    "en": "Feedback wanted · Every warrior weapon writes its story: victories, scars, nemesis, rank.",
-   "file": "BattleScars-0.5.1.zip",
-   "size": 1197042,
-   "sha256": "e44c9a72cb90adffdc93e027c8b268083e70261d5a43d26d6792afec2a848492",
+   "file": "BattleScars-0.5.2.zip",
+   "size": 1197323,
+   "sha256": "0364816afbcf8ae06729c5a427f3736ee996b78ddfac9671f7234763902f755f",
    "changes": [
+    {
+     "v": "0.5.2",
+     "d": "28/12/2026",
+     "fr": [
+      "Rangé dans la bibliothèque Evincia (clic sur le médaillon). Un seul livre Evincia ouvert à la fois, et un bouton pour revenir à l'étagère."
+     ],
+     "en": [
+      "Sits in the Evincia library (click the medallion). Only one Evincia book open at a time, with a button to go back to the shelf."
+     ]
+    },
     {
      "v": "0.5.1",
      "d": "28/12/2026",
