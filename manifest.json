@@ -1957,17 +1957,27 @@
     "CarnetAventure_Cartes"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.32.1",
+   "version": "12.32.2",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.32.1.zip",
-   "size": 37540040,
-   "sha256": "a2d4fe4af26d0bb965104f6abad6e33081baccc45d7b0e931532dea4114116fe",
+   "file": "CarnetAventure-12.32.2.zip",
+   "size": 37540227,
+   "sha256": "9ae8784685e82d7395382ea8e6742540f8d381decd732731ffc7c328f936e2cf",
    "changes": [
+    {
+     "v": "12.32.2",
+     "d": "28/12/2026",
+     "fr": [
+      "Butin et dépeçage : une information masquée par le jeu n'empêche plus de noter le reste."
+     ],
+     "en": [
+      "Loot and skinning: information hidden by the game no longer prevents the rest from being recorded."
+     ]
+    },
     {
      "v": "12.32.1",
      "d": "28/12/2026",
@@ -2347,17 +2357,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "6.2.2",
+   "version": "6.2.3",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-6.2.2.zip",
-   "size": 3162844,
-   "sha256": "3055a75ecb7d5be4ff74d7eb2a998cd749b9977fba5ffaaa799fa937fdcbe61e",
+   "file": "FarmCoach-6.2.3.zip",
+   "size": 3162962,
+   "sha256": "fafd767fc92f001ea26354021f48df12e99301327d594919acac10ae1f981313",
    "changes": [
+    {
+     "v": "6.2.3",
+     "d": "28/12/2026",
+     "fr": [
+      "Minicarte : les cercles des herbes et des filons sont plus petits, et ils suivent maintenant le réglage « Taille des points »."
+     ],
+     "en": [
+      "Minimap: herb and vein circles are smaller, and now follow the \"Spot size\" setting."
+     ]
+    },
     {
      "v": "6.2.2",
      "d": "28/12/2026",
