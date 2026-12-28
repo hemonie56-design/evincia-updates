@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.27",
+   "version": "0.99.28",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.27.zip",
-   "size": 5525200,
-   "sha256": "9bbce5959fb6e5b8a447d3d0765aa4355757541c31da4448004232cda9774cdd",
+   "file": "EvinciaUI-0.99.28.zip",
+   "size": 5735341,
+   "sha256": "3a175fab466e89a76c5bb05079b3c6779a95c0127f7c00862b2d838e7b104eb0",
    "changes": [
+    {
+     "v": "0.99.28",
+     "d": "28/12/2026",
+     "fr": [
+      "Noms russes : ils s'affichent enfin en toutes lettres (chat, cadres, barres de nom, compteur, noms au-dessus des têtes). Les polices livrées ont reçu leurs lettres cyrilliques, et la police du jeu bascule sur la bonne. Les noms coréens et chinois passent aussi par la police prévue par le jeu."
+     ],
+     "en": [
+      "Russian names: they finally show as proper letters (chat, frames, nameplates, meter, names above heads). The bundled fonts gained their Cyrillic letters, and the game font switches to the right one. Korean and Chinese names also go through the font the game provides."
+     ]
+    },
     {
      "v": "0.99.27",
      "d": "28/12/2026",
@@ -1254,17 +1264,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.33.0",
+   "version": "2.33.1",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.33.0.zip",
-   "size": 2469893,
-   "sha256": "9a8c981fd2093766cdf32869aebc142cb204c27fdb89b6ce0bae0039033f701a",
+   "file": "DuoQuest-2.33.1.zip",
+   "size": 2540456,
+   "sha256": "97fb808f4358b43baeca85f6bf615718c695ee1213bba3f617a26d8100aac764",
    "changes": [
+    {
+     "v": "2.33.1",
+     "d": "28/12/2026",
+     "fr": [
+      "Noms russes : le nom d'un partenaire ou d'un joueur écrit en cyrillique s'affiche en toutes lettres, plus en symboles."
+     ],
+     "en": [
+      "Russian names: the name of a partner or player written in Cyrillic shows as proper letters, no longer as symbols."
+     ]
+    },
     {
      "v": "2.33.0",
      "d": "27/12/2026",
@@ -1745,17 +1765,27 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet : le Livre",
-   "version": "0.1.0",
+   "version": "0.1.1",
    "icon": "carnet.png",
    "tagfr": "Carnet · BÊTA",
    "tagen": "Journal · BETA",
    "col": "#D8C08A",
    "fr": "Besoin de retours · Le nouveau look du Carnet en un seul livre (/livre). A besoin du Carnet d'Aventure.",
    "en": "Feedback wanted · The Journal's new look as one single book (/book). Needs the Adventure Journal.",
-   "file": "CarnetAventure_Livre-0.1.0.zip",
-   "size": 7910829,
-   "sha256": "3b7ac900bac906ffc2fa2ccc0ae01211a1c22a179d7bdb7048b5dc5527ec2048",
+   "file": "CarnetAventure_Livre-0.1.1.zip",
+   "size": 7949953,
+   "sha256": "39ba1bdece53f6a631cc2f105e25368371f2433f2cd3a0bc536dbcc7fe734f78",
    "changes": [
+    {
+     "v": "0.1.1",
+     "d": "28/12/2026",
+     "fr": [
+      "Noms russes : les polices du livre ont maintenant les lettres cyrilliques."
+     ],
+     "en": [
+      "Russian names: the book's fonts now have Cyrillic letters."
+     ]
+    },
     {
      "v": "0.1.0",
      "d": "28/12/2026",
@@ -2771,17 +2801,33 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.17.2",
+   "version": "0.18.0",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.17.2.zip",
-   "size": 1035419,
-   "sha256": "132abdc187878fd6a275319500ea90dbfadc4c7f608a11605308e4205389086a",
+   "file": "ScenicRoute-0.18.0.zip",
+   "size": 1315036,
+   "sha256": "40b359d8668b6ed1c38831c308de4f80eafa2f3a1c6a0398ccbab71196a9f3cd",
    "changes": [
+    {
+     "v": "0.18.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Pendant une absence, ton aventure défile : une fiche à la fois, sur le côté, pendant que la caméra tourne. Temps de jeu, monstres vaincus, proie préférée, récoltes, pêche, sauts, distance parcourue, morts, quêtes, belvédères, avec un petit commentaire.",
+      "Statistiques du jeu : quelques lignes tirées au hasard de la fenêtre de statistiques de WoW Forever.",
+      "Avec le Carnet d'Aventure : dernier haut fait, hauts faits presque terminés avec leur avancée, records de combat et bestiaire. Farm Coach, Tight Lines, Sticky Fingers et Battle Scars ajoutent aussi leurs chiffres.",
+      "Option dans la page « Scènes », avec un bouton « Voir trois fiches » (ou /scenic fiches test)."
+     ],
+     "en": [
+      "While you are away, your adventure plays out: one card at a time, on the side, as the camera turns. Time played, monsters slain, favourite prey, gathering, fishing, jumps, distance travelled, deaths, quests, viewpoints, each with a short remark.",
+      "Game statistics: a few lines picked at random from the WoW Forever statistics window.",
+      "With Adventure Journal: latest achievement, almost finished achievements with their progress, fight records and bestiary. Farm Coach, Tight Lines, Sticky Fingers and Battle Scars add their numbers too.",
+      "Option on the \"Scenes\" page, with a \"Preview three cards\" button (or /scenic cards test)."
+     ]
+    },
     {
      "v": "0.17.2",
      "d": "26/12/2026",
@@ -2948,17 +2994,27 @@
     "TankRadar"
    ],
    "name": "Tank Radar",
-   "version": "1.14.3",
+   "version": "1.14.4",
    "icon": "tankradar.png",
    "tagfr": "Tank",
    "tagen": "Tank",
    "col": "#8FB8FF",
    "fr": "La menace sur chaque monstre, d'un coup d'œil.",
    "en": "Threat on every mob, at a glance.",
-   "file": "TankRadar-1.14.3.zip",
-   "size": 160761,
-   "sha256": "f3c60fc1cdf9c6fd8bd16b44608c289b3ce636970e14069ff14132b445677d94",
+   "file": "TankRadar-1.14.4.zip",
+   "size": 162583,
+   "sha256": "f9a7380880b1b45d062b84d4ba41c937e006bf8944117da17a6b55aa39aa2670",
    "changes": [
+    {
+     "v": "1.14.4",
+     "d": "28/12/2026",
+     "fr": [
+      "Noms russes : ils s'affichent en toutes lettres à côté des marques."
+     ],
+     "en": [
+      "Russian names: they show as proper letters next to the marks."
+     ]
+    },
     {
      "v": "1.14.3",
      "d": "26/12/2026",
