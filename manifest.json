@@ -1087,17 +1087,31 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.8.2",
+   "version": "2.8.3",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.8.2.zip",
-   "size": 2203747,
-   "sha256": "6279c8a1a8855d0c56eafceaef27a3c90ac9b30f14287b982c884433ad9a96f8",
+   "file": "Evincia-2.8.3.zip",
+   "size": 2361821,
+   "sha256": "a9f3367e8ac203b8774283f03615f040432ba7b689b9309ba63df1e11e52680e",
    "changes": [
+    {
+     "v": "2.8.3",
+     "d": "28/12/2026",
+     "fr": [
+      "Bibliothèque : une nouvelle bougie, en cire et laiton, avec une vraie flamme qui danse et éclaire le bois.",
+      "Le texte est un peu plus petit, et suit la taille choisie dans les livres (bouton « Aa »).",
+      "Un redémarrage complet du jeu est nécessaire pour voir la bougie."
+     ],
+     "en": [
+      "Library: a new candle in wax and brass, with a proper flame that dances and lights up the wood.",
+      "The text is a little smaller, and follows the size chosen in the books (\"Aa\" button).",
+      "A full game restart is needed to see the candle."
+     ]
+    },
     {
      "v": "2.8.2",
      "d": "28/12/2026",
@@ -1370,17 +1384,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.38.2",
+   "version": "2.38.3",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.38.2.zip",
-   "size": 5218229,
-   "sha256": "ac3cd70f73bb01243e880ac8db9447fd1f80c14c01573a94c689ddafba0d1621",
+   "file": "DuoQuest-2.38.3.zip",
+   "size": 5219117,
+   "sha256": "531b8436f1a745c926c4dc4bb0090ca5f3429eca1b84343a2c8e36b67bfea49a",
    "changes": [
+    {
+     "v": "2.38.3",
+     "d": "28/12/2026",
+     "fr": [
+      "Livre : le texte est un peu plus petit. Le bouton « Aa », en haut du livre, change sa taille dans tous les livres Evincia."
+     ],
+     "en": [
+      "Book: the text is a little smaller. The \"Aa\" button at the top of the book changes its size in every Evincia book."
+     ]
+    },
     {
      "v": "2.38.2",
      "d": "28/12/2026",
@@ -2038,17 +2062,27 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet : le Livre",
-   "version": "0.4.1",
+   "version": "0.4.2",
    "icon": "carnet.png",
    "tagfr": "Carnet · BÊTA",
    "tagen": "Journal · BETA",
    "col": "#D8C08A",
    "fr": "Besoin de retours · Le nouveau look du Carnet en un seul livre (/livre). A besoin du Carnet d'Aventure.",
    "en": "Feedback wanted · The Journal's new look as one single book (/book). Needs the Adventure Journal.",
-   "file": "CarnetAventure_Livre-0.4.1.zip",
-   "size": 8076321,
-   "sha256": "02ecc41e4249e2ecbea7a49b86af2fd2b4a2b28f012a2c7e131672b896d62f33",
+   "file": "CarnetAventure_Livre-0.4.2.zip",
+   "size": 8076836,
+   "sha256": "c89140e99b6bce57d511fd0dd82bee2d0fb9d224c27533ee3a92e454c3d09130",
    "changes": [
+    {
+     "v": "0.4.2",
+     "d": "28/12/2026",
+     "fr": [
+      "Le texte est un peu plus petit, et suit la taille choisie dans les autres livres Evincia."
+     ],
+     "en": [
+      "The text is a little smaller, and follows the size chosen in the other Evincia books."
+     ]
+    },
     {
      "v": "0.4.1",
      "d": "28/12/2026",
@@ -2141,17 +2175,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "6.2.1",
+   "version": "6.2.2",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-6.2.1.zip",
-   "size": 3162069,
-   "sha256": "5556a4d1c60ccc2b0db51de05adadf033a7855a6de03b046c690549efc6722b5",
+   "file": "FarmCoach-6.2.2.zip",
+   "size": 3162844,
+   "sha256": "3055a75ecb7d5be4ff74d7eb2a998cd749b9977fba5ffaaa799fa937fdcbe61e",
    "changes": [
+    {
+     "v": "6.2.2",
+     "d": "28/12/2026",
+     "fr": [
+      "Livre : le texte est un peu plus petit. Le bouton « Aa », en haut du livre, change sa taille dans tous les livres Evincia."
+     ],
+     "en": [
+      "Book: the text is a little smaller. The \"Aa\" button at the top of the book changes its size in every Evincia book."
+     ]
+    },
     {
      "v": "6.2.1",
      "d": "28/12/2026",
@@ -2852,17 +2896,27 @@
     "TightLines"
    ],
    "name": "Tight Lines",
-   "version": "0.13.2",
+   "version": "0.13.3",
    "icon": "tightlines.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La pêche en un geste, et tout un jeu par-dessus.",
    "en": "Fishing in one gesture, with a whole game on top.",
-   "file": "TightLines-0.13.2.zip",
-   "size": 7308290,
-   "sha256": "27db220e64509b82c30bf31e590deb7a6f7787b7ad314b6860905c2d1c81c4a6",
+   "file": "TightLines-0.13.3.zip",
+   "size": 7309058,
+   "sha256": "8e5fe55a26a7336ec2b3956575648bb95b4bac13e35b75884fc565d5ee441a62",
    "changes": [
+    {
+     "v": "0.13.3",
+     "d": "28/12/2026",
+     "fr": [
+      "Livre : le texte est un peu plus petit. Le bouton « Aa », en haut du livre, change sa taille dans tous les livres Evincia."
+     ],
+     "en": [
+      "Book: the text is a little smaller. The \"Aa\" button at the top of the book changes its size in every Evincia book."
+     ]
+    },
     {
      "v": "0.13.2",
      "d": "28/12/2026",
@@ -3057,17 +3111,27 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.12.1",
+   "version": "0.12.2",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.12.1.zip",
-   "size": 2220495,
-   "sha256": "2dd444c9592e0b0f1f4710e610244d12e99a4ea86d16fff739a6a76bafb6cd74",
+   "file": "CozyCamp-0.12.2.zip",
+   "size": 2221289,
+   "sha256": "2bf31e07298c8be1d22cd5284522986582287e2d087081310036aeb78ff2e6f4",
    "changes": [
+    {
+     "v": "0.12.2",
+     "d": "28/12/2026",
+     "fr": [
+      "Livre : le texte est un peu plus petit. Le bouton « Aa », en haut du livre, change sa taille dans tous les livres Evincia."
+     ],
+     "en": [
+      "Book: the text is a little smaller. The \"Aa\" button at the top of the book changes its size in every Evincia book."
+     ]
+    },
     {
      "v": "0.12.1",
      "d": "28/12/2026",
@@ -3272,17 +3336,27 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.19.2",
+   "version": "0.19.3",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.19.2.zip",
-   "size": 3421092,
-   "sha256": "994153d4551218919cbfe2d5f58b84bd0d8313f7764f0cb761d0efcb6d5d4a42",
+   "file": "ScenicRoute-0.19.3.zip",
+   "size": 3421872,
+   "sha256": "1e3fc3490671ebda672a1f711c7eecee2a0b4615927340cc90e6948675a9e459",
    "changes": [
+    {
+     "v": "0.19.3",
+     "d": "28/12/2026",
+     "fr": [
+      "Livre : le texte est un peu plus petit. Le bouton « Aa », en haut du livre, change sa taille dans tous les livres Evincia."
+     ],
+     "en": [
+      "Book: the text is a little smaller. The \"Aa\" button at the top of the book changes its size in every Evincia book."
+     ]
+    },
     {
      "v": "0.19.2",
      "d": "28/12/2026",
@@ -3773,17 +3847,27 @@
     "BeastMode"
    ],
    "name": "Beast Mode",
-   "version": "0.10.1",
+   "version": "0.10.2",
    "icon": "beastmode.png",
    "tagfr": "Chasseur",
    "tagen": "Hunter",
    "col": "#B8E07A",
    "fr": "Familier, munitions, bêtes à dompter, macros prêtes.",
    "en": "Pet, ammo, tameable beasts, ready-made macros.",
-   "file": "BeastMode-0.10.1.zip",
-   "size": 2805161,
-   "sha256": "ea0b0dc84efe3c9bae5abf5f8a9dd53bf407b242f91f6fceb42faa5f81db1e29",
+   "file": "BeastMode-0.10.2.zip",
+   "size": 2805935,
+   "sha256": "325d38228f53d00f3751a6c607cd40ea7c2d16ff12505fbad713bc7c6e9916e4",
    "changes": [
+    {
+     "v": "0.10.2",
+     "d": "28/12/2026",
+     "fr": [
+      "Livre : le texte est un peu plus petit. Le bouton « Aa », en haut du livre, change sa taille dans tous les livres Evincia."
+     ],
+     "en": [
+      "Book: the text is a little smaller. The \"Aa\" button at the top of the book changes its size in every Evincia book."
+     ]
+    },
     {
      "v": "0.10.1",
      "d": "28/12/2026",
@@ -3924,17 +4008,27 @@
     "StickyFingers"
    ],
    "name": "Sticky Fingers",
-   "version": "0.6.3",
+   "version": "0.6.4",
    "icon": "stickyfingers.png",
    "tagfr": "Voleur · BÊTA",
    "tagen": "Rogue · BETA",
    "col": "#FFE66B",
    "fr": "Besoin de retours · Le vol à la tire devient un métier : contrats et curiosités.",
    "en": "Feedback wanted · Pickpocketing becomes a trade: contracts and curios.",
-   "file": "StickyFingers-0.6.3.zip",
-   "size": 2448060,
-   "sha256": "84b1e8e54639feeb99ec3d7b68838c8b28ae3c99252313817adb3b2e4264bcbe",
+   "file": "StickyFingers-0.6.4.zip",
+   "size": 2448829,
+   "sha256": "f9574396efcc8d842e1f21d2bfda8f05d36641c97129dbe0231ff13e43318735",
    "changes": [
+    {
+     "v": "0.6.4",
+     "d": "28/12/2026",
+     "fr": [
+      "Livre : le texte est un peu plus petit. Le bouton « Aa », en haut du livre, change sa taille dans tous les livres Evincia."
+     ],
+     "en": [
+      "Book: the text is a little smaller. The \"Aa\" button at the top of the book changes its size in every Evincia book."
+     ]
+    },
     {
      "v": "0.6.3",
      "d": "28/12/2026",
@@ -4112,17 +4206,27 @@
     "FelPact"
    ],
    "name": "Fel Pact",
-   "version": "0.3.4",
+   "version": "0.3.5",
    "icon": "felpact.png",
    "tagfr": "Démoniste · BÊTA",
    "tagen": "Warlock · BETA",
    "col": "#C4A0FF",
    "fr": "Besoin de retours · Le grimoire vivant du démoniste : démons, âmes et pactes.",
    "en": "Feedback wanted · The warlock's living grimoire: demons, souls and pacts.",
-   "file": "FelPact-0.3.4.zip",
-   "size": 1972827,
-   "sha256": "5ffccad61a750589af617959be8bb8b79062a1fdc9c819fa0da96fd64106629d",
+   "file": "FelPact-0.3.5.zip",
+   "size": 1973607,
+   "sha256": "82aacbfea424b45b5392f0b481bda149eee3e61b94472a0e3b8d51374f3b5026",
    "changes": [
+    {
+     "v": "0.3.5",
+     "d": "28/12/2026",
+     "fr": [
+      "Livre : le texte est un peu plus petit. Le bouton « Aa », en haut du livre, change sa taille dans tous les livres Evincia."
+     ],
+     "en": [
+      "Book: the text is a little smaller. The \"Aa\" button at the top of the book changes its size in every Evincia book."
+     ]
+    },
     {
      "v": "0.3.4",
      "d": "28/12/2026",
@@ -4393,17 +4497,27 @@
     "BattleScars"
    ],
    "name": "Battle Scars",
-   "version": "0.5.3",
+   "version": "0.5.4",
    "icon": "battlescars.png",
    "tagfr": "Guerrier · BÊTA",
    "tagen": "Warrior · BETA",
    "col": "#C69B6D",
    "fr": "Besoin de retours · Chaque arme du guerrier écrit son histoire : victoires, cicatrices, némésis, rang.",
    "en": "Feedback wanted · Every warrior weapon writes its story: victories, scars, nemesis, rank.",
-   "file": "BattleScars-0.5.3.zip",
-   "size": 1197429,
-   "sha256": "80ca14c18dd860d6d640b81973f028db114827b4c4db1e614a1c6312839dd097",
+   "file": "BattleScars-0.5.4.zip",
+   "size": 1197947,
+   "sha256": "7ffdd1f73b9ea8ba446624936665e0ec1383c036689b1a3ae70be688b57a572b",
    "changes": [
+    {
+     "v": "0.5.4",
+     "d": "28/12/2026",
+     "fr": [
+      "Le texte est un peu plus petit, et suit la taille choisie dans les autres livres Evincia."
+     ],
+     "en": [
+      "The text is a little smaller, and follows the size chosen in the other Evincia books."
+     ]
+    },
     {
      "v": "0.5.3",
      "d": "28/12/2026",
