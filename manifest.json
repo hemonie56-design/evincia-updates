@@ -1292,17 +1292,35 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.35.1",
+   "version": "2.36.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.35.1.zip",
-   "size": 2556742,
-   "sha256": "dbfe8a891b778d98276dadb8e680ba7771858e18932a8e3677b170f2c05e0c6d",
+   "file": "DuoQuest-2.36.0.zip",
+   "size": 3411601,
+   "sha256": "61b48e07ae7e703c770e3646c70523fd03b5f260de7cac3edfa158656b5d646b",
    "changes": [
+    {
+     "v": "2.36.0",
+     "d": "28/12/2026",
+     "fr": [
+      "DuoQuest devient un livre, comme les autres addons Evincia : une moitié de reliure pour toi, une pour ton partenaire. Six signets : Nous deux, Quêtes, Route, Donjons, Zones, Souvenirs. Rien à régler, et chaque page sert aussi quand tu joues seul.",
+      "Nous deux : vos deux personnages face à face, votre avancée, ce que vous pouvez rendre à deux et la prochaine étape. Seul : « Que faire maintenant ? ».",
+      "Route : ton itinéraire est dessiné sur la vraie carte de la zone, étape par étape, avec ta position et celle de ton partenaire.",
+      "Souvenirs (nouveau) : donjons, boss, niveaux, heures ensemble, paliers et chutes à deux s'écrivent tout seuls, avec le jour et l'endroit.",
+      "L'ancienne fenêtre reste là : /duo detail, ou l'option « Ouvrir l'ancienne fenêtre au lieu du livre »."
+     ],
+     "en": [
+      "DuoQuest becomes a book, like the other Evincia addons: one half of the binding for you, one for your partner. Six bookmarks: The two of us, Quests, Route, Dungeons, Zones, Memories. Nothing to set up, and every page is useful solo too.",
+      "The two of us: both characters face to face, your progress, what you can turn in together and the next stop. Solo: \"What to do now?\".",
+      "Route: your path is drawn on the real zone map, stop by stop, with your position and your partner's.",
+      "Memories (new): dungeons, bosses, levels, hours together, renown tiers and shared falls write themselves down, with the day and the place.",
+      "The old window is still there: /duo detail, or the option \"Open the old window instead of the book\"."
+     ]
+    },
     {
      "v": "2.35.1",
      "d": "28/12/2026",
