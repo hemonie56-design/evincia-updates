@@ -3271,17 +3271,35 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.14.1",
+   "version": "0.15.0",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.14.1.zip",
-   "size": 5473007,
-   "sha256": "a9fd0cf5d81e83cf2c9ac99f8fe139bf4a235a345d61036782cadfe7ad939818",
+   "file": "CozyCamp-0.15.0.zip",
+   "size": 5480101,
+   "sha256": "1078c5ace86d9cbe2d2236ca3ddfe7b664bdda1481c92beb27caa38fa55c7ffb",
    "changes": [
+    {
+     "v": "0.15.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Les personnages et les animaux de la peinture sont maintenant les vrais modèles du jeu, avec leurs vraies animations : ils marchent, s'arrêtent, broutent, saluent, parlent. Le ménestrel danse.",
+      "Toi et ton groupe apparaissez tels que vous êtes : race, visage, équipement. Assis face au feu, ou couché dans ton sac.",
+      "Un joueur qui passe près de toi peut traverser le campement avec sa vraie apparence.",
+      "Nouveaux visiteurs : chat, crapaud, faon, sanglier, poule. Le renard, le hérisson et le raton laveur n'existent qu'en dessin.",
+      "Option « Vrais personnages et animaux (3D) dans la peinture » pour revenir aux dessins."
+     ],
+     "en": [
+      "Characters and animals in the painting are now the real game models with their real animations: they walk, stop, graze, wave and talk. The minstrel dances.",
+      "You and your group appear as you are: race, face and gear. Seated facing the fire, or asleep on your bedroll.",
+      "A player passing near you may cross the camp with their real appearance.",
+      "New visitors: cat, toad, fawn, boar, chicken. The fox, hedgehog and raccoon only exist as drawings.",
+      "\"Real characters and animals (3D) in the painting\" option to go back to the drawings."
+     ]
+    },
     {
      "v": "0.14.1",
      "d": "28/12/2026",
