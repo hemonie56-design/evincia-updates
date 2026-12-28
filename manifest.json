@@ -1624,17 +1624,29 @@
     "CarnetAventure_Cartes"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.31.13",
+   "version": "12.31.14",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.31.13.zip",
-   "size": 36725614,
-   "sha256": "3124f456f04829bb858bd52c5cb355a721182392b4b9a4dc2fe3ef6110fa7e53",
+   "file": "CarnetAventure-12.31.14.zip",
+   "size": 36731082,
+   "sha256": "c0be84896d4277632ceae0ee650216a2dc2cc6d4718734dcb380a5db0ae38196",
    "changes": [
+    {
+     "v": "12.31.14",
+     "d": "28/12/2026",
+     "fr": [
+      "Cartes : chaque créature a maintenant sa vraie famille. L'Arcaniste Doan et Dame Sarevess ne sont plus « Mécanique ». Certaines cartes de tes decks changent donc de pouvoirs.",
+      "Bestiaire : le type exact de 4 040 créatures est connu même quand le jeu le cache (données cMaNGOS classic-db, GPL-3.0). Pour les nouveautés de Forever, il est déduit du nom."
+     ],
+     "en": [
+      "Cards: every creature now has its true family. Arcanist Doan and Lady Sarevess are no longer \"Mechanical\". Some cards in your decks therefore change powers.",
+      "Bestiary: the exact type of 4,040 creatures is known even when the game hides it (cMaNGOS classic-db data, GPL-3.0). For Forever's new creatures it is worked out from the name."
+     ]
+    },
     {
      "v": "12.31.13",
      "d": "28/12/2026",
@@ -1775,17 +1787,31 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet : le Livre",
-   "version": "0.2.0",
+   "version": "0.3.0",
    "icon": "carnet.png",
    "tagfr": "Carnet · BÊTA",
    "tagen": "Journal · BETA",
    "col": "#D8C08A",
    "fr": "Besoin de retours · Le nouveau look du Carnet en un seul livre (/livre). A besoin du Carnet d'Aventure.",
    "en": "Feedback wanted · The Journal's new look as one single book (/book). Needs the Adventure Journal.",
-   "file": "CarnetAventure_Livre-0.2.0.zip",
-   "size": 8017808,
-   "sha256": "620727aac524158c09ca8cee5a405ae755354a4eb4e52b7bfc92361f0e08ad41",
+   "file": "CarnetAventure_Livre-0.3.0.zip",
+   "size": 8075334,
+   "sha256": "78d8c532ec412bcde3b79df79e0b489c4e8719d4547d7fea8e3df54ed986cc41",
    "changes": [
+    {
+     "v": "0.3.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Cartes : elles ont retrouvé leurs vraies proportions, dans les pochettes comme en grand. Douze par page, avec les pouvoirs écrits à côté.",
+      "Une carte gagnée depuis ta dernière visite vole de la page de droite jusqu'à sa pochette. Clique sur la grande carte pour revoir l'animation.",
+      "Quand tu maîtrises une créature, sa carte apparaît à l'écran et se glisse dans un petit classeur. Jamais en combat, déplaçable, et désactivable dans les réglages du livre. « /livre carte » pour l'essayer."
+     ],
+     "en": [
+      "Cards: back to their true proportions, in the sleeves and full size. Twelve per page, with their powers written alongside.",
+      "A card earned since your last visit flies from the right page to its sleeve. Click the big card to replay it.",
+      "When you master a creature, its card shows on screen and slips into a small binder. Never in combat, movable, and can be turned off in the book's settings. \"/livre card\" to try it."
+     ]
+    },
     {
      "v": "0.2.0",
      "d": "28/12/2026",
