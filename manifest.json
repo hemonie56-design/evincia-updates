@@ -1187,17 +1187,27 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.12.0",
+   "version": "2.12.1",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.12.0.zip",
-   "size": 5284846,
-   "sha256": "1841dc41cd9c0dc484c586deafea6492fe2790fb32954fc00c45f65e3f49ed76",
+   "file": "Evincia-2.12.1.zip",
+   "size": 5285300,
+   "sha256": "9f5da9d697d4b45be4741aecb9c47d97cbebc81c848cdb9cb381c851afdd69b9",
    "changes": [
+    {
+     "v": "2.12.1",
+     "d": "29/12/2026",
+     "fr": [
+      "Lieu découvert ou niveau gagné : le parchemin est deux fois plus petit, tout en haut de l'écran, s'écrit plus vite et s'efface plus tôt. S'il y a déjà une annonce en haut, il se met juste en dessous."
+     ],
+     "en": [
+      "Place discovered or level gained: the parchment is half the size, at the very top of the screen, writes faster and fades sooner. If something is already shown up there, it sits just below."
+     ]
+    },
     {
      "v": "2.12.0",
      "d": "29/12/2026",
