@@ -1370,17 +1370,33 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.38.1",
+   "version": "2.38.2",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.38.1.zip",
-   "size": 5216200,
-   "sha256": "955a69bb814d425d75994e56f6ec34c06b4f99344cb97cea746f84b5a13b340a",
+   "file": "DuoQuest-2.38.2.zip",
+   "size": 5218229,
+   "sha256": "ac3cd70f73bb01243e880ac8db9447fd1f80c14c01573a94c689ddafba0d1621",
    "changes": [
+    {
+     "v": "2.38.2",
+     "d": "28/12/2026",
+     "fr": [
+      "Donjons : une suite de quêtes ne compte plus qu'une fois. L'étape en cours était répétée sous chacune des quêtes qui la suivent ; elle dit maintenant combien il en reste, et les suivantes attendent dans « à débloquer ».",
+      "Zones : les quêtes à ton niveau passent devant, celles devenues trop faciles vont à la fin, en gris. Le nombre affiché ne compte plus que celles à ton niveau.",
+      "Grande carte : le repère se voit sur le parchemin, avec deux cercles qui s'élargissent et son nom au-dessus.",
+      "Fiche : la récompense ne touche plus la flèche des pages, le personnage est plus grand, et plus de noms de créatures en anglais."
+     ],
+     "en": [
+      "Dungeons: a quest chain now counts only once. The current step was repeated under every quest that follows it; it now says how many are left, and the next ones wait under \"locked\".",
+      "Zones: quests at your level come first, those that became too easy go last, in grey. The number shown only counts those at your level.",
+      "Big map: the marker stands out on the parchment, with two widening circles and its name above.",
+      "Quest page: the reward no longer touches the page arrow, the character is bigger, and creature names no longer show in English on other clients."
+     ]
+    },
     {
      "v": "2.38.1",
      "d": "28/12/2026",
@@ -2125,17 +2141,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "6.2.0",
+   "version": "6.2.1",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-6.2.0.zip",
-   "size": 3161978,
-   "sha256": "9db29b8378840521b849e6172959765f3ac6ebd690efaf8c0184af91700f69a6",
+   "file": "FarmCoach-6.2.1.zip",
+   "size": 3162069,
+   "sha256": "5556a4d1c60ccc2b0db51de05adadf033a7855a6de03b046c690549efc6722b5",
    "changes": [
+    {
+     "v": "6.2.1",
+     "d": "28/12/2026",
+     "fr": [
+      "Marchand : le bouton Farm Coach passe sous les onglets « Marchand » et « Rachat » au lieu de les toucher."
+     ],
+     "en": [
+      "Vendor: the Farm Coach button sits below the \"Merchant\" and \"Buyback\" tabs instead of touching them."
+     ]
+    },
     {
      "v": "6.2.0",
      "d": "28/12/2026",
