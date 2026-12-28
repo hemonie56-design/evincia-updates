@@ -1740,6 +1740,43 @@
    ]
   },
   {
+   "folder": "CarnetAventure_Livre",
+   "folders": [
+    "CarnetAventure_Livre"
+   ],
+   "name": "Carnet : le Livre",
+   "version": "0.1.0",
+   "icon": "carnet.png",
+   "tagfr": "Carnet · BÊTA",
+   "tagen": "Journal · BETA",
+   "col": "#D8C08A",
+   "fr": "Besoin de retours · Le nouveau look du Carnet en un seul livre (/livre). A besoin du Carnet d'Aventure.",
+   "en": "Feedback wanted · The Journal's new look as one single book (/book). Needs the Adventure Journal.",
+   "file": "CarnetAventure_Livre-0.1.0.zip",
+   "size": 7910829,
+   "sha256": "3b7ac900bac906ffc2fa2ccc0ae01211a1c22a179d7bdb7048b5dc5527ec2048",
+   "changes": [
+    {
+     "v": "0.1.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Première bêta du nouveau look du Carnet d'Aventure : un seul livre ouvert pour toutes les pages. Tape /livre pour l'ouvrir. Ton Carnet n'est pas modifié : retire cet addon et tout redevient comme avant.",
+      "La molette tourne les pages, et zoome quand la souris est sur la créature en 3D. Des flèches dans les coins font la même chose.",
+      "Pages déjà dans le livre : Aujourd'hui, Bestiaire, Hauts faits, Cartes, Expéditions, Journal. Talents et Puzzles s'ouvrent encore dans leur fenêtre.",
+      "Bestiaire : modèle 3D d'abord, dessin à l'encre pour chaque créature, et sa peinture en récompense quand sa page est complète. Grille serrée en option (24 par page).",
+      "Réglages : choisis les signets affichés, la taille, et si le livre s'ouvre à la place du Carnet."
+     ],
+     "en": [
+      "First beta of the Adventure Journal's new look: one open book for every page. Type /book to open it. Your Journal is untouched: remove this addon and everything is back as it was.",
+      "The mouse wheel turns pages, and zooms when the mouse is over the 3D creature. Arrows in the corners do the same.",
+      "Pages already in the book: Today, Bestiary, Achievements, Cards, Expeditions, Journal. Talents and Puzzles still open in their own window.",
+      "Bestiary: 3D model first, an ink drawing for every creature, and its painting as a reward when the page is complete. Optional compact grid (24 per page).",
+      "Settings: choose which bookmarks are shown, the size, and whether the book opens instead of the Journal."
+     ]
+    }
+   ]
+  },
+  {
    "folder": "FarmCoach",
    "folders": [
     "FarmCoach"
