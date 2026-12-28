@@ -6,17 +6,29 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.30",
+   "version": "0.99.31",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.30.zip",
-   "size": 6100659,
-   "sha256": "fe9b13d0b44fb011991bda924af7d56754fdc5637ef54327eb7a40708ba83dba",
+   "file": "EvinciaUI-0.99.31.zip",
+   "size": 6101302,
+   "sha256": "ca4915cacd317236026ddf039e7a26c7d4deb51378e36a4dbae1967a50bb248d",
    "changes": [
+    {
+     "v": "0.99.31",
+     "d": "28/12/2026",
+     "fr": [
+      "/eui bug ne tombe plus en erreur quand le jeu masque une partie des informations.",
+      "Les dernières erreurs sont gardées à la déconnexion, pour pouvoir les retrouver."
+     ],
+     "en": [
+      "/eui bug no longer fails when the game hides part of the information.",
+      "The latest errors are kept when you log out, so they can be looked up later."
+     ]
+    },
     {
      "v": "0.99.30",
      "d": "28/12/2026",
@@ -3271,17 +3283,27 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.15.0",
+   "version": "0.15.1",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.15.0.zip",
-   "size": 5480101,
-   "sha256": "1078c5ace86d9cbe2d2236ca3ddfe7b664bdda1481c92beb27caa38fa55c7ffb",
+   "file": "CozyCamp-0.15.1.zip",
+   "size": 5480196,
+   "sha256": "619dd7c5913a842b7393d501e0df5f1c45c5f1d5070c1b6d853cd9963f9999f5",
    "changes": [
+    {
+     "v": "0.15.1",
+     "d": "28/12/2026",
+     "fr": [
+      "Sécurité : une information masquée par le jeu sur un joueur proche ne peut plus provoquer d'erreur."
+     ],
+     "en": [
+      "Safety: information hidden by the game about a nearby player can no longer cause an error."
+     ]
+    },
     {
      "v": "0.15.0",
      "d": "28/12/2026",
@@ -3568,17 +3590,29 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.20.2",
+   "version": "0.20.3",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.20.2.zip",
-   "size": 3523511,
-   "sha256": "fb4f179b9ff694332543f0d853b992bed2cdb8386610b28a2023e44ce46e4c55",
+   "file": "ScenicRoute-0.20.3.zip",
+   "size": 3524073,
+   "sha256": "a7776a3a6ee5ffe6f823294a2c76f2dcc7e813408118ec69ad38351c61e8ddba",
    "changes": [
+    {
+     "v": "0.20.3",
+     "d": "28/12/2026",
+     "fr": [
+      "En vol, les noms des deux villes sont bien centrés quand la durée du trajet n'est pas encore connue ; le temps passe dessous.",
+      "Le nom de région écrit à la plume se recentre si le jeu l'avait mal mesuré la première fois."
+     ],
+     "en": [
+      "In flight, the two city names are properly centred while the trip time is still unknown; the time now sits below.",
+      "The handwritten region name re-centres itself if the game measured it wrong the first time."
+     ]
+    },
     {
      "v": "0.20.2",
      "d": "28/12/2026",
