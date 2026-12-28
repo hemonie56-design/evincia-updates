@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.32",
+   "version": "0.99.33",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.32.zip",
-   "size": 6101349,
-   "sha256": "fea38f1315932b1b7b4e522d269fd0bee6b50eabdf4e5b1c467205a0366d14e3",
+   "file": "EvinciaUI-0.99.33.zip",
+   "size": 6103769,
+   "sha256": "01b8d7fcee173d3890a1a3ba415b4fab822b84726a20ae88cb0acc9a70ef7243",
    "changes": [
+    {
+     "v": "0.99.33",
+     "d": "28/12/2026",
+     "fr": [
+      "Banque : un bouton « Déposer les composants ». D'un clic, herbes, minerais, cuirs, tissus, viandes, gemmes et autres composants de métier quittent tes sacs : les piles déjà commencées d'abord, puis les cases libres. Le bouton dit combien, l'infobulle dit quoi. Tes favoris (Alt + clic), tes outils et tes composants de sorts restent sur toi."
+     ],
+     "en": [
+      "Bank: a \"Deposit materials\" button. One click sends herbs, ores, leather, cloth, meat, gems and other crafting materials from your bags to the bank: existing stacks first, then free slots. The button says how many, the tooltip says what. Your favourites (Alt + click), tools and spell reagents stay on you."
+     ]
+    },
     {
      "v": "0.99.32",
      "d": "28/12/2026",
