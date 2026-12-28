@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.36",
+   "version": "0.99.37",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.36.zip",
-   "size": 6112574,
-   "sha256": "e1fc407a0b74b2d48812410231bd645cba928ecc26b1d5175e46d0b23bad02a4",
+   "file": "EvinciaUI-0.99.37.zip",
+   "size": 6115182,
+   "sha256": "52fa1fbb7c0af34731889589e86464fc67fd6dc1ee3411a9ff350de341ae459c",
    "changes": [
+    {
+     "v": "0.99.37",
+     "d": "29/12/2026",
+     "fr": [
+      "Carte : les niveaux de chaque zone sont affichés, sur la carte Evincia et sur celle du jeu. Vert : bon pour toi. Orange : encore un peu tôt. Rouge : trop dangereux, ou terre ennemie. Gris : trop facile. Se coupe dans les options, page Cartes."
+     ],
+     "en": [
+      "Map: every zone now shows its levels, on the Evincia map and on the game's own. Green: right for you. Orange: a bit early. Red: too dangerous, or enemy land. Grey: too easy. Can be turned off in the options, Maps page."
+     ]
+    },
     {
      "v": "0.99.36",
      "d": "28/12/2026",
@@ -1167,17 +1177,29 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.11.0",
+   "version": "2.12.0",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.11.0.zip",
-   "size": 5115482,
-   "sha256": "4d8138856096e6caf1c2c73b2f5289079cd4409bd607872b4a1ff0f97cbdfe7e",
+   "file": "Evincia-2.12.0.zip",
+   "size": 5284846,
+   "sha256": "1841dc41cd9c0dc484c586deafea6492fe2790fb32954fc00c45f65e3f49ed76",
    "changes": [
+    {
+     "v": "2.12.0",
+     "d": "29/12/2026",
+     "fr": [
+      "Bibliothèque : les titres des livres sont bien plus grands, en lettres claires sur une étiquette sombre.",
+      "« Ce soir » est refait : une seule grande feuille avec ton personnage, ce qui te sépare du niveau suivant, l'idée du moment avec une image du lieu, et trois autres idées à cliquer."
+     ],
+     "en": [
+      "Library: book titles are much bigger, in light letters on a dark label.",
+      "\"Tonight\" is redone: one large page with your character, how far the next level is, the idea of the moment with a picture of the place, and three more ideas to click."
+     ]
+    },
     {
      "v": "2.11.0",
      "d": "28/12/2026",
@@ -1540,17 +1562,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.39.0",
+   "version": "2.39.1",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.39.0.zip",
-   "size": 5224917,
-   "sha256": "29980efd075cb635061346710972c8c35b0a3b92183bed2f22dd6ac674c64383",
+   "file": "DuoQuest-2.39.1.zip",
+   "size": 5225079,
+   "sha256": "6903639e1ea1079d009529e9858251c729d934af897fe153e7817ebe9b957d6c",
    "changes": [
+    {
+     "v": "2.39.1",
+     "d": "29/12/2026",
+     "fr": [
+      "Bibliothèque, « Ce soir » : l'image montre la zone où l'étape t'emmène, plus celle où tu es."
+     ],
+     "en": [
+      "Library, \"Tonight\": the picture shows the zone the step takes you to, not the one you are in."
+     ]
+    },
     {
      "v": "2.39.0",
      "d": "28/12/2026",
