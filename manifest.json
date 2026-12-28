@@ -1945,17 +1945,29 @@
     "CarnetAventure_Cartes"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.31.16",
+   "version": "12.31.17",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.31.16.zip",
-   "size": 36732256,
-   "sha256": "909e906d54eb4329f78c54c5dd177c2ed983577d7da705e57cf6224be4a7c72c",
+   "file": "CarnetAventure-12.31.17.zip",
+   "size": 36732966,
+   "sha256": "7b6c231b652de0246c04ad512bc51eba3a41d9138ce085b4408baed71f464d35",
    "changes": [
+    {
+     "v": "12.31.17",
+     "d": "28/12/2026",
+     "fr": [
+      "Bestiaire et cartes : les Cavepierre, Mâcheroc et Brisepierre ont enfin un portrait de trogg, les Ombreforge et les Ragenclume un portrait de nain, et les gardiens d'Uldaman un portrait de pierre. Beaucoup avaient la même image ou une loupe à la place.",
+      "Un portrait que tu as choisi toi-même ne change pas."
+     ],
+     "en": [
+      "Bestiary and cards: Stonevault, Rockjaw and Stonesplinter finally have a trogg portrait, Shadowforge and Anvilrage a dwarf portrait, and Uldaman's guardians a stone one. Many shared the same picture or showed a magnifying glass.",
+      "A portrait you picked yourself does not change."
+     ]
+    },
     {
      "v": "12.31.16",
      "d": "28/12/2026",
