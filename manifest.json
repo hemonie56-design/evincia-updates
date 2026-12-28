@@ -1292,17 +1292,29 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.35.0",
+   "version": "2.35.1",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.35.0.zip",
-   "size": 2554635,
-   "sha256": "d477160487f32eaf047cef9ae690c7109450622b1868416238fb5fae1bf89918",
+   "file": "DuoQuest-2.35.1.zip",
+   "size": 2556742,
+   "sha256": "dbfe8a891b778d98276dadb8e680ba7771858e18932a8e3677b170f2c05e0c6d",
    "changes": [
+    {
+     "v": "2.35.1",
+     "d": "28/12/2026",
+     "fr": [
+      "Onglet Donjons : nouvelle première ligne « Mes quêtes en cours », avec tout ce que tu as déjà pour un donjon ou un raid.",
+      "Suites de quêtes : l'étape en cours qui mène à un donjon s'affiche avec ton avancée (« Étape 6 sur 7 »). Un clic montre toute la chaîne."
+     ],
+     "en": [
+      "Dungeons tab: new first line \"My active quests\", with everything you already have for a dungeon or raid.",
+      "Quest chains: the current step that leads to a dungeon shows with your progress (\"Step 6 of 7\"). One click shows the whole chain."
+     ]
+    },
     {
      "v": "2.35.0",
      "d": "28/12/2026",
@@ -1949,17 +1961,37 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "5.4.0",
+   "version": "6.0.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-5.4.0.zip",
-   "size": 1792176,
-   "sha256": "359cbe81f22630237839176f95e9185770dd9560c0997124f0c74f90be616f81",
+   "file": "FarmCoach-6.0.0.zip",
+   "size": 2713549,
+   "sha256": "30cffc75575b28db7473ad545639c8d136c949bbfea8993187e591a4f278235e",
    "changes": [
+    {
+     "v": "6.0.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Tout Farm Coach dans un seul livre (/fc ou l'icône de la minimap) : Maintenant, Où farmer, À vendre, Métiers, Herbier, Progrès.",
+      "Rien à allumer : l'or, le butin et le temps se comptent dès la connexion, en silence. « Suivre à l'écran » montre le petit cadre, comme avant.",
+      "« Que faire maintenant ? » : vendre, partir en récolte, monter un métier… du plus pressé au plus tranquille. Chaque ligne se clique.",
+      "Nouveau, l'Herbier : 28 plantes et 10 filons à collectionner, avec le nombre de récoltes. Un clic t'y guide. À la page suivante, tes plus belles trouvailles.",
+      "« Je cherche… » : tape le nom d'un objet, choisis qui le donne, une flèche t'y mène.",
+      "La routine, les trophées, la boutique et les autres personnages restent dans la fenêtre détaillée (page Progrès, ou /fc detail). Options : rouvrir l'ancienne fenêtre à la place du livre."
+     ],
+     "en": [
+      "All of Farm Coach in one book (/fc or the minimap icon): Now, Where, To sell, Trades, Herbarium, Progress.",
+      "Nothing to turn on: gold, loot and time are counted from login, silently. \"Track on screen\" shows the small frame, as before.",
+      "\"What to do now?\": sell, go gathering, level a profession… from most to least urgent. Every line can be clicked.",
+      "New, the Herbarium: 28 herbs and 10 veins to collect, with how many times you gathered them. One click guides you there. On the next page, your finest finds.",
+      "\"I'm looking for…\": type an item's name, pick who drops it, an arrow leads you there.",
+      "Routine, trophies, shop and other characters stay in the detailed window (Progress page, or /fc detail). Options: open the old window instead of the book."
+     ]
+    },
     {
      "v": "5.4.0",
      "d": "27/12/2026",
@@ -3528,17 +3560,27 @@
     "StickyFingers"
    ],
    "name": "Sticky Fingers",
-   "version": "0.6.0",
+   "version": "0.6.1",
    "icon": "stickyfingers.png",
    "tagfr": "Voleur · BÊTA",
    "tagen": "Rogue · BETA",
    "col": "#FFE66B",
    "fr": "Besoin de retours · Le vol à la tire devient un métier : contrats et curiosités.",
    "en": "Feedback wanted · Pickpocketing becomes a trade: contracts and curios.",
-   "file": "StickyFingers-0.6.0.zip",
-   "size": 2389857,
-   "sha256": "1882c37a09173a8f83e29ff1d15b43c5c3d94ef8b5e6a9f3c4665ca8601fecdb",
+   "file": "StickyFingers-0.6.1.zip",
+   "size": 2447090,
+   "sha256": "6c9fb8f9cdd970d2cc81bb9595fd7dafdd3e29f198f87d507c204da142c14ad2",
    "changes": [
+    {
+     "v": "0.6.1",
+     "d": "28/12/2026",
+     "fr": [
+      "Vitrine : les deux bougies brûlent et éclairent les niches."
+     ],
+     "en": [
+      "Showcase: both candles burn and light the shelves."
+     ]
+    },
     {
      "v": "0.6.0",
      "d": "28/12/2026",
@@ -3686,17 +3728,29 @@
     "FelPact"
    ],
    "name": "Fel Pact",
-   "version": "0.3.0",
+   "version": "0.3.1",
    "icon": "felpact.png",
    "tagfr": "Démoniste · BÊTA",
    "tagen": "Warlock · BETA",
    "col": "#C4A0FF",
    "fr": "Besoin de retours · Le grimoire vivant du démoniste : démons, âmes et pactes.",
    "en": "Feedback wanted · The warlock's living grimoire: demons, souls and pacts.",
-   "file": "FelPact-0.3.0.zip",
-   "size": 1911913,
-   "sha256": "25b5974cf5cf4b2fa425528eab514a2c6d041deb6333453ef4c087bb3fd86638",
+   "file": "FelPact-0.3.1.zip",
+   "size": 1971800,
+   "sha256": "2e67592645cdd6fa7bd215422106bb24fd962abbc0fb4f4f5e01e7166fc7059a",
    "changes": [
+    {
+     "v": "0.3.1",
+     "d": "28/12/2026",
+     "fr": [
+      "Les démons prennent vie : fumée violette autour du marcheur du Vide, flamme dans la main du diablotin, naseaux fumants du palefroi, braises, yeux qui luisent. Le portrait suit doucement la souris.",
+      "Un démon pas encore rencontré reste caché dans une brume noire. Sur la page d'accueil, celui qui t'accompagne s'anime tout le temps, les autres au survol."
+     ],
+     "en": [
+      "Demons come alive: violet smoke around the voidwalker, a flame in the imp's hand, the felsteed's smoking nostrils, embers, glowing eyes. The portrait gently follows the mouse.",
+      "A demon you have not met yet stays hidden in a black mist. On the home page, the one at your side is always animated, the others when hovered."
+     ]
+    },
     {
      "v": "0.3.0",
      "d": "28/12/2026",
@@ -3925,17 +3979,27 @@
     "BattleScars"
    ],
    "name": "Battle Scars",
-   "version": "0.5.0",
+   "version": "0.5.1",
    "icon": "battlescars.png",
    "tagfr": "Guerrier · BÊTA",
    "tagen": "Warrior · BETA",
    "col": "#C69B6D",
    "fr": "Besoin de retours · Chaque arme du guerrier écrit son histoire : victoires, cicatrices, némésis, rang.",
    "en": "Feedback wanted · Every warrior weapon writes its story: victories, scars, nemesis, rank.",
-   "file": "BattleScars-0.5.0.zip",
-   "size": 1145843,
-   "sha256": "c8ac049281b27692498419fe2fab65024ac17664535f3edda54892abd50cd6dc",
+   "file": "BattleScars-0.5.1.zip",
+   "size": 1197042,
+   "sha256": "e44c9a72cb90adffdc93e027c8b268083e70261d5a43d26d6792afec2a848492",
    "changes": [
+    {
+     "v": "0.5.1",
+     "d": "28/12/2026",
+     "fr": [
+      "Salle d'armes : la poussière danse dans la lumière et l'arme en main luit doucement. Se coupe dans les réglages."
+     ],
+     "en": [
+      "Armoury: dust drifts in the light and the weapon in hand glows softly. Can be turned off in the settings."
+     ]
+    },
     {
      "v": "0.5.0",
      "d": "28/12/2026",
