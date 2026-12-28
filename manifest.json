@@ -1945,17 +1945,31 @@
     "CarnetAventure_Cartes"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.31.17",
+   "version": "12.32.0",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.31.17.zip",
-   "size": 36732966,
-   "sha256": "7b6c231b652de0246c04ad512bc51eba3a41d9138ce085b4408baed71f464d35",
+   "file": "CarnetAventure-12.32.0.zip",
+   "size": 37540081,
+   "sha256": "ecc438ef4fd42a50e86b38a504713adf3d6af22260f02cd62509c627eefaecd8",
    "changes": [
+    {
+     "v": "12.32.0",
+     "d": "28/12/2026",
+     "fr": [
+      "24 nouveaux portraits dans le Bestiaire et sur les cartes : lion, panthère, autruche, vautour, hydre, chimère, hippogriffe, ver, plante carnivore, qiraji, draconide, infernal, gangrechien, chevalier de la mort, pirate, gnome et d'autres. La harpie et le centaure sont entièrement refaits.",
+      "Plus de 2 200 créatures sont maintenant reconnues par leur numéro : trolls, gnolls, furbolgs, murlocs, centaures ou nagas ont le bon portrait quelle que soit la langue du jeu.",
+      "Un portrait que tu as choisi toi-même ne change pas. Ferme complètement le jeu avant la mise à jour pour voir les nouvelles images."
+     ],
+     "en": [
+      "24 new portraits in the Bestiary and on the cards: lion, panther, plainstrider, vulture, hydra, chimaera, hippogryph, worm, carnivorous plant, qiraji, dragonspawn, infernal, felhound, death knight, pirate, gnome and more. The harpy and the centaur are completely redone.",
+      "Over 2,200 creatures are now recognised by their number: trolls, gnolls, furbolgs, murlocs, centaurs or nagas get the right portrait in every game language.",
+      "A portrait you picked yourself does not change. Close the game completely before updating to see the new pictures."
+     ]
+    },
     {
      "v": "12.31.17",
      "d": "28/12/2026",
@@ -2142,17 +2156,27 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet : le Livre",
-   "version": "0.6.1",
+   "version": "0.7.0",
    "icon": "carnet.png",
    "tagfr": "Carnet · BÊTA",
    "tagen": "Journal · BETA",
    "col": "#D8C08A",
    "fr": "Besoin de retours · Le nouveau look du Carnet en un seul livre (/livre). A besoin du Carnet d'Aventure.",
    "en": "Feedback wanted · The Journal's new look as one single book (/book). Needs the Adventure Journal.",
-   "file": "CarnetAventure_Livre-0.6.1.zip",
-   "size": 10195944,
-   "sha256": "af2bd73ce9f0aed5cf4e079e5e404372acac8d2933eaf8e466afeb5b9040a03f",
+   "file": "CarnetAventure_Livre-0.7.0.zip",
+   "size": 11640931,
+   "sha256": "9e72e9e4b0225de4d3eb805c4f6c76394fae38424121b45d9f846c121180cfa0",
    "changes": [
+    {
+     "v": "0.7.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Les 24 nouveaux portraits sont dessinés dans le livre, à l'encre puis en couleur quand la créature est bien connue. Ferme complètement le jeu avant la mise à jour."
+     ],
+     "en": [
+      "The 24 new portraits are drawn in the book, in ink first and then in colour once you know the creature well. Close the game completely before updating."
+     ]
+    },
     {
      "v": "0.6.1",
      "d": "28/12/2026",
