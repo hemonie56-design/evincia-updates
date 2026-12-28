@@ -6,17 +6,45 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.28",
+   "version": "0.99.29",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.28.zip",
-   "size": 5735341,
-   "sha256": "3a175fab466e89a76c5bb05079b3c6779a95c0127f7c00862b2d838e7b104eb0",
+   "file": "EvinciaUI-0.99.29.zip",
+   "size": 6094024,
+   "sha256": "6a4d00d91ca0c2f04b46576c73de6701c6edf31809b8ec2174dec376bdfbd35d",
    "changes": [
+    {
+     "v": "0.99.29",
+     "d": "28/12/2026",
+     "fr": [
+      "Barre d'incantation : la matière du sort vit dans la barre. Flammes, glace qui se fige, volutes d'ombre, rayons, ronce qui pousse, éclairs, symboles qui s'allument, ciel étoilé. Une case dans les réglages pour s'en passer.",
+      "Barre d'incantation : elle s'efface en douceur au lieu de disparaître d'un coup, et la réussite éblouit moins. Le cercle magique est redessiné.",
+      "Points de combo animés : ils surgissent, s'embrasent d'une gemme à l'autre au maximum, et volent en éclats quand tu les dépenses. « /eui » > Combat pour les voir ou les couper.",
+      "Déclenchements : quand le premier s'éteint, le suivant garde sa place et n'éclate plus une deuxième fois.",
+      "Butin : les objets se posent l'un après l'autre, et leur icône luit à la couleur de leur rareté à partir de « inhabituel ».",
+      "Montée de niveau : un cercle doré s'ouvre derrière le chiffre, l'onde est plus fine.",
+      "Une seule vie : le bord rouge bat comme un cœur quand ta vie est basse.",
+      "Annonces de tous les addons Evincia : elles glissent à leur place et se font de la place entre elles.",
+      "Nouveau réglage « Animations » dans « En bref » : complètes, discrètes ou aucune, d'un seul clic.",
+      "Plus léger : le liquide des barres demande deux fois moins de calcul quand rien ne bouge."
+     ],
+     "en": [
+      "Cast bar: the spell's matter lives inside the bar. Flames, freezing ice, swirls of shadow, rays, growing brambles, lightning, symbols that light up, a starry sky. One checkbox to turn it off.",
+      "Cast bar: it fades out smoothly instead of vanishing, and a finished cast is less dazzling. The magic circle is redrawn.",
+      "Animated combo points: they pop in, ignite one after the other at maximum, and shatter when you spend them. \"/eui\" > Combat to preview or turn off.",
+      "Procs: when the first one ends, the next keeps its place and no longer bursts a second time.",
+      "Loot: items settle in one after the other, and their icon glows in their rarity color from uncommon up.",
+      "Level up: a golden circle opens behind the number, and the shockwave is finer.",
+      "One life: the red edge beats like a heart when your health is low.",
+      "Announcements from every Evincia addon: they slide into place and make room for each other.",
+      "New \"Animations\" setting in \"In short\": full, subtle or none, in one click.",
+      "Lighter: the liquid in the bars needs half the work when nothing moves."
+     ]
+    },
     {
      "v": "0.99.28",
      "d": "28/12/2026",
@@ -1264,17 +1292,31 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.33.1",
+   "version": "2.34.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.33.1.zip",
-   "size": 2540456,
-   "sha256": "97fb808f4358b43baeca85f6bf615718c695ee1213bba3f617a26d8100aac764",
+   "file": "DuoQuest-2.34.0.zip",
+   "size": 2542566,
+   "sha256": "2a6893600e6f8d6a55e0937565496f5838149221b9d8a0ce8b0f19cd855cbdbc",
    "changes": [
+    {
+     "v": "2.34.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Renommée de duo : la bannière se déroule, le blason tombe dessus et s'illumine. « /duo renom test » pour la voir.",
+      "Montée de niveau : la bannière se déroule, puis le niveau et le détail apparaissent. Avant, elle grossissait en glissant vers le bas.",
+      "Les annonces glissent à leur place au lieu de sauter."
+     ],
+     "en": [
+      "Duo renown: the banner unrolls, the crest drops onto it and lights up. \"/duo renown test\" to see it.",
+      "Level up: the banner unrolls, then the level and details appear. Before, it grew while sliding down.",
+      "Announcements slide into place instead of jumping."
+     ]
+    },
     {
      "v": "2.33.1",
      "d": "28/12/2026",
@@ -1624,17 +1666,29 @@
     "CarnetAventure_Cartes"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.31.14",
+   "version": "12.31.15",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.31.14.zip",
-   "size": 36731082,
-   "sha256": "c0be84896d4277632ceae0ee650216a2dc2cc6d4718734dcb380a5db0ae38196",
+   "file": "CarnetAventure-12.31.15.zip",
+   "size": 36732183,
+   "sha256": "13136de4a47ed1cf6bf27c04e08ac75ac9dfa28a5769608b3a39287c2ec5e8c3",
    "changes": [
+    {
+     "v": "12.31.15",
+     "d": "28/12/2026",
+     "fr": [
+      "Cartes : les chiffres sont toujours dessinés devant leur gemme.",
+      "Les annonces glissent à leur place au lieu de sauter."
+     ],
+     "en": [
+      "Cards: numbers are always drawn in front of their gem.",
+      "Announcements slide into place instead of jumping."
+     ]
+    },
     {
      "v": "12.31.14",
      "d": "28/12/2026",
@@ -1787,17 +1841,29 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet : le Livre",
-   "version": "0.3.0",
+   "version": "0.4.0",
    "icon": "carnet.png",
    "tagfr": "Carnet · BÊTA",
    "tagen": "Journal · BETA",
    "col": "#D8C08A",
    "fr": "Besoin de retours · Le nouveau look du Carnet en un seul livre (/livre). A besoin du Carnet d'Aventure.",
    "en": "Feedback wanted · The Journal's new look as one single book (/book). Needs the Adventure Journal.",
-   "file": "CarnetAventure_Livre-0.3.0.zip",
-   "size": 8075334,
-   "sha256": "78d8c532ec412bcde3b79df79e0b489c4e8719d4547d7fea8e3df54ed986cc41",
+   "file": "CarnetAventure_Livre-0.4.0.zip",
+   "size": 8076208,
+   "sha256": "8692f190810d4b00b8d2756ac60241f9a68f381b10940c12ea470109e854704f",
    "changes": [
+    {
+     "v": "0.4.0",
+     "d": "28/12/2026",
+     "fr": [
+      "La page se tourne comme une vraie feuille : elle se courbe, porte son ombre, et le texte de la page d'en face n'apparaît qu'une fois la feuille posée.",
+      "Carte rangée à l'écran : une seconde plus courte, avec une lueur dorée plus douce."
+     ],
+     "en": [
+      "Pages turn like real paper: the leaf bends, casts its shadow, and the facing page's text only appears once the leaf has landed.",
+      "Card stored on screen: one second shorter, with a softer golden glow."
+     ]
+    },
     {
      "v": "0.3.0",
      "d": "28/12/2026",
