@@ -6,17 +6,37 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.35",
+   "version": "0.99.36",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.35.zip",
-   "size": 6106908,
-   "sha256": "c9f4a867e29de6b4f556ade2abdaa8bbdbeac918f21f92f5235fe1d0ac68b5d5",
+   "file": "EvinciaUI-0.99.36.zip",
+   "size": 6112574,
+   "sha256": "e1fc407a0b74b2d48812410231bd645cba928ecc26b1d5175e46d0b23bad02a4",
    "changes": [
+    {
+     "v": "0.99.36",
+     "d": "28/12/2026",
+     "fr": [
+      "Sacs et banque : catégories entièrement refaites. Viandes et poissons, étoffes, cuirs, lingots, gemmes, poussières d'enchantement et fournitures ont enfin chacun leur place, au lieu de finir en vrac dans « Artisanat ».",
+      "Nouvelles catégories : Voyage et camp, Outils de métier, Clés, Munitions, Composants de sorts, Huiles, pierres et parchemins, Gemmes et perles, Fournitures, À ouvrir, Sacs, Pas pour ta classe. La camelote affiche ce qu'elle rapporte au marchand.",
+      "Quatre familles, chacune sur ses lignes et avec sa teinte : ce qui presse, ce qui sert, les métiers, le reste.",
+      "Clic sur un titre : la catégorie se replie. Glisse un objet sur un titre : il y sera toujours rangé. Clic droit sur le titre pour l'oublier.",
+      "Options > Sacs : catégories détaillées ou simples, et un bouton pour remettre le rangement d'origine.",
+      "Banque : « Déposer les composants » suit ce classement."
+     ],
+     "en": [
+      "Bags and bank: categories completely redone. Meat and fish, cloth, leather, bars, gems, enchanting dusts and supplies each have their own place at last, instead of ending up in one \"Crafting\" pile.",
+      "New categories: Travel and camp, Profession tools, Keys, Ammunition, Spell reagents, Oils, stones and scrolls, Gems and pearls, Supplies, To open, Bags, Not for your class. Junk shows what it is worth at a vendor.",
+      "Four families, each on its own lines with its own tint: what is urgent, what you use, professions, the rest.",
+      "Click a title to fold the category. Drag an item onto a title to keep it there for good. Right-click the title to forget it.",
+      "Options > Bags: detailed or simple categories, and a button to go back to the original sorting.",
+      "Bank: \"Deposit materials\" follows this sorting."
+     ]
+    },
     {
      "v": "0.99.35",
      "d": "28/12/2026",
