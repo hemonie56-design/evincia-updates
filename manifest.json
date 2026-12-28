@@ -1087,17 +1087,29 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.10.1",
+   "version": "2.10.2",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.10.1.zip",
-   "size": 4215750,
-   "sha256": "8b82edf97cda073fbc25de146140591c2325df18a80e4b2dae007c823f43f225",
+   "file": "Evincia-2.10.2.zip",
+   "size": 4226366,
+   "sha256": "405266037ae8b73c29381bf003e7ab8e9a49fb91a11c1eadaa50dda60d8c152a",
    "changes": [
+    {
+     "v": "2.10.2",
+     "d": "28/12/2026",
+     "fr": [
+      "Écriture à la plume : le bas de certaines lettres (j, y, J, Y) n'est plus coupé.",
+      "Ferme complètement le jeu puis relance-le."
+     ],
+     "en": [
+      "Quill writing: the bottom of some letters (j, y, J, Y) is no longer cut off.",
+      "Close the game completely and start it again."
+     ]
+    },
     {
      "v": "2.10.1",
      "d": "28/12/2026",
@@ -2118,17 +2130,31 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet : le Livre",
-   "version": "0.6.0",
+   "version": "0.6.1",
    "icon": "carnet.png",
    "tagfr": "Carnet · BÊTA",
    "tagen": "Journal · BETA",
    "col": "#D8C08A",
    "fr": "Besoin de retours · Le nouveau look du Carnet en un seul livre (/livre). A besoin du Carnet d'Aventure.",
    "en": "Feedback wanted · The Journal's new look as one single book (/book). Needs the Adventure Journal.",
-   "file": "CarnetAventure_Livre-0.6.0.zip",
-   "size": 10195624,
-   "sha256": "b8edc4223a74c289c929190546236f92aa8eaa5f62a69684fbb7735dffc29462",
+   "file": "CarnetAventure_Livre-0.6.1.zip",
+   "size": 10195944,
+   "sha256": "af2bd73ce9f0aed5cf4e079e5e404372acac8d2933eaf8e466afeb5b9040a03f",
    "changes": [
+    {
+     "v": "0.6.1",
+     "d": "28/12/2026",
+     "fr": [
+      "Suivi en parchemin : l'écriture par défaut est maintenant Caveat, plus facile à lire (merci Ohnoto). Si tu avais choisi une écriture, elle ne bouge pas.",
+      "Corrigé : avec La Belle Aurore, Bad Script et Cedarville, le bas de certaines lettres (j, y, J, Y) était coupé.",
+      "Ferme complètement le jeu puis relance-le."
+     ],
+     "en": [
+      "Parchment tracker: the default handwriting is now Caveat, easier to read (thanks Ohnoto). If you had picked a handwriting, it stays.",
+      "Fixed: with La Belle Aurore, Bad Script and Cedarville, the bottom of some letters (j, y, J, Y) was cut off.",
+      "Close the game completely and start it again."
+     ]
+    },
     {
      "v": "0.6.0",
      "d": "28/12/2026",
@@ -3424,17 +3450,29 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.20.1",
+   "version": "0.20.2",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.20.1.zip",
-   "size": 3512881,
-   "sha256": "67b59e912bdf8d175ef5f60ed320791df2a634ab760f1cca747f19c5db5ea9e0",
+   "file": "ScenicRoute-0.20.2.zip",
+   "size": 3523511,
+   "sha256": "fb4f179b9ff694332543f0d853b992bed2cdb8386610b28a2023e44ce46e4c55",
    "changes": [
+    {
+     "v": "0.20.2",
+     "d": "28/12/2026",
+     "fr": [
+      "Écriture à la plume : le bas de certaines lettres (j, y, J, Y) n'est plus coupé.",
+      "Ferme complètement le jeu puis relance-le."
+     ],
+     "en": [
+      "Quill writing: the bottom of some letters (j, y, J, Y) is no longer cut off.",
+      "Close the game completely and start it again."
+     ]
+    },
     {
      "v": "0.20.1",
      "d": "28/12/2026",
