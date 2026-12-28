@@ -1933,17 +1933,27 @@
     "CarnetAventure_Cartes"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.31.15",
+   "version": "12.31.16",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.31.15.zip",
-   "size": 36732183,
-   "sha256": "13136de4a47ed1cf6bf27c04e08ac75ac9dfa28a5769608b3a39287c2ec5e8c3",
+   "file": "CarnetAventure-12.31.16.zip",
+   "size": 36732256,
+   "sha256": "909e906d54eb4329f78c54c5dd177c2ed983577d7da705e57cf6224be4a7c72c",
    "changes": [
+    {
+     "v": "12.31.16",
+     "d": "28/12/2026",
+     "fr": [
+      "Prépare l'achat des couvertures depuis le Livre (bêta)."
+     ],
+     "en": [
+      "Makes it possible to buy covers from the Book (beta)."
+     ]
+    },
     {
      "v": "12.31.15",
      "d": "28/12/2026",
@@ -2108,17 +2118,33 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet : le Livre",
-   "version": "0.5.0",
+   "version": "0.6.0",
    "icon": "carnet.png",
    "tagfr": "Carnet · BÊTA",
    "tagen": "Journal · BETA",
    "col": "#D8C08A",
    "fr": "Besoin de retours · Le nouveau look du Carnet en un seul livre (/livre). A besoin du Carnet d'Aventure.",
    "en": "Feedback wanted · The Journal's new look as one single book (/book). Needs the Adventure Journal.",
-   "file": "CarnetAventure_Livre-0.5.0.zip",
-   "size": 8615892,
-   "sha256": "a6544907e96327a4f782ac78808e4950369c052ea681a801b322dbe9976baf01",
+   "file": "CarnetAventure_Livre-0.6.0.zip",
+   "size": 10195624,
+   "sha256": "b8edc4223a74c289c929190546236f92aa8eaa5f62a69684fbb7735dffc29462",
    "changes": [
+    {
+     "v": "0.6.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Nouveau : les couvertures de livre. Chaque cadre d'art du Carnet a maintenant sa couverture assortie, en cuir, velours, bois, pierre ou écailles, avec ses coins de métal et son médaillon. Ce que tu avais déjà débloqué est à toi.",
+      "Clique le médaillon en haut du livre (ou tape /livre couvertures) : ton livre essaie chaque couverture en direct avant de choisir.",
+      "Le cuir vert d'origine reste là, et tu peux y revenir quand tu veux.",
+      "Ferme complètement le jeu puis relance-le pour voir les couvertures."
+     ],
+     "en": [
+      "New: book covers. Every Journal art frame now has its matching cover, in leather, velvet, wood, stone or scales, with metal corners and a medallion. Whatever you had already unlocked is yours.",
+      "Click the medallion at the top of the book (or type /book covers): your book tries each cover on live before you choose.",
+      "The original green leather is still there, and you can go back to it any time.",
+      "Close the game completely and start it again to see the covers."
+     ]
+    },
     {
      "v": "0.5.0",
      "d": "28/12/2026",
