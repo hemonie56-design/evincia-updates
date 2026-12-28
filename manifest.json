@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.37",
+   "version": "0.99.38",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.37.zip",
-   "size": 6115182,
-   "sha256": "52fa1fbb7c0af34731889589e86464fc67fd6dc1ee3411a9ff350de341ae459c",
+   "file": "EvinciaUI-0.99.38.zip",
+   "size": 6115502,
+   "sha256": "441e22d5de562d4150350eb81ece0d8328867619599d241b86f6cd38634efb12",
    "changes": [
+    {
+     "v": "0.99.38",
+     "d": "29/12/2026",
+     "fr": [
+      "Barres des monstres : visibles tout le temps par défaut, plus seulement en combat et sur ta cible. Le modèle « dégâts » les avait limitées au combat sans le dire ; c'est corrigé, et le réglage est remis une fois sur « Toujours visibles »."
+     ],
+     "en": [
+      "Mob bars: always visible by default, no longer only in combat and on your target. The \"damage\" preset had limited them to combat without saying so; this is fixed, and the setting is put back to \"Always visible\" once."
+     ]
+    },
     {
      "v": "0.99.37",
      "d": "29/12/2026",
@@ -3278,17 +3288,29 @@
     "TightLines"
    ],
    "name": "Tight Lines",
-   "version": "0.13.3",
+   "version": "0.14.0",
    "icon": "tightlines.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La pêche en un geste, et tout un jeu par-dessus.",
    "en": "Fishing in one gesture, with a whole game on top.",
-   "file": "TightLines-0.13.3.zip",
-   "size": 7309058,
-   "sha256": "8e5fe55a26a7336ec2b3956575648bb95b4bac13e35b75884fc565d5ee441a62",
+   "file": "TightLines-0.14.0.zip",
+   "size": 7447392,
+   "sha256": "464dde6d0fdfba1d09ed9c147b1377903a716938614e275109ba634fb7da1420",
    "changes": [
+    {
+     "v": "0.14.0",
+     "d": "29/12/2026",
+     "fr": [
+      "Le ponton est refait : un hublot de laiton à gauche, dont l'eau monte avec ton flair (pleine, elle devient dorée : un poisson fabuleux va mordre), et trois lignes au lieu de cinq sur une planche de chêne. La deuxième ligne ne dit que ce qui est utile maintenant : sacs pleins, appât à poser, temps d'appât restant ou objectif.",
+      "Boutons ronds sans texte, leur nom s'affiche au survol ; les contrats du jour sont comptés sur celui du carnet. Tout le détail (niveau conseillé, série, marée, contrats) est dans l'infobulle du ponton."
+     ],
+     "en": [
+      "The dock is redone: a brass porthole on the left whose water rises with your flair (when full it turns gold: a fabled fish is about to bite), and three lines instead of five on an oak plank. The second line only says what matters now: full bags, lure to apply, lure time left or your goal.",
+      "Round buttons without labels, their name shows on hover; today's contracts are counted on the log button. All the details (advised skill, streak, tide, contracts) are in the dock's tooltip."
+     ]
+    },
     {
      "v": "0.13.3",
      "d": "28/12/2026",
@@ -3812,17 +3834,27 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.20.5",
+   "version": "0.20.6",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.20.5.zip",
-   "size": 3524958,
-   "sha256": "1ce30089b2bef60ffa7c0f3a18d39fed93aafc6d40b78f22eeb28276775742e8",
+   "file": "ScenicRoute-0.20.6.zip",
+   "size": 3525273,
+   "sha256": "1455db3bd0ef5c3b08064adbb64982c4261be270842f14494badf20f0d98ceef",
    "changes": [
+    {
+     "v": "0.20.6",
+     "d": "29/12/2026",
+     "fr": [
+      "Belvédères : l'invitation ne s'affiche plus pour ceux que tu as déjà trouvés. Pour en revoir un : /scenic panorama, sur place. Une option permet de les proposer comme avant."
+     ],
+     "en": [
+      "Viewpoints: the invitation no longer appears for those you already found. To see one again: /scenic vista, on the spot. An option offers them as before."
+     ]
+    },
     {
      "v": "0.20.5",
      "d": "28/12/2026",
