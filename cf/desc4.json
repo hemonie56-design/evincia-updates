@@ -1,0 +1,286 @@
+{
+"1890255": [
+{
+"op": "li",
+"find": "Breath (new)",
+"add": [
+"<strong>Travel</strong> (new): hearthstone, Astral Recall, mage teleports and portals, Moonglade and Ritual of Summoning show the destination in the bar, and the portal opens at its end."
+]
+},
+{
+"op": "liset",
+"find": "Spells (new)",
+"html": "<strong>Spells</strong>: the matter of the magic lives inside the bar: flames, freezing ice, swirls of shadow, brambles, lightning, a starry sky. The same light runs around a button when its spell is ready again or procs. Try it in the options without casting."
+},
+{
+"op": "li",
+"find": "Options in clear groups",
+"add": [
+"<strong>Same interface on all your characters</strong> (new): a new character is ready right away, bars and Edit Mode layout included. Untick one box to give a character its own settings.",
+"<strong>Animations</strong>: full, subtle or none, in one click."
+]
+},
+{
+"op": "sub",
+"a": " (new)",
+"keep": [
+"Travel",
+"Same interface"
+],
+"only": "h2,li"
+},
+{
+"op": "fr",
+"a": "et un éditeur pour tout déplacer.",
+"b": "barres de voyage pour la pierre de foyer et les portails, la même interface sur tous tes personnages, et un éditeur pour tout déplacer."
+}
+],
+"1781917": [
+{
+"op": "before",
+"find": "👀 Your partner",
+"html": "<h3>📖 A book for two (new)</h3><p>Everything now lives in one book: half of the binding for you, half for your partner. Six bookmarks: The two of us, Quests, Route, Dungeons, Zones, Memories.</p><ul><li><p>📜 <strong>Quest pages</strong>: the story on the left, its map on the right. Click a coloured name to see where it is.</p></li><li><p>🏰 <strong>Dungeons and raids</strong>: a painted page each, with your quests to turn in, in progress, to pick up first or to unlock, who gives them, and what your partner already has. \"Go get them\" points the arrow from one giver to the next.</p></li><li><p>💞 <strong>Memories</strong>: dungeons, bosses, levels, hours together and shared falls write themselves down.</p></li></ul><p>Every page works solo too. Prefer the old window? /duo detail.</p><p>IMG:duoquest-dungeons</p><p>IMG:duoquest-memories</p>"
+},
+{
+"op": "before",
+"find": "👀 La progression",
+"html": "<h3>📖 Un livre pour deux (nouveau)</h3><p>Tout tient maintenant dans un livre : une moitié de reliure pour toi, une pour ton partenaire. Six marque-pages : Nous deux, Quêtes, Route, Donjons, Zones, Souvenirs.</p><ul><li><p>📜 <strong>Fiches de quête</strong> : l'histoire à gauche, sa carte à droite. Clique sur un nom en couleur pour voir où il est.</p></li><li><p>🏰 <strong>Donjons et raids</strong> : une page peinte pour chacun, avec tes quêtes à rendre, en cours, à prendre avant ou à débloquer, qui les donne, et ce que ton partenaire a déjà. « Aller les chercher » mène la flèche d'un donneur à l'autre.</p></li><li><p>💞 <strong>Souvenirs</strong> : donjons, boss, niveaux, heures ensemble et chutes à deux s'écrivent tout seuls.</p></li></ul><p>Chaque page marche aussi en solo. Tu préfères l'ancienne fenêtre ? /duo detail.</p>"
+},
+{
+"op": "text",
+"a": "Dungeons and raids on the map (new)",
+"b": "Dungeons and raids on the map"
+},
+{
+"op": "text",
+"a": "Donjons et raids sur la carte (nouveau)",
+"b": "Donjons et raids sur la carte"
+},
+{
+"op": "text",
+"a": "The route plan (rebuilt!)",
+"b": "The route plan"
+},
+{
+"op": "text",
+"a": "Le plan de route (refait !)",
+"b": "Le plan de route"
+}
+],
+"1767995": [
+{
+"op": "before",
+"find": "💰 Gold per hour",
+"html": "<h2>📖 One book for everything (new)</h2><ul><li><p><strong>/fc opens a book with six bookmarks</strong>: Now, Where, To sell, Trades, Herbarium, Progress. Gold, loot and time are counted from login, nothing to turn on.</p></li><li><p><strong>What to do now?</strong> Sell, go gathering, level a profession: sorted from most to least urgent, every line can be clicked.</p></li><li><p><strong>Herbarium</strong>: 28 herbs and 10 veins to collect, with a click to guide you there.</p></li><li><p><strong>I'm looking for…</strong>: type an item, see who drops it, follow the arrow.</p></li><li><p>The detailed window is still there: /fc detail.</p></li></ul>"
+},
+{
+"op": "liset",
+"find": "At the vendor (new)",
+"html": "<strong>At the vendor</strong>: one panel attached to the game's window lists what to sell here, what to keep because it is worth more at the auction house, and the materials to buy for your profession. Tick, click, done, and everything can still be bought back."
+},
+{
+"op": "li",
+"find": "Level it up",
+"add": [
+"<strong>One panel at a time</strong> (new): it opens on its own at vendors and at the auction house. On a profession, a golden button tells you when it has something to offer. You choose in the options."
+]
+},
+{
+"op": "liset",
+"find": "/fc: open the window",
+"html": "/fc: open the book · /fc detail: the detailed window · /fc coach: the coach"
+},
+{
+"op": "sub",
+"a": " (new)",
+"keep": [
+"One panel at a time",
+"One book"
+],
+"only": "li"
+},
+{
+"op": "fr",
+"a": "/fc pour ouvrir.",
+"b": "/fc ouvre un livre à six marque-pages (Maintenant, Où, À vendre, Métiers, Herbier, Progrès) : tout est compté dès la connexion, et « Quoi faire maintenant ? » trie ce qui est utile."
+}
+],
+"1880458": [
+{
+"op": "before",
+"find": "🖼️ Postcards",
+"html": "<h2>📔 The travel album (new)</h2><ul><li><p><strong>/scenic opens an album</strong>: every viewpoint you find sticks its painted postcard in it, with a postmark and the date. The missing ones stay in sepia.</p></li><li><p><strong>On the road</strong>: the viewpoints close by, with distance and arrow. <strong>Where to go</strong>: every zone, with the game's map.</p></li><li><p><strong>Your story</strong>: your numbers and records, illustrated.</p></li></ul><p>IMG:scenic-album</p><p>IMG:scenic-road</p>"
+},
+{
+"op": "liset",
+"find": "AFK scene",
+"html": "<strong>AFK scene</strong>: when you step away, the camera slowly turns around you and your adventure plays out one card at a time: time played, monsters slain, distance travelled, viewpoints…"
+},
+{
+"op": "li",
+"find": "Stand still on one",
+"add": [
+"<strong>Written with a quill</strong> (new): the names of viewpoints, regions and places are written right before your eyes."
+]
+},
+{
+"op": "text",
+"a": "Off by default: /scenic > Moments.",
+"b": "Off by default: /scenic options > Moments."
+},
+{
+"op": "liset",
+"find": "/scenic: options panel",
+"html": "/scenic: the travel album · /scenic options: settings"
+},
+{
+"op": "fr",
+"a": "/scenic pour les réglages.",
+"b": "Nouveau : /scenic ouvre un album de voyage où chaque belvédère trouvé colle sa carte postale, les titres s'écrivent à la plume, et ton aventure défile pendant ton absence. /scenic options pour les réglages."
+}
+],
+"1880476": [
+{
+"op": "before",
+"find": "🏆 Something to chase",
+"html": "<h2>📘 The logbook (new)</h2><ul><li><p><strong>/tight opens a blue leather logbook</strong> with six bookmarks, nothing to set up.</p></li><li><p><strong>On deck</strong>: a porthole where the water follows the tide, with the fabled fish biting here swimming behind the glass, and \"What to do now?\".</p></li><li><p><strong>Fabled</strong>: one fish per page. The ones you miss stay a shadow, a ruler shows your record.</p></li></ul><p>IMG:tightlines-fabled</p>"
+},
+{
+"op": "liset",
+"find": "/tight: your log",
+"html": "/tight: your logbook · /tight detail: the detailed log · /tight help: every command"
+},
+{
+"op": "fr",
+"a": "/tight pour ton carnet.",
+"b": "Nouveau : /tight ouvre un journal de bord en cuir bleu, avec un hublot où nagent les poissons fabuleux du coin."
+}
+],
+"1880466": [
+{
+"op": "before",
+"find": "📈 What you gain",
+"html": "<h2>🏕️ The camp (new)</h2><ul><li><p><strong>/cozy opens a painted, living clearing</strong> that shows where you stand: the fire burns when you are at camp, the pot steams when you are well fed.</p></li><li><p><strong>What you are missing glows</strong>: click the pot to eat, the fire to sit down, the bedrolls or the backpack for your camp objects.</p></li><li><p>Meal, bedroll and campfire with the time left, and your current experience bonus in the sky.</p></li></ul><p>IMG:cozy-camp</p>"
+},
+{
+"op": "liset",
+"find": "/cozy: short help",
+"html": "/cozy: the camp · /cozy options: settings · /cozy more: every command"
+},
+{
+"op": "fr",
+"a": "/cozy pour l'aide.",
+"b": "Nouveau : /cozy ouvre un campement peint et vivant qui montre d'un coup d'œil ce qui te manque."
+}
+],
+"1898216": [
+{
+"op": "text",
+"a": "🗡️ The rack",
+"b": "🗡️ The armoury"
+},
+{
+"op": "liset",
+"find": "All your weapons on one wall",
+"html": "<strong>Four bays of stone and wood</strong> (new): all your weapons, two-handers included, each above an iron plate with its rank and one notch per scar. The weapon in hand is in full light, those you no longer own stay in the shadows."
+},
+{
+"op": "li",
+"find": "Four bays",
+"add": [
+"<strong>A sheet on tanned hide</strong>: the five ranks, its story and all its scars."
+]
+},
+{
+"op": "liset",
+"find": "/scars: open the rack",
+"html": "<code>/scars</code>: open the armoury"
+},
+{
+"op": "text",
+"a": "Le râtelier réunit toutes tes armes",
+"b": "La salle d'armes réunit toutes tes armes, une plaque de fer et une encoche par cicatrice sous chacune"
+}
+],
+"1893992": [
+{
+"op": "liset",
+"find": "Five rarities",
+"html": "Five rarities, from Common to Legendary, laid out in a <strong>candle-lit showcase</strong> that fills the whole double page of your ledger. Hover a shadow to learn where to look."
+},
+{
+"op": "liset",
+"find": "Your ledger (/sf)",
+"html": "<strong>Your ledger</strong> (/sf) is a real open book in black leather: everything you stole, your juiciest targets in each zone, your last seven days, and what an hour of pickpocketing earns you."
+},
+{
+"op": "before",
+"find": "📜 A reason",
+"html": "<p>IMG:sticky-showcase</p>"
+},
+{
+"op": "fr",
+"a": "Ton carnet s'ouvre avec /sf.",
+"b": "Ton carnet s'ouvre avec /sf : un vrai livre en cuir noir, avec sa vitrine éclairée à la bougie."
+}
+],
+"1816565": [
+{
+"op": "text",
+"a": "📖 The hunter's lodge",
+"b": "📖 The tracking notebook"
+},
+{
+"op": "liset",
+"find": "Pet sheet: 3D model",
+"html": "<strong>/bm opens a fur-bound book</strong> (new): your pet in 3D, its mood, loyalty and experience, and \"What to do now?\" with what matters."
+},
+{
+"op": "li",
+"find": "/bm opens a fur-bound",
+"add": [
+"<strong>17 families to collect</strong> (new): a painted plate each, a shadow until you meet one, a stamp once you have tamed one, with what it eats, its abilities and where to find it."
+]
+},
+{
+"op": "afterul",
+"find": "17 families to collect",
+"html": "<p>IMG:beastmode-families</p>"
+},
+{
+"op": "liset",
+"find": "/bm: the lodge window",
+"html": "/bm: the tracking notebook · /bm detail: the detailed window · /bm options: settings"
+},
+{
+"op": "fr",
+"a": "/bm pour ouvrir.",
+"b": "Nouveau : /bm ouvre un carnet de piste relié de fourrure, avec les 17 familles à collectionner en planches peintes."
+}
+],
+"1765427": [
+{
+"op": "li",
+"find": "A 3D model you can turn",
+"add": [
+"<strong>Painted portraits</strong>: over 100 of them, 24 of which are new (lion, hydra, chimaera, death knight, pirate, gnome…), so that each creature looks like what it is, in the Bestiary and on its card."
+]
+},
+{
+"op": "before",
+"find": "🏅 Badges and achievements",
+"html": "<p>IMG:journal-cards</p>"
+},
+{
+"op": "text",
+"a": "Copy both folders, CarnetAventure and CarnetAventure_Cartes, into Interface/AddOns.",
+"b": "Copy every folder of the archive into Interface/AddOns."
+}
+],
+"1807195": [
+{
+"op": "all",
+"html": "<h1>💧 Mana Break</h1><p><strong>One icon. One click. Your group knows you're drinking, and you drink.</strong> Tired of typing \"mana pls\" while the tank is already pulling the next pack? Mana Break tells your group and drinks your best drink, in a single click.</p><p><em>WoW: Forever and Classic Era · English, French, German and Spanish</em></p><hr><h2>✨ Features</h2><ul><li><p><strong>One click to drink and warn</strong>: a random line goes to the right channel (party, raid or dungeon finder) with your mana, and your best drink is used.</p></li><li><p><strong>Picks the drink for you</strong>: the best one in your bags usable at your level, conjured water first.</p></li><li><p><strong>Mana gauge on the icon</strong>: it drains with your mana, and a blue glow reminds you to drink under 30%.</p></li><li><p><strong>Automatic \"done drinking\"</strong>: when your mana is full, the group is told for you.</p></li><li><p><strong>In combat</strong>: the same click announces that you are out of mana.</p></li><li><p><strong>Alerts for group members</strong> who have the addon: who is drinking, out of mana, or ready to go.</p></li><li><p><strong>40+ funny lines</strong>, never the same one twice in a row, and easy to customize.</p></li></ul><p>With <strong>Tank Radar</strong>, the tank sees a small badge when you are drinking and when you are ready.</p><h2>🖱️ How to use it</h2><ul><li><p><strong>Left-click</strong>: message and drink (out of mana in combat)</p></li><li><p><strong>Right-click</strong>: done drinking</p></li><li><p><strong>Shift + drag</strong>: move the icon</p></li></ul><p>The icon shows in a group or a dungeon. <code>/regen always</code> shows it everywhere.</p><hr><h3>Commands</h3><p><code>/regen</code> · <code>/regen oom</code> · <code>/regen done</code> · <code>/regen auto</code> · <code>/regen drink [link]</code> · <code>/regen remove [link]</code> · <code>/regen list</code> · <code>/regen options</code></p><h3>Good to know</h3><ul><li><p>Only \"Food &amp; Drink\" consumables are ever used: no risk of drinking a potion or a quest item by mistake.</p></li><li><p>Impatient tanks thank you. So do healers. 💙</p></li></ul><hr><h2>🇫🇷 En français</h2><p>Une icône, un clic : le groupe sait que tu bois, et tu bois. Mana Break choisit la meilleure boisson de tes sacs, prévient dans le bon canal avec ton mana, annonce tout seul quand tu as fini, et signale en combat que tu n'as plus de mana. Jauge de mana sur l'icône, plus de 40 phrases différentes, alertes pour tes équipiers. Clic gauche pour boire, clic droit pour dire que tu es prêt, Maj + glisser pour déplacer l'icône. <code>/regen options</code> pour les réglages.</p><hr><h2>💬 Community · Discord</h2><p>Questions, bug reports, ideas and update news: join the Evincia Discord: <a href=\"https://discord.gg/AZwP95xdkG\">https://discord.gg/AZwP95xdkG</a></p><p>🇫🇷 Questions, bugs, idées : rejoins le Discord Evincia, il y a un salon en français.</p>"
+}
+]
+}
