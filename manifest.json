@@ -1087,17 +1087,35 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.9.0",
+   "version": "2.10.0",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.9.0.zip",
-   "size": 4010410,
-   "sha256": "d7d8615abad97029dd5029b6180677d22aaf753b8a89ccc70acecd83cbe832b4",
+   "file": "Evincia-2.10.0.zip",
+   "size": 4215573,
+   "sha256": "bbc163c45e45d85fdcc91116b2fb35de0fd5bc703282c1c87ee770fc944a7e75",
    "changes": [
+    {
+     "v": "2.10.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Nouveau : une plume écrit à la main, sous tes yeux. Quand tu découvres un lieu ou gagnes un niveau, son nom s'écrit sur un bout de papier, puis s'efface. Jamais en combat.",
+      "Dans la bibliothèque, la phrase de l'idée du moment s'écrit à la plume, et « Ma semaine » commence par une ligne manuscrite.",
+      "/ev plume pour couper ou remettre les découvertes (ou la case dans « Choisir mes addons »).",
+      "Corrigé : le tout premier clic sur « Choisir mes addons » pouvait ne rien ouvrir.",
+      "Ferme complètement le jeu puis relance-le pour voir la plume et la nouvelle écriture."
+     ],
+     "en": [
+      "New: a quill writes by hand, right before your eyes. When you discover a place or gain a level, its name is written on a scrap of paper, then fades. Never in combat.",
+      "In the library, the sentence of the current idea is written with the quill, and \"My week\" opens with a handwritten line.",
+      "/ev quill turns the discoveries off or on (or the box in \"Choose my addons\").",
+      "Fixed: the very first click on \"Choose my addons\" could open nothing.",
+      "Close the game completely and start it again to see the quill and the new handwriting."
+     ]
+    },
     {
      "v": "2.9.0",
      "d": "28/12/2026",
@@ -3354,17 +3372,29 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.19.4",
+   "version": "0.20.0",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.19.4.zip",
-   "size": 3421934,
-   "sha256": "74811414196db7ee668e45937eb394ec8d7939b9e319473f24dc94a283663538",
+   "file": "ScenicRoute-0.20.0.zip",
+   "size": 3512694,
+   "sha256": "3fb9dcb40342e29ff267c54e6209fc943fd959175b40497a62fa4b0c4dcebcf1",
    "changes": [
+    {
+     "v": "0.20.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Le nom des belvédères, des régions et des lieux s'écrit maintenant à la plume, sous tes yeux (option « Ces titres s'écrivent à la plume »).",
+      "Ferme complètement le jeu puis relance-le pour voir la nouvelle écriture."
+     ],
+     "en": [
+      "The names of viewpoints, regions and places are now written with a quill, right before your eyes (option \"These titles are written with a quill\").",
+      "Close the game completely and start it again to see the new handwriting."
+     ]
+    },
     {
      "v": "0.19.4",
      "d": "28/12/2026",
