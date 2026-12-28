@@ -1087,17 +1087,35 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.8.3",
+   "version": "2.9.0",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.8.3.zip",
-   "size": 2361821,
-   "sha256": "a9f3367e8ac203b8774283f03615f040432ba7b689b9309ba63df1e11e52680e",
+   "file": "Evincia-2.9.0.zip",
+   "size": 4010410,
+   "sha256": "d7d8615abad97029dd5029b6180677d22aaf753b8a89ccc70acecd83cbe832b4",
    "changes": [
+    {
+     "v": "2.9.0",
+     "d": "28/12/2026",
+     "fr": [
+      "La bibliothèque est entièrement refaite en vraie 3D : meuble en noyer sculpté, lierre, livres en cuir doré avec leur titre et leur emblème, médaillons sur leur chevalet, sablier, plante, boule de cristal.",
+      "« Quoi faire » devient un tableau d'idées illustré : une grande idée du moment avec son bouton « C'est parti ! », quatre autres épinglées dessous.",
+      "Nouveau bouton « Autre idée » : pas envie ? Le tableau te propose la suivante.",
+      "Quand rien ne presse, le tableau se complète avec des envies tirées de tes addons : une balade, la pêche, un métier, un haut fait.",
+      "Ferme complètement le jeu puis relance-le pour voir les nouvelles images."
+     ],
+     "en": [
+      "The library is fully rebuilt in real 3D: carved walnut cabinet, ivy, gilded leather books with their title and emblem, medallions on their stands, hourglass, plant, crystal ball.",
+      "\"What to do\" is now an illustrated idea board: one big idea of the moment with a \"Let's go!\" button, four more pinned below.",
+      "New \"Another\" button: not in the mood? The board offers the next idea.",
+      "When nothing is pressing, the board fills up with suggestions from your addons: a stroll, fishing, a profession, an achievement.",
+      "Close the game completely and start it again to see the new pictures."
+     ]
+    },
     {
      "v": "2.8.3",
      "d": "28/12/2026",
