@@ -1087,17 +1087,27 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.10.0",
+   "version": "2.10.1",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Active les bons addons selon ta classe et ton rôle.",
    "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.10.0.zip",
-   "size": 4215573,
-   "sha256": "bbc163c45e45d85fdcc91116b2fb35de0fd5bc703282c1c87ee770fc944a7e75",
+   "file": "Evincia-2.10.1.zip",
+   "size": 4215750,
+   "sha256": "8b82edf97cda073fbc25de146140591c2325df18a80e4b2dae007c823f43f225",
    "changes": [
+    {
+     "v": "2.10.1",
+     "d": "28/12/2026",
+     "fr": [
+      "La plume utilise l'écriture choisie dans le Livre du Carnet, si tu en as choisi une."
+     ],
+     "en": [
+      "The quill uses the handwriting chosen in the Journal's Book, if you picked one."
+     ]
+    },
     {
      "v": "2.10.0",
      "d": "28/12/2026",
@@ -2098,17 +2108,33 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet : le Livre",
-   "version": "0.4.2",
+   "version": "0.5.0",
    "icon": "carnet.png",
    "tagfr": "Carnet · BÊTA",
    "tagen": "Journal · BETA",
    "col": "#D8C08A",
    "fr": "Besoin de retours · Le nouveau look du Carnet en un seul livre (/livre). A besoin du Carnet d'Aventure.",
    "en": "Feedback wanted · The Journal's new look as one single book (/book). Needs the Adventure Journal.",
-   "file": "CarnetAventure_Livre-0.4.2.zip",
-   "size": 8076836,
-   "sha256": "c89140e99b6bce57d511fd0dd82bee2d0fb9d224c27533ee3a92e454c3d09130",
+   "file": "CarnetAventure_Livre-0.5.0.zip",
+   "size": 8615892,
+   "sha256": "a6544907e96327a4f782ac78808e4950369c052ea681a801b322dbe9976baf01",
    "changes": [
+    {
+     "v": "0.5.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Nouveau, une idée d'Ohnoto : le suivi en parchemin. Tes objectifs sont écrits à la main sur une feuille déchirée, une ligne d'encre avance dessous, et une plume les raye quand ils sont faits. À cocher dans Réglages : « Suivi en parchemin ».",
+      "Le compteur est discret et dit le vrai compte (5 / 15) ; clics, place et largeur restent ceux de ton suivi.",
+      "Nouveau : choisis l'écriture. Dans Réglages, « Texte du livre » (ancien, simple, écrit à la main) et « Écriture à la main » (six écritures).",
+      "Ferme complètement le jeu puis relance-le pour voir le parchemin et les nouvelles écritures."
+     ],
+     "en": [
+      "New, an idea by Ohnoto: the parchment tracker. Your goals are written by hand on a torn sheet, an ink line moves along below, and a quill crosses them out when they are done. Tick \"Parchment tracker\" in Settings.",
+      "The counter is discreet and shows the real count (5 / 15); clicks, position and width stay those of your tracker.",
+      "New: choose the writing. In Settings, \"Book text\" (old print, plain, handwritten) and \"Handwriting\" (six hands).",
+      "Close the game completely and start it again to see the parchment and the new handwriting."
+     ]
+    },
     {
      "v": "0.4.2",
      "d": "28/12/2026",
@@ -3372,17 +3398,27 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.20.0",
+   "version": "0.20.1",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.20.0.zip",
-   "size": 3512694,
-   "sha256": "3fb9dcb40342e29ff267c54e6209fc943fd959175b40497a62fa4b0c4dcebcf1",
+   "file": "ScenicRoute-0.20.1.zip",
+   "size": 3512881,
+   "sha256": "67b59e912bdf8d175ef5f60ed320791df2a634ab760f1cca747f19c5db5ea9e0",
    "changes": [
+    {
+     "v": "0.20.1",
+     "d": "28/12/2026",
+     "fr": [
+      "La plume utilise l'écriture choisie dans le Livre du Carnet, si tu en as choisi une."
+     ],
+     "en": [
+      "The quill uses the handwriting chosen in the Journal's Book, if you picked one."
+     ]
+    },
     {
      "v": "0.20.0",
      "d": "28/12/2026",
