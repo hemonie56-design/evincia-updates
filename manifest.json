@@ -6,17 +6,27 @@
     "EvinciaUI"
    ],
    "name": "Evincia UI",
-   "version": "0.99.31",
+   "version": "0.99.32",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.31.zip",
-   "size": 6101302,
-   "sha256": "ca4915cacd317236026ddf039e7a26c7d4deb51378e36a4dbae1967a50bb248d",
+   "file": "EvinciaUI-0.99.32.zip",
+   "size": 6101349,
+   "sha256": "fea38f1315932b1b7b4e522d269fd0bee6b50eabdf4e5b1c467205a0366d14e3",
    "changes": [
+    {
+     "v": "0.99.32",
+     "d": "28/12/2026",
+     "fr": [
+      "Correction : l'erreur qui revenait pendant le dépeçage. Evincia UI chargeait lui-même le « texte de combat » du jeu, qui n'avait alors plus le droit de lire ses propres messages. Le jeu le charge désormais seul."
+     ],
+     "en": [
+      "Fix: the error that kept coming back while skinning. Evincia UI was loading the game's own \"combat text\", which then lost the right to read its own messages. The game now loads it by itself."
+     ]
+    },
     {
      "v": "0.99.31",
      "d": "28/12/2026",
@@ -1472,17 +1482,35 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.38.3",
+   "version": "2.39.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.38.3.zip",
-   "size": 5219117,
-   "sha256": "531b8436f1a745c926c4dc4bb0090ca5f3429eca1b84343a2c8e36b67bfea49a",
+   "file": "DuoQuest-2.39.0.zip",
+   "size": 5224917,
+   "sha256": "29980efd075cb635061346710972c8c35b0a3b92183bed2f22dd6ac674c64383",
    "changes": [
+    {
+     "v": "2.39.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Plan : fini les quêtes trop dures. Avant le niveau 10, un niveau de plus que toi au maximum (deux ensuite), monstres compris, même si tu as déjà commencé la quête. Les autres attendent dans « plus tard ».",
+      "Plan : quand il n'y a plus rien à ton niveau autour de toi, il t'emmène dans la zone qui en a le plus, au village où t'attendent ces quêtes, et il dit pourquoi. Avant, le plan restait vide.",
+      "« À prendre ici » : les quêtes à ton niveau d'abord, les trop dures à part.",
+      "Paladin : le rappel des bénédictions fonctionne enfin. Clic droit : l'autre bénédiction. DuoQuest retient ton choix et propose Sagesse aux mages, prêtres et démonistes.",
+      "Rappel de buffs : les sorts sont reconnus par leur nom, même quand WoW Forever leur a donné un autre numéro."
+     ],
+     "en": [
+      "Plan: no more quests that are too hard. Below level 10, one level above you at most (two after that), monsters included, even if you already started the quest. The others wait under \"later\".",
+      "Plan: when nothing is left at your level around you, it takes you to the zone that has the most, to the village where those quests are waiting, and tells you why. The plan used to stay empty.",
+      "\"To pick up here\": quests at your level first, those still too hard apart.",
+      "Paladin: the blessing reminder finally works. Right-click: the other blessing. DuoQuest remembers your choice and suggests Wisdom for mages, priests and warlocks.",
+      "Buff reminder: spells are recognised by name, even when WoW Forever gave them another number."
+     ]
+    },
     {
      "v": "2.38.3",
      "d": "28/12/2026",
@@ -2216,17 +2244,29 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet : le Livre",
-   "version": "0.7.2",
+   "version": "0.7.3",
    "icon": "carnet.png",
    "tagfr": "Carnet · BÊTA",
    "tagen": "Journal · BETA",
    "col": "#D8C08A",
    "fr": "Besoin de retours · Le nouveau look du Carnet en un seul livre (/livre). A besoin du Carnet d'Aventure.",
    "en": "Feedback wanted · The Journal's new look as one single book (/book). Needs the Adventure Journal.",
-   "file": "CarnetAventure_Livre-0.7.2.zip",
-   "size": 11641620,
-   "sha256": "73b39b8ae51f6871f34e42d07e4cf600e956a8a04403566fc99ce6a0d242bda8",
+   "file": "CarnetAventure_Livre-0.7.3.zip",
+   "size": 12473457,
+   "sha256": "0062d431fc8940c679f44677e5b0ec3c3a03300be4eee82e298135f2fbdf5790",
    "changes": [
+    {
+     "v": "0.7.3",
+     "d": "28/12/2026",
+     "fr": [
+      "Une créature maîtrisée : animation toute neuve. La carte se retourne, un vrai album de cuir s'ouvre, elle file en arc, glisse dans sa pochette, et l'album se referme.",
+      "Page Cartes : la carte se soulève avec son ombre, traverse la page avec une traînée d'or, et s'enfonce dans sa pochette."
+     ],
+     "en": [
+      "A mastered creature: brand new animation. The card flips, a real leather album opens, it flies in an arc, slips into its sleeve, and the album closes.",
+      "Cards page: the card lifts off with its shadow, crosses the page with a golden trail, and sinks into its sleeve."
+     ]
+    },
     {
      "v": "0.7.2",
      "d": "28/12/2026",
@@ -3658,17 +3698,27 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.20.4",
+   "version": "0.20.5",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.20.4.zip",
-   "size": 3524432,
-   "sha256": "328cb630595d84f226116267fef46e70c51c0c9e26bee114bc6596745b417fee",
+   "file": "ScenicRoute-0.20.5.zip",
+   "size": 3524958,
+   "sha256": "1ce30089b2bef60ffa7c0f3a18d39fed93aafc6d40b78f22eeb28276775742e8",
    "changes": [
+    {
+     "v": "0.20.5",
+     "d": "28/12/2026",
+     "fr": [
+      "Ton aventure racontée pendant une absence s'affiche enfin : la caméra « immobile » démarrait avant et l'empêchait de venir. Les fiches (records, stats, hauts faits) défilent maintenant dès que la caméra tourne, immobile, au coin du feu ou absent."
+     ],
+     "en": [
+      "Your adventure told while you are away finally shows: the \"standing still\" camera started first and blocked it. The cards (records, stats, achievements) now play as soon as the camera turns: standing still, by a campfire or away."
+     ]
+    },
     {
      "v": "0.20.4",
      "d": "28/12/2026",
