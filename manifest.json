@@ -1340,17 +1340,29 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.38.0",
+   "version": "2.38.1",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.38.0.zip",
-   "size": 5215177,
-   "sha256": "dff82c10900d9d60ef9e315f5b9a12d8053bf1a4abc6a426cd11c1813eddb381",
+   "file": "DuoQuest-2.38.1.zip",
+   "size": 5216200,
+   "sha256": "955a69bb814d425d75994e56f6ec34c06b4f99344cb97cea746f84b5a13b340a",
    "changes": [
+    {
+     "v": "2.38.1",
+     "d": "28/12/2026",
+     "fr": [
+      "Plan épinglé, flèche du plan, boussole et balise : ils prennent enfin la police et la taille de texte choisies dans Evincia UI ou dans les réglages de DuoQuest.",
+      "Un clic sur le plan épinglé ou sur sa flèche ouvre la page Route du livre."
+     ],
+     "en": [
+      "Pinned plan, plan arrow, compass and beacon: they now use the font and text size chosen in Evincia UI or in DuoQuest's settings.",
+      "Clicking the pinned plan or its arrow opens the book's Route page."
+     ]
+    },
     {
      "v": "2.38.0",
      "d": "28/12/2026",
@@ -2083,17 +2095,33 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "6.1.1",
+   "version": "6.2.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-6.1.1.zip",
-   "size": 3196337,
-   "sha256": "d755d18c22f470956288f2ad099c2fddc6b87d40d4ca11b69c8d61dfdeca4ccb",
+   "file": "FarmCoach-6.2.0.zip",
+   "size": 3161978,
+   "sha256": "9db29b8378840521b849e6172959765f3ac6ebd690efaf8c0184af91700f69a6",
    "changes": [
+    {
+     "v": "6.2.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Le panneau de vente s'ouvre de nouveau tout seul chez le marchand et à l'hôtel des ventes.",
+      "Sur un métier, le panneau attend toujours ton clic, mais son bouton se voit : doré, avec une pièce, et une lueur quand il a quelque chose à proposer.",
+      "Options, « S'ouvrent tout seuls » : marchand et HV, jamais, comme je l'ai laissé, ou toujours.",
+      "Boucle de récolte : sa flèche retrouve son dessin d'origine."
+     ],
+     "en": [
+      "The selling panel opens on its own again at vendors and at the auction house.",
+      "On a profession, the panel still waits for your click, but its button stands out: golden, with a coin, and a glow when it has something to offer.",
+      "Options, \"Open on their own\": vendor and AH, never, as I left it, or always.",
+      "Gathering loop: its arrow has its original artwork back."
+     ]
+    },
     {
      "v": "6.1.1",
      "d": "28/12/2026",
