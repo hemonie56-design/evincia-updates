@@ -3261,17 +3261,35 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.13.0",
+   "version": "0.14.0",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.13.0.zip",
-   "size": 4247783,
-   "sha256": "aa7f11e958c585f8b0fbd48fb1370a37efa60b3c25a7c7de7b3bb86e218924a6",
+   "file": "CozyCamp-0.14.0.zip",
+   "size": 5471610,
+   "sha256": "c8aab126426d2f3fb503ec233f4b43be7493e92366f04115cc76448febd95cbd",
    "changes": [
+    {
+     "v": "0.14.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Le campement existe maintenant en plein jour : ciel bleu, taches de soleil, lanterne éteinte. La peinture suit l'heure du jeu, avec une lumière dorée à l'aube et au crépuscule.",
+      "Un clic sur le ciel choisit : heure du jeu, toujours le jour ou toujours la nuit.",
+      "Les visiteurs changent avec l'heure : papillons et vol d'oies sauvages le jour ; lucioles, grand-duc et chauve-souris la nuit. 19 visiteurs à croiser.",
+      "Paroles et noms plus lisibles sur la peinture.",
+      "Nouvelles images : ferme complètement le jeu avant de le relancer."
+     ],
+     "en": [
+      "The camp now exists in broad daylight: blue sky, sunny patches, lantern off. The painting follows the game time, with golden light at dawn and dusk.",
+      "Click the sky to choose: game time, always day or always night.",
+      "Visitors change with the time: butterflies and wild geese by day; fireflies, owl and bat by night. 19 visitors to meet.",
+      "Speech and names are easier to read on the painting.",
+      "New artwork: fully close the game before starting it again."
+     ]
+    },
     {
      "v": "0.13.0",
      "d": "28/12/2026",
