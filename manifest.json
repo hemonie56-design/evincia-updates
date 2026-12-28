@@ -1624,17 +1624,27 @@
     "CarnetAventure_Cartes"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.31.12",
+   "version": "12.31.13",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.31.12.zip",
-   "size": 36724778,
-   "sha256": "6da1dba79cbc3b5bf8fea6785c7abc1523e9046416fdef09636f75c3cd115e3f",
+   "file": "CarnetAventure-12.31.13.zip",
+   "size": 36725614,
+   "sha256": "3124f456f04829bb858bd52c5cb355a721182392b4b9a4dc2fe3ef6110fa7e53",
    "changes": [
+    {
+     "v": "12.31.13",
+     "d": "28/12/2026",
+     "fr": [
+      "Le Livre (bêta) peut maintenant afficher les talents, les puzzles, les expéditions et le journal avec les règles du Carnet. Rien ne change dans tes fenêtres habituelles."
+     ],
+     "en": [
+      "The Book (beta) can now show talents, puzzles, expeditions and the journal using the Journal's own rules. Nothing changes in your usual windows."
+     ]
+    },
     {
      "v": "12.31.12",
      "d": "27/12/2026",
@@ -1765,17 +1775,37 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet : le Livre",
-   "version": "0.1.1",
+   "version": "0.2.0",
    "icon": "carnet.png",
    "tagfr": "Carnet · BÊTA",
    "tagen": "Journal · BETA",
    "col": "#D8C08A",
    "fr": "Besoin de retours · Le nouveau look du Carnet en un seul livre (/livre). A besoin du Carnet d'Aventure.",
    "en": "Feedback wanted · The Journal's new look as one single book (/book). Needs the Adventure Journal.",
-   "file": "CarnetAventure_Livre-0.1.1.zip",
-   "size": 7949953,
-   "sha256": "39ba1bdece53f6a631cc2f105e25368371f2433f2cd3a0bc536dbcc7fe734f78",
+   "file": "CarnetAventure_Livre-0.2.0.zip",
+   "size": 8017808,
+   "sha256": "620727aac524158c09ca8cee5a405ae755354a4eb4e52b7bfc92361f0e08ad41",
    "changes": [
+    {
+     "v": "0.2.0",
+     "d": "28/12/2026",
+     "fr": [
+      "Talents : ils ont leur page. Les trois branches à gauche, un rameau qui verdit étage par étage à droite, l'effet de chaque talent écrit dessous. Un « + » montre où tu peux poser un point.",
+      "Puzzles : ils ont leur page. L'image à gauche, tes pièces et l'album des douze images à droite. Glisse une pièce, ou clique la pièce puis la case.",
+      "Expéditions : le départ est déjà rempli (où, qui, combien de temps). Change ce que tu veux, puis « En route ! ». À gauche, un sentier montre où en est ton compagnon, et son sac s'ouvre sur place.",
+      "Journal : un sommaire à gauche, un seul chapitre à la fois à droite : chronique (avec tri), passeport, lieux découverts, pêche et cuisine, métiers et récoltes.",
+      "Bestiaire : une créature que le livre ne sait pas dessiner montre une loupe et des traces, plus la silhouette encapuchonnée. En ville, il s'ouvre sur une zone de ton niveau. Le dessin ne passe plus sur le bouton « 3D », et le modèle 3D est plus grand et posé plus bas.",
+      "Demande le Carnet d'Aventure 12.31.13 ; avec un Carnet plus ancien, talents, puzzles et expéditions s'ouvrent dans leur ancienne fenêtre."
+     ],
+     "en": [
+      "Talents have their own page: the three branches on the left, a vine that turns green tier by tier on the right, the effect of each talent written under it. A \"+\" shows where you can place a point.",
+      "Puzzles have their own page: the picture on the left, your pieces and the album of twelve pictures on the right. Drag a piece, or click the piece then the spot.",
+      "Expeditions: the trip is already filled in (where, who, how long). Change what you like, then \"Off they go!\". On the left, a trail shows how far your companion is, and the bag opens right there.",
+      "Journal: a table of contents on the left, one chapter at a time on the right: chronicle (with filters), passport, places found, fishing and cooking, professions and gathering.",
+      "Bestiary: a creature the book cannot draw shows a magnifying glass and tracks instead of the hooded figure. In a city, it opens on a zone of your level. The drawing no longer covers the \"3D\" button, and the 3D model is bigger and sits lower.",
+      "Needs Adventure Journal 12.31.13; with an older Journal, talents, puzzles and expeditions open in their old window."
+     ]
+    },
     {
      "v": "0.1.1",
      "d": "28/12/2026",
