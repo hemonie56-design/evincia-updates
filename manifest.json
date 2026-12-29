@@ -8,17 +8,29 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.41",
+   "version": "0.99.42",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.41.zip",
-   "size": 11361407,
-   "sha256": "cef982f68384d16aa51a6b3ee9fa7b8e17f54620e591273e73d72a75770b67e4",
+   "file": "EvinciaUI-0.99.42.zip",
+   "size": 11362189,
+   "sha256": "34ffdf9217cb68deebf7ca1119d78e21de9fcb39aee0b6dcada2df8d1a9d72a4",
    "changes": [
+    {
+     "v": "0.99.42",
+     "d": "29/12/2026",
+     "fr": [
+      "FR : Barre de priorité : un sort en recharge ne reste plus allumé. Il pâlit, montre sa roue, et la suite de la file est juste (Jugement du paladin, et tous les sorts à recharge des autres classes).",
+      "FR : Postures, formes, auras et familier : quand le jeu les pose sur le cadre du joueur ou de la cible, ces petites barres se rangent à côté des barres d'action. Une barre que tu as déjà déplacée ne bouge pas."
+     ],
+     "en": [
+      "Priority bar: a spell on cooldown no longer stays lit. It dims, shows its cooldown wheel, and the rest of the queue is right (paladin Judgement, and every spell with a cooldown for the other classes).",
+      "Stances, forms, auras and pet: when the game puts them on top of the player or target frame, these small bars now sit beside the action bars. A bar you already moved stays where it is."
+     ]
+    },
     {
      "v": "0.99.41",
      "d": "29/12/2026",
@@ -1228,17 +1240,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia",
-   "version": "2.15.1",
+   "version": "2.15.2",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La bibliothèque : tous tes addons en livres et des idées pour ta soirée. Déjà incluse dans Evincia UI.",
    "en": "The library: all your addons as books, and ideas for your evening. Already included in Evincia UI.",
-   "file": "Evincia-2.15.1.zip",
-   "size": 5242121,
-   "sha256": "7a45b44629cf560f377ca2c02d204d921ac93eca96e292633c74132534cb4ebe",
+   "file": "Evincia-2.15.2.zip",
+   "size": 5242257,
+   "sha256": "c05dc2f9617e5d5d40b9af15261735d391761cba68491e66a3bce5cf35d12f44",
    "changes": [
+    {
+     "v": "2.15.2",
+     "d": "29/12/2026",
+     "fr": [
+      "FR : « Ce soir » : « bien reposé » ne s'affiche plus quand il ne reste que quelques points d'expérience de repos. Les titres coupés sont raccourcis."
+     ],
+     "en": [
+      "\"Tonight\": \"well rested\" no longer shows when only a few points of rested experience are left. Titles that were cut off are now shorter."
+     ]
+    },
     {
      "v": "2.15.1",
      "d": "29/12/2026",
