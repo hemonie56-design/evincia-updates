@@ -1725,17 +1725,33 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.39.4",
+   "version": "2.40.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.39.4.zip",
-   "size": 5488381,
-   "sha256": "22d08313bc31645fa275f1a361315ebeafdad854d24d545460fb5f8f8db1470c",
+   "file": "DuoQuest-2.40.0.zip",
+   "size": 5494978,
+   "sha256": "225681063394f722b57de3ee956e34c4d1861598a1ede7a49e9a4682398be8f1",
    "changes": [
+    {
+     "v": "2.40.0",
+     "d": "29/12/2026",
+     "fr": [
+      "FR : Carte : chaque quête n'a plus qu'une icône. Celle du jeu s'efface quand DuoQuest montre déjà la même quête. Une quête que DuoQuest ne place pas garde celle du jeu.",
+      "FR : Carte : les icônes d'un même genre trop serrées (marchands de recettes, quêtes à rendre d'une ville) n'en font plus qu'une, avec leur nombre. Survole-la pour la liste, zoome pour les séparer. Les découvertes ne passent plus sous les icônes de quête.",
+      "FR : Carte : dans le choix des icônes, « Même carte que ton partenaire » reprend ses réglages en un clic.",
+      "FR : Carte : ton partenaire a un portrait rond, cerclé à la couleur de sa classe."
+     ],
+     "en": [
+      "Map: each quest now has a single icon. The game's own icon fades out when DuoQuest already shows the same quest. A quest DuoQuest cannot place keeps the game's icon.",
+      "Map: icons of the same kind packed too close (recipe vendors, quests to turn in in a town) become one, with their number. Hover it for the list, zoom in to split them. Discoveries no longer sit under quest icons.",
+      "Map: in the icon choices, \"Same map as your partner\" copies their settings in one click.",
+      "Map: your partner has a round portrait, ringed in their class colour."
+     ]
+    },
     {
      "v": "2.39.4",
      "d": "29/12/2026",
