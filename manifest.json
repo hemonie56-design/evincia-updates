@@ -2123,17 +2123,29 @@
     "CarnetAventure_Cartes"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.32.3",
+   "version": "12.32.4",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.32.3.zip",
-   "size": 37540459,
-   "sha256": "7eb5d26576dd8a44696af4f7745e8e73427fea41588f842c5ce93b8120054836",
+   "file": "CarnetAventure-12.32.4.zip",
+   "size": 37546667,
+   "sha256": "eae2f5d2ba05c8823f41caec84595ac5a509e8d7cd2e4ccc9b4bc78adef589b8",
    "changes": [
+    {
+     "v": "12.32.4",
+     "d": "29/12/2026",
+     "fr": [
+      "Cartes : nouveau dos, avec la rose des vents d'Evincia à la place de la lettre.",
+      "Nouvelle image : ferme complètement le jeu avant de le relancer."
+     ],
+     "en": [
+      "Cards: new card back, with the Evincia compass rose instead of the letter.",
+      "New artwork: fully close the game before starting it again."
+     ]
+    },
     {
      "v": "12.32.3",
      "d": "28/12/2026",
