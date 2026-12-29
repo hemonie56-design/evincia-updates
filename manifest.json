@@ -2234,17 +2234,27 @@
     "CarnetAventure_Cartes"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.32.4",
+   "version": "12.32.5",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
    "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.32.4.zip",
-   "size": 37546667,
-   "sha256": "eae2f5d2ba05c8823f41caec84595ac5a509e8d7cd2e4ccc9b4bc78adef589b8",
+   "file": "CarnetAventure-12.32.5.zip",
+   "size": 37833907,
+   "sha256": "46c8176d91be284adceb1b15d87275c3b78f421901f1eb1439a056b679e6f76c",
    "changes": [
+    {
+     "v": "12.32.5",
+     "d": "29/12/2026",
+     "fr": [
+      "Nouveau : la famille Evincia sur une étagère, avec les addons que tu as et ceux que tu n'as pas encore. Ouvre-la avec /famille ou le bouton « Famille Evincia », en haut du menu du Carnet. Rien ne s'ouvre tout seul."
+     ],
+     "en": [
+      "New: the Evincia family on a shelf, with the addons you have and the ones you don't have yet. Open it with /famille or the \"Evincia family\" button at the top of the Journal menu. Nothing opens by itself."
+     ]
+    },
     {
      "v": "12.32.4",
      "d": "29/12/2026",
