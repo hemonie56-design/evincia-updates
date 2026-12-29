@@ -8,17 +8,29 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.45",
+   "version": "0.99.46",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.45.zip",
-   "size": 11364400,
-   "sha256": "216d4537a992e4ec22845c47eca450b14dc11da5952ff0fbbc0f9a19582817f8",
+   "file": "EvinciaUI-0.99.46.zip",
+   "size": 11366701,
+   "sha256": "887333a82238027f09dacf03b384cf2ffd2e83dd4d7d0d436432cf8fdcc262e4",
    "changes": [
+    {
+     "v": "0.99.46",
+     "d": "29/12/2026",
+     "fr": [
+      "FR : Noms des joueurs : quand plusieurs joueurs sont au même endroit, leurs noms s'écartent, un par ligne, au lieu de s'écrire les uns sur les autres. La guilde s'efface en combat et quand elle gênerait un voisin.",
+      "FR : Fil des gains : les réputations gagnées d'un coup tiennent sur une seule ligne (« +5 Baie-du-Butin et 5 autres »). Le fond sombre s'arrête à la fin du texte. Dans les options : une ligne par faction, ou cachées."
+     ],
+     "en": [
+      "Player names: when several players stand in the same spot, their names move apart, one per line, instead of being written over each other. The guild fades in combat and whenever it would get in a neighbour's way.",
+      "Gains feed: reputations earned at once fit on a single line (\"+5 Booty Bay and 5 others\"). The dark background stops where the text ends. In the options: one line per faction, or hidden."
+     ]
+    },
     {
      "v": "0.99.45",
      "d": "29/12/2026",
