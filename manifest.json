@@ -2674,17 +2674,29 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "6.4.1",
+   "version": "6.4.2",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-6.4.1.zip",
-   "size": 3461709,
-   "sha256": "39632c8271f6263ec0b6ca28eb125dcd3266fccd3a021b29caad0749d1de7b19",
+   "file": "FarmCoach-6.4.2.zip",
+   "size": 3463139,
+   "sha256": "c41c908ccf33636ff48e8890bd694c1306a6713bbbaeede57dc2093a47065393",
    "changes": [
+    {
+     "v": "6.4.2",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Vendre : les objets de quête échangeables, comme les pages de Strangleronce, sont enfin proposés à la vente quand l'HV rapporte plus que le marchand. Seuls ceux que le jeu lie à toi restent écartés.",
+      "FR : Si une de tes quêtes en cours demande l'objet, il passe en bas avec la mention « ta quête en cours », et un clic ne le vend pas (Alt + clic pour le vendre quand même)."
+     ],
+     "en": [
+      "Sell: tradable quest items, such as the Stranglethorn pages, are now suggested when the AH pays more than the vendor. Only those the game binds to you stay out.",
+      "If one of your current quests needs the item, it goes to the bottom marked \"your current quest\", and a click does not sell it (Alt-click to sell it anyway)."
+     ]
+    },
     {
      "v": "6.4.1",
      "d": "30/12/2026",
