@@ -1705,17 +1705,33 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.39.3",
+   "version": "2.39.4",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.39.3.zip",
-   "size": 5487092,
-   "sha256": "0b30d37a2d53bd824e43bb0abf73d1ff86e873e656c32e465f518b5aacec723f",
+   "file": "DuoQuest-2.39.4.zip",
+   "size": 5488381,
+   "sha256": "22d08313bc31645fa275f1a361315ebeafdad854d24d545460fb5f8f8db1470c",
    "changes": [
+    {
+     "v": "2.39.4",
+     "d": "29/12/2026",
+     "fr": [
+      "FR : Suivre la flèche marche toujours : elle s'affiche même si la boussole du partenaire est coupée dans les options.",
+      "FR : Plan : la première distance part de toi, les suivantes disent « puis 379 m », depuis l'étape d'avant. Les durées se lisent mieux.",
+      "FR : Suivi : un objectif trop long se raccourcit et garde son compte sur la même ligne. Les barres d'expérience sont plus sombres : leur texte se lit.",
+      "FR : Livre : la page Donjons s'ouvre sur un donjon qui a des quêtes pour toi ; sur la page Route, le bouton ne cache plus la fin de la liste."
+     ],
+     "en": [
+      "Following the arrow always works: it shows even when the partner compass is off in the options.",
+      "Plan: the first distance starts from you, the next ones say \"then 379 m\", from the previous stop. Durations are easier to read.",
+      "Tracker: an objective that is too long gets shortened and keeps its count on the same line. The experience bars are darker, so their text is readable.",
+      "Book: the Dungeons page opens on a dungeon that has quests for you; on the Route page, the button no longer covers the end of the list."
+     ]
+    },
     {
      "v": "2.39.3",
      "d": "29/12/2026",
@@ -2538,17 +2554,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "6.3.1",
+   "version": "6.3.2",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-6.3.1.zip",
-   "size": 3453921,
-   "sha256": "dafa2c60621d132fd8704494be4a7a40705354365410e3b08efd300a5ba64579",
+   "file": "FarmCoach-6.3.2.zip",
+   "size": 3454015,
+   "sha256": "d6d264e163c8df0d821f2c23ed68c47f26dfd73b73bc93f6147644172e198de2",
    "changes": [
+    {
+     "v": "6.3.2",
+     "d": "29/12/2026",
+     "fr": [
+      "FR : « 1 tué » s'écrit enfin sans « s »."
+     ],
+     "en": [
+      "Small French wording fix."
+     ]
+    },
     {
      "v": "6.3.1",
      "d": "29/12/2026",
@@ -3528,17 +3554,27 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.15.3",
+   "version": "0.15.4",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.15.3.zip",
-   "size": 5767915,
-   "sha256": "ad1977ce9144264d476915d8d76dafb52072f87d7ff16174a8e8747559796808",
+   "file": "CozyCamp-0.15.4.zip",
+   "size": 5768000,
+   "sha256": "5fe5f51b2e48322ac7926fd29deca38cd1e3fe4b8bd1de62f9fc868b95b2a062",
    "changes": [
+    {
+     "v": "0.15.4",
+     "d": "29/12/2026",
+     "fr": [
+      "FR : Le campement peint : le soir tombe entre 18 h et 20 h, comme dans le jeu."
+     ],
+     "en": [
+      "The painted camp: dusk now falls between 6 and 8 pm, like in the game."
+     ]
+    },
     {
      "v": "0.15.3",
      "d": "29/12/2026",
