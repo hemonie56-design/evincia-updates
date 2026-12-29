@@ -2658,17 +2658,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "6.3.0",
+   "version": "6.3.1",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-6.3.0.zip",
-   "size": 3166837,
-   "sha256": "944325892fdaade5a9517d81ebeee9fc70476143bb68b5b100d35ace1296bab7",
+   "file": "FarmCoach-6.3.1.zip",
+   "size": 3453921,
+   "sha256": "dafa2c60621d132fd8704494be4a7a40705354365410e3b08efd300a5ba64579",
    "changes": [
+    {
+     "v": "6.3.1",
+     "d": "29/12/2026",
+     "fr": [
+      "Nouveau : la famille Evincia sur une étagère, avec les addons que tu as et ceux que tu n'as pas encore. Ouvre-la avec /famille ou la petite étagère, en haut à droite du livre. Rien ne s'ouvre tout seul."
+     ],
+     "en": [
+      "New: the Evincia family on a shelf, with the addons you have and the ones you don't have yet. Open it with /famille or the small shelf icon at the top right of the book. Nothing opens by itself."
+     ]
+    },
     {
      "v": "6.3.0",
      "d": "29/12/2026",
