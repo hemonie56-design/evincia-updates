@@ -3622,17 +3622,33 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.15.4",
+   "version": "0.16.0",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.15.4.zip",
-   "size": 5768000,
-   "sha256": "5fe5f51b2e48322ac7926fd29deca38cd1e3fe4b8bd1de62f9fc868b95b2a062",
+   "file": "CozyCamp-0.16.0.zip",
+   "size": 5911056,
+   "sha256": "9a7aae3a5bf50e63b8e826b511ade37aac6cf68f3416d5494caff578572b82cb",
    "changes": [
+    {
+     "v": "0.16.0",
+     "d": "29/12/2026",
+     "fr": [
+      "FR : Une feuille à côté du campement montre ce que tu as gagné : ce que donne ton repas, ton couchage, et chaque bonus pris au feu, avec le temps qui reste. La croix la replie.",
+      "FR : Autour du feu : les objets déjà posés, qui les a posés, et lequel des tiens est le plus utile à poser. Un objet du camp que tu survoles est noté aussi.",
+      "FR : Dans ta rangée d'objets, une coche marque ceux qui sont déjà posés, et le conseillé brille.",
+      "FR : S'allonger dans le sac d'un ami est reconnu, et un ami couché apparaît dans le deuxième couchage au lieu d'être assis au feu."
+     ],
+     "en": [
+      "A note beside the camp shows what you earned: what your meal gives, your bedroll, and each bonus from the fire, with the time left. The cross folds it.",
+      "Around the fire: objects already placed, who placed them, and which of yours is the most useful to place. Camp objects you hover over are noted too.",
+      "In your row of objects, a tick marks those already placed, and the suggested one glows.",
+      "Lying in a friend's sleeping bag is recognised, and a friend lying down appears in the second bedroll instead of sitting by the fire."
+     ]
+    },
     {
      "v": "0.15.4",
      "d": "29/12/2026",
