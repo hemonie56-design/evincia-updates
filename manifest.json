@@ -2231,20 +2231,39 @@
    "folder": "CarnetAventure",
    "folders": [
     "CarnetAventure",
-    "CarnetAventure_Cartes"
+    "CarnetAventure_Cartes",
+    "CarnetAventure_Livre"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.32.5",
+   "version": "12.33.0",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
-   "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes.",
-   "en": "A game within the game: bestiary, achievements, albums and a card game.",
-   "file": "CarnetAventure-12.32.5.zip",
-   "size": 37833907,
-   "sha256": "46c8176d91be284adceb1b15d87275c3b78f421901f1eb1439a056b679e6f76c",
+   "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes, dans un vrai livre (/livre).",
+   "en": "A game within the game: bestiary, achievements, albums and a card game, in a real book (/book).",
+   "file": "CarnetAventure-12.33.0.zip",
+   "size": 50308618,
+   "sha256": "085ef231041dfbdbf222b1ae36d3c9d2aa341fc70c31763221946f865febefba",
    "changes": [
+    {
+     "v": "12.33.0",
+     "d": "29/12/2026",
+     "fr": [
+      "Le Livre est là ! Tout le Carnet dans un seul livre ouvert : tape /livre, ou clique sur le ruban « Ouvrir dans le Livre » sous une fenêtre du Carnet. Il lit la même progression, rien n'est perdu.",
+      "Des créatures dessinées à l'encre, puis peintes quand tu les connais bien, un classeur de cartes, des pages qui se tournent et 25 couvertures à débloquer.",
+      "Tes fenêtres habituelles restent là. Tu préfères le Livre ? Réglages du Livre : « Ouvrir le livre à la place du Carnet ».",
+      "Corrigé : le Jeune déchireur de la Marche de l'Ouest avait un portrait de dragonnet, c'est bien un vautour.",
+      "Nouveau dossier et nouvelles images : ferme complètement le jeu, puis relance-le."
+     ],
+     "en": [
+      "The Book is here! The whole Journal in one open book: type /book, or click the \"Open in the Book\" ribbon under a Journal window. It reads the same progress, nothing is lost.",
+      "Creatures drawn in ink, then painted once you know them well, a card binder, pages that turn, and 25 covers to unlock.",
+      "Your usual windows are still there. Prefer the Book? In the Book's settings: \"Open the book instead of the Journal\".",
+      "Fixed: the Young Fleshripper had a whelp portrait, it is a vulture.",
+      "New folder and new artwork: quit the game completely, then start it again."
+     ]
+    },
     {
      "v": "12.32.5",
      "d": "29/12/2026",
@@ -2487,207 +2506,6 @@
      ],
      "en": [
       "Guided tour: a short, up-to-date tour of the addon shows once after install. With other Evincia addons, tours follow one another in the same window; \"Skip all\" closes them all, and /visite replays them."
-     ]
-    }
-   ]
-  },
-  {
-   "folder": "CarnetAventure_Livre",
-   "folders": [
-    "CarnetAventure_Livre"
-   ],
-   "name": "Carnet : le Livre",
-   "version": "0.7.3",
-   "icon": "carnet.png",
-   "tagfr": "Carnet · BÊTA",
-   "tagen": "Journal · BETA",
-   "col": "#D8C08A",
-   "fr": "Besoin de retours · Le nouveau look du Carnet en un seul livre (/livre). A besoin du Carnet d'Aventure.",
-   "en": "Feedback wanted · The Journal's new look as one single book (/book). Needs the Adventure Journal.",
-   "file": "CarnetAventure_Livre-0.7.3.zip",
-   "size": 12473457,
-   "sha256": "0062d431fc8940c679f44677e5b0ec3c3a03300be4eee82e298135f2fbdf5790",
-   "changes": [
-    {
-     "v": "0.7.3",
-     "d": "28/12/2026",
-     "fr": [
-      "Une créature maîtrisée : animation toute neuve. La carte se retourne, un vrai album de cuir s'ouvre, elle file en arc, glisse dans sa pochette, et l'album se referme.",
-      "Page Cartes : la carte se soulève avec son ombre, traverse la page avec une traînée d'or, et s'enfonce dans sa pochette."
-     ],
-     "en": [
-      "A mastered creature: brand new animation. The card flips, a real leather album opens, it flies in an arc, slips into its sleeve, and the album closes.",
-      "Cards page: the card lifts off with its shadow, crosses the page with a golden trail, and sinks into its sleeve."
-     ]
-    },
-    {
-     "v": "0.7.2",
-     "d": "28/12/2026",
-     "fr": [
-      "La page du jour garde la liste complète des expéditions, même si le suivi à l'écran ne la montre plus."
-     ],
-     "en": [
-      "The daily page keeps the full expedition list, even though the on-screen tracker no longer shows it."
-     ]
-    },
-    {
-     "v": "0.7.1",
-     "d": "28/12/2026",
-     "fr": [
-      "Textes à la plume et titres : la bonne taille et le bon alignement, quelle que soit l'échelle de la fenêtre."
-     ],
-     "en": [
-      "Handwritten texts and titles: right size and alignment, whatever the window scale."
-     ]
-    },
-    {
-     "v": "0.7.0",
-     "d": "28/12/2026",
-     "fr": [
-      "Les 24 nouveaux portraits sont dessinés dans le livre, à l'encre puis en couleur quand la créature est bien connue. Ferme complètement le jeu avant la mise à jour."
-     ],
-     "en": [
-      "The 24 new portraits are drawn in the book, in ink first and then in colour once you know the creature well. Close the game completely before updating."
-     ]
-    },
-    {
-     "v": "0.6.1",
-     "d": "28/12/2026",
-     "fr": [
-      "Suivi en parchemin : l'écriture par défaut est maintenant Caveat, plus facile à lire (merci Ohnoto). Si tu avais choisi une écriture, elle ne bouge pas.",
-      "Corrigé : avec La Belle Aurore, Bad Script et Cedarville, le bas de certaines lettres (j, y, J, Y) était coupé.",
-      "Ferme complètement le jeu puis relance-le."
-     ],
-     "en": [
-      "Parchment tracker: the default handwriting is now Caveat, easier to read (thanks Ohnoto). If you had picked a handwriting, it stays.",
-      "Fixed: with La Belle Aurore, Bad Script and Cedarville, the bottom of some letters (j, y, J, Y) was cut off.",
-      "Close the game completely and start it again."
-     ]
-    },
-    {
-     "v": "0.6.0",
-     "d": "28/12/2026",
-     "fr": [
-      "Nouveau : les couvertures de livre. Chaque cadre d'art du Carnet a maintenant sa couverture assortie, en cuir, velours, bois, pierre ou écailles, avec ses coins de métal et son médaillon. Ce que tu avais déjà débloqué est à toi.",
-      "Clique le médaillon en haut du livre (ou tape /livre couvertures) : ton livre essaie chaque couverture en direct avant de choisir.",
-      "Le cuir vert d'origine reste là, et tu peux y revenir quand tu veux.",
-      "Ferme complètement le jeu puis relance-le pour voir les couvertures."
-     ],
-     "en": [
-      "New: book covers. Every Journal art frame now has its matching cover, in leather, velvet, wood, stone or scales, with metal corners and a medallion. Whatever you had already unlocked is yours.",
-      "Click the medallion at the top of the book (or type /book covers): your book tries each cover on live before you choose.",
-      "The original green leather is still there, and you can go back to it any time.",
-      "Close the game completely and start it again to see the covers."
-     ]
-    },
-    {
-     "v": "0.5.0",
-     "d": "28/12/2026",
-     "fr": [
-      "Nouveau, une idée d'Ohnoto : le suivi en parchemin. Tes objectifs sont écrits à la main sur une feuille déchirée, une ligne d'encre avance dessous, et une plume les raye quand ils sont faits. À cocher dans Réglages : « Suivi en parchemin ».",
-      "Le compteur est discret et dit le vrai compte (5 / 15) ; clics, place et largeur restent ceux de ton suivi.",
-      "Nouveau : choisis l'écriture. Dans Réglages, « Texte du livre » (ancien, simple, écrit à la main) et « Écriture à la main » (six écritures).",
-      "Ferme complètement le jeu puis relance-le pour voir le parchemin et les nouvelles écritures."
-     ],
-     "en": [
-      "New, an idea by Ohnoto: the parchment tracker. Your goals are written by hand on a torn sheet, an ink line moves along below, and a quill crosses them out when they are done. Tick \"Parchment tracker\" in Settings.",
-      "The counter is discreet and shows the real count (5 / 15); clicks, position and width stay those of your tracker.",
-      "New: choose the writing. In Settings, \"Book text\" (old print, plain, handwritten) and \"Handwriting\" (six hands).",
-      "Close the game completely and start it again to see the parchment and the new handwriting."
-     ]
-    },
-    {
-     "v": "0.4.2",
-     "d": "28/12/2026",
-     "fr": [
-      "Le texte est un peu plus petit, et suit la taille choisie dans les autres livres Evincia."
-     ],
-     "en": [
-      "The text is a little smaller, and follows the size chosen in the other Evincia books."
-     ]
-    },
-    {
-     "v": "0.4.1",
-     "d": "28/12/2026",
-     "fr": [
-      "Livre : les longs titres rapetissent pour tenir en entier au lieu d'être coupés par « … »."
-     ],
-     "en": [
-      "Book: long titles shrink to fit in full instead of being cut with \"…\"."
-     ]
-    },
-    {
-     "v": "0.4.0",
-     "d": "28/12/2026",
-     "fr": [
-      "La page se tourne comme une vraie feuille : elle se courbe, porte son ombre, et le texte de la page d'en face n'apparaît qu'une fois la feuille posée.",
-      "Carte rangée à l'écran : une seconde plus courte, avec une lueur dorée plus douce."
-     ],
-     "en": [
-      "Pages turn like real paper: the leaf bends, casts its shadow, and the facing page's text only appears once the leaf has landed.",
-      "Card stored on screen: one second shorter, with a softer golden glow."
-     ]
-    },
-    {
-     "v": "0.3.0",
-     "d": "28/12/2026",
-     "fr": [
-      "Cartes : elles ont retrouvé leurs vraies proportions, dans les pochettes comme en grand. Douze par page, avec les pouvoirs écrits à côté.",
-      "Une carte gagnée depuis ta dernière visite vole de la page de droite jusqu'à sa pochette. Clique sur la grande carte pour revoir l'animation.",
-      "Quand tu maîtrises une créature, sa carte apparaît à l'écran et se glisse dans un petit classeur. Jamais en combat, déplaçable, et désactivable dans les réglages du livre. « /livre carte » pour l'essayer."
-     ],
-     "en": [
-      "Cards: back to their true proportions, in the sleeves and full size. Twelve per page, with their powers written alongside.",
-      "A card earned since your last visit flies from the right page to its sleeve. Click the big card to replay it.",
-      "When you master a creature, its card shows on screen and slips into a small binder. Never in combat, movable, and can be turned off in the book's settings. \"/livre card\" to try it."
-     ]
-    },
-    {
-     "v": "0.2.0",
-     "d": "28/12/2026",
-     "fr": [
-      "Talents : ils ont leur page. Les trois branches à gauche, un rameau qui verdit étage par étage à droite, l'effet de chaque talent écrit dessous. Un « + » montre où tu peux poser un point.",
-      "Puzzles : ils ont leur page. L'image à gauche, tes pièces et l'album des douze images à droite. Glisse une pièce, ou clique la pièce puis la case.",
-      "Expéditions : le départ est déjà rempli (où, qui, combien de temps). Change ce que tu veux, puis « En route ! ». À gauche, un sentier montre où en est ton compagnon, et son sac s'ouvre sur place.",
-      "Journal : un sommaire à gauche, un seul chapitre à la fois à droite : chronique (avec tri), passeport, lieux découverts, pêche et cuisine, métiers et récoltes.",
-      "Bestiaire : une créature que le livre ne sait pas dessiner montre une loupe et des traces, plus la silhouette encapuchonnée. En ville, il s'ouvre sur une zone de ton niveau. Le dessin ne passe plus sur le bouton « 3D », et le modèle 3D est plus grand et posé plus bas.",
-      "Demande le Carnet d'Aventure 12.31.13 ; avec un Carnet plus ancien, talents, puzzles et expéditions s'ouvrent dans leur ancienne fenêtre."
-     ],
-     "en": [
-      "Talents have their own page: the three branches on the left, a vine that turns green tier by tier on the right, the effect of each talent written under it. A \"+\" shows where you can place a point.",
-      "Puzzles have their own page: the picture on the left, your pieces and the album of twelve pictures on the right. Drag a piece, or click the piece then the spot.",
-      "Expeditions: the trip is already filled in (where, who, how long). Change what you like, then \"Off they go!\". On the left, a trail shows how far your companion is, and the bag opens right there.",
-      "Journal: a table of contents on the left, one chapter at a time on the right: chronicle (with filters), passport, places found, fishing and cooking, professions and gathering.",
-      "Bestiary: a creature the book cannot draw shows a magnifying glass and tracks instead of the hooded figure. In a city, it opens on a zone of your level. The drawing no longer covers the \"3D\" button, and the 3D model is bigger and sits lower.",
-      "Needs Adventure Journal 12.31.13; with an older Journal, talents, puzzles and expeditions open in their old window."
-     ]
-    },
-    {
-     "v": "0.1.1",
-     "d": "28/12/2026",
-     "fr": [
-      "Noms russes : les polices du livre ont maintenant les lettres cyrilliques."
-     ],
-     "en": [
-      "Russian names: the book's fonts now have Cyrillic letters."
-     ]
-    },
-    {
-     "v": "0.1.0",
-     "d": "28/12/2026",
-     "fr": [
-      "Première bêta du nouveau look du Carnet d'Aventure : un seul livre ouvert pour toutes les pages. Tape /livre pour l'ouvrir. Ton Carnet n'est pas modifié : retire cet addon et tout redevient comme avant.",
-      "La molette tourne les pages, et zoome quand la souris est sur la créature en 3D. Des flèches dans les coins font la même chose.",
-      "Pages déjà dans le livre : Aujourd'hui, Bestiaire, Hauts faits, Cartes, Expéditions, Journal. Talents et Puzzles s'ouvrent encore dans leur fenêtre.",
-      "Bestiaire : modèle 3D d'abord, dessin à l'encre pour chaque créature, et sa peinture en récompense quand sa page est complète. Grille serrée en option (24 par page).",
-      "Réglages : choisis les signets affichés, la taille, et si le livre s'ouvre à la place du Carnet."
-     ],
-     "en": [
-      "First beta of the Adventure Journal's new look: one open book for every page. Type /book to open it. Your Journal is untouched: remove this addon and everything is back as it was.",
-      "The mouse wheel turns pages, and zooms when the mouse is over the 3D creature. Arrows in the corners do the same.",
-      "Pages already in the book: Today, Bestiary, Achievements, Cards, Expeditions, Journal. Talents and Puzzles still open in their own window.",
-      "Bestiary: 3D model first, an ink drawing for every creature, and its painting as a reward when the page is complete. Optional compact grid (24 per page).",
-      "Settings: choose which bookmarks are shown, the size, and whether the book opens instead of the Journal."
      ]
     }
    ]
