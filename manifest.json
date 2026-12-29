@@ -2273,17 +2273,33 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.33.0",
+   "version": "12.33.1",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes, dans un vrai livre (/livre).",
    "en": "A game within the game: bestiary, achievements, albums and a card game, in a real book (/book).",
-   "file": "CarnetAventure-12.33.0.zip",
-   "size": 50308618,
-   "sha256": "085ef231041dfbdbf222b1ae36d3c9d2aa341fc70c31763221946f865febefba",
+   "file": "CarnetAventure-12.33.1.zip",
+   "size": 50309283,
+   "sha256": "c7a64e0432f535415a0dc9163de9e986d5fb5cf01ecd37b39cd16b8f84812f6f",
    "changes": [
+    {
+     "v": "12.33.1",
+     "d": "29/12/2026",
+     "fr": [
+      "FR : Le Livre : dans le butin, un objet que le jeu n'a pas encore chargé affiche « … », puis son nom dès qu'il arrive (avant : « #4865 »).",
+      "FR : Le Livre, Expéditions : les flèches du bas, qui faisaient défiler les compagnons, sont enlevées. Elles restent à côté de « Qui envoyer ? », et la molette marche aussi.",
+      "FR : Zones : « Marche de l'Ouest » au lieu de « Marche de l'Ouest (Westfall) » dans les hauts faits et les cartes.",
+      "FR : Suivi en parchemin : toutes les lignes ont presque la même taille."
+     ],
+     "en": [
+      "The Book: in the loot list, an item the game has not loaded yet shows \"…\", then its name as soon as it arrives (it used to show \"#4865\").",
+      "The Book, Expeditions: the bottom arrows, which scrolled through companions, are gone. The ones next to \"Who goes?\" remain, and the mouse wheel works too.",
+      "Zones: cleaner zone names in achievements and cards on French clients.",
+      "Parchment tracker: all lines are now almost the same size."
+     ]
+    },
     {
      "v": "12.33.0",
      "d": "29/12/2026",
