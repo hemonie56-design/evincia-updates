@@ -8,17 +8,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.40",
+   "version": "0.99.41",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.40.zip",
-   "size": 11360923,
-   "sha256": "0c17d04ea40267e774f261742f5e414a21367ce550d4833af976a960b03148ba",
+   "file": "EvinciaUI-0.99.41.zip",
+   "size": 11361407,
+   "sha256": "cef982f68384d16aa51a6b3ee9fa7b8e17f54620e591273e73d72a75770b67e4",
    "changes": [
+    {
+     "v": "0.99.41",
+     "d": "29/12/2026",
+     "fr": [
+      "Options du jeu : un bouton ouvre la bibliothèque depuis la page de chaque addon Evincia."
+     ],
+     "en": [
+      "Game options: a button opens the library from every Evincia addon's page."
+     ]
+    },
     {
      "v": "0.99.40",
      "d": "29/12/2026",
@@ -1218,17 +1228,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia",
-   "version": "2.15.0",
+   "version": "2.15.1",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La bibliothèque : tous tes addons en livres et des idées pour ta soirée. Déjà incluse dans Evincia UI.",
    "en": "The library: all your addons as books, and ideas for your evening. Already included in Evincia UI.",
-   "file": "Evincia-2.15.0.zip",
-   "size": 5241832,
-   "sha256": "7a9a7fb025e53c0dfb80177edd722e96492e493c3e40ab1e7a58c5e54c607b79",
+   "file": "Evincia-2.15.1.zip",
+   "size": 5242121,
+   "sha256": "7a45b44629cf560f377ca2c02d204d921ac93eca96e292633c74132534cb4ebe",
    "changes": [
+    {
+     "v": "2.15.1",
+     "d": "29/12/2026",
+     "fr": [
+      "Options du jeu : un bouton ouvre la bibliothèque depuis la page de chaque addon Evincia."
+     ],
+     "en": [
+      "Game options: a button opens the library from every Evincia addon's page."
+     ]
+    },
     {
      "v": "2.15.0",
      "d": "29/12/2026",
