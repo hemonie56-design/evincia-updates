@@ -2293,17 +2293,33 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.33.1",
+   "version": "12.34.0",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes, dans un vrai livre (/livre).",
    "en": "A game within the game: bestiary, achievements, albums and a card game, in a real book (/book).",
-   "file": "CarnetAventure-12.33.1.zip",
-   "size": 50309283,
-   "sha256": "c7a64e0432f535415a0dc9163de9e986d5fb5cf01ecd37b39cd16b8f84812f6f",
+   "file": "CarnetAventure-12.34.0.zip",
+   "size": 50343972,
+   "sha256": "dbc221385e59c00318f707541dc82638026747029f4c82170fbfd8e9664cdeb9",
    "changes": [
+    {
+     "v": "12.34.0",
+     "d": "29/12/2026",
+     "fr": [
+      "FR : Le Livre : toutes les anciennes fenêtres deviennent de vraies pages. Objectifs, coffres, chasse, régions, collections, donjons et raids, compagnon, badges, auberges, classement, calendrier, voyage, boutique, épreuves de la semaine, fêtes, guilde, retours d'expédition et fiche complète s'ouvrent dans le Livre, avec un lien en bas de page pour revenir en arrière.",
+      "FR : Le coffre est relié de cuir et de laiton, et s'ouvre directement dans la page des objectifs. Un bouton « Ouvrir mes coffres » apparaît sur Aujourd'hui quand il y en a.",
+      "FR : La carte gagnée ne passe plus sous le Carnet : elle attend la fin de l'ouverture du coffre, puis se range au-dessus de tout, à côté du coffre.",
+      "FR : Les petites fenêtres qui restent à part (options, apparence, faveur du jour, bilan…) prennent la même reliure de cuir."
+     ],
+     "en": [
+      "The Book: every old window is now a real page. Objectives, chests, hunt, regions, collections, dungeons and raids, companion, badges, inns, ranking, calendar, travel, shop, weekly trials, holidays, guild, expedition reports and full entries open inside the Book, with a link at the bottom of the page to go back.",
+      "The chest is bound in leather and brass, and opens right on the objectives page. An \"Open my chests\" button shows up on Today when you have some.",
+      "The card you win no longer slides under the Journal: it waits for the chest to finish opening, then slips into the binder above everything, next to the chest.",
+      "The few small windows that remain (options, appearance, favour of the day, session summary…) share the same leather binding."
+     ]
+    },
     {
      "v": "12.33.1",
      "d": "29/12/2026",
