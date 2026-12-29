@@ -8,17 +8,31 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.46",
+   "version": "0.99.47",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.46.zip",
-   "size": 11366701,
-   "sha256": "887333a82238027f09dacf03b384cf2ffd2e83dd4d7d0d436432cf8fdcc262e4",
+   "file": "EvinciaUI-0.99.47.zip",
+   "size": 11367772,
+   "sha256": "ce7729d81c56e50dbf2407ad3dbf147012852408a4e10418f9c8aeea27564929",
    "changes": [
+    {
+     "v": "0.99.47",
+     "d": "29/12/2026",
+     "fr": [
+      "FR : Barres des monstres : cliquer dessus cible enfin du premier coup. La zone cliquable suivait la barre cachée du jeu, pas la nôtre. Elle couvre maintenant toute la barre et le nom, avec un peu de marge.",
+      "FR : Le nom d'un joueur ami laisse passer le clic jusqu'au monstre derrière lui. Une option permet de cibler les joueurs par leur nom.",
+      "FR : Les barres s'empilent d'après ce qui est vraiment dessiné."
+     ],
+     "en": [
+      "Mob health bars: clicking one now targets it on the first try. The clickable area followed the game's hidden bar, not ours. It now covers the whole bar and the name, with a little margin.",
+      "A friendly player's name lets the click through to the mob behind it. An option allows targeting players by their name.",
+      "Bars now stack according to what is actually drawn."
+     ]
+    },
     {
      "v": "0.99.46",
      "d": "29/12/2026",
@@ -5201,17 +5215,31 @@
     "WildHeart"
    ],
    "name": "Wild Heart",
-   "version": "0.4.2",
+   "version": "0.5.0",
    "icon": "wildheart.png",
    "tagfr": "Druide · BÊTA",
    "tagen": "Druid · BETA",
    "col": "#FFB46B",
    "fr": "Besoin de retours · Innervation et Renaissance depuis l'ours, sur une touche, sans cibler.",
    "en": "Feedback wanted · Innervate and Rebirth from Bear Form, on one key, no target needed.",
-   "file": "WildHeart-0.4.2.zip",
-   "size": 440089,
-   "sha256": "10645a2ad5c86956424d62ffcaadf596b7f1980910fc1b9416398b000a1c1090",
+   "file": "WildHeart-0.5.0.zip",
+   "size": 441456,
+   "sha256": "8e3d8d2ce8cdf0126ac88694dbf1250cf445ce166c618ef3aaa9cdbdf6e8ae67",
    "changes": [
+    {
+     "v": "0.5.0",
+     "d": "29/12/2026",
+     "fr": [
+      "FR : Le retour en ours marche toujours. Si le combat se terminait juste après Innervation ou Renaissance, la touche oubliait de te remettre en forme.",
+      "FR : Moins de pressions pour rien : juste après la sortie de forme, la touche relance le sort jusqu'à ce qu'il parte, puis reprend la forme. Écorce n'est plus lancée d'avance si elle coûte une pression de plus.",
+      "FR : Un message dit où tu en es : sort parti ou non, encore une pression pour l'ours, ou pas assez de mana pour reprendre la forme."
+     ],
+     "en": [
+      "Going back to Bear Form always works. If combat ended right after Innervate or Rebirth, the key forgot to put you back in form.",
+      "Fewer wasted presses: right after leaving form, the key keeps trying the spell until it goes off, then takes the form back. Barkskin is no longer cast first when it costs an extra press.",
+      "A message tells you where you are: spell cast or not, one more press for the bear, or not enough mana to take the form back."
+     ]
+    },
     {
      "v": "0.4.2",
      "d": "29/12/2026",
