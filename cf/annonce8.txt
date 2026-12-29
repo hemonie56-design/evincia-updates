@@ -1,0 +1,11 @@
+# 📖 The Book is here!
+The **Adventure Journal** becomes a real book, and it is out of beta. The whole Journal in one place: today, bestiary, cards, achievements, talents, expeditions, puzzles and your own chronicle.
+
+🖋️ Creatures are sketched in ink, then **painted once you know them well**
+🃏 Master one, and its card slips into your binder
+📜 Pages turn like real paper, and your goals can be handwritten on a parchment
+🎨 **25 covers** to unlock: velvet, obsidian, starry vault, dragon scales…
+
+**How to get it:** it comes with Adventure Journal **12.33.0**, nothing more to install. Quit the game completely, restart, then type `/book`. Your progress is the same, and your usual windows are still there.
+
+A big thank you to **Ohnoto** and everyone who tested the beta: your feedback is all over these pages. Tell us in #suggestions which cover you picked!

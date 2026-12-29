@@ -1,0 +1,11 @@
+# 📖 Le Livre est là !
+Le **Carnet d'Aventure** devient un vrai livre, et il sort de bêta. Tout le Carnet au même endroit : la journée, le bestiaire, les cartes, les hauts faits, les talents, les expéditions, les puzzles et ta propre chronique.
+
+🖋️ Les créatures sont dessinées à l'encre, puis **peintes quand tu les connais bien**
+🃏 Maîtrise-en une, et sa carte se glisse dans ton classeur
+📜 Les pages se tournent comme du vrai papier, et tes objectifs peuvent s'écrire à la main sur un parchemin
+🎨 **25 couvertures** à débloquer : velours, obsidienne, voûte étoilée, écailles de dragon…
+
+**Pour l'avoir :** il est livré avec le Carnet d'Aventure **12.33.0**, rien à installer en plus. Ferme complètement le jeu, relance-le, puis tape `/livre`. Ta progression est la même, et tes fenêtres habituelles sont toujours là.
+
+Un grand merci à **Ohnoto** et à tous ceux qui ont testé la bêta : vos retours sont partout dans ces pages. Dites-nous dans #suggestions quelle couverture vous avez choisie !
