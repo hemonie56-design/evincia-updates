@@ -15,8 +15,8 @@
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
    "file": "EvinciaUI-0.99.39.zip",
-   "size": 11404774,
-   "sha256": "540f61c5c51a407b06611b1c95b1d042fb839cf049215cc6e8b5cfc6f07261ab",
+   "size": 11406057,
+   "sha256": "bc8ff946229a59a43c1f3e3659849ab1b64d1e04ea4ff0627c4bc3122b77c879",
    "changes": [
     {
      "v": "0.99.39",
@@ -1204,17 +1204,31 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.13.0",
+   "version": "2.14.0",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La bibliothèque : tous tes addons en livres et des idées pour ta soirée. Déjà incluse dans Evincia UI.",
    "en": "The library: all your addons as books, and ideas for your evening. Already included in Evincia UI.",
-   "file": "Evincia-2.13.0.zip",
-   "size": 5286001,
-   "sha256": "8a70f58cc1da9b12ad43eac6f2a7468f1792aacaa50bd654b2139fb4a4462a84",
+   "file": "Evincia-2.14.0.zip",
+   "size": 5287284,
+   "sha256": "d6bb49a2e4368ae646d55d3c987becb325927515073b12d50e89577fcfc2e145",
    "changes": [
+    {
+     "v": "2.14.0",
+     "d": "29/12/2026",
+     "fr": [
+      "Bibliothèque : chaque addon de la famille a sa place sur l'étagère. Ceux que tu n'as pas encore apparaissent pâles ; ceux d'une autre classe ne sont pas montrés.",
+      "Un clic sur un emplacement libre donne l'adresse de sa page, à copier.",
+      "Tu ne veux pas les voir : /ev vides les masque."
+     ],
+     "en": [
+      "Library: every addon of the family has its place on the shelf. The ones you do not have yet show faded; those for another class are not shown.",
+      "Click an empty slot to get the address of its page, ready to copy.",
+      "Rather not see them? /ev slots hides them."
+     ]
+    },
     {
      "v": "2.13.0",
      "d": "29/12/2026",
