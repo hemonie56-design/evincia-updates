@@ -1,0 +1,7 @@
+**📦 Update · 29 Dec (afternoon)**
+**Evincia UI 0.99.41**: 📚 the library is now included! Click the Evincia medallion on the minimap, or type `/ev`: your Evincia addons as real books on a shelf, and a sheet with what to do now (gear to repair, talent points, a zone at your level…). It only loads when you open it, so it stays light.
+**All the other addons**: 🕯️ a small shelf with the whole Evincia family. The ones you have are lit, the others wait in the dark: hover to see what they do, click to copy the address of their page. Type `/evfamily`. Nothing opens by itself.
+**Adventure Journal 12.32.5**: 🃏 new card back, with a golden compass rose.
+**DuoQuest 2.39.3** and **Evincia UI**: a little lighter in memory.
+
+Quit the game completely, then restart: there are new folders and new artwork. In the Evincia Updater now, on CurseForge once approved.

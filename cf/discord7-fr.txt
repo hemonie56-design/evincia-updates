@@ -1,0 +1,7 @@
+**🇫🇷 Mise à jour · 29 déc. (après-midi)**
+**Evincia UI 0.99.41** : 📚 la bibliothèque est maintenant incluse ! Clique sur le médaillon Evincia de la minicarte, ou tape `/ev` : tes addons Evincia en vrais livres sur une étagère, et une feuille avec quoi faire maintenant (équipement à réparer, points de talent, zone à ton niveau…). Elle ne se charge que quand tu l'ouvres, donc elle reste légère.
+**Tous les autres addons** : 🕯️ une petite étagère avec toute la famille Evincia. Ceux que tu as sont éclairés, les autres attendent dans l'ombre : survole pour voir à quoi ils servent, clique pour copier l'adresse de leur page. Tape `/famille`. Rien ne s'ouvre tout seul.
+**Carnet d'Aventure 12.32.5** : 🃏 nouveau dos de carte, avec une rose des vents dorée.
+**DuoQuest 2.39.3** et **Evincia UI** : un peu plus légers en mémoire.
+
+Ferme complètement le jeu, puis relance-le : il y a de nouveaux dossiers et de nouvelles images. Déjà dans l'Evincia Updater, sur CurseForge après validation.
