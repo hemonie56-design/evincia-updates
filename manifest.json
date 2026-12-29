@@ -3628,17 +3628,27 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.15.2",
+   "version": "0.15.3",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.15.2.zip",
-   "size": 5480662,
-   "sha256": "efdafc4ff8d2c1c3943c493418a961bb20c7aa24dad71187e923d43de2c1dfb5",
+   "file": "CozyCamp-0.15.3.zip",
+   "size": 5767915,
+   "sha256": "ad1977ce9144264d476915d8d76dafb52072f87d7ff16174a8e8747559796808",
    "changes": [
+    {
+     "v": "0.15.3",
+     "d": "29/12/2026",
+     "fr": [
+      "Nouveau : la famille Evincia sur une étagère, avec les addons que tu as et ceux que tu n'as pas encore. Ouvre-la avec /famille ou la petite étagère, en haut à droite du livre. Rien ne s'ouvre tout seul."
+     ],
+     "en": [
+      "New: the Evincia family on a shelf, with the addons you have and the ones you don't have yet. Open it with /famille or the small shelf icon at the top right of the book. Nothing opens by itself."
+     ]
+    },
     {
      "v": "0.15.2",
      "d": "28/12/2026",
@@ -4564,17 +4574,27 @@
     "BeastMode"
    ],
    "name": "Beast Mode",
-   "version": "0.10.2",
+   "version": "0.10.3",
    "icon": "beastmode.png",
    "tagfr": "Chasseur",
    "tagen": "Hunter",
    "col": "#B8E07A",
    "fr": "Familier, munitions, bêtes à dompter, macros prêtes.",
    "en": "Pet, ammo, tameable beasts, ready-made macros.",
-   "file": "BeastMode-0.10.2.zip",
-   "size": 2805935,
-   "sha256": "325d38228f53d00f3751a6c607cd40ea7c2d16ff12505fbad713bc7c6e9916e4",
+   "file": "BeastMode-0.10.3.zip",
+   "size": 3093323,
+   "sha256": "e99824d5f9c07c87bc49c9a5a22ff230e7c8291279fd47573c17a477f7263f45",
    "changes": [
+    {
+     "v": "0.10.3",
+     "d": "29/12/2026",
+     "fr": [
+      "Nouveau : la famille Evincia sur une étagère, avec les addons que tu as et ceux que tu n'as pas encore. Ouvre-la avec /famille ou la petite étagère, en haut à droite du livre. Rien ne s'ouvre tout seul."
+     ],
+     "en": [
+      "New: the Evincia family on a shelf, with the addons you have and the ones you don't have yet. Open it with /famille or the small shelf icon at the top right of the book. Nothing opens by itself."
+     ]
+    },
     {
      "v": "0.10.2",
      "d": "28/12/2026",
