@@ -4725,17 +4725,27 @@
     "StickyFingers"
    ],
    "name": "Sticky Fingers",
-   "version": "0.6.4",
+   "version": "0.6.5",
    "icon": "stickyfingers.png",
    "tagfr": "Voleur · BÊTA",
    "tagen": "Rogue · BETA",
    "col": "#FFE66B",
    "fr": "Besoin de retours · Le vol à la tire devient un métier : contrats et curiosités.",
    "en": "Feedback wanted · Pickpocketing becomes a trade: contracts and curios.",
-   "file": "StickyFingers-0.6.4.zip",
-   "size": 2448829,
-   "sha256": "f9574396efcc8d842e1f21d2bfda8f05d36641c97129dbe0231ff13e43318735",
+   "file": "StickyFingers-0.6.5.zip",
+   "size": 2736397,
+   "sha256": "a6a1fcaf04c3b2b1e8b31f9b1405178607fa7234abe336a2fdda3a426aa9692e",
    "changes": [
+    {
+     "v": "0.6.5",
+     "d": "29/12/2026",
+     "fr": [
+      "Nouveau : la famille Evincia sur une étagère, avec les addons que tu as et ceux que tu n'as pas encore. Ouvre-la avec /famille ou la petite étagère, en haut à droite du livre. Rien ne s'ouvre tout seul."
+     ],
+     "en": [
+      "New: the Evincia family on a shelf, with the addons you have and the ones you don't have yet. Open it with /famille or the small shelf icon at the top right of the book. Nothing opens by itself."
+     ]
+    },
     {
      "v": "0.6.4",
      "d": "28/12/2026",
@@ -4923,17 +4933,27 @@
     "FelPact"
    ],
    "name": "Fel Pact",
-   "version": "0.3.5",
+   "version": "0.3.6",
    "icon": "felpact.png",
    "tagfr": "Démoniste · BÊTA",
    "tagen": "Warlock · BETA",
    "col": "#C4A0FF",
    "fr": "Besoin de retours · Le grimoire vivant du démoniste : démons, âmes et pactes.",
    "en": "Feedback wanted · The warlock's living grimoire: demons, souls and pacts.",
-   "file": "FelPact-0.3.5.zip",
-   "size": 1973607,
-   "sha256": "82aacbfea424b45b5392f0b481bda149eee3e61b94472a0e3b8d51374f3b5026",
+   "file": "FelPact-0.3.6.zip",
+   "size": 2261138,
+   "sha256": "42de31c4d1ff3fb6abb543f8c18c777fdc328b431f4b63b22cb9d7df18906dfd",
    "changes": [
+    {
+     "v": "0.3.6",
+     "d": "29/12/2026",
+     "fr": [
+      "Nouveau : la famille Evincia sur une étagère, avec les addons que tu as et ceux que tu n'as pas encore. Ouvre-la avec /famille ou la petite étagère, en haut à droite du livre. Rien ne s'ouvre tout seul."
+     ],
+     "en": [
+      "New: the Evincia family on a shelf, with the addons you have and the ones you don't have yet. Open it with /famille or the small shelf icon at the top right of the book. Nothing opens by itself."
+     ]
+    },
     {
      "v": "0.3.5",
      "d": "28/12/2026",
@@ -5224,17 +5244,27 @@
     "BattleScars"
    ],
    "name": "Battle Scars",
-   "version": "0.5.4",
+   "version": "0.5.5",
    "icon": "battlescars.png",
    "tagfr": "Guerrier · BÊTA",
    "tagen": "Warrior · BETA",
    "col": "#C69B6D",
    "fr": "Besoin de retours · Chaque arme du guerrier écrit son histoire : victoires, cicatrices, némésis, rang.",
    "en": "Feedback wanted · Every warrior weapon writes its story: victories, scars, nemesis, rank.",
-   "file": "BattleScars-0.5.4.zip",
-   "size": 1197947,
-   "sha256": "7ffdd1f73b9ea8ba446624936665e0ec1383c036689b1a3ae70be688b57a572b",
+   "file": "BattleScars-0.5.5.zip",
+   "size": 1485234,
+   "sha256": "621c5aa335db888451a96afef18cf87e045b12b255a5beb89be51a52a9497f23",
    "changes": [
+    {
+     "v": "0.5.5",
+     "d": "29/12/2026",
+     "fr": [
+      "Nouveau : la famille Evincia sur une étagère, avec les addons que tu as et ceux que tu n'as pas encore. Ouvre-la avec /famille ou le bouton « La famille Evincia », en bas du râtelier. Rien ne s'ouvre tout seul."
+     ],
+     "en": [
+      "New: the Evincia family on a shelf, with the addons you have and the ones you don't have yet. Open it with /famille or the \"The Evincia family\" button at the bottom of the rack. Nothing opens by itself."
+     ]
+    },
     {
      "v": "0.5.4",
      "d": "28/12/2026",
