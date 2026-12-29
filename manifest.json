@@ -8,17 +8,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.42",
+   "version": "0.99.43",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.42.zip",
-   "size": 11362189,
-   "sha256": "34ffdf9217cb68deebf7ca1119d78e21de9fcb39aee0b6dcada2df8d1a9d72a4",
+   "file": "EvinciaUI-0.99.43.zip",
+   "size": 11362320,
+   "sha256": "7c0a28180943245d7b6f53d538a295b16e387c9ae4919d4dec30ff2da4c80c9a",
    "changes": [
+    {
+     "v": "0.99.43",
+     "d": "29/12/2026",
+     "fr": [
+      "FR : Barre de priorité : les sorts qui partagent une recharge (horions du chaman, tirs du chasseur) attendent ensemble."
+     ],
+     "en": [
+      "Priority bar: spells that share a cooldown (shaman shocks, hunter shots) now wait together."
+     ]
+    },
     {
      "v": "0.99.42",
      "d": "29/12/2026",
