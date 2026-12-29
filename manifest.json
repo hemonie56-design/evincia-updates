@@ -4272,17 +4272,27 @@
     "TankRadar"
    ],
    "name": "Tank Radar",
-   "version": "1.14.4",
+   "version": "1.14.5",
    "icon": "tankradar.png",
    "tagfr": "Tank",
    "tagen": "Tank",
    "col": "#8FB8FF",
    "fr": "La menace sur chaque monstre, d'un coup d'œil.",
    "en": "Threat on every mob, at a glance.",
-   "file": "TankRadar-1.14.4.zip",
-   "size": 162583,
-   "sha256": "f9a7380880b1b45d062b84d4ba41c937e006bf8944117da17a6b55aa39aa2670",
+   "file": "TankRadar-1.14.5.zip",
+   "size": 450381,
+   "sha256": "86c1f0247ac71e2bb20cbcaf4c6ab9e9fae5cde042d1a92416ce393ae8c7780d",
    "changes": [
+    {
+     "v": "1.14.5",
+     "d": "29/12/2026",
+     "fr": [
+      "Nouveau : la famille Evincia sur une étagère, avec les addons que tu as et ceux que tu n'as pas encore. Ouvre-la avec /famille ou le bouton « La famille Evincia », en bas des options. Rien ne s'ouvre tout seul."
+     ],
+     "en": [
+      "New: the Evincia family on a shelf, with the addons you have and the ones you don't have yet. Open it with /famille or the \"The Evincia family\" button at the bottom of the options. Nothing opens by itself."
+     ]
+    },
     {
      "v": "1.14.4",
      "d": "28/12/2026",
@@ -4423,17 +4433,27 @@
     "ManaBreak"
    ],
    "name": "Mana Break",
-   "version": "1.10.5",
+   "version": "1.10.6",
    "icon": "manabreak.png",
    "tagfr": "Soigneur",
    "tagen": "Healer",
    "col": "#8FE0B0",
    "fr": "Un bouton : prévient le groupe et boit ta meilleure eau.",
    "en": "One button: tells the group and drinks your best water.",
-   "file": "ManaBreak-1.10.5.zip",
-   "size": 75599,
-   "sha256": "9e2e4d3143314e150d9729c9b663d6afb327fc8835ba4317141ab3d745a4f31e",
+   "file": "ManaBreak-1.10.6.zip",
+   "size": 364251,
+   "sha256": "61305b6492fc29a121d26e8ffb83305d2b24472179901f9f1c7ef9bf6ad64901",
    "changes": [
+    {
+     "v": "1.10.6",
+     "d": "29/12/2026",
+     "fr": [
+      "Nouveau : la famille Evincia sur une étagère, avec les addons que tu as et ceux que tu n'as pas encore. Ouvre-la avec /famille ou le bouton « La famille Evincia », en bas des options. Rien ne s'ouvre tout seul."
+     ],
+     "en": [
+      "New: the Evincia family on a shelf, with the addons you have and the ones you don't have yet. Open it with /famille or the \"The Evincia family\" button at the bottom of the options. Nothing opens by itself."
+     ]
+    },
     {
      "v": "1.10.5",
      "d": "26/12/2026",
@@ -5069,17 +5089,27 @@
     "WildHeart"
    ],
    "name": "Wild Heart",
-   "version": "0.4.1",
+   "version": "0.4.2",
    "icon": "wildheart.png",
    "tagfr": "Druide · BÊTA",
    "tagen": "Druid · BETA",
    "col": "#FFB46B",
    "fr": "Besoin de retours · Innervation et Renaissance depuis l'ours, sur une touche, sans cibler.",
    "en": "Feedback wanted · Innervate and Rebirth from Bear Form, on one key, no target needed.",
-   "file": "WildHeart-0.4.1.zip",
-   "size": 152889,
-   "sha256": "77f980eaddc15fe89df8f7f37e25a887fbbb5f3d78a3e6ce2c7eead1fb804cd6",
+   "file": "WildHeart-0.4.2.zip",
+   "size": 440089,
+   "sha256": "10645a2ad5c86956424d62ffcaadf596b7f1980910fc1b9416398b000a1c1090",
    "changes": [
+    {
+     "v": "0.4.2",
+     "d": "29/12/2026",
+     "fr": [
+      "Nouveau : la famille Evincia sur une étagère, avec les addons que tu as et ceux que tu n'as pas encore. Ouvre-la avec /famille ou le bouton dans Échap > Options > AddOns > Wild Heart. Rien ne s'ouvre tout seul."
+     ],
+     "en": [
+      "New: the Evincia family on a shelf, with the addons you have and the ones you don't have yet. Open it with /famille or the button in Esc > Options > AddOns > Wild Heart. Nothing opens by itself."
+     ]
+    },
     {
      "v": "0.4.1",
      "d": "27/12/2026",
