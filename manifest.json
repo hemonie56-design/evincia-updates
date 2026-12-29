@@ -3401,17 +3401,27 @@
     "TightLines"
    ],
    "name": "Tight Lines",
-   "version": "0.14.0",
+   "version": "0.14.1",
    "icon": "tightlines.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La pêche en un geste, et tout un jeu par-dessus.",
    "en": "Fishing in one gesture, with a whole game on top.",
-   "file": "TightLines-0.14.0.zip",
-   "size": 7447392,
-   "sha256": "464dde6d0fdfba1d09ed9c147b1377903a716938614e275109ba634fb7da1420",
+   "file": "TightLines-0.14.1.zip",
+   "size": 7734646,
+   "sha256": "dd3841d8d7427bc89e151b5895554e614aa88c5861ecd145a7b4a9d3e315e74e",
    "changes": [
+    {
+     "v": "0.14.1",
+     "d": "29/12/2026",
+     "fr": [
+      "Nouveau : la famille Evincia sur une étagère, avec les addons que tu as et ceux que tu n'as pas encore. Ouvre-la avec /famille ou la petite étagère, en haut à droite du livre. Rien ne s'ouvre tout seul."
+     ],
+     "en": [
+      "New: the Evincia family on a shelf, with the addons you have and the ones you don't have yet. Open it with /famille or the small shelf icon at the top right of the book. Nothing opens by itself."
+     ]
+    },
     {
      "v": "0.14.0",
      "d": "29/12/2026",
@@ -3957,17 +3967,27 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.20.6",
+   "version": "0.20.7",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.20.6.zip",
-   "size": 3525273,
-   "sha256": "1455db3bd0ef5c3b08064adbb64982c4261be270842f14494badf20f0d98ceef",
+   "file": "ScenicRoute-0.20.7.zip",
+   "size": 3812540,
+   "sha256": "dcb4a6c288df83b0488fb2639cf00d12c6dd6879d468b9a919e6d1ad568d626f",
    "changes": [
+    {
+     "v": "0.20.7",
+     "d": "29/12/2026",
+     "fr": [
+      "Nouveau : la famille Evincia sur une étagère, avec les addons que tu as et ceux que tu n'as pas encore. Ouvre-la avec /famille ou la petite étagère, en haut à droite du livre. Rien ne s'ouvre tout seul."
+     ],
+     "en": [
+      "New: the Evincia family on a shelf, with the addons you have and the ones you don't have yet. Open it with /famille or the small shelf icon at the top right of the book. Nothing opens by itself."
+     ]
+    },
     {
      "v": "0.20.6",
      "d": "29/12/2026",
