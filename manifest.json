@@ -8,17 +8,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.43",
+   "version": "0.99.44",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.43.zip",
-   "size": 11362320,
-   "sha256": "7c0a28180943245d7b6f53d538a295b16e387c9ae4919d4dec30ff2da4c80c9a",
+   "file": "EvinciaUI-0.99.44.zip",
+   "size": 11362536,
+   "sha256": "76bdf29297a32666f125175853e0f7085dbe4d30ebfa4a66dbbfd4c36a29fbcc",
    "changes": [
+    {
+     "v": "0.99.44",
+     "d": "29/12/2026",
+     "fr": [
+      "FR : Cartes : avec Farm Coach, les composants à ramasser dans la zone s'affichent après ses niveaux, sur la carte du jeu comme sur la carte Evincia."
+     ],
+     "en": [
+      "Maps: with Farm Coach, the materials to gather in the zone show after its levels, on the game map and on the Evincia map."
+     ]
+    },
     {
      "v": "0.99.43",
      "d": "29/12/2026",
@@ -2580,17 +2590,33 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "6.3.2",
+   "version": "6.4.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-6.3.2.zip",
-   "size": 3454015,
-   "sha256": "d6d264e163c8df0d821f2c23ed68c47f26dfd73b73bc93f6147644172e198de2",
+   "file": "FarmCoach-6.4.0.zip",
+   "size": 3461241,
+   "sha256": "d9bd19e92b29096bdbb4754de4aff63cf221f262125d2052b962392d95d9590c",
    "changes": [
+    {
+     "v": "6.4.0",
+     "d": "29/12/2026",
+     "fr": [
+      "FR : Carte du monde : ce qui se ramasse dans la zone s'affiche en icônes, juste après ses niveaux : plantes, minerais, cuirs et étoffes.",
+      "FR : Seulement ce que tes métiers ramassent (les étoffes, pour tout le monde). Ce qui demande plus de compétence que tu n'en as est grisé. Clic droit : tous les métiers.",
+      "FR : Survol : compétence demandée, abondance et prix à l'HV. Clic sur une plante ou un minerai : la boucle de récolte de la zone.",
+      "FR : Sur un continent, la zone sous la souris montre ses composants. Tout se masque dans les options, « Récolte »."
+     ],
+     "en": [
+      "World map: what can be gathered in the zone now shows as icons, right after its levels: herbs, ores, leathers and cloths.",
+      "Only what your trades gather (cloth is for everyone). Anything that needs more skill than you have is greyed out. Right-click: all trades.",
+      "Hover: skill needed, how common it is and auction price. Click a herb or an ore: the zone's gathering loop.",
+      "On a continent, the zone under the mouse shows its materials. You can hide it all in the options, \"Gathering\"."
+     ]
+    },
     {
      "v": "6.3.2",
      "d": "29/12/2026",
