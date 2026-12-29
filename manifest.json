@@ -8,17 +8,29 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.48",
+   "version": "0.99.49",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.48.zip",
-   "size": 11368439,
-   "sha256": "fa62160cb2965ac0850823e42749aa17d30af12108dcdd30f4b31ef91c4be8ed",
+   "file": "EvinciaUI-0.99.49.zip",
+   "size": 11369077,
+   "sha256": "cc3985138f7fbd3d50889a43c2842492306883796225e130d0c932f408f5b5bb",
    "changes": [
+    {
+     "v": "0.99.49",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Cartes postales en vol avec Scenic Route : le nom de la région n'est plus écrit deux fois, et la ligne du trajet n'est plus sur la photo. Le message « Capture d'écran sauvegardée » ne passe plus par-dessus.",
+      "FR : Barres des monstres : une option coupe les textes orange du jeu (« Changement de cible ! », « Menace élevée ») qui s'écrivent sur les barres."
+     ],
+     "en": [
+      "Postcards while flying with Scenic Route: the zone name is no longer written twice, and the flight line stays out of the picture. The \"Screen captured\" message no longer covers it.",
+      "Nameplates: an option turns off the game's orange texts (\"Target changed!\", \"High threat\") written over the bars."
+     ]
+    },
     {
      "v": "0.99.48",
      "d": "30/12/2026",
@@ -1777,17 +1789,29 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.40.0",
+   "version": "2.41.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.40.0.zip",
-   "size": 5494978,
-   "sha256": "225681063394f722b57de3ee956e34c4d1861598a1ede7a49e9a4682398be8f1",
+   "file": "DuoQuest-2.41.0.zip",
+   "size": 5497782,
+   "sha256": "356a73712d4d2adbadede01c3d43be57b5f699d5914a8c171d49483c090487f0",
    "changes": [
+    {
+     "v": "2.41.0",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : La touche du journal des quêtes (L) et le bouton des quêtes du menu ouvrent le livre de DuoQuest, à la page Quêtes. Un deuxième appui le ferme. Le journal du jeu reste sur Maj + L. Pour revenir comme avant : réglages du livre.",
+      "FR : Fiche d'une quête : un lien « journal du jeu » en haut à droite, pour abandonner la quête ou la partager."
+     ],
+     "en": [
+      "The quest log key (L) and the menu's quest button open DuoQuest's book on the Quests page. Press it again to close. The game's own log stays on Shift + L. To go back: the book's settings.",
+      "Quest page: a \"game's quest log\" link at the top right, to abandon the quest or share it."
+     ]
+    },
     {
      "v": "2.40.0",
      "d": "29/12/2026",
@@ -4402,17 +4426,29 @@
     "TankRadar"
    ],
    "name": "Tank Radar",
-   "version": "1.14.5",
+   "version": "1.15.0",
    "icon": "tankradar.png",
    "tagfr": "Tank",
    "tagen": "Tank",
    "col": "#8FB8FF",
    "fr": "La menace sur chaque monstre, d'un coup d'œil.",
    "en": "Threat on every mob, at a glance.",
-   "file": "TankRadar-1.14.5.zip",
-   "size": 450381,
-   "sha256": "86c1f0247ac71e2bb20cbcaf4c6ab9e9fae5cde042d1a92416ce393ae8c7780d",
+   "file": "TankRadar-1.15.0.zip",
+   "size": 450942,
+   "sha256": "a366219f2919debee1df12d1e9efa8f09ca97fccbcdcf6812c38bb4caeca2452",
    "changes": [
+    {
+     "v": "1.15.0",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : À trois monstres et plus, le texte (« SOIGNEUR > … ») ne reste que sur ta cible. Les autres barres gardent leur emblème, plus petit. Option pour revenir comme avant.",
+      "FR : Soigneur : « SUR TOI ! » au lieu de ton propre nom."
+     ],
+     "en": [
+      "With three mobs or more, the text (\"HEALER > …\") only stays on your target. The other bars keep their emblem, smaller. An option brings the old display back.",
+      "Healer: \"ON YOU!\" instead of your own name."
+     ]
+    },
     {
      "v": "1.14.5",
      "d": "29/12/2026",
