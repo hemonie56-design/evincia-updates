@@ -3,20 +3,37 @@
   {
    "folder": "EvinciaUI",
    "folders": [
-    "EvinciaUI"
+    "EvinciaUI",
+    "Evincia"
    ],
    "name": "Evincia UI",
-   "version": "0.99.38",
+   "version": "0.99.39",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
-   "fr": "L'interface complète : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
-   "en": "The complete interface: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.38.zip",
-   "size": 6115502,
-   "sha256": "441e22d5de562d4150350eb81ece0d8328867619599d241b86f6cd38634efb12",
+   "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
+   "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
+   "file": "EvinciaUI-0.99.39.zip",
+   "size": 11404774,
+   "sha256": "540f61c5c51a407b06611b1c95b1d042fb839cf049215cc6e8b5cfc6f07261ab",
    "changes": [
+    {
+     "v": "0.99.39",
+     "d": "29/12/2026",
+     "fr": [
+      "La bibliothèque est maintenant incluse dans Evincia UI. Clic sur le médaillon Evincia de la minicarte, ou /ev : tes addons Evincia en vrais livres, et une feuille avec quoi faire maintenant.",
+      "Evincia UI y ajoute ses idées : réparer ton équipement, placer tes points de talent, un meilleur objet dans tes sacs, des sacs presque pleins, des sorts à apprendre, et la zone qui va à ton niveau.",
+      "Options > Addons : un bouton « Ouvrir la bibliothèque ».",
+      "Ferme complètement le jeu avant de le relancer."
+     ],
+     "en": [
+      "The library now comes with Evincia UI. Click the Evincia medallion on the minimap, or type /ev: your Evincia addons as real books, and a sheet with what to do now.",
+      "Evincia UI adds its own ideas to it: gear to repair, talent points to spend, a better item in your bags, bags almost full, spells to learn, and the zone that suits your level.",
+      "Options > Addons: an \"Open the library\" button.",
+      "Fully close the game before starting it again."
+     ]
+    },
     {
      "v": "0.99.38",
      "d": "29/12/2026",
@@ -1187,17 +1204,31 @@
     "Evincia"
    ],
    "name": "Evincia",
-   "version": "2.12.2",
+   "version": "2.13.0",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
-   "fr": "Active les bons addons selon ta classe et ton rôle.",
-   "en": "Enables the right addons for your class and role.",
-   "file": "Evincia-2.12.2.zip",
-   "size": 5285366,
-   "sha256": "c835e312f0d4d959ba3eb99c6e51cf3b03a7a046229271b778c8b5211eeddc7f",
+   "fr": "La bibliothèque : tous tes addons en livres et des idées pour ta soirée. Déjà incluse dans Evincia UI.",
+   "en": "The library: all your addons as books, and ideas for your evening. Already included in Evincia UI.",
+   "file": "Evincia-2.13.0.zip",
+   "size": 5286001,
+   "sha256": "8a70f58cc1da9b12ad43eac6f2a7468f1792aacaa50bd654b2139fb4a4462a84",
    "changes": [
+    {
+     "v": "2.13.0",
+     "d": "29/12/2026",
+     "fr": [
+      "Bibliothèque livrée avec Evincia UI : plus besoin de l'installer à part si tu as l'interface.",
+      "Étagère presque vide : quelques livres de la famille y apparaissent, pâles, pour savoir qu'ils existent.",
+      "La question sur ton rôle n'est posée que si tu as un addon qui en dépend."
+     ],
+     "en": [
+      "The library comes with Evincia UI: no need to install it separately if you have the interface.",
+      "Almost empty shelf: a few books of the family show there, faded, so you know they exist.",
+      "You are only asked about your role if one of your addons depends on it."
+     ]
+    },
     {
      "v": "2.12.2",
      "d": "29/12/2026",
