@@ -4,20 +4,33 @@
    "folder": "EvinciaUI",
    "folders": [
     "EvinciaUI",
-    "Evincia"
+    "Evincia",
+    "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.39",
+   "version": "0.99.40",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.39.zip",
-   "size": 11406057,
-   "sha256": "bc8ff946229a59a43c1f3e3659849ab1b64d1e04ea4ff0627c4bc3122b77c879",
+   "file": "EvinciaUI-0.99.40.zip",
+   "size": 11360923,
+   "sha256": "0c17d04ea40267e774f261742f5e414a21367ce550d4833af976a960b03148ba",
    "changes": [
+    {
+     "v": "0.99.40",
+     "d": "29/12/2026",
+     "fr": [
+      "Plus léger : la bibliothèque ne se charge que quand tu l'ouvres, et seuls les conseils de talents de ta classe restent en mémoire.",
+      "Nouveau dossier « Evincia_Bibliotheque » : relance complètement le jeu après la mise à jour."
+     ],
+     "en": [
+      "Lighter: the library only loads when you open it, and only your class's talent advice stays in memory.",
+      "New \"Evincia_Bibliotheque\" folder: fully restart the game after updating."
+     ]
+    },
     {
      "v": "0.99.39",
      "d": "29/12/2026",
@@ -1201,20 +1214,33 @@
   {
    "folder": "Evincia",
    "folders": [
-    "Evincia"
+    "Evincia",
+    "Evincia_Bibliotheque"
    ],
    "name": "Evincia",
-   "version": "2.14.0",
+   "version": "2.15.0",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La bibliothèque : tous tes addons en livres et des idées pour ta soirée. Déjà incluse dans Evincia UI.",
    "en": "The library: all your addons as books, and ideas for your evening. Already included in Evincia UI.",
-   "file": "Evincia-2.14.0.zip",
-   "size": 5287284,
-   "sha256": "d6bb49a2e4368ae646d55d3c987becb325927515073b12d50e89577fcfc2e145",
+   "file": "Evincia-2.15.0.zip",
+   "size": 5241832,
+   "sha256": "7a9a7fb025e53c0dfb80177edd722e96492e493c3e40ab1e7a58c5e54c607b79",
    "changes": [
+    {
+     "v": "2.15.0",
+     "d": "29/12/2026",
+     "fr": [
+      "Plus léger : la bibliothèque et la page de la semaine ne se chargent qu'au moment où tu les ouvres, une seule fois pour toute la famille, quel que soit le nombre d'addons Evincia installés. Au démarrage, Evincia prend environ 40 % de mémoire en moins.",
+      "Nouveau dossier « Evincia_Bibliotheque » : relance complètement le jeu après la mise à jour."
+     ],
+     "en": [
+      "Lighter: the library and the weekly page only load when you open them, once for the whole family, however many Evincia addons you have. At startup, Evincia uses about 40% less memory.",
+      "New \"Evincia_Bibliotheque\" folder: fully restart the game after updating."
+     ]
+    },
     {
      "v": "2.14.0",
      "d": "29/12/2026",
@@ -1637,17 +1663,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.39.1",
+   "version": "2.39.2",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.39.1.zip",
-   "size": 5225079,
-   "sha256": "6903639e1ea1079d009529e9858251c729d934af897fe153e7817ebe9b957d6c",
+   "file": "DuoQuest-2.39.2.zip",
+   "size": 5199676,
+   "sha256": "24d85382271a0177ebeea5bfecae3631204159a776eca398525c06f127fa449a",
    "changes": [
+    {
+     "v": "2.39.2",
+     "d": "29/12/2026",
+     "fr": [
+      "Plus léger en mémoire : la liste des nouveautés ne garde que les dernières versions, dans ta langue."
+     ],
+     "en": [
+      "Lighter in memory: the what's new list only keeps the latest versions, in your language."
+     ]
+    },
     {
      "v": "2.39.1",
      "d": "29/12/2026",
