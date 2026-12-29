@@ -1,0 +1,10 @@
+**📦 Update · 29 Dec**
+**Cozy Camp 0.15.2**: 🔥 the camp is alive! Day and night, 19 visitors, and you and your group around the fire with your real look. Sit by a campfire and click the icon.
+**Tight Lines 0.14.0**: 🐟 new dock with a brass porthole. The water turns gold when a fabled fish is about to bite.
+**Evincia UI 0.99.38**: 🗺️ zone levels on the map · 🎒 bag and bank categories redone, "Deposit materials" in one click · mob bars always visible by default.
+**Farm Coach 6.3.0**: 💰 choose how many to sell at the auction house, by number or by stack.
+**DuoQuest 2.39.1**: 🧭 the plan only offers quests at your level, and takes you to the right zone when none are left around you · paladin blessing reminder fixed.
+**Scenic Route 0.20.6**: 🖼️ viewpoints you found are no longer offered · your records play while you are away.
+**Adventure Journal 12.32.3**: expeditions only show in the tracker when you have something to do.
+
+Quit the game completely, then restart. In the Evincia Updater now, on CurseForge once approved.

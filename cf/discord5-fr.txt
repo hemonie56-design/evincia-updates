@@ -1,0 +1,10 @@
+**🇫🇷 Mise à jour · 29 déc.**
+**Cozy Camp 0.15.2** : 🔥 le campement est vivant ! Jour et nuit, 19 visiteurs, toi et ton groupe autour du feu avec votre vraie apparence. Assieds-toi près d'un feu de camp et clique sur l'icône.
+**Tight Lines 0.14.0** : 🐟 nouveau ponton avec un hublot de laiton. L'eau devient dorée quand un poisson fabuleux va mordre.
+**Evincia UI 0.99.38** : 🗺️ niveaux des zones sur la carte · 🎒 catégories des sacs et de la banque refaites, « Déposer les composants » en un clic · barres des monstres toujours visibles par défaut.
+**Farm Coach 6.3.0** : 💰 choisis combien vendre à l'hôtel des ventes, au nombre ou à la pile.
+**DuoQuest 2.39.1** : 🧭 le plan ne propose que des quêtes à ton niveau, et t'emmène dans la bonne zone quand il n'y en a plus autour de toi · rappel des bénédictions du paladin corrigé.
+**Scenic Route 0.20.6** : 🖼️ les belvédères trouvés ne sont plus proposés · tes records défilent pendant ton absence.
+**Carnet d'Aventure 12.32.3** : les expéditions n'apparaissent dans le suivi que quand tu as quelque chose à faire.
+
+Ferme complètement le jeu, puis relance-le. Déjà dans l'Evincia Updater, sur CurseForge après validation.
