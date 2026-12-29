@@ -1663,17 +1663,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.39.2",
+   "version": "2.39.3",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.39.2.zip",
-   "size": 5199676,
-   "sha256": "24d85382271a0177ebeea5bfecae3631204159a776eca398525c06f127fa449a",
+   "file": "DuoQuest-2.39.3.zip",
+   "size": 5487092,
+   "sha256": "0b30d37a2d53bd824e43bb0abf73d1ff86e873e656c32e465f518b5aacec723f",
    "changes": [
+    {
+     "v": "2.39.3",
+     "d": "29/12/2026",
+     "fr": [
+      "Nouveau : la famille Evincia sur une étagère, avec les addons que tu as et ceux que tu n'as pas encore. Ouvre-la avec /famille ou la petite étagère, en haut à droite du livre. Rien ne s'ouvre tout seul."
+     ],
+     "en": [
+      "New: the Evincia family on a shelf, with the addons you have and the ones you don't have yet. Open it with /famille or the small shelf icon at the top right of the book. Nothing opens by itself."
+     ]
+    },
     {
      "v": "2.39.2",
      "d": "29/12/2026",
