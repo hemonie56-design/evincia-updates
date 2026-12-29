@@ -8,17 +8,31 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.44",
+   "version": "0.99.45",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.44.zip",
-   "size": 11362536,
-   "sha256": "76bdf29297a32666f125175853e0f7085dbe4d30ebfa4a66dbbfd4c36a29fbcc",
+   "file": "EvinciaUI-0.99.45.zip",
+   "size": 11364400,
+   "sha256": "216d4537a992e4ec22845c47eca450b14dc11da5952ff0fbbc0f9a19582817f8",
    "changes": [
+    {
+     "v": "0.99.45",
+     "d": "29/12/2026",
+     "fr": [
+      "FR : Barres des monstres : les chiffres de dégâts partent maintenant au-dessus de tes affaiblissements, au lieu de passer derrière. Hauteur et taille réglables dans les options, page « Barres des monstres ». Ton réglage d'avant revient si tu décoches.",
+      "FR : Dans la mêlée (3 monstres et plus), les autres barres rapetissent, et celle de ta cible passe devant. Leur nom ne déborde plus sur la voisine, et le compteur de quête ne s'affiche que sur ta cible ou sous la souris.",
+      "FR : Le nom de ta cible a plus de place avant d'être coupé."
+     ],
+     "en": [
+      "Mob health bars: damage numbers now start above your debuffs instead of going behind them. Height and size can be set in the options, \"Mob health bars\" page. Your previous setting comes back if you untick it.",
+      "In a melee (3 mobs or more), the other bars get smaller, and your target's bar comes to the front. Their names no longer spill over the next bar, and the quest counter only shows on your target or under the mouse.",
+      "Your target's name has more room before being cut."
+     ]
+    },
     {
      "v": "0.99.44",
      "d": "29/12/2026",
