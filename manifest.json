@@ -1799,17 +1799,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.41.1",
+   "version": "2.41.2",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.41.1.zip",
-   "size": 5498072,
-   "sha256": "fc191c4b3fb639940618dd25bf7c15ba62cc9c30989fe3cacffb5ea9d06f12bf",
+   "file": "DuoQuest-2.41.2.zip",
+   "size": 5498424,
+   "sha256": "6ea41cba5d1831e2431c740e97613fa6e56815401e63aa408fc3774a0375380d",
    "changes": [
+    {
+     "v": "2.41.2",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Druide : plus de rappel pour Augure de clarté. Sur WoW Forever, c'est devenu un passif, il n'y a plus rien à lancer."
+     ],
+     "en": [
+      "Druid: no more reminder for Omen of Clarity. It is a passive on WoW Forever, there is nothing left to cast."
+     ]
+    },
     {
      "v": "2.41.1",
      "d": "30/12/2026",
@@ -5457,17 +5467,45 @@
     "WildHeart"
    ],
    "name": "Wild Heart",
-   "version": "0.5.0",
+   "version": "0.6.0",
    "icon": "wildheart.png",
    "tagfr": "Druide · BÊTA",
    "tagen": "Druid · BETA",
    "col": "#FFB46B",
    "fr": "Besoin de retours · Innervation et Renaissance depuis l'ours, sur une touche, sans cibler.",
    "en": "Feedback wanted · Innervate and Rebirth from Bear Form, on one key, no target needed.",
-   "file": "WildHeart-0.5.0.zip",
-   "size": 441456,
-   "sha256": "8e3d8d2ce8cdf0126ac88694dbf1250cf445ce166c618ef3aaa9cdbdf6e8ae67",
+   "file": "WildHeart-0.6.0.zip",
+   "size": 563862,
+   "sha256": "e1cecef244e3eb9e70c2887f21f08fbf90251715701b11338d16250eaf1c2823",
    "changes": [
+    {
+     "v": "0.6.0",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Hors combat, la touche de Renaissance lance Ranimer : sans graine et sans attendre une demi-heure. En combat, c'est toujours Renaissance.",
+      "FR : Nouvelle touche « Se libérer » : appuie, tu quittes ta forme et les racines avec ; relâche, tu la reprends.",
+      "FR : Le mana du soigneur se lit sous Innervation, et le médaillon s'illumine quand il est bas.",
+      "FR : En ours et en félin : ton mana, et le nombre de changements de forme qu'il permet encore. Les deux barres ont leur icône peinte.",
+      "FR : Renaissance choisit d'abord le mort que tu survoles, puis ta cible, puis les soigneurs.",
+      "FR : Les boutons ne se montrent qu'en groupe ou en combat, et seulement pour les sorts que tu connais. Réglable. Une touche marche même bouton caché.",
+      "FR : Les touches se choisissent dans la fenêtre de réglages (/coeur) : clique, puis appuie.",
+      "FR : Un médaillon prévient quand le mana manquerait pour revenir en forme.",
+      "FR : Deux petits rappels : Marque du fauve et Épines hors combat, et Idées claires. Coupés d'office si DuoQuest ou Evincia UI le font déjà.",
+      "FR : La recharge vraie est relue hors combat. Option pour prévenir le groupe. En allemand et en espagnol aussi."
+     ],
+     "en": [
+      "Out of combat, the Rebirth key casts Revive: no seed, no half-hour wait. In combat it is still Rebirth.",
+      "New \"Break free\" key: press, you leave your form and the roots with it; release, you take it back.",
+      "The healer's mana shows under Innervate, and the medallion lights up when it is low.",
+      "As a bear or a cat: your mana, and how many shifts it still allows. Both bars have their painted icon.",
+      "Rebirth first picks the dead under your mouse, then your target, then healers.",
+      "Buttons only show in a group or in combat, and only for spells you know. Adjustable. A key works even with its button hidden.",
+      "Keys are picked in the settings window (/wildheart): click, then press.",
+      "A medallion warns you when you would lack the mana to shift back.",
+      "Two small reminders: Mark of the Wild and Thorns out of combat, and Clearcasting. Off by default when DuoQuest or Evincia UI already do it.",
+      "The real cooldown is read again out of combat. Option to tell the group. German and Spanish added."
+     ]
+    },
     {
      "v": "0.5.0",
      "d": "29/12/2026",
