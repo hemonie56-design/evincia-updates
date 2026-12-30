@@ -91,7 +91,7 @@ S=f'''<h1>Sticky Fingers</h1>
 <h3>Commands</h3>
 {L("<code>/sf</code>: open the ledger · <code>/sf options</code>: settings and keys","<code>/sf marks</code>: marks in stealth, always, or hidden","<code>/sf tracker</code>: tracker in stealth, always, or hidden")}
 <h3>Good to know</h3>
-{L("You always press the key yourself: the addon never casts on its own. Turn on auto loot for the \\"pick, then strike\\" key.".replace('\\\\"','"').replace('\\"','"'),"Curiosities are collectibles inside the addon. They are not real items and give no advantage in the game.")}
+{L('You always press the key yourself: the addon never casts on its own. For "pick, then strike", turn on auto loot in the game options.',"Curiosities are collectibles inside the addon. They are not real items and give no advantage in the game.")}
 <hr>
 <h2>🇫🇷 En français</h2>
 <p><strong>Le vol à la tire devient un métier de voleur.</strong> En camouflage, une marque signale les monstres qui ont des poches. Trois contrats de la pègre par jour, une réputation de Tire-laine à Prince des voleurs, et 52 curiosités peintes à ranger dans deux vitrines éclairées à la bougie.</p>
