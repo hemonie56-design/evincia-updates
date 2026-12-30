@@ -8,17 +8,29 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.55",
+   "version": "0.99.56",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.55.zip",
-   "size": 11455261,
-   "sha256": "3b6cb739d5cfd9cd725e00e62b8c5b991d216f36a49eec9e50dc820583b627ee",
+   "file": "EvinciaUI-0.99.56.zip",
+   "size": 11460383,
+   "sha256": "bdd4b8965ddfb5fa197edebd2572008c84d5ba9941652921d7806816c2a16504",
    "changes": [
+    {
+     "v": "0.99.56",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Cadres de groupe : une barre de mana sous la vie de chaque équipier qui en a. Hauteur réglable, rage et énergie en option, en raid si tu veux (Options > Groupe et soins).",
+      "FR : Prêtre Ombre : une icône te rappelle de remettre ta Forme d'Ombre quand elle est tombée, en combat aussi. Un clic la remet. Rien en ville, à cheval ou mort. Elle se déplace avec l'éditeur."
+     ],
+     "en": [
+      "Party frames: a mana bar under the health of every member who has mana. Adjustable height, rage and energy as an option, in raids if you want (Options > Party and healing).",
+      "Shadow priest: an icon reminds you to put Shadowform back on when it drops, in combat too. One click puts it back. Nothing in cities, mounted or dead. Move it with the editor."
+     ]
+    },
     {
      "v": "0.99.55",
      "d": "30/12/2026",
@@ -1899,17 +1911,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.41.5",
+   "version": "2.41.6",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.41.5.zip",
-   "size": 5494494,
-   "sha256": "08f7fbecdae06e0d428d56630b4d1dd751865017d48bae0f314fb1f4a35d1405",
+   "file": "DuoQuest-2.41.6.zip",
+   "size": 5494758,
+   "sha256": "ca5960364517ee01b134ee582e2a80be6ac2145511750f862f3b72207512eac2",
    "changes": [
+    {
+     "v": "2.41.6",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Prêtre : la barre de buffs ne rappelle plus la Forme d'Ombre quand Evincia UI s'en charge déjà."
+     ],
+     "en": [
+      "Priest: the buff bar no longer reminds you of Shadowform when Evincia UI already does."
+     ]
+    },
     {
      "v": "2.41.5",
      "d": "30/12/2026",
