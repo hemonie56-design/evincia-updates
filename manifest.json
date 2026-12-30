@@ -8,17 +8,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.56",
+   "version": "0.99.57",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.56.zip",
-   "size": 11460383,
-   "sha256": "bdd4b8965ddfb5fa197edebd2572008c84d5ba9941652921d7806816c2a16504",
+   "file": "EvinciaUI-0.99.57.zip",
+   "size": 11463065,
+   "sha256": "82c0eb9d2c98a6d31823280ad91681689da4648438c93723f055092aa1e6a747",
    "changes": [
+    {
+     "v": "0.99.57",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Un petit crâne et une petite croix à côté du cadre de la cible : un clic pose la marque, un deuxième l'enlève, en combat aussi. Pour montrer au groupe qui taper en premier. Visibles en groupe pour les classes qui peuvent tanker ; à qui, de quel côté et leur taille se règlent."
+     ],
+     "en": [
+      "A small skull and cross next to the target frame: one click sets the mark, a second removes it, in combat too. To show the group who to kill first. Shown in a group for classes that can tank; who sees them, which side and their size can be set."
+     ]
+    },
     {
      "v": "0.99.56",
      "d": "30/12/2026",
