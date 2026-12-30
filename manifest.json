@@ -2710,17 +2710,33 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "6.4.2",
+   "version": "6.4.3",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-6.4.2.zip",
-   "size": 3463139,
-   "sha256": "c41c908ccf33636ff48e8890bd694c1306a6713bbbaeede57dc2093a47065393",
+   "file": "FarmCoach-6.4.3.zip",
+   "size": 3464407,
+   "sha256": "6e1888d8b229e4e4fde6b79055e093b6e9b73f484f69c41a9bb24ae5fb4a55b3",
    "changes": [
+    {
+     "v": "6.4.3",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Hôtel des ventes : vendre redevient possible pendant la lecture des prix. Elle se met en pause dès que la souris passe sur un objet à vendre, et reprend ensuite.",
+      "FR : La lecture complète ne repart plus à chaque visite : deux fois par jour au plus, même si tu fermes avant la fin. Le bouton « Scan complet » reste disponible quand tu veux.",
+      "FR : Tes sacs : seuls les prix lus il y a plus de 30 minutes sont redemandés. Avant, tout était relu à chaque ouverture.",
+      "FR : Ta propre recherche dans l'hôtel des ventes arrête la lecture complète, au lieu d'être mélangée avec elle."
+     ],
+     "en": [
+      "Auction house: you can sell again while prices are being read. The reading pauses as soon as you hover an item to sell, then carries on.",
+      "The full read no longer starts over on every visit: twice a day at most, even if you close before the end. The \"Full scan\" button is still there whenever you want it.",
+      "Your bags: only prices read over 30 minutes ago are looked up again. Everything used to be read again every time.",
+      "Your own auction house search stops the full read instead of being mixed with it."
+     ]
+    },
     {
      "v": "6.4.2",
      "d": "30/12/2026",
