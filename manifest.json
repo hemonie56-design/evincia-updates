@@ -8,17 +8,29 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.59",
+   "version": "0.99.60",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.59.zip",
-   "size": 11432026,
-   "sha256": "a13823ef7d5a9f1176a484d9847f4495c1f6e7210f046a8a61e5c34fe81cd993",
+   "file": "EvinciaUI-0.99.60.zip",
+   "size": 11433164,
+   "sha256": "dc5f6a7748fb924a261b47d1313755f84bac342db6b768982095733ef21c0b77",
    "changes": [
+    {
+     "v": "0.99.60",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Barre d'expérience : une part verte montre d'avance l'expérience des quêtes prêtes à rendre. Au survol : combien de quêtes, combien d'expérience, et si elles te font passer de niveau. Réglable dans Barres d'action.",
+      "FR : Barre d'expérience : le bleu du repos n'est plus terni par le fond."
+     ],
+     "en": [
+      "Experience bar: a green part shows ahead the experience of quests ready to turn in. On hover: how many quests, how much experience, and whether they get you to the next level. Can be turned off in Action bars.",
+      "Experience bar: the blue of rested experience is no longer dulled by the background."
+     ]
+    },
     {
      "v": "0.99.59",
      "d": "30/12/2026",
@@ -1961,17 +1973,35 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.41.6",
+   "version": "2.42.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.41.6.zip",
-   "size": 5494758,
-   "sha256": "ca5960364517ee01b134ee582e2a80be6ac2145511750f862f3b72207512eac2",
+   "file": "DuoQuest-2.42.0.zip",
+   "size": 5571732,
+   "sha256": "ee432ed7c3dc712d872a6ebcbeefffdfcd0c593d626f469ed4ae0b51360cd324",
    "changes": [
+    {
+     "v": "2.42.0",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Voyages : près d'un quai, une petite carte dit quand arrive le bateau ou le zeppelin, et quand il repart. Un seul passage suffit pour connaître tous les suivants : il se relève tout seul quand tu montes à bord, ou d'un clic sur « Il part ! ». À bord, elle donne l'arrivée. La cloche du quai sonne 30 secondes avant.",
+      "FR : En vol, la même carte montre le temps qui reste. Le premier vol d'un trajet est chronométré, les suivants sont à la seconde.",
+      "FR : Les horaires se partagent en silence avec ton groupe et ta guilde (réglable). Les quais sont sur la carte du monde, avec le prochain passage. /duo bateaux donne la liste, /duo voyage test montre la carte pour la placer.",
+      "FR : Avant de jeter un objet, DuoQuest te prévient s'il sert encore à une de tes quêtes, ou à celles de ton partenaire.",
+      "FR : Durées des trajets : mesures de CMaNGOS et de Shortest Path Forever (Cillian Berragan), reprises par Polestar, sous licence GPL-3.0 comme DuoQuest."
+     ],
+     "en": [
+      "Travel: near a dock, a small card tells when the boat or zeppelin arrives, and when it leaves. One passage is enough to know every later one: it is timed by itself when you ride, or with one click on \"It's leaving!\". Aboard, it gives the arrival. The dock bell rings 30 seconds ahead.",
+      "In flight, the same card shows the time left. The first flight on a route is timed, the next ones are exact to the second.",
+      "Timings are shared silently with your group and guild (can be turned off). Docks are on the world map, with the next passage. /duo boats gives the list, /duo travel test shows the card so you can place it.",
+      "Before you destroy an item, DuoQuest warns you if one of your quests, or your partner's, still needs it.",
+      "Route timings: measured by CMaNGOS and Shortest Path Forever (Cillian Berragan), also used by Polestar, under GPL-3.0 like DuoQuest."
+     ]
+    },
     {
      "v": "2.41.6",
      "d": "30/12/2026",
