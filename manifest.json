@@ -8,17 +8,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.54",
+   "version": "0.99.55",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.54.zip",
-   "size": 11454895,
-   "sha256": "49e3efba4168ec30c26b4ad65f07c79870be04aed348e6125f4457765de4d237",
+   "file": "EvinciaUI-0.99.55.zip",
+   "size": 11455261,
+   "sha256": "3b6cb739d5cfd9cd725e00e62b8c5b991d216f36a49eec9e50dc820583b627ee",
    "changes": [
+    {
+     "v": "0.99.55",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Le suivi DuoQuest garde sa place d'un personnage à l'autre et d'une connexion à l'autre : la dernière que tu as choisie."
+     ],
+     "en": [
+      "The DuoQuest tracker keeps its place from one character to another and from one login to the next: the last one you chose."
+     ]
+    },
     {
      "v": "0.99.54",
      "d": "30/12/2026",
@@ -1889,17 +1899,29 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.41.4",
+   "version": "2.41.5",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.41.4.zip",
-   "size": 5493360,
-   "sha256": "bd6335efb7f508640f4be53bf2f990c735151f3502f9a90dc9f03fd131d6e4e5",
+   "file": "DuoQuest-2.41.5.zip",
+   "size": 5494494,
+   "sha256": "08f7fbecdae06e0d428d56630b4d1dd751865017d48bae0f314fb1f4a35d1405",
    "changes": [
+    {
+     "v": "2.41.5",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Le suivi des quêtes garde sa place : une seule, la même pour tous tes personnages, retenue par son coin haut-gauche. Avant, avec Evincia UI, chaque profil gardait la sienne, et l'ancienne revenait à la connexion.",
+      "FR : Le suivi et le plan épinglé : la première ligne ne bouge plus quand tu as plus ou moins de quêtes."
+     ],
+     "en": [
+      "The quest tracker keeps its place: a single one, the same for all your characters, held by its top left corner. With Evincia UI, each profile used to keep its own, and the old one came back at login.",
+      "Tracker and pinned plan: the first line no longer moves when you have more or fewer quests."
+     ]
+    },
     {
      "v": "2.41.4",
      "d": "30/12/2026",
@@ -2886,17 +2908,27 @@
     "FarmCoach"
    ],
    "name": "Golden Touch",
-   "version": "6.7.2",
+   "version": "6.7.3",
    "icon": "farmcoach.png",
    "tagfr": "ex Farm Coach",
    "tagen": "formerly Farm Coach",
    "col": "#D8C08A",
    "fr": "Quoi récolter, fabriquer et vendre, et le meilleur équipement pour ta bourse.",
    "en": "What to gather, craft and sell, and the best gear for your purse.",
-   "file": "FarmCoach-6.7.2.zip",
-   "size": 3494089,
-   "sha256": "afab25eed248f67defe956979f8d279831143b7191d287ee91ba9fc02ca38d9e",
+   "file": "FarmCoach-6.7.3.zip",
+   "size": 3494960,
+   "sha256": "aa8a81d529fbbfc809776958544987f97fa43a3125a1b055892bc0330f886d21",
    "changes": [
+    {
+     "v": "6.7.3",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Chez le marchand : les objets de quête qui s'échangent (les pages des Vertes collines de Strangleronce, par exemple) apparaissent dans « Vaut plus à l'HV », avec leur prix. Ceux que ta quête en cours demande sont signalés. Ils ne sont jamais cochés tout seuls."
+     ],
+     "en": [
+      "At the vendor: quest items you can trade (the Green Hills of Stranglethorn pages, for example) now show under \"Worth more at the AH\", with their price. The ones your current quest needs are marked. They are never ticked on their own."
+     ]
+    },
     {
      "v": "6.7.2",
      "d": "30/12/2026",
