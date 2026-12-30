@@ -8,17 +8,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.50",
+   "version": "0.99.51",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.50.zip",
-   "size": 11403196,
-   "sha256": "5663af3cc9e6bc1a757d8631ee7bfc95129647319785dc5921bf2a46cc995aab",
+   "file": "EvinciaUI-0.99.51.zip",
+   "size": 11403407,
+   "sha256": "c1c224207f96a2480c8ad7750c05f3c5e4dbfa0ae5ead802615dffad92802982",
    "changes": [
+    {
+     "v": "0.99.51",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Conseiller d'équipement : les dégâts d'une baguette comptent enfin pour les lanceurs de sorts. Une meilleure baguette a sa flèche verte."
+     ],
+     "en": [
+      "Gear advisor: a wand's damage finally counts for casters. A better wand gets its green arrow."
+     ]
+    },
     {
      "v": "0.99.50",
      "d": "30/12/2026",
@@ -2782,17 +2792,33 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "6.4.5",
+   "version": "6.5.0",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-6.4.5.zip",
-   "size": 3481988,
-   "sha256": "2950f7c55773fd887104312c60803bd419551208b8eac727ce45d47f184678c4",
+   "file": "FarmCoach-6.5.0.zip",
+   "size": 3487849,
+   "sha256": "8890e20241be9521b6c10500ff22d6448e77a3a4962cf5ecdc5a4b0d7a40704e",
    "changes": [
+    {
+     "v": "6.5.0",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Nouvel onglet « Équiper » à l'hôtel des ventes : emplacement par emplacement, ce qui t'améliore pour ta spé sans te ruiner. Un clic ouvre la page de l'objet, tu achètes si tu veux.",
+      "FR : Trois façons de choisir : meilleur rapport, le moins cher, le plus fort. Le budget par pièce suit ta bourse (10, 25, 50 ou 100 %).",
+      "FR : Il tient compte de ce que tu portes, de ce que tu as déjà dans tes sacs et de ce que tu viens d'acheter. Les objets « de l'Aigle », « du Singe »… sont lus avec leurs vraies caractéristiques.",
+      "FR : Les prix du dernier scan complet servent aussi à tes autres personnages du même royaume et de la même faction. Commande : /fc equiper."
+     ],
+     "en": [
+      "New \"Gear up\" tab at the auction house: slot by slot, what improves you for your spec without ruining you. One click opens the item's page, you buy if you want.",
+      "Three ways to choose: best value, cheapest, strongest. The budget per piece follows your purse (10, 25, 50 or 100%).",
+      "It counts what you wear, what is already in your bags and what you just bought. \"Of the Eagle\", \"of the Monkey\" items are read with their real stats.",
+      "Prices from the last full scan also serve your other characters on the same realm and faction. Command: /fc gear."
+     ]
+    },
     {
      "v": "6.4.5",
      "d": "30/12/2026",
