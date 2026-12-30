@@ -4820,17 +4820,33 @@
     "BeastMode"
    ],
    "name": "Beast Mode",
-   "version": "0.13.0",
+   "version": "0.14.0",
    "icon": "beastmode.png",
    "tagfr": "Chasseur",
    "tagen": "Hunter",
    "col": "#B8E07A",
    "fr": "Familier, munitions, bêtes à dompter, macros prêtes.",
    "en": "Pet, ammo, tameable beasts, ready-made macros.",
-   "file": "BeastMode-0.13.0.zip",
-   "size": 3127888,
-   "sha256": "11ff6dc1f6a32a9e604893df96fccbc04b3178873e41eacc9394e62c0b4aa88a",
+   "file": "BeastMode-0.14.0.zip",
+   "size": 3208267,
+   "sha256": "6a3ffbc23971d2e92d858fb8d2c5261ec6c902c9fde0a1447da4081fbfb162c3",
    "changes": [
+    {
+     "v": "0.14.0",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Page Sur la piste : les bêtes secrètes, celles qui ne viennent que si on les appelle (Ta'shkal au Mont Hyjal et trois autres), étape par étape, avec les flèches.",
+      "FR : 88 bêtes de légende au lieu de 18 : les rares et les nommées de WoW Forever, leur vitesse, leur allure et ce qu'elles apprennent, classées selon ton niveau.",
+      "FR : Survole une bête rapide : l'infobulle donne sa vitesse d'attaque.",
+      "FR : Le renard a son dessin. Quelques familles du guide sont corrigées."
+     ],
+     "en": [
+      "On the trail page: the secret beasts, the ones that only come when called (Ta'shkal in Mount Hyjal and three others), step by step, with arrows.",
+      "88 legendary beasts instead of 18: WoW Forever's rares and named beasts, their speed, look and what they teach, sorted around your level.",
+      "Hover a fast beast: the tooltip gives its attack speed.",
+      "The fox has its own drawing. A few families in the guide are fixed."
+     ]
+    },
     {
      "v": "0.13.0",
      "d": "30/12/2026",
