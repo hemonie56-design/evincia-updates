@@ -1,0 +1,11 @@
+**📦 Update · 30 Dec**
+**Beast Mode 0.14.0**: 🐺 the big one, rebuilt for WoW Forever. One button for your pet, even in combat (feed, mend, call, revive), its exact happiness, and a shot bar synced to the game. New: 🪤 timers for your stings, traps and hawks, 📖 a guide to the 100 ability ranks and the beasts that teach them, 🦊 the fox, ✨ 88 legendary beasts… and the secret ones that only come when called.
+**Evincia UI 0.99.50**: 🎯 clicking a mob's bar targets it on the first try, bars and player names no longer pile up, the priority bar shows cooldowns.
+**DuoQuest 2.41.1**: 🗺️ one icon per quest on the map, "Same map as your partner" in one click, and the L key opens the quest book (Shift + L for the game's log).
+**Farm Coach 6.4.4**: 🌿 the zone's materials on the world map, selling while prices are being read, tradable quest items suggested.
+**Adventure Journal 12.34.3**: 📕 every old window is now a page of the Book, chests included.
+**Cozy Camp 0.16.0**: 🔥 a note with the bonuses you earned, and what is already placed around the fire.
+**Tank Radar 1.15.0**: 🛡️ less text when there are 3 mobs or more.
+**Tight Lines 0.14.2**: 🎣 the Expert book in your bags is recognised.
+
+Quit the game completely, then restart: there are new files. In the Evincia Updater now, on CurseForge once approved. Thank you for all your feedback, a lot of this comes from you 💛

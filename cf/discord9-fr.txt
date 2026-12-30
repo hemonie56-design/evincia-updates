@@ -1,0 +1,11 @@
+**🇫🇷 Mise à jour · 30 déc.**
+**Beast Mode 0.14.0** : 🐺 la grosse, entièrement revue pour WoW Forever. Un seul bouton pour ton familier, même en combat (nourrir, soigner, appeler, ranimer), son humeur exacte, et une barre de tir calée sur le jeu. Nouveau : 🪤 des minuteurs pour tes morsures, tes pièges et tes faucons, 📖 un guide des 100 rangs de techniques et des bêtes qui les enseignent, 🦊 le renard, ✨ 88 bêtes de légende… et les secrètes, qui ne viennent que si on les appelle.
+**Evincia UI 0.99.50** : 🎯 cliquer la barre d'un monstre le cible du premier coup, les barres et les noms des joueurs ne s'empilent plus, la barre de priorité montre les recharges.
+**DuoQuest 2.41.1** : 🗺️ une seule icône par quête sur la carte, « Même carte que ton partenaire » en un clic, et la touche L ouvre le livre des quêtes (Maj + L pour le journal du jeu).
+**Farm Coach 6.4.4** : 🌿 les composants de la zone sur la carte du monde, vendre pendant la lecture des prix, les objets de quête échangeables proposés à la vente.
+**Carnet d'Aventure 12.34.3** : 📕 toutes les anciennes fenêtres sont des pages du Livre, coffres compris.
+**Cozy Camp 0.16.0** : 🔥 une note avec les bonus gagnés, et ce qui est déjà posé autour du feu.
+**Tank Radar 1.15.0** : 🛡️ moins de texte à 3 monstres ou plus.
+**Tight Lines 0.14.2** : 🎣 le livre Expert dans tes sacs est reconnu.
+
+Ferme complètement le jeu, puis relance-le : il y a de nouveaux fichiers. Déjà dans l'Evincia Updater, sur CurseForge après validation. Merci pour tous vos retours, une bonne partie vient de vous 💛
