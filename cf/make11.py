@@ -34,11 +34,13 @@ G=f'''<p>IMG:golden/banner-850.png</p>
 <hr>
 <h2>🏛️ The auction house, without the headache</h2>
 <p>Open the auction house: one panel, seven tabs.</p>
+<p>IMG:golden/golden-gear.jpg</p>
 {L("<strong>Sell</strong>: what is worth more here than at a vendor, with a suggested price and your profit after the auction cut. One click posts the item. Choose a number, everything, or stacks.",
-"<strong>Gear up</strong> (new): slot by slot, the pieces that improve you <strong>for your spec</strong> without emptying your purse. Best value, cheapest or strongest, with a budget you choose. Playing Shadow but looking for a healing set? Pick the other spec.",
+"<strong>Gear up</strong> (new): slot by slot, the pieces that improve you <strong>for your spec</strong> without emptying your purse. Best value, cheapest or strongest, with a budget you choose and the gain in % next to each piece. Playing Shadow but looking for a healing set? Pick the other spec.",
 "<strong>Shopping, Your auctions, Deals</strong>: what you still need, what you posted, what is underpriced right now.",
 "<strong>Professions</strong>: what each craft costs and earns, with the price of every material.",
 "<strong>Ledger</strong>: what you really sold, and what it brought you.")}
+<p>IMG:golden/golden-sell.jpg</p>
 <p>Prices come from its own scan, or from Auctionator, TSM or Auctioneer if you use one. Nothing is ever bought or sold without your click.</p>
 <h2>🎒 At the vendor, nothing gets lost</h2>
 <p>IMG:golden/golden-vendor.jpg</p>
