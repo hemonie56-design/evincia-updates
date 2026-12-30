@@ -2792,17 +2792,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "6.5.1",
+   "version": "6.5.2",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-6.5.1.zip",
-   "size": 3488953,
-   "sha256": "1ca58431380938d358076f03f0037cd9c050ab5c9cf5b46be2c8e1e2e8a9f2e2",
+   "file": "FarmCoach-6.5.2.zip",
+   "size": 3488878,
+   "sha256": "20d33754ea0478f28cc31b48d292a816ed0b0c289fdc9e069a5ce20c12854366",
    "changes": [
+    {
+     "v": "6.5.2",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Onglet Équiper : la spé affichée et les conseils changent ensemble dès que tu changes de talents."
+     ],
+     "en": [
+      "Gear up tab: the displayed spec and the advice change together as soon as you change talents."
+     ]
+    },
     {
      "v": "6.5.1",
      "d": "30/12/2026",
