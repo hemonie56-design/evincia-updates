@@ -13,6 +13,8 @@ for x in m['addons']:
     for c in x['changes']:
         if c['v']==last[k]: break
         en+=c['en']; fr+=c['fr']
+    fin=lambda t:'famille Evincia (/famille)' in t or 'Evincia family shelf' in t
+    en.sort(key=fin); fr.sort(key=fin)
     V[k]=x['version']; N[k]=f"<h3>English</h3><p><strong>What's new since {last[k]}</strong></p>{ul(en)}<h3>Français</h3><p><strong>Nouveautés depuis la {last[k]}</strong></p>{ul(fr)}"
 f=next(x for x in m['addons'] if x['folder']=='FelPact'); V['FelPact']=f['version']
 N['FelPact']='<h3>English</h3><p><strong>First release on CurseForge</strong></p>'+ul(["The living grimoire: nine demons, their bond with you, three pages each, your harvested souls and three pacts a day.","Three keys, no target needed: soulstone on the healer, banish, healthstone. With no stone in your bag, the same key makes one.","A gallery of the demons you subjugate.","English, French, German and Spanish."])+'<h3>Français</h3><p><strong>Première version sur CurseForge</strong></p>'+ul(["Le grimoire vivant : neuf démons, leur lien avec toi, trois pages chacun, les âmes récoltées et trois pactes par jour.","Trois touches, sans cible à prendre : la pierre d'âme sur le soigneur, bannir, la pierre de soins. Sans pierre dans le sac, la même touche en crée une.","La galerie des démons que tu asservis.","Français, anglais, allemand et espagnol."])
