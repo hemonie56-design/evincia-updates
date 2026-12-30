@@ -1,0 +1,12 @@
+**🇫🇷 Wild Heart, pour le druide**
+Tu tankes en ours, le soigneur n'a plus de mana… Une touche : tu quittes ta forme, Innervation part sur le soigneur, te revoilà en ours. Aucune cible à prendre, aucune macro à écrire.
+
+⚡ **Innervation** du soigneur : le médaillon s'illumine quand son mana est bas
+🌱 **Renaissance** en combat, **Ranimer** hors combat, sur la même touche
+🐾 **Se libérer** : appuie pour quitter ta forme et les racines avec, relâche pour la reprendre
+👁️ **Avant de changer de forme** : la rage et l'énergie que tu aurais, ton mana, et combien de changements il te reste
+
+**Pour commencer :** tape `/coeur`, clique sur une ligne, appuie sur la touche voulue.
+Déjà dans l'Evincia Updater. Sur CurseForge dès que la page est validée.
+
+Ce salon est là pour vos questions, vos bugs et vos idées. Les druides, dites-moi ce que ça donne en vrai combat ! 💚

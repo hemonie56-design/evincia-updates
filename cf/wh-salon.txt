@@ -1,0 +1,12 @@
+**🐻 Wild Heart, for druids**
+You are tanking as a bear, the healer runs dry… One key: you leave your form, Innervate lands on the healer, you are a bear again. No target to pick, no macro to write.
+
+⚡ **Innervate** the healer: the medallion lights up when their mana runs low
+🌱 **Rebirth** in combat, **Revive** out of combat, on the same key
+🐾 **Break free**: press to leave your form and the roots with it, release to take it back
+👁️ **Before you shift**: the rage and energy you would have, your mana, and how many shifts are left
+
+**To start:** type `/wildheart`, click a slot, press the key you want.
+In the Evincia Updater now. CurseForge, once the page is approved: <https://www.curseforge.com/wow/addons/wild-heart>
+
+This is the place for your questions, bugs and ideas. Druids, tell me how it feels in a real fight! 💚
