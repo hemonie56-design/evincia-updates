@@ -2,7 +2,7 @@
 import json,html,re
 C='/home/claude/evincia-updates/cf/'
 m=json.load(open('/home/claude/evincia-updates/manifest.json'))
-last={'EvinciaUI':'0.99.50','DuoQuest':'2.41.2','FarmCoach':'6.4.4','ScenicRoute':'0.20.7','CozyCamp':'0.16.0','CarnetAventure':'12.34.3','TightLines':'0.14.2','StickyFingers':'0.6.5','BeastMode':'0.14.0','ManaBreak':'1.10.6','TankRadar':'1.15.0','BattleScars':'0.5.5','WildHeart':'0.6.0'}
+last={'EvinciaUI':'0.99.50','DuoQuest':'2.41.1','FarmCoach':'6.4.4','ScenicRoute':'0.20.7','CozyCamp':'0.16.0','CarnetAventure':'12.34.3','TightLines':'0.14.2','StickyFingers':'0.6.5','BeastMode':'0.14.0','ManaBreak':'1.10.6','TankRadar':'1.15.0','BattleScars':'0.5.5','WildHeart':'0.6.0'}
 def cap(s): s=re.sub(r'^FR : ','',s).strip(); return s[0].upper()+s[1:]
 V={};N={}
 def ul(l): return '<ul>'+''.join(f'<li><p>{html.escape(cap(x),quote=False)}</p></li>' for x in l)+'</ul>'
