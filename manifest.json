@@ -16,8 +16,8 @@
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
    "file": "EvinciaUI-0.99.50.zip",
-   "size": 11369229,
-   "sha256": "c7dace063aae663ec7c6a3b94553253a6883bfffa52d4b7536fc56fae1240425",
+   "size": 11403196,
+   "sha256": "5663af3cc9e6bc1a757d8631ee7bfc95129647319785dc5921bf2a46cc995aab",
    "changes": [
     {
      "v": "0.99.50",
@@ -1334,17 +1334,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia",
-   "version": "2.15.2",
+   "version": "2.15.3",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La bibliothèque : tous tes addons en livres et des idées pour ta soirée. Déjà incluse dans Evincia UI.",
    "en": "The library: all your addons as books, and ideas for your evening. Already included in Evincia UI.",
-   "file": "Evincia-2.15.2.zip",
-   "size": 5242257,
-   "sha256": "c05dc2f9617e5d5d40b9af15261735d391761cba68491e66a3bce5cf35d12f44",
+   "file": "Evincia-2.15.3.zip",
+   "size": 5276224,
+   "sha256": "d78b91db396b14da0452b76129fbcfaf90c3237dc3c8d8011d1c4159d85de844",
    "changes": [
+    {
+     "v": "2.15.3",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Saving Grace, le compagnon du paladin, rejoint l'étagère. L'adresse de Wild Heart est à jour."
+     ],
+     "en": [
+      "Saving Grace, the paladin's companion, joins the shelf. Wild Heart's address is up to date."
+     ]
+    },
     {
      "v": "2.15.2",
      "d": "29/12/2026",
@@ -5686,6 +5696,45 @@
      ],
      "en": [
       "Prototype: Innervate and Rebirth from Bear or Cat Form, one key each, no target needed."
+     ]
+    }
+   ]
+  },
+  {
+   "folder": "SavingGrace",
+   "folders": [
+    "SavingGrace"
+   ],
+   "name": "Saving Grace",
+   "version": "0.1.0",
+   "icon": "savinggrace.png",
+   "tagfr": "Paladin · BÊTA",
+   "tagen": "Paladin · BETA",
+   "col": "#F5C96B",
+   "fr": "Nouveau · Le registre de tous ceux que tu as sauvés, tes runes, ton blason, et une touche pour protéger le soigneur.",
+   "en": "New · A book of everyone you saved, your runes, your coat of arms, and one key to protect the healer.",
+   "file": "SavingGrace-0.1.0.zip",
+   "size": 1677481,
+   "sha256": "945427fad6f81f4d29f2d940177f77d2716f49ccf10a73cc2fd6d7ab0d35a098",
+   "changes": [
+    {
+     "v": "0.1.0",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Première version, réservée aux paladins. Le livre s'ouvre avec /grace.",
+      "FR : Le registre des sauvés : chaque Imposition des mains, protection, sacrifice ou Rédemption sur quelqu'un écrit son nom, le jour et le lieu. Les poisons, maladies et entraves ôtés comptent aussi, à part.",
+      "FR : Les runes : six par arme, allumées par les morts-vivants et les démons abattus ; six par bouclier, allumées par les vies sauvées en le portant.",
+      "FR : Le blason : six figures gagnées par tes actes, en bronze, argent puis or, une devise, des lauriers, une couronne. Deux couleurs à choisir. Il s'affiche en petit sur ta fiche de personnage.",
+      "FR : Trois touches, sans cible à prendre : protéger le soigneur, Imposition des mains, Libérer. Celui que tu survoles passe toujours en premier. Le bouton s'enflamme quand sa vie est basse.",
+      "FR : Français, anglais, allemand, espagnol."
+     ],
+     "en": [
+      "First version, for paladins only. The book opens with /grace.",
+      "The book of the saved: every Lay on Hands, protection, sacrifice or Redemption on someone writes their name, the day and the place. Poisons, diseases and snares removed count too, separately.",
+      "Runes: six per weapon, lit by the undead and demons you slay; six per shield, lit by the lives you save while carrying it.",
+      "Your coat of arms: six figures earned by your deeds, in bronze, silver then gold, a motto, laurels, a crown. Two colours to choose. A small one shows on your character sheet.",
+      "Three keys, no target needed: protect the healer, Lay on Hands, Set free. The one under your mouse always comes first. The button flares up when their health is low.",
+      "French, English, German, Spanish."
      ]
     }
    ]
