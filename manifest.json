@@ -3010,17 +3010,31 @@
     "FarmCoach"
    ],
    "name": "Golden Touch",
-   "version": "6.7.7",
+   "version": "6.7.8",
    "icon": "farmcoach.png",
    "tagfr": "ex Farm Coach",
    "tagen": "formerly Farm Coach",
    "col": "#D8C08A",
    "fr": "Quoi récolter, fabriquer et vendre, et le meilleur équipement pour ta bourse.",
    "en": "What to gather, craft and sell, and the best gear for your purse.",
-   "file": "FarmCoach-6.7.7.zip",
-   "size": 3496683,
-   "sha256": "0f2b8186872e8e0de533a9b36ddbbf3bc18e705d11649a151439cd64a11a0be5",
+   "file": "FarmCoach-6.7.8.zip",
+   "size": 3498546,
+   "sha256": "5a3df252d29a19b4ad7a553ad92856325271fbfe494a318e7c47dc6e88030d1b",
    "changes": [
+    {
+     "v": "6.7.8",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Marchand : tout ce que le marchand accepte est maintenant dans la liste. Les objets épiques, les outils de métier, les munitions, les ensembles d'équipement et les objets de quête liés n'y étaient pas, sans explication. Ils ne sont jamais cochés d'avance, ni par « Tout cocher ».",
+      "FR : Marchand : un clic droit ne fait plus disparaître un objet. Il passe tout en bas, dans « Mis de côté par toi », et un autre clic droit le remet en vente. Les objets écartés par erreur y sont revenus.",
+      "FR : Marchand : un objet retiré de ta liste de l'HV reste proposé chez le marchand. Une petite barre à droite montre qu'il y a une suite, et le bas du panneau dit combien d'objets n'ont pas de prix de vente."
+     ],
+     "en": [
+      "Vendor: everything the vendor accepts is now in the list. Epic items, profession tools, ammunition, equipment sets and bound quest items were missing, with no explanation. They are never ticked for you, nor by \"Tick all\".",
+      "Vendor: a right-click no longer makes an item vanish. It goes to the very bottom, under \"Set aside by you\", and another right-click offers it again. Items set aside by mistake are back there.",
+      "Vendor: an item removed from your AH list is still offered at the vendor. A small bar on the right shows there is more, and the bottom of the panel tells how many items have no sell price."
+     ]
+    },
     {
      "v": "6.7.7",
      "d": "30/12/2026",
