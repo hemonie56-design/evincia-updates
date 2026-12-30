@@ -1789,17 +1789,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.41.0",
+   "version": "2.41.1",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.41.0.zip",
-   "size": 5497782,
-   "sha256": "356a73712d4d2adbadede01c3d43be57b5f699d5914a8c171d49483c090487f0",
+   "file": "DuoQuest-2.41.1.zip",
+   "size": 5498072,
+   "sha256": "fc191c4b3fb639940618dd25bf7c15ba62cc9c30989fe3cacffb5ea9d06f12bf",
    "changes": [
+    {
+     "v": "2.41.1",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Carte : les découvertes liées à un métier tiennent compte des métiers que tu as vraiment."
+     ],
+     "en": [
+      "Map: discoveries tied to a profession follow the professions you actually have."
+     ]
+    },
     {
      "v": "2.41.0",
      "d": "30/12/2026",
@@ -2385,17 +2395,29 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.34.2",
+   "version": "12.34.3",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes, dans un vrai livre (/livre).",
    "en": "A game within the game: bestiary, achievements, albums and a card game, in a real book (/book).",
-   "file": "CarnetAventure-12.34.2.zip",
-   "size": 50345846,
-   "sha256": "13670a35d51e1a531587b993f195c19423551f045110f9e3d9a4e130661a1375",
+   "file": "CarnetAventure-12.34.3.zip",
+   "size": 50346159,
+   "sha256": "495e6ddc91d12167e7f10d3024a0bbc3a80fac12f4be216049761b499c9e1654",
    "changes": [
+    {
+     "v": "12.34.3",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Objectifs du jour : les récoltes de ton métier (plantes, minerais, cuirs) sont de nouveau proposées sur WoW Forever.",
+      "FR : Page de pêche : tes niveaux de pêche et de cuisine s'affichent."
+     ],
+     "en": [
+      "Daily goals: gathering for your own profession (herbs, ore, leather) is offered again on WoW Forever.",
+      "Fishing page: your fishing and cooking levels are shown."
+     ]
+    },
     {
      "v": "12.34.2",
      "d": "30/12/2026",
@@ -2720,17 +2742,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "6.4.3",
+   "version": "6.4.4",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-6.4.3.zip",
-   "size": 3464407,
-   "sha256": "6e1888d8b229e4e4fde6b79055e093b6e9b73f484f69c41a9bb24ae5fb4a55b3",
+   "file": "FarmCoach-6.4.4.zip",
+   "size": 3464512,
+   "sha256": "69d304701e448b508768e831a3a7254a5036778acf851ef447b6ba84517e93d8",
    "changes": [
+    {
+     "v": "6.4.4",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Objectifs de récolte : ce que tu as déjà dans tes sacs est bien compté."
+     ],
+     "en": [
+      "Gathering goals: what you already have in your bags is counted."
+     ]
+    },
     {
      "v": "6.4.3",
      "d": "30/12/2026",
@@ -3537,17 +3569,27 @@
     "TightLines"
    ],
    "name": "Tight Lines",
-   "version": "0.14.1",
+   "version": "0.14.2",
    "icon": "tightlines.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La pêche en un geste, et tout un jeu par-dessus.",
    "en": "Fishing in one gesture, with a whole game on top.",
-   "file": "TightLines-0.14.1.zip",
-   "size": 7734646,
-   "sha256": "dd3841d8d7427bc89e151b5895554e614aa88c5861ecd145a7b4a9d3e315e74e",
+   "file": "TightLines-0.14.2.zip",
+   "size": 7734826,
+   "sha256": "a7ee5c385440b8ea76c31b8ea20099e576d933bf1deec7bf6271f80ef9868a81",
    "changes": [
+    {
+     "v": "0.14.2",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Le livre d'Expert déjà dans tes sacs est reconnu, et les images des poissons s'affichent partout."
+     ],
+     "en": [
+      "The Expert book already in your bags is recognised, and fish icons show everywhere."
+     ]
+    },
     {
      "v": "0.14.1",
      "d": "29/12/2026",
