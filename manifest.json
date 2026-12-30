@@ -8,17 +8,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.53",
+   "version": "0.99.54",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.53.zip",
-   "size": 11454761,
-   "sha256": "08733c6b65b0af26804b9e8c6ba3b13eb6e5ab92df8889d1fbb915f3b7ac3ce3",
+   "file": "EvinciaUI-0.99.54.zip",
+   "size": 11454895,
+   "sha256": "49e3efba4168ec30c26b4ad65f07c79870be04aed348e6125f4457765de4d237",
    "changes": [
+    {
+     "v": "0.99.54",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Conseiller d'équipement : l'armure d'une pièce simple est lue sur sa fiche, quelle que soit la phrase du jeu."
+     ],
+     "en": [
+      "Gear advisor: a plain piece's armour is read from its tooltip, whatever wording the game uses."
+     ]
+    },
     {
      "v": "0.99.53",
      "d": "30/12/2026",
@@ -2876,17 +2886,31 @@
     "FarmCoach"
    ],
    "name": "Golden Touch",
-   "version": "6.7.0",
+   "version": "6.7.1",
    "icon": "farmcoach.png",
    "tagfr": "ex Farm Coach",
    "tagen": "formerly Farm Coach",
    "col": "#D8C08A",
    "fr": "Quoi récolter, fabriquer et vendre, et le meilleur équipement pour ta bourse.",
    "en": "What to gather, craft and sell, and the best gear for your purse.",
-   "file": "FarmCoach-6.7.0.zip",
-   "size": 3492071,
-   "sha256": "30d686dc4d59f8e5a102c01c9c3246482ad9084d860f3de87253d7b4a127ba33",
+   "file": "FarmCoach-6.7.1.zip",
+   "size": 3492900,
+   "sha256": "c143ed3be0a300321ac7b1610a379d64fb431951c09ceb9b8eddb564945820c6",
    "changes": [
+    {
+     "v": "6.7.1",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Équiper : le gain est écrit en %, en face de chaque pièce : ce qu'elle ajoute à toute ta tenue. Les lignes se comparent donc entre elles, et le bas du panneau donne le gain total.",
+      "FR : Équiper : l'infobulle garde le gain face à la pièce remplacée.",
+      "FR : Équiper : l'armure d'une pièce simple est lue sur sa fiche, quelle que soit la phrase du jeu."
+     ],
+     "en": [
+      "Gear up: the gain is written in %, facing each piece: what it adds to your whole outfit. Rows can now be compared with each other, and the foot of the panel gives the total gain.",
+      "Gear up: the tooltip keeps the gain against the piece it replaces.",
+      "Gear up: a plain piece's armour is read from its tooltip, whatever wording the game uses."
+     ]
+    },
     {
      "v": "6.7.0",
      "d": "30/12/2026",
