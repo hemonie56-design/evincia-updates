@@ -8,17 +8,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.51",
+   "version": "0.99.52",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.51.zip",
-   "size": 11453646,
-   "sha256": "cc3a74228496355eecbc4153ae71d9637b055b42ba9ece3991c94840e991a6ef",
+   "file": "EvinciaUI-0.99.52.zip",
+   "size": 11453948,
+   "sha256": "991953474f866b46ede027284c348bd2345d25e8a8c4fec9c360a1a61ddcfc6d",
    "changes": [
+    {
+     "v": "0.99.52",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Les options, l'éditeur et les sacs parlent maintenant de Golden Touch, le nouveau nom de Farm Coach. La manette et le rapport connaissent aussi Spirit Totem."
+     ],
+     "en": [
+      "Options, editor and bags now say Golden Touch, the new name of Farm Coach. The gamepad and the report also know Spirit Totem."
+     ]
+    },
     {
      "v": "0.99.51",
      "d": "30/12/2026",
@@ -1344,17 +1354,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia",
-   "version": "2.15.6",
+   "version": "2.15.7",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La bibliothèque : tous tes addons en livres et des idées pour ta soirée. Déjà incluse dans Evincia UI.",
    "en": "The library: all your addons as books, and ideas for your evening. Already included in Evincia UI.",
-   "file": "Evincia-2.15.6.zip",
-   "size": 5326463,
-   "sha256": "d135a0ea18359f04f84a685f734487ba80df6600e7262b74d109d0619778a180",
+   "file": "Evincia-2.15.7.zip",
+   "size": 5326620,
+   "sha256": "c0d00a36e76fb41703e1250eed4decd951b96a9b0b9eef55231ca5ff2952a723",
    "changes": [
+    {
+     "v": "2.15.7",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : La bibliothèque présente Golden Touch (ex Farm Coach), Sticky Fingers et Fel Pact avec ce qu'ils savent faire maintenant."
+     ],
+     "en": [
+      "The library now describes Golden Touch (formerly Farm Coach), Sticky Fingers and Fel Pact with what they can do today."
+     ]
+    },
     {
      "v": "2.15.6",
      "d": "30/12/2026",
@@ -1849,17 +1869,29 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.41.3",
+   "version": "2.41.4",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.41.3.zip",
-   "size": 5502568,
-   "sha256": "15ccde6458f804075c6e8018f2cdafd53535339d968cb2d84fabbff69ccf6462",
+   "file": "DuoQuest-2.41.4.zip",
+   "size": 5493360,
+   "sha256": "bd6335efb7f508640f4be53bf2f990c735151f3502f9a90dc9f03fd131d6e4e5",
    "changes": [
+    {
+     "v": "2.41.4",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Voleur et chaman : le rappel de poison ou d'arme enchantée est lu avec la nouvelle commande de WoW Forever. Selon un réglage du jeu, il pouvait ne jamais s'afficher.",
+      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+     ],
+     "en": [
+      "Rogue and shaman: the poison and weapon imbue reminder is read with WoW Forever's new command. Depending on a game setting, it could never show.",
+      "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
+     ]
+    },
     {
      "v": "2.41.3",
      "d": "30/12/2026",
@@ -2475,17 +2507,29 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.34.3",
+   "version": "12.34.4",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes, dans un vrai livre (/livre).",
    "en": "A game within the game: bestiary, achievements, albums and a card game, in a real book (/book).",
-   "file": "CarnetAventure-12.34.3.zip",
-   "size": 50346159,
-   "sha256": "495e6ddc91d12167e7f10d3024a0bbc3a80fac12f4be216049761b499c9e1654",
+   "file": "CarnetAventure-12.34.4.zip",
+   "size": 50336451,
+   "sha256": "67429fc9abc723597b4748f694b97079f1372c16e7d3261b26ad1bf69e4e8868",
    "changes": [
+    {
+     "v": "12.34.4",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Le Carnet parle maintenant de Golden Touch, le nouveau nom de Farm Coach.",
+      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+     ],
+     "en": [
+      "The Journal now says Golden Touch, the new name of Farm Coach.",
+      "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
+     ]
+    },
     {
      "v": "12.34.3",
      "d": "30/12/2026",
@@ -2822,17 +2866,27 @@
     "FarmCoach"
    ],
    "name": "Golden Touch",
-   "version": "6.6.1",
+   "version": "6.6.2",
    "icon": "farmcoach.png",
    "tagfr": "ex Farm Coach",
    "tagen": "formerly Farm Coach",
    "col": "#D8C08A",
    "fr": "Quoi récolter, fabriquer et vendre, et le meilleur équipement pour ta bourse.",
    "en": "What to gather, craft and sell, and the best gear for your purse.",
-   "file": "FarmCoach-6.6.1.zip",
-   "size": 3488906,
-   "sha256": "9a64c82d95ee3426497090472d2d137ac093492a0df311c616feeb2a2332833a",
+   "file": "FarmCoach-6.6.2.zip",
+   "size": 3489069,
+   "sha256": "72b97705a9ec5861fc25c38477ae0c0fb3366f643d2c15029bf24d9e74b82ed4",
    "changes": [
+    {
+     "v": "6.6.2",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+     ],
+     "en": [
+      "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
+     ]
+    },
     {
      "v": "6.6.1",
      "d": "30/12/2026",
@@ -3719,17 +3773,29 @@
     "TightLines"
    ],
    "name": "Tight Lines",
-   "version": "0.14.2",
+   "version": "0.14.3",
    "icon": "tightlines.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La pêche en un geste, et tout un jeu par-dessus.",
    "en": "Fishing in one gesture, with a whole game on top.",
-   "file": "TightLines-0.14.2.zip",
-   "size": 7734826,
-   "sha256": "a7ee5c385440b8ea76c31b8ea20099e576d933bf1deec7bf6271f80ef9868a81",
+   "file": "TightLines-0.14.3.zip",
+   "size": 7725302,
+   "sha256": "338a74f7149af9608249aa6fe184575e9545547a250d1a27d4882deff0129ec7",
    "changes": [
+    {
+     "v": "0.14.3",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Le temps restant de l'appât est lu avec la nouvelle commande de WoW Forever : selon un réglage du jeu, il pouvait rester à zéro.",
+      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+     ],
+     "en": [
+      "The time left on your lure is read with WoW Forever's new command: depending on a game setting, it could stay at zero.",
+      "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
+     ]
+    },
     {
      "v": "0.14.2",
      "d": "30/12/2026",
@@ -3966,17 +4032,27 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.16.0",
+   "version": "0.16.1",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.16.0.zip",
-   "size": 5911056,
-   "sha256": "9a7aae3a5bf50e63b8e826b511ade37aac6cf68f3416d5494caff578572b82cb",
+   "file": "CozyCamp-0.16.1.zip",
+   "size": 5901285,
+   "sha256": "7c7bd34a07f531cc5e3b04aa1ff83d1b736cdac7606185d8662da1649b53eba6",
    "changes": [
+    {
+     "v": "0.16.1",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+     ],
+     "en": [
+      "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
+     ]
+    },
     {
      "v": "0.16.0",
      "d": "29/12/2026",
@@ -4321,17 +4397,27 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.20.7",
+   "version": "0.20.8",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.20.7.zip",
-   "size": 3812540,
-   "sha256": "dcb4a6c288df83b0488fb2639cf00d12c6dd6879d468b9a919e6d1ad568d626f",
+   "file": "ScenicRoute-0.20.8.zip",
+   "size": 3802779,
+   "sha256": "30fbbc1659721374b83e21740cb0df2b60965eeee0c0775cd7f16467ebc401cb",
    "changes": [
+    {
+     "v": "0.20.8",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+     ],
+     "en": [
+      "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
+     ]
+    },
     {
      "v": "0.20.7",
      "d": "29/12/2026",
@@ -4656,17 +4742,27 @@
     "TankRadar"
    ],
    "name": "Tank Radar",
-   "version": "1.15.1",
+   "version": "1.15.2",
    "icon": "tankradar.png",
    "tagfr": "Tank",
    "tagen": "Tank",
    "col": "#8FB8FF",
    "fr": "La menace sur chaque monstre, d'un coup d'œil.",
    "en": "Threat on every mob, at a glance.",
-   "file": "TankRadar-1.15.1.zip",
-   "size": 452017,
-   "sha256": "8b422aab8d9066aae00d465be24cc241af571b7588504259b372b90f90c424ca",
+   "file": "TankRadar-1.15.2.zip",
+   "size": 442230,
+   "sha256": "b4b13af733614109becd5bb18f3e344f3506a998575884a78fe15f69ae6b1645",
    "changes": [
+    {
+     "v": "1.15.2",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+     ],
+     "en": [
+      "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
+     ]
+    },
     {
      "v": "1.15.1",
      "d": "30/12/2026",
@@ -4839,17 +4935,27 @@
     "ManaBreak"
    ],
    "name": "Mana Break",
-   "version": "1.10.7",
+   "version": "1.10.8",
    "icon": "manabreak.png",
    "tagfr": "Soigneur",
    "tagen": "Healer",
    "col": "#8FE0B0",
    "fr": "Un bouton : prévient le groupe et boit ta meilleure eau.",
    "en": "One button: tells the group and drinks your best water.",
-   "file": "ManaBreak-1.10.7.zip",
-   "size": 365037,
-   "sha256": "188ee1070360a59d9a376238ff672c81fa649a459cc945a0979a4c8bc174c465",
+   "file": "ManaBreak-1.10.8.zip",
+   "size": 355243,
+   "sha256": "6c109485f5103c1528d2c69bcb452efd8da3a0e0d5af4c107f2c4e93f582cbd3",
    "changes": [
+    {
+     "v": "1.10.8",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+     ],
+     "en": [
+      "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
+     ]
+    },
     {
      "v": "1.10.7",
      "d": "30/12/2026",
@@ -4980,17 +5086,27 @@
     "BeastMode"
    ],
    "name": "Beast Mode",
-   "version": "0.14.1",
+   "version": "0.14.2",
    "icon": "beastmode.png",
    "tagfr": "Chasseur",
    "tagen": "Hunter",
    "col": "#B8E07A",
    "fr": "Familier, munitions, bêtes à dompter, macros prêtes.",
    "en": "Pet, ammo, tameable beasts, ready-made macros.",
-   "file": "BeastMode-0.14.1.zip",
-   "size": 3208879,
-   "sha256": "1c70a4bd8006918e82045e816ab5e799035b5b88fbd01fed90d5860082fd1ae6",
+   "file": "BeastMode-0.14.2.zip",
+   "size": 3199086,
+   "sha256": "997e237d51e11efee9bf3270ecc12b50dc7347fcdb9660b6d6444140643a6c0a",
    "changes": [
+    {
+     "v": "0.14.2",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+     ],
+     "en": [
+      "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
+     ]
+    },
     {
      "v": "0.14.1",
      "d": "30/12/2026",
@@ -5235,17 +5351,27 @@
     "StickyFingers"
    ],
    "name": "Sticky Fingers",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "icon": "stickyfingers.png",
    "tagfr": "Voleur",
    "tagen": "Rogue",
    "col": "#FFE66B",
    "fr": "Le vol à la tire devient un métier : contrats, curiosités, coffrets, et une touche pour tout.",
    "en": "Pickpocketing becomes a trade: contracts, curios, lockboxes, and a key for each.",
-   "file": "StickyFingers-1.0.0.zip",
-   "size": 3422382,
-   "sha256": "02b013934c1232b37be3ce86dcec2497b945580d4812ceb8614f945f8589b883",
+   "file": "StickyFingers-1.0.1.zip",
+   "size": 3422548,
+   "sha256": "3eac9e0912399d7557751e48618f7d7f51abfe3df05f44917722acb607fadeff",
    "changes": [
+    {
+     "v": "1.0.1",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+     ],
+     "en": [
+      "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
+     ]
+    },
     {
      "v": "1.0.0",
      "d": "30/12/2026",
@@ -5469,17 +5595,27 @@
     "FelPact"
    ],
    "name": "Fel Pact",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "icon": "felpact.png",
    "tagfr": "Démoniste",
    "tagen": "Warlock",
    "col": "#C4A0FF",
    "fr": "Le grimoire vivant du démoniste, et la pierre d'âme sur le soigneur en une touche.",
    "en": "The warlock's living grimoire, and the soulstone on your healer in one key.",
-   "file": "FelPact-1.0.0.zip",
-   "size": 2466112,
-   "sha256": "b2ec6229f489ab14e1cf1751d0fa8d098602c3c0a719d63aa25a25e843bfaa1c",
+   "file": "FelPact-1.0.1.zip",
+   "size": 2466273,
+   "sha256": "bcd52cbba2908b27d16f9e939616535db61dfdc300173aeeac73e847016b7f8e",
    "changes": [
+    {
+     "v": "1.0.1",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+     ],
+     "en": [
+      "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
+     ]
+    },
     {
      "v": "1.0.0",
      "d": "30/12/2026",
@@ -5683,17 +5819,27 @@
     "WildHeart"
    ],
    "name": "Wild Heart",
-   "version": "0.6.0",
+   "version": "0.6.1",
    "icon": "wildheart.png",
    "tagfr": "Druide · BÊTA",
    "tagen": "Druid · BETA",
    "col": "#FFB46B",
    "fr": "Besoin de retours · Innervation et Renaissance depuis l'ours, sur une touche, sans cibler.",
    "en": "Feedback wanted · Innervate and Rebirth from Bear Form, on one key, no target needed.",
-   "file": "WildHeart-0.6.0.zip",
-   "size": 563862,
-   "sha256": "e1cecef244e3eb9e70c2887f21f08fbf90251715701b11338d16250eaf1c2823",
+   "file": "WildHeart-0.6.1.zip",
+   "size": 554074,
+   "sha256": "95ca8d6ea358fe6b7e5c797cf554cf1f8411a1012bca1e037d38c78693deca73",
    "changes": [
+    {
+     "v": "0.6.1",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+     ],
+     "en": [
+      "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
+     ]
+    },
     {
      "v": "0.6.0",
      "d": "30/12/2026",
@@ -5860,17 +6006,27 @@
     "SavingGrace"
    ],
    "name": "Saving Grace",
-   "version": "0.1.1",
+   "version": "0.1.2",
    "icon": "savinggrace.png",
    "tagfr": "Paladin · BÊTA",
    "tagen": "Paladin · BETA",
    "col": "#F5C96B",
    "fr": "Nouveau · Le registre de tous ceux que tu as sauvés, tes runes, ton blason, et une touche pour protéger le soigneur.",
    "en": "New · A book of everyone you saved, your runes, your coat of arms, and one key to protect the healer.",
-   "file": "SavingGrace-0.1.1.zip",
-   "size": 1686460,
-   "sha256": "1c89cb1f9061c05c229e5d20280f5465ab1232dbe46309afaa12489bca0ae8d3",
+   "file": "SavingGrace-0.1.2.zip",
+   "size": 1686651,
+   "sha256": "28e1751768c37a8dcadbcf60352ccadcdbddef362330cace7f5aaa09cbb72571",
    "changes": [
+    {
+     "v": "0.1.2",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+     ],
+     "en": [
+      "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
+     ]
+    },
     {
      "v": "0.1.1",
      "d": "30/12/2026",
@@ -5909,17 +6065,27 @@
     "SpiritTotem"
    ],
    "name": "Spirit Totem",
-   "version": "0.1.1",
+   "version": "0.1.2",
    "icon": "spirittotem.png",
    "tagfr": "Chaman · BÊTA",
    "tagen": "Shaman · BETA",
    "col": "#45C9BD",
    "fr": "Nouveau · Vingt-quatre esprits à réveiller avec tes totems, leurs visages sur tes mâts, et une touche pour sauver, couper un sort et rappeler tes totems.",
    "en": "New · Twenty-four spirits to wake with your totems, their faces on your poles, and one key each to save, cut a spell and recall your totems.",
-   "file": "SpiritTotem-0.1.1.zip",
-   "size": 3662961,
-   "sha256": "f44e19a520c2c96092261f21e42c1b12f85b37bee14332d248ad979c71218c99",
+   "file": "SpiritTotem-0.1.2.zip",
+   "size": 3663141,
+   "sha256": "9a02e0381b0ad71d96e839ad788162590201fb9f227322e1118726fd87fb1282",
    "changes": [
+    {
+     "v": "0.1.2",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+     ],
+     "en": [
+      "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
+     ]
+    },
     {
      "v": "0.1.1",
      "d": "30/12/2026",
@@ -5962,17 +6128,27 @@
     "BattleScars"
    ],
    "name": "Battle Scars",
-   "version": "0.5.5",
+   "version": "0.5.6",
    "icon": "battlescars.png",
    "tagfr": "Guerrier · BÊTA",
    "tagen": "Warrior · BETA",
    "col": "#C69B6D",
    "fr": "Besoin de retours · Chaque arme du guerrier écrit son histoire : victoires, cicatrices, némésis, rang.",
    "en": "Feedback wanted · Every warrior weapon writes its story: victories, scars, nemesis, rank.",
-   "file": "BattleScars-0.5.5.zip",
-   "size": 1485234,
-   "sha256": "621c5aa335db888451a96afef18cf87e045b12b255a5beb89be51a52a9497f23",
+   "file": "BattleScars-0.5.6.zip",
+   "size": 1475477,
+   "sha256": "22c1907c7c77afa8476180606859f693a093dfbee3cdcb1accb01f569ca4a615",
    "changes": [
+    {
+     "v": "0.5.6",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+     ],
+     "en": [
+      "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
+     ]
+    },
     {
      "v": "0.5.5",
      "d": "29/12/2026",
