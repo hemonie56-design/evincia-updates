@@ -2385,17 +2385,29 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.34.0",
+   "version": "12.34.1",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes, dans un vrai livre (/livre).",
    "en": "A game within the game: bestiary, achievements, albums and a card game, in a real book (/book).",
-   "file": "CarnetAventure-12.34.0.zip",
-   "size": 50343972,
-   "sha256": "dbc221385e59c00318f707541dc82638026747029f4c82170fbfd8e9664cdeb9",
+   "file": "CarnetAventure-12.34.1.zip",
+   "size": 50345661,
+   "sha256": "e0211e632a605b9a55a11bd6c523b49ebd5c1a7b185c8b930f9415e292da48a4",
    "changes": [
+    {
+     "v": "12.34.1",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Expéditions du Livre : le compagnon qui rentre est de nouveau choisi pour le départ suivant, sur la bonne page. Avant, le Livre restait sur le deuxième de la liste.",
+      "FR : Expéditions du Livre : une recherche par nom à côté de « Qui envoyer ? », sans se soucier des accents. Entrée choisit le premier trouvé, Échap efface."
+     ],
+     "en": [
+      "Expeditions in the Book: the companion that just came back is selected again for the next trip, on the right page. The Book used to stay on the second one in the list.",
+      "Expeditions in the Book: a name search next to \"Who goes?\". Enter picks the first match, Escape clears it."
+     ]
+    },
     {
      "v": "12.34.0",
      "d": "29/12/2026",
