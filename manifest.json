@@ -3010,17 +3010,31 @@
     "FarmCoach"
    ],
    "name": "Golden Touch",
-   "version": "6.7.6",
+   "version": "6.7.7",
    "icon": "farmcoach.png",
    "tagfr": "ex Farm Coach",
    "tagen": "formerly Farm Coach",
    "col": "#D8C08A",
    "fr": "Quoi récolter, fabriquer et vendre, et le meilleur équipement pour ta bourse.",
    "en": "What to gather, craft and sell, and the best gear for your purse.",
-   "file": "FarmCoach-6.7.6.zip",
-   "size": 3495447,
-   "sha256": "68162abdb13e518c03af50fe5dfc6bfa737e9efb87b69ce463f746ae808eaf83",
+   "file": "FarmCoach-6.7.7.zip",
+   "size": 3496683,
+   "sha256": "0f2b8186872e8e0de533a9b36ddbbf3bc18e705d11649a151439cd64a11a0be5",
    "changes": [
+    {
+     "v": "6.7.7",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Infobulle : sur une pile, les prix sont ceux de la pile entière, comme « Prix de vente » du jeu, avec l'unité écrite en dessous. Avant, c'était le prix d'un seul objet, sans que ce soit dit.",
+      "FR : Un objet à peine mieux payé à l'HV n'est plus annoncé « plus rentable à l'HV » : la règle du panneau du marchand vaut maintenant dans les infobulles et pour les objets de quête. Ces derniers ne sont jamais cochés d'avance.",
+      "FR : Marchand : la quantité d'une page de livre s'affiche avant le titre, elle n'est plus coupée."
+     ],
+     "en": [
+      "Tooltip: on a stack, prices are for the whole stack, like the game's \"Sell Price\", with the price of each written below. Before, it was the price of a single item, without saying so.",
+      "An item barely better paid at the AH is no longer called \"worth more on the AH\": the vendor panel's rule now applies to tooltips and quest items too. Quest items are never ticked for you.",
+      "Vendor: the quantity of a book page shows before the title, it is no longer cut off."
+     ]
+    },
     {
      "v": "6.7.6",
      "d": "30/12/2026",
