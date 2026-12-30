@@ -8,17 +8,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.52",
+   "version": "0.99.53",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.52.zip",
-   "size": 11453948,
-   "sha256": "991953474f866b46ede027284c348bd2345d25e8a8c4fec9c360a1a61ddcfc6d",
+   "file": "EvinciaUI-0.99.53.zip",
+   "size": 11454761,
+   "sha256": "08733c6b65b0af26804b9e8c6ba3b13eb6e5ab92df8889d1fbb915f3b7ac3ce3",
    "changes": [
+    {
+     "v": "0.99.53",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Conseiller d'équipement : une pièce simple (blanche ou grise) que tu portes ne passe plus pour un « emplacement vide »."
+     ],
+     "en": [
+      "Gear advisor: a plain (white or grey) piece you wear no longer counts as an \"empty slot\"."
+     ]
+    },
     {
      "v": "0.99.52",
      "d": "30/12/2026",
@@ -2866,17 +2876,33 @@
     "FarmCoach"
    ],
    "name": "Golden Touch",
-   "version": "6.6.2",
+   "version": "6.7.0",
    "icon": "farmcoach.png",
    "tagfr": "ex Farm Coach",
    "tagen": "formerly Farm Coach",
    "col": "#D8C08A",
    "fr": "Quoi récolter, fabriquer et vendre, et le meilleur équipement pour ta bourse.",
    "en": "What to gather, craft and sell, and the best gear for your purse.",
-   "file": "FarmCoach-6.6.2.zip",
-   "size": 3489069,
-   "sha256": "72b97705a9ec5861fc25c38477ae0c0fb3366f643d2c15029bf24d9e74b82ed4",
+   "file": "FarmCoach-6.7.0.zip",
+   "size": 3492071,
+   "sha256": "30d686dc4d59f8e5a102c01c9c3246482ad9084d860f3de87253d7b4a127ba33",
    "changes": [
+    {
+     "v": "6.7.0",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Équiper : une pièce simple (blanche ou grise) que tu portes ne passe plus pour un « emplacement vide ». Son armure et ses dégâts sont lus sur sa fiche quand le jeu ne les donne pas.",
+      "FR : Équiper : le budget est maintenant ce que tu acceptes de dépenser en tout, affiché en pièces. La liste le remplit avec les achats les plus utiles ; le reste est en gris en bas. Le bas du panneau dit ce qu'il te restera.",
+      "FR : Équiper : « bien mieux » quand le gain dépasse 100 %, et « choix 1/6 » pour les autres choix (clic droit).",
+      "FR : /fc sante montre ce que l'addon lit de ta tenue."
+     ],
+     "en": [
+      "Gear up: a plain (white or grey) piece you wear no longer counts as an \"empty slot\". Its armour and damage are read from its tooltip when the game does not give them.",
+      "Gear up: the budget is now what you are willing to spend in total, shown in coins. The list fills it with the most useful purchases; the rest is greyed at the bottom. The foot of the panel says what you will have left.",
+      "Gear up: \"much better\" when the gain is over 100%, and \"choice 1/6\" for the other choices (right-click).",
+      "/fc health shows what the addon reads of your gear."
+     ]
+    },
     {
      "v": "6.6.2",
      "d": "30/12/2026",
