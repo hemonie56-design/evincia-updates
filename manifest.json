@@ -1799,17 +1799,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.41.2",
+   "version": "2.41.3",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.41.2.zip",
-   "size": 5498424,
-   "sha256": "6ea41cba5d1831e2431c740e97613fa6e56815401e63aa408fc3774a0375380d",
+   "file": "DuoQuest-2.41.3.zip",
+   "size": 5502568,
+   "sha256": "15ccde6458f804075c6e8018f2cdafd53535339d968cb2d84fabbff69ccf6462",
    "changes": [
+    {
+     "v": "2.41.3",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : l'addon est maintenant entièrement en allemand et en espagnol (il restait des textes en anglais)."
+     ],
+     "en": [
+      "the addon is now fully in German and Spanish (some texts were still in English)."
+     ]
+    },
     {
      "v": "2.41.2",
      "d": "30/12/2026",
@@ -2762,17 +2772,27 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "6.4.4",
+   "version": "6.4.5",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-6.4.4.zip",
-   "size": 3464512,
-   "sha256": "69d304701e448b508768e831a3a7254a5036778acf851ef447b6ba84517e93d8",
+   "file": "FarmCoach-6.4.5.zip",
+   "size": 3481988,
+   "sha256": "2950f7c55773fd887104312c60803bd419551208b8eac727ce45d47f184678c4",
    "changes": [
+    {
+     "v": "6.4.5",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : l'addon est maintenant entièrement en allemand et en espagnol (il restait des textes en anglais)."
+     ],
+     "en": [
+      "the addon is now fully in German and Spanish (some texts were still in English)."
+     ]
+    },
     {
      "v": "6.4.4",
      "d": "30/12/2026",
@@ -4526,17 +4546,27 @@
     "TankRadar"
    ],
    "name": "Tank Radar",
-   "version": "1.15.0",
+   "version": "1.15.1",
    "icon": "tankradar.png",
    "tagfr": "Tank",
    "tagen": "Tank",
    "col": "#8FB8FF",
    "fr": "La menace sur chaque monstre, d'un coup d'œil.",
    "en": "Threat on every mob, at a glance.",
-   "file": "TankRadar-1.15.0.zip",
-   "size": 450942,
-   "sha256": "a366219f2919debee1df12d1e9efa8f09ca97fccbcdcf6812c38bb4caeca2452",
+   "file": "TankRadar-1.15.1.zip",
+   "size": 452017,
+   "sha256": "8b422aab8d9066aae00d465be24cc241af571b7588504259b372b90f90c424ca",
    "changes": [
+    {
+     "v": "1.15.1",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : l'addon est maintenant entièrement en allemand et en espagnol (il restait des textes en anglais)."
+     ],
+     "en": [
+      "the addon is now fully in German and Spanish (some texts were still in English)."
+     ]
+    },
     {
      "v": "1.15.0",
      "d": "30/12/2026",
@@ -4699,17 +4729,27 @@
     "ManaBreak"
    ],
    "name": "Mana Break",
-   "version": "1.10.6",
+   "version": "1.10.7",
    "icon": "manabreak.png",
    "tagfr": "Soigneur",
    "tagen": "Healer",
    "col": "#8FE0B0",
    "fr": "Un bouton : prévient le groupe et boit ta meilleure eau.",
    "en": "One button: tells the group and drinks your best water.",
-   "file": "ManaBreak-1.10.6.zip",
-   "size": 364251,
-   "sha256": "61305b6492fc29a121d26e8ffb83305d2b24472179901f9f1c7ef9bf6ad64901",
+   "file": "ManaBreak-1.10.7.zip",
+   "size": 365037,
+   "sha256": "188ee1070360a59d9a376238ff672c81fa649a459cc945a0979a4c8bc174c465",
    "changes": [
+    {
+     "v": "1.10.7",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : l'addon est maintenant entièrement en allemand et en espagnol (il restait des textes en anglais)."
+     ],
+     "en": [
+      "the addon is now fully in German and Spanish (some texts were still in English)."
+     ]
+    },
     {
      "v": "1.10.6",
      "d": "29/12/2026",
@@ -4830,17 +4870,29 @@
     "BeastMode"
    ],
    "name": "Beast Mode",
-   "version": "0.14.0",
+   "version": "0.14.1",
    "icon": "beastmode.png",
    "tagfr": "Chasseur",
    "tagen": "Hunter",
    "col": "#B8E07A",
    "fr": "Familier, munitions, bêtes à dompter, macros prêtes.",
    "en": "Pet, ammo, tameable beasts, ready-made macros.",
-   "file": "BeastMode-0.14.0.zip",
-   "size": 3208267,
-   "sha256": "6a3ffbc23971d2e92d858fb8d2c5261ec6c902c9fde0a1447da4081fbfb162c3",
+   "file": "BeastMode-0.14.1.zip",
+   "size": 3208879,
+   "sha256": "1c70a4bd8006918e82045e816ab5e799035b5b88fbd01fed90d5860082fd1ae6",
    "changes": [
+    {
+     "v": "0.14.1",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : l'addon est maintenant entièrement en allemand et en espagnol (il restait des textes en anglais).",
+      "FR : le carnet dit « rare » quand la bête que tu regardes est une bête rare notée par les guides."
+     ],
+     "en": [
+      "the addon is now fully in German and Spanish (some texts were still in English).",
+      "the book says \"rare\" when the beast you look at is a rare one listed by the guides."
+     ]
+    },
     {
      "v": "0.14.0",
      "d": "30/12/2026",
