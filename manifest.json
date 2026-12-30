@@ -8,17 +8,33 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.58",
+   "version": "0.99.59",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.58.zip",
-   "size": 11469103,
-   "sha256": "90dbc14f227f9dd79b39bdd98c2633a8ea7cc4e8d2ff10017dfc12486eefdd90",
+   "file": "EvinciaUI-0.99.59.zip",
+   "size": 11471670,
+   "sha256": "a5caed1d9ac7525b4486b14553cac36ed748afb3b93e47981accb05da3abc2ee",
    "changes": [
+    {
+     "v": "0.99.59",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Barre de priorité, toutes les classes : elle ne change plus d'avis sans arrêt. Le sort proposé reste affiché tant qu'il est bon à lancer ; seuls ton lancer, un déclenchement ou un sort plus important le remplacent. Un pas de côté ou un mana au ras ne la font plus clignoter.",
+      "FR : Barre de priorité : un sort en recharge n'est plus proposé trop tôt. Les recharges sont mesurées en jouant, talents compris, et retenues.",
+      "FR : Barre de priorité : la suite ne répète plus le même sort (Jugement, Jugement, Jugement…).",
+      "FR : Paladin : la barre redemande ton sceau quand il tombe, en combat aussi."
+     ],
+     "en": [
+      "Priority bar, all classes: it no longer keeps changing its mind. The suggested spell stays as long as it is good to cast; only your cast, a proc or a more important spell replaces it. A side step or mana right at the limit no longer make it flicker.",
+      "Priority bar: a spell on cooldown is no longer suggested too early. Cooldowns are measured as you play, talents included, and remembered.",
+      "Priority bar: the queue no longer repeats the same spell (Judgement, Judgement, Judgement…).",
+      "Paladin: the bar asks for your seal again when it drops, in combat too."
+     ]
+    },
     {
      "v": "0.99.58",
      "d": "30/12/2026",
