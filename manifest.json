@@ -8,17 +8,31 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.57",
+   "version": "0.99.58",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.57.zip",
-   "size": 11463065,
-   "sha256": "82c0eb9d2c98a6d31823280ad91681689da4648438c93723f055092aa1e6a747",
+   "file": "EvinciaUI-0.99.58.zip",
+   "size": 11469103,
+   "sha256": "90dbc14f227f9dd79b39bdd98c2633a8ea7cc4e8d2ff10017dfc12486eefdd90",
    "changes": [
+    {
+     "v": "0.99.58",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Dissiper d'un clic : une petite rangée de carrés, un par membre du groupe. Un carré s'allume quand son joueur a une malédiction, un poison, une maladie ou une magie que tu sais enlever ; un clic dessus lance le bon sort, sans changer de cible, en combat aussi. La lettre dit quel bouton de souris. Place, taille et affichage se règlent (Options > Groupe et soins).",
+      "FR : Deux raccourcis clavier pour dissiper la personne sous la souris (Échap > Raccourcis > AddOns).",
+      "FR : Cartes du groupe : le clic molette dissipe dans toutes les présentations, Maj + clic molette lance ton second sort."
+     ],
+     "en": [
+      "One-click dispel: a small row of squares, one per party member. A square lights up when its player has a curse, poison, disease or magic you can remove; one click casts the right spell without changing target, in combat too. The letter tells you which mouse button. Place, size and display can be set (Options > Party and healing).",
+      "Two key bindings to dispel the person under the mouse (Esc > Key Bindings > AddOns).",
+      "Party cards: middle click dispels in every presentation, Shift + middle click casts your second spell."
+     ]
+    },
     {
      "v": "0.99.57",
      "d": "30/12/2026",
