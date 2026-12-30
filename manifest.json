@@ -8,17 +8,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.49",
+   "version": "0.99.50",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.49.zip",
-   "size": 11369077,
-   "sha256": "cc3985138f7fbd3d50889a43c2842492306883796225e130d0c932f408f5b5bb",
+   "file": "EvinciaUI-0.99.50.zip",
+   "size": 11369229,
+   "sha256": "c7dace063aae663ec7c6a3b94553253a6883bfffa52d4b7536fc56fae1240425",
    "changes": [
+    {
+     "v": "0.99.50",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Éditeur d'interface : les minuteurs et la barre de tir de Beast Mode se déplacent aussi. Le bandeau de Beast Mode ne bouge plus en combat."
+     ],
+     "en": [
+      "Interface editor: Beast Mode's timers and shot bar can be moved too. Beast Mode's banner no longer moves in combat."
+     ]
+    },
     {
      "v": "0.99.49",
      "d": "30/12/2026",
@@ -4810,17 +4820,37 @@
     "BeastMode"
    ],
    "name": "Beast Mode",
-   "version": "0.12.0",
+   "version": "0.13.0",
    "icon": "beastmode.png",
    "tagfr": "Chasseur",
    "tagen": "Hunter",
    "col": "#B8E07A",
    "fr": "Familier, munitions, bêtes à dompter, macros prêtes.",
    "en": "Pet, ammo, tameable beasts, ready-made macros.",
-   "file": "BeastMode-0.12.0.zip",
-   "size": 3101783,
-   "sha256": "d12b91bc103b050a5827f553d78384b95dfd8a56663152807bfe93386286b6ad",
+   "file": "BeastMode-0.13.0.zip",
+   "size": 3127888,
+   "sha256": "11ff6dc1f6a32a9e604893df96fccbc04b3178873e41eacc9394e62c0b4aa88a",
    "changes": [
+    {
+     "v": "0.13.0",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Minuteurs : tes piqûres sur chaque cible, tes pièges (posés, puis déclenchés) et tes faucons. Une ligne n'apparaît que quand elle sert. Shift + glisser pour les déplacer, /bm minuteurs pour un aperçu.",
+      "FR : Nouvelle page « Guide » dans le livre : les 100 rangs de techniques, les bêtes qui les connaissent, leur zone et leur niveau. Un clic pose une flèche.",
+      "FR : Page Dressage : le meilleur rang que ton familier peut apprendre maintenant, et la bête la plus simple à aller chercher.",
+      "FR : Survole une bête : l'infobulle dit ce que tu apprendrais en la domptant.",
+      "FR : Familles à jour pour WoW Forever : le renard, les oiseaux de proie et les nouvelles techniques de chaque famille.",
+      "FR : Les bêtes élites ne sont plus notées « pas domptables »."
+     ],
+     "en": [
+      "Timers: your stings on each target, your traps (set, then sprung) and your hawks. A line only shows when it is useful. Shift + drag to move them, /bm timers for a preview.",
+      "New \"Guide\" page in the book: the 100 ability ranks, the beasts that know them, their zone and level. One click sets an arrow.",
+      "Training page: the best rank your pet can learn right now, and the easiest beast to go and get.",
+      "Hover a beast: the tooltip tells what you would learn by taming it.",
+      "Families updated for WoW Forever: the fox, birds of prey and each family's new abilities.",
+      "Elite beasts are no longer marked \"not tameable\"."
+     ]
+    },
     {
      "v": "0.12.0",
      "d": "30/12/2026",
