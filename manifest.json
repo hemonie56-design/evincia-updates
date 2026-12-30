@@ -2970,17 +2970,27 @@
     "FarmCoach"
    ],
    "name": "Golden Touch",
-   "version": "6.7.4",
+   "version": "6.7.5",
    "icon": "farmcoach.png",
    "tagfr": "ex Farm Coach",
    "tagen": "formerly Farm Coach",
    "col": "#D8C08A",
    "fr": "Quoi récolter, fabriquer et vendre, et le meilleur équipement pour ta bourse.",
    "en": "What to gather, craft and sell, and the best gear for your purse.",
-   "file": "FarmCoach-6.7.4.zip",
-   "size": 3495222,
-   "sha256": "f20611d72cf3af9ff9f424c14a975f66fca01e22a5a349bfb800bac6d99f57ed",
+   "file": "FarmCoach-6.7.5.zip",
+   "size": 3495361,
+   "sha256": "170cc279282733dc63829504ea7469a091acfca89af82400e1f445db04a1a98e",
    "changes": [
+    {
+     "v": "6.7.5",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Vendre : la liste suit vraiment tes ventes, même pendant le scan des sacs. Un ordre de mise à jour se perdait en route : l'objet vendu et la quantité choisie pouvaient rester à l'ancien état."
+     ],
+     "en": [
+      "Sell: the list now really follows your sales, even during the bag scan. A refresh order got lost on the way: the sold item and the chosen quantity could stay in their old state."
+     ]
+    },
     {
      "v": "6.7.4",
      "d": "30/12/2026",
