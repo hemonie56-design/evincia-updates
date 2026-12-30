@@ -4758,17 +4758,33 @@
     "BeastMode"
    ],
    "name": "Beast Mode",
-   "version": "0.10.3",
+   "version": "0.11.0",
    "icon": "beastmode.png",
    "tagfr": "Chasseur",
    "tagen": "Hunter",
    "col": "#B8E07A",
    "fr": "Familier, munitions, bêtes à dompter, macros prêtes.",
    "en": "Pet, ammo, tameable beasts, ready-made macros.",
-   "file": "BeastMode-0.10.3.zip",
-   "size": 3093323,
-   "sha256": "e99824d5f9c07c87bc49c9a5a22ff230e7c8291279fd47573c17a477f7263f45",
+   "file": "BeastMode-0.11.0.zip",
+   "size": 3095271,
+   "sha256": "4200bec976122c956c128c4d421b91af511078733101db7c39a14e93add821b7",
    "changes": [
+    {
+     "v": "0.11.0",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Les boutons d'ordre du familier (Attaquer, Suivre, Passif…) au-dessus de la barre du chasseur peuvent être retirés : /bm options, « Ordres du familier au-dessus de la barre ».",
+      "FR : Barre du chasseur : les textes ne se chevauchent plus et les munitions restent toujours lisibles. La barre prend la hauteur de son texte.",
+      "FR : Barre redimensionnable : passe la souris dans son coin en bas à droite. Glisser change la largeur, la molette change la taille.",
+      "FR : Le panneau d'options dans les options du jeu défile : les réglages du bas étaient hors d'atteinte."
+     ],
+     "en": [
+      "The pet order buttons (Attack, Follow, Passive…) above the hunter bar can now be removed: /bm options, \"Pet orders above the bar\".",
+      "Hunter bar: texts no longer overlap and the ammo count is always readable. The bar fits the height of its text.",
+      "Resizable bar: hover its bottom right corner. Drag to change the width, use the mouse wheel to change the size.",
+      "The panel in the game's options now scrolls: the settings at the bottom were out of reach."
+     ]
+    },
     {
      "v": "0.10.3",
      "d": "29/12/2026",
