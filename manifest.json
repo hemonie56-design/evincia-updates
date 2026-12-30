@@ -16,8 +16,8 @@
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
    "file": "EvinciaUI-0.99.51.zip",
-   "size": 11402404,
-   "sha256": "5576c70035d3d4da24b655db68bfdfff271764441c086270934d67c9ad10644f",
+   "size": 11439585,
+   "sha256": "9d8c6c44913f2e2bd581fc507454affbc0a521fe17c51237b5f41cd194b2a724",
    "changes": [
     {
      "v": "0.99.51",
@@ -1344,17 +1344,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia",
-   "version": "2.15.4",
+   "version": "2.15.5",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La bibliothèque : tous tes addons en livres et des idées pour ta soirée. Déjà incluse dans Evincia UI.",
    "en": "The library: all your addons as books, and ideas for your evening. Already included in Evincia UI.",
-   "file": "Evincia-2.15.4.zip",
-   "size": 5275221,
-   "sha256": "c53acd6d3ca44b9303e6e7bf739b15f4ce6fae6bbe455d5889b4305ef5ef38ff",
+   "file": "Evincia-2.15.5.zip",
+   "size": 5312402,
+   "sha256": "e8c70630b14df06d81540d4b41ea857d71a03c64973bb88470e4096420dd3978",
    "changes": [
+    {
+     "v": "2.15.5",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Spirit Totem, le compagnon du chaman, rejoint la bibliothèque."
+     ],
+     "en": [
+      "Spirit Totem, the shaman's companion, joins the library."
+     ]
+    },
     {
      "v": "2.15.4",
      "d": "30/12/2026",
@@ -5805,6 +5815,47 @@
       "Your coat of arms: six figures earned by your deeds, in bronze, silver then gold, a motto, laurels, a crown. Two colours to choose. A small one shows on your character sheet.",
       "Three keys, no target needed: protect the healer, Lay on Hands, Set free. The one under your mouse always comes first. The button flares up when their health is low.",
       "French, English, German, Spanish."
+     ]
+    }
+   ]
+  },
+  {
+   "folder": "SpiritTotem",
+   "folders": [
+    "SpiritTotem"
+   ],
+   "name": "Spirit Totem",
+   "version": "0.1.0",
+   "icon": "spirittotem.png",
+   "tagfr": "Chaman · BÊTA",
+   "tagen": "Shaman · BETA",
+   "col": "#45C9BD",
+   "fr": "Nouveau · Vingt-quatre esprits à réveiller avec tes totems, leurs visages sur tes mâts, et une touche pour sauver, couper un sort et rappeler tes totems.",
+   "en": "New · Twenty-four spirits to wake with your totems, their faces on your poles, and one key each to save, cut a spell and recall your totems.",
+   "file": "SpiritTotem-0.1.0.zip",
+   "size": 2150844,
+   "sha256": "245e3022700f6eb58597c6204c8b8347307299fb968a624a39ddbeb076062ee3",
+   "changes": [
+    {
+     "v": "0.1.0",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Première version, réservée aux chamans. Le livre s'ouvre avec /totem.",
+      "FR : Vingt-quatre esprits dorment en Azeroth, six par élément. Plante un totem du bon élément là où l'un d'eux dort, et il s'éveille. Le livre donne la région, le niveau et une énigme ; « Dis-moi où » donne le nom exact du lieu.",
+      "FR : Quatre mâts à sculpter : chaque esprit éveillé y pose son visage. Un petit message te prévient, une seule fois, quand quelque chose dort là où tu passes.",
+      "FR : L'esprit-guide : choisis-en un, il s'affiche sur ta fiche de personnage et apparaît quand tu te relèves par Réincarnation.",
+      "FR : Trois touches, sans cible à prendre : sauver (Rapidité de la nature et ton plus gros soin), couper un sort au rang 1 d'Horion de terre, rappeler tes totems. Celui que tu survoles passe toujours en premier.",
+      "FR : Totems oubliés : si tu pars en les laissant loin derrière, un bouton propose de les rappeler et de reprendre une part de leur mana.",
+      "FR : Français, anglais, allemand, espagnol."
+     ],
+     "en": [
+      "First version, for shamans only. Open the book with /totem.",
+      "Twenty-four spirits sleep across Azeroth, six per element. Plant a totem of the right element where one sleeps, and it awakens. The book gives the region, the level and a riddle; \"Tell me where\" gives the exact place name.",
+      "Four poles to carve: each awakened spirit adds its face. A small message tells you, only once, when something sleeps where you are passing.",
+      "The spirit guide: choose one, it shows on your character sheet and appears when you rise through Reincarnation.",
+      "Three keys, no target needed: save (Nature's Swiftness and your biggest heal), cut a spell with rank 1 Earth Shock, recall your totems. The one under your mouse always comes first.",
+      "Forgotten totems: if you leave them far behind, a button offers to recall them and get part of their mana back.",
+      "English, French, German, Spanish."
      ]
     }
    ]
