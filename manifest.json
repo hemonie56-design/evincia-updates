@@ -2385,17 +2385,27 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.34.1",
+   "version": "12.34.2",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes, dans un vrai livre (/livre).",
    "en": "A game within the game: bestiary, achievements, albums and a card game, in a real book (/book).",
-   "file": "CarnetAventure-12.34.1.zip",
-   "size": 50345661,
-   "sha256": "e0211e632a605b9a55a11bd6c523b49ebd5c1a7b185c8b930f9415e292da48a4",
+   "file": "CarnetAventure-12.34.2.zip",
+   "size": 50345846,
+   "sha256": "13670a35d51e1a531587b993f195c19423551f045110f9e3d9a4e130661a1375",
    "changes": [
+    {
+     "v": "12.34.2",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Hauts faits de métier : ton niveau est de nouveau lu dans le jeu sur WoW Forever."
+     ],
+     "en": [
+      "Profession achievements: your skill level is read from the game again on WoW Forever."
+     ]
+    },
     {
      "v": "12.34.1",
      "d": "30/12/2026",
@@ -5173,17 +5183,27 @@
     "FelPact"
    ],
    "name": "Fel Pact",
-   "version": "0.3.6",
+   "version": "0.3.7",
    "icon": "felpact.png",
    "tagfr": "Démoniste · BÊTA",
    "tagen": "Warlock · BETA",
    "col": "#C4A0FF",
    "fr": "Besoin de retours · Le grimoire vivant du démoniste : démons, âmes et pactes.",
    "en": "Feedback wanted · The warlock's living grimoire: demons, souls and pacts.",
-   "file": "FelPact-0.3.6.zip",
-   "size": 2261138,
-   "sha256": "42de31c4d1ff3fb6abb543f8c18c777fdc328b431f4b63b22cb9d7df18906dfd",
+   "file": "FelPact-0.3.7.zip",
+   "size": 2261294,
+   "sha256": "52d249cb2a74ee1ab871142120a2f398de0747ed578807e27e5f4d7475b96c37",
    "changes": [
+    {
+     "v": "0.3.7",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Le compte des fragments d'âme fonctionne sur WoW Forever (il restait à zéro)."
+     ],
+     "en": [
+      "The soul shard count works on WoW Forever (it stayed at zero)."
+     ]
+    },
     {
      "v": "0.3.6",
      "d": "29/12/2026",
