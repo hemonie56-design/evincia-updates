@@ -4758,17 +4758,37 @@
     "BeastMode"
    ],
    "name": "Beast Mode",
-   "version": "0.11.0",
+   "version": "0.12.0",
    "icon": "beastmode.png",
    "tagfr": "Chasseur",
    "tagen": "Hunter",
    "col": "#B8E07A",
    "fr": "Familier, munitions, bêtes à dompter, macros prêtes.",
    "en": "Pet, ammo, tameable beasts, ready-made macros.",
-   "file": "BeastMode-0.11.0.zip",
-   "size": 3095271,
-   "sha256": "4200bec976122c956c128c4d421b91af511078733101db7c39a14e93add821b7",
+   "file": "BeastMode-0.12.0.zip",
+   "size": 3101783,
+   "sha256": "d12b91bc103b050a5827f553d78384b95dfd8a56663152807bfe93386286b6ad",
    "changes": [
+    {
+     "v": "0.12.0",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Grande révision pour WoW Forever. Le jeu a retiré beaucoup de fonctions de Classic : l'humeur était estimée, les boutons Nourrir, Appeler et Ranimer ne connaissaient plus le nom des sorts, la portée, les achats chez le marchand, le dressage, l'écurie et les infobulles des bêtes ne répondaient plus. Tout parle maintenant au jeu directement.",
+      "FR : Un seul bouton pour le familier, même en combat : il le nourrit, le soigne en combat, l'appelle ou le ranime. Clic droit : le soigner. Deux touches à régler dans Échap > Options > Raccourcis > AddOns.",
+      "FR : L'humeur exacte, qui descend petit à petit, avec le temps qu'il lui reste à être heureux.",
+      "FR : Le bon repas : celui qui le nourrit vraiment à son niveau, et parmi eux le moins cher. L'infobulle prévient quand il est trop faible, ou quand le familier est presque repu.",
+      "FR : Barre du Tir automatique calée sur le minuteur du jeu, et vraie détection du contact, de la zone morte et de la portée.",
+      "FR : La vie du familier, en une ligne fine sous le bouton. Nouvelle macro : Grondement automatique, activé ou coupé d'un clic."
+     ],
+     "en": [
+      "Big overhaul for WoW Forever. The game removed many Classic functions: happiness was only estimated, the Feed, Call and Revive buttons no longer knew the spell names, and range, vendor shopping, training, stable and beast tooltips had stopped answering. Everything now talks to the game directly.",
+      "One button for your pet, even in combat: it feeds it, mends it in combat, calls it or revives it. Right-click: mend. Two keys to set in Esc > Options > Key Bindings > AddOns.",
+      "The exact happiness, slowly going down, with how long it will stay happy.",
+      "The right meal: one that really feeds it at its level, and the cheapest of those. The tooltip warns when it is too weak, or when the pet is almost full.",
+      "Auto Shot bar synced to the game's own timer, with real melee, dead zone and range detection.",
+      "Your pet's health, as a thin line under the button. New macro: automatic Growl, on or off in one click."
+     ]
+    },
     {
      "v": "0.11.0",
      "d": "30/12/2026",
