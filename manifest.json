@@ -2792,17 +2792,29 @@
     "FarmCoach"
    ],
    "name": "Farm Coach",
-   "version": "6.5.0",
+   "version": "6.5.1",
    "icon": "farmcoach.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
    "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-6.5.0.zip",
-   "size": 3487849,
-   "sha256": "8890e20241be9521b6c10500ff22d6448e77a3a4962cf5ecdc5a4b0d7a40704e",
+   "file": "FarmCoach-6.5.1.zip",
+   "size": 3488953,
+   "sha256": "1ca58431380938d358076f03f0037cd9c050ab5c9cf5b46be2c8e1e2e8a9f2e2",
    "changes": [
+    {
+     "v": "6.5.1",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Onglet Équiper : trois boutons pour choisir la spé. Tu peux jouer Ombre et chercher une tenue de soin. L'étoile montre celle que tu joues.",
+      "FR : Il compare avec ta meilleure pièce pour cette spé : portée, dans tes sacs ou à la banque (ouvre ta banque une fois)."
+     ],
+     "en": [
+      "Gear up tab: three buttons to choose the spec. You can play Shadow and look for a healing set. The star marks the one you play.",
+      "It compares with your best piece for that spec: worn, in your bags or in the bank (open your bank once)."
+     ]
+    },
     {
      "v": "6.5.0",
      "d": "30/12/2026",
