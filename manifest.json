@@ -16,8 +16,8 @@
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
    "file": "EvinciaUI-0.99.51.zip",
-   "size": 11403407,
-   "sha256": "c1c224207f96a2480c8ad7750c05f3c5e4dbfa0ae5ead802615dffad92802982",
+   "size": 11402404,
+   "sha256": "5576c70035d3d4da24b655db68bfdfff271764441c086270934d67c9ad10644f",
    "changes": [
     {
      "v": "0.99.51",
@@ -1344,17 +1344,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia",
-   "version": "2.15.3",
+   "version": "2.15.4",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La bibliothèque : tous tes addons en livres et des idées pour ta soirée. Déjà incluse dans Evincia UI.",
    "en": "The library: all your addons as books, and ideas for your evening. Already included in Evincia UI.",
-   "file": "Evincia-2.15.3.zip",
-   "size": 5276224,
-   "sha256": "d78b91db396b14da0452b76129fbcfaf90c3237dc3c8d8011d1c4159d85de844",
+   "file": "Evincia-2.15.4.zip",
+   "size": 5275221,
+   "sha256": "c53acd6d3ca44b9303e6e7bf739b15f4ce6fae6bbe455d5889b4305ef5ef38ff",
    "changes": [
+    {
+     "v": "2.15.4",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Farm Coach devient Golden Touch : son livre a son nouveau dos sur l'étagère."
+     ],
+     "en": [
+      "Farm Coach becomes Golden Touch: its book has a new spine on the shelf."
+     ]
+    },
     {
      "v": "2.15.3",
      "d": "30/12/2026",
@@ -2791,18 +2801,30 @@
    "folders": [
     "FarmCoach"
    ],
-   "name": "Farm Coach",
-   "version": "6.5.2",
+   "name": "Golden Touch",
+   "version": "6.6.0",
    "icon": "farmcoach.png",
-   "tagfr": "",
-   "tagen": "",
+   "tagfr": "ex Farm Coach",
+   "tagen": "formerly Farm Coach",
    "col": "#D8C08A",
-   "fr": "Or, objets et XP à l'heure, tes meilleurs coins, quoi vendre.",
-   "en": "Gold, items and XP per hour, your best spots, what to sell.",
-   "file": "FarmCoach-6.5.2.zip",
-   "size": 3488878,
-   "sha256": "20d33754ea0478f28cc31b48d292a816ed0b0c289fdc9e069a5ce20c12854366",
+   "fr": "Quoi récolter, fabriquer et vendre, et le meilleur équipement pour ta bourse.",
+   "en": "What to gather, craft and sell, and the best gear for your purse.",
+   "file": "FarmCoach-6.6.0.zip",
+   "size": 3486784,
+   "sha256": "2c4f04d606906a100e8fefa0b0cc222b6dc091d34123b9c1d1c27c686b52f3da",
    "changes": [
+    {
+     "v": "6.6.0",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Farm Coach s'appelle maintenant Golden Touch. Rien n'est perdu : réglages, historique et /fc sont les mêmes.",
+      "FR : Hôtel des ventes : les sept onglets ont plus de place."
+     ],
+     "en": [
+      "Farm Coach is now called Golden Touch. Nothing is lost: settings, history and /fc stay the same.",
+      "Auction house: the seven tabs have more room."
+     ]
+    },
     {
      "v": "6.5.2",
      "d": "30/12/2026",
