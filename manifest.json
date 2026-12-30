@@ -2886,17 +2886,33 @@
     "FarmCoach"
    ],
    "name": "Golden Touch",
-   "version": "6.7.1",
+   "version": "6.7.2",
    "icon": "farmcoach.png",
    "tagfr": "ex Farm Coach",
    "tagen": "formerly Farm Coach",
    "col": "#D8C08A",
    "fr": "Quoi récolter, fabriquer et vendre, et le meilleur équipement pour ta bourse.",
    "en": "What to gather, craft and sell, and the best gear for your purse.",
-   "file": "FarmCoach-6.7.1.zip",
-   "size": 3492900,
-   "sha256": "c143ed3be0a300321ac7b1610a379d64fb431951c09ceb9b8eddb564945820c6",
+   "file": "FarmCoach-6.7.2.zip",
+   "size": 3494089,
+   "sha256": "afab25eed248f67defe956979f8d279831143b7191d287ee91ba9fc02ca38d9e",
    "changes": [
+    {
+     "v": "6.7.2",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Équiper : les pourcentages sont justes. Juste après la connexion, le jeu donne tes pièces sans leur nom ni leurs caractéristiques : elles comptaient pour rien. J'attends maintenant que ta tenue soit chargée, et je refais le calcul dès qu'elle change.",
+      "FR : Équiper : le % est le même que dans l'infobulle d'Evincia UI : face à la pièce que tu portes. L'infobulle ne le répète plus deux fois.",
+      "FR : Équiper : une pièce que le jeu n'arrive pas à décrire affiche « ? » au lieu d'un faux pourcentage.",
+      "FR : Équiper : si tu manies deux armes et que ta main gauche est vide, une arme y est proposée."
+     ],
+     "en": [
+      "Gear up: the percentages are right. Just after login, the game gives your pieces without their name or stats: they counted for nothing. I now wait until your gear is loaded, and work it out again as soon as it changes.",
+      "Gear up: the % is the same as in Evincia UI's tooltip: against the piece you wear. The tooltip no longer says it twice.",
+      "Gear up: a piece the game cannot describe shows \"?\" instead of a false percentage.",
+      "Gear up: if you dual wield and your off hand is empty, a weapon is suggested for it."
+     ]
+    },
     {
      "v": "6.7.1",
      "d": "30/12/2026",
