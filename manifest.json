@@ -3198,17 +3198,31 @@
     "FarmCoach"
    ],
    "name": "Golden Touch",
-   "version": "6.7.9",
+   "version": "6.8.0",
    "icon": "farmcoach.png",
    "tagfr": "ex Farm Coach",
    "tagen": "formerly Farm Coach",
    "col": "#D8C08A",
    "fr": "Quoi récolter, fabriquer et vendre, et le meilleur équipement pour ta bourse.",
    "en": "What to gather, craft and sell, and the best gear for your purse.",
-   "file": "FarmCoach-6.7.9.zip",
-   "size": 3500088,
-   "sha256": "6d470535eb344756137a6056e20385cda0be3ed1507b65a80a2998c4f4a05bc3",
+   "file": "FarmCoach-6.8.0.zip",
+   "size": 3502198,
+   "sha256": "5d96fe4f8bf48f2f2cc8a2de1a6c41d583f4bc00f28a9b7f44c96bf63a69aaec",
    "changes": [
+    {
+     "v": "6.8.0",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : Onglet « Équiper » : la comparaison va enfin au bout. En lisant des milliers d'objets, le jeu oubliait par moments le nom de tes propres pièces ; l'addon croyait que ta tenue avait changé et repartait de zéro, encore et encore.",
+      "FR : Onglet « Équiper » : les meilleures pièces s'affichent dès qu'elles sont trouvées, le pourcentage ne recule plus, et rouvrir l'onglet ou ranger tes sacs ne relance plus le calcul.",
+      "FR : Onglet « Vendre » : tes outils de métier (couteau à dépecer, canne à pêche, pioche…) ne sont plus proposés. Un deuxième exemplaire l'est toujours."
+     ],
+     "en": [
+      "\"Gear up\" tab: the comparison finally reaches the end. While reading thousands of items, the game would briefly forget the names of your own pieces; the addon thought your gear had changed and started over, again and again.",
+      "\"Gear up\" tab: the best pieces show as soon as they are found, the percentage no longer goes back, and reopening the tab or moving things in your bags no longer restarts the work.",
+      "\"Sell\" tab: your profession tools (skinning knife, fishing pole, mining pick…) are no longer suggested. A second copy still is."
+     ]
+    },
     {
      "v": "6.7.9",
      "d": "31/12/2026",
