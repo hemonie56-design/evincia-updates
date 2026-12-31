@@ -8,17 +8,29 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.69",
+   "version": "0.99.70",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.69.zip",
-   "size": 11553348,
-   "sha256": "208bd0670fbb0b6eadd0171b25c1d299a42baa765f86a87ace6054d1547992ae",
+   "file": "EvinciaUI-0.99.70.zip",
+   "size": 11554647,
+   "sha256": "78d9aee1a6ba6c8a1d03bb5388c0b9ddfbd96a47820ff5f6e9f619f2bcb5deee",
    "changes": [
+    {
+     "v": "0.99.70",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : zone violette des DoT : elle ne disparaît plus quand un coup d'arme est raté, esquivé ou paré juste après ton DoT.",
+      "FR : elle marche dès le premier DoT après la connexion, et reste là quand la barre de ta cible sort de l'écran puis revient. Siphon de vie est compté."
+     ],
+     "en": [
+      "purple DoT area: it no longer vanishes when a weapon swing misses, is dodged or parried right after your DoT.",
+      "it works from your very first DoT after logging in, and stays when your target's bar leaves the screen and comes back. Siphon Life is counted."
+     ]
+    },
     {
      "v": "0.99.69",
      "d": "31/12/2026",
