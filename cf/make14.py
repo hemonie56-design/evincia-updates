@@ -1,0 +1,13 @@
+# notes CurseForge du 31/12 : Golden Touch 6.8.0, depuis la 6.7.2
+import json
+exec(open('/home/claude/evincia-updates/cf/make12.py',encoding='utf8').read().split("E=N(")[0])
+G=N('6.7.2',[
+('Gear up',['The comparison finally reaches the end. It could start over again and again and show nothing.','The best pieces show as soon as they are found. Reopening the tab or moving things in your bags no longer restarts the work.']),
+('Sell',['Your profession tools (skinning knife, fishing pole, mining pick…) are no longer suggested. A second copy still is.','A sold item leaves the list right away, even during the bag scan.']),
+('Vendor',['Everything the vendor accepts is in the list: epic items, profession tools, ammunition, equipment sets and bound quest items. They are never ticked for you.','A right-click sets an item aside at the bottom instead of making it vanish. Another right-click brings it back.','Quest items you can trade show with their AH price, and the ones your current quest needs are marked.']),
+('And also',['Tooltips: on a stack, prices are for the whole stack, with the price of each below. An item barely better paid at the AH is no longer called "worth more on the AH".','Calm in dungeons and raids: no loot notices or banners. /calm to change it.'])],
+[('Équiper',["La comparaison va enfin au bout. Elle pouvait repartir de zéro encore et encore, sans rien afficher.","Les meilleures pièces s'affichent dès qu'elles sont trouvées. Rouvrir l'onglet ou ranger tes sacs ne relance plus le calcul."]),
+('Vendre',["Tes outils de métier (couteau à dépecer, canne à pêche, pioche…) ne sont plus proposés. Un deuxième exemplaire l'est toujours.","Un objet vendu disparaît tout de suite de la liste, même pendant le scan des sacs."]),
+('Marchand',["Tout ce que le marchand accepte est dans la liste : objets épiques, outils de métier, munitions, ensembles d'équipement et objets de quête liés. Ils ne sont jamais cochés d'avance.","Un clic droit met un objet de côté, tout en bas, au lieu de le faire disparaître. Un autre clic droit le remet en vente.","Les objets de quête qui s'échangent apparaissent avec leur prix à l'HV, et ceux que ta quête en cours demande sont signalés."]),
+('Et aussi',["Infobulles : sur une pile, les prix sont ceux de la pile entière, avec l'unité en dessous. Un objet à peine mieux payé à l'HV n'est plus annoncé « plus rentable à l'HV ».","Le calme en donjon et en raid : ni annonce de butin ni bannière. /calme pour changer d'avis."])])
+json.dump({'v':{'FarmCoach':'6.8.0'},'notes':{'FarmCoach':G}},open('/home/claude/evincia-updates/cf/notes14.json','w'),ensure_ascii=False); print(len(G))
