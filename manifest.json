@@ -2169,17 +2169,29 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.46.0",
+   "version": "2.47.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.46.0.zip",
-   "size": 5777271,
-   "sha256": "ebc29a1c7e275823d8ac81b513bc0d35987979d1b833cbda5d966a5d9fc3a906",
+   "file": "DuoQuest-2.47.0.zip",
+   "size": 5779331,
+   "sha256": "719489626f1443c869c9a155384e53ee56290dd546b6f125a50ca63775eadf23",
    "changes": [
+    {
+     "v": "2.47.0",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : fiche d'une quête : deux boutons en haut de la page, « Partager » et « Abandonner ». Abandonner demande un deuxième clic pour confirmer. Le journal du jeu reste sur Maj + L.",
+      "FR : partager une quête, d'ici comme depuis la page du groupe, passe maintenant la bonne quête au jeu sur WoW Forever."
+     ],
+     "en": [
+      "quest page: two buttons at the top, \"Share\" and \"Abandon\". Abandoning asks for a second click to confirm. The game's log stays on Shift + L.",
+      "sharing a quest, from here or from the group page, now hands the right quest to the game on WoW Forever."
+     ]
+    },
     {
      "v": "2.46.0",
      "d": "31/12/2026",
