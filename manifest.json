@@ -8,17 +8,35 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.64",
+   "version": "0.99.65",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.64.zip",
-   "size": 11455268,
-   "sha256": "2be02089cb6aade740f1b9af5a9d4a8511cb1f34ccc572afd069e9fa1086fb8e",
+   "file": "EvinciaUI-0.99.65.zip",
+   "size": 11456787,
+   "sha256": "a6ea2f557d9d49e2565c1a4a1bf9e9fba86b295909cf5cac18575c89a319c64f",
    "changes": [
+    {
+     "v": "0.99.65",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : Barre d'incantation : le nom du sort et le temps restent lisibles au milieu des flammes et de la fumée.",
+      "FR : Barres de monstres : nom, niveau et quête se lisent sur la neige, et la flèche de ta cible ne touche plus le niveau.",
+      "FR : Minimap : le nom de la zone et les coordonnées ressortent sur un fond clair ou sous le tracé d'une quête.",
+      "FR : Barres d'action : une option cache les cases vides (Options > Barres d'action). Elles reviennent quand tu déplaces un sort ou un objet, et dans l'éditeur. Cochée d'office pour un nouveau profil.",
+      "FR : Panneau de consommables : il se cache tant que ton personnage n'a ni potion, ni pierre, ni bandage, ni sort défensif."
+     ],
+     "en": [
+      "Cast bar: the spell name and the time stay readable through flames and smoke.",
+      "Nameplates: name, level and quest can be read against snow, and your target's arrow no longer touches the level.",
+      "Minimap: the zone name and coordinates stand out on a light background or under a quest outline.",
+      "Action bars: an option hides empty slots (Options > Action bars). They come back while you move a spell or an item, and in the editor. On by default for a new profile.",
+      "Consumables panel: hidden as long as your character has no potion, stone, bandage or defensive spell."
+     ]
+    },
     {
      "v": "0.99.64",
      "d": "31/12/2026",
@@ -2057,17 +2075,31 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.43.2",
+   "version": "2.44.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.43.2.zip",
-   "size": 5575602,
-   "sha256": "df562a19b651b8a42e7bcec8725d79a366f16e21091ba090331a1d53c46290d5",
+   "file": "DuoQuest-2.44.0.zip",
+   "size": 5749817,
+   "sha256": "a4302afbde3bcf254f82b809fa15c51fea37359a8c6c952906e8932f7475ac65",
    "changes": [
+    {
+     "v": "2.44.0",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : Carte et minimap : de vrais signes peints. Épées, bourse, gantelet, engrenage et étendard sur un anneau de métal à la couleur de la quête ; « ! », « ? », portails, crânes, coffres, livres, bateaux et zeppelins repeints eux aussi. Ils sont un peu plus grands sur la minimap. Les pastilles d'avant restent dans les réglages de la carte : « Pastilles simples ».",
+      "FR : Barre de buffs : la touche et le temps restant ne se chevauchent plus, et un bouton de manette ne s'affiche plus quand tu joues au clavier.",
+      "FR : Une manette branchée mais inutilisée ne change plus le rôle de la touche L."
+     ],
+     "en": [
+      "Map and minimap: real painted signs. Swords, pouch, gauntlet, gear and banner on a metal ring in the quest's color; \"!\", \"?\", portals, skulls, chests, books, boats and zeppelins repainted too. They are a little bigger on the minimap. The former dots stay in the map settings: \"Simple flat icons\".",
+      "Buff bar: the key and the time left no longer overlap, and a gamepad button no longer shows when you play with the keyboard.",
+      "A gamepad that is plugged in but not used no longer changes what the L key does."
+     ]
+    },
     {
      "v": "2.43.2",
      "d": "31/12/2026",
@@ -4179,17 +4211,27 @@
     "TightLines"
    ],
    "name": "Tight Lines",
-   "version": "0.14.4",
+   "version": "0.14.5",
    "icon": "tightlines.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La pêche en un geste, et tout un jeu par-dessus.",
    "en": "Fishing in one gesture, with a whole game on top.",
-   "file": "TightLines-0.14.4.zip",
-   "size": 7726796,
-   "sha256": "5596ff260140c1f69714ff445e048efea2d46541f3701b14fbbd6082377582bd",
+   "file": "TightLines-0.14.5.zip",
+   "size": 7727128,
+   "sha256": "f3f31b962bc60215805b580cfd131db0c1a35925e3f1cabb144ed95a74a908cd",
    "changes": [
+    {
+     "v": "0.14.5",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : Le médaillon de pêche ne s'affiche plus pour un personnage qui n'a pas appris la pêche."
+     ],
+     "en": [
+      "The fishing medallion no longer shows for a character who has not learned fishing."
+     ]
+    },
     {
      "v": "0.14.4",
      "d": "31/12/2026",
@@ -5206,17 +5248,29 @@
     "DeadEnds"
    ],
    "name": "Dead Ends",
-   "version": "0.5.1",
+   "version": "0.5.2",
    "icon": "deadends.png",
    "tagfr": "Donjons · BÊTA",
    "tagen": "Dungeons · BETA",
    "col": "#D9B36C",
    "fr": "Nouveau · Besoin de retours · La carte des donjons sur ta touche M : les vraies salles, les boss dans l'ordre, ta position et celle de tes amis.",
    "en": "New · Feedback wanted · A dungeon map on your M key: the real rooms, the bosses in order, your position and your friends'.",
-   "file": "DeadEnds-0.5.1.zip",
-   "size": 416428,
-   "sha256": "445580cbd02035e733ca812169814f18adaeca6e619646e2adc3c7b1982b5315",
+   "file": "DeadEnds-0.5.2.zip",
+   "size": 418103,
+   "sha256": "61935a00a211e6e310002053a3ca90ac9f960cadd5aa081f948bf770045e37b8",
    "changes": [
+    {
+     "v": "0.5.2",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : Petite carte transparente : elle apparaît dès que tu coches l'option, même hors d'un donjon. Un bouton « Montrer / Cacher la petite carte » arrive sous le plan. Maj + glisser la déplace, Maj + molette change sa taille, et sa transparence se règle.",
+      "FR : Les réglages s'ouvrent maintenant devant le plan, plus derrière."
+     ],
+     "en": [
+      "Small see-through map: it shows as soon as you tick the option, even outside a dungeon. A \"Show / Hide the small map\" button appears under the plan. Shift + drag moves it, Shift + wheel resizes it, and its transparency can be set.",
+      "Settings now open in front of the plan, no longer behind it."
+     ]
+    },
     {
      "v": "0.5.1",
      "d": "31/12/2026",
