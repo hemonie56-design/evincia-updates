@@ -8,17 +8,45 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.60",
+   "version": "0.99.61",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.60.zip",
-   "size": 11433164,
-   "sha256": "dc5f6a7748fb924a261b47d1313755f84bac342db6b768982095733ef21c0b77",
+   "file": "EvinciaUI-0.99.61.zip",
+   "size": 11439705,
+   "sha256": "34c5efd3cb84756669f7424b379b2c6759040258264d7c516e1347a5e0fa19f7",
    "changes": [
+    {
+     "v": "0.99.61",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Dissiper d'un clic : les carrés se déplacent directement en jeu, avec Maj + glisser sur l'un d'eux, hors combat. Ils se rangent en ligne ou en colonne, avec les noms à droite. Un bouton « Placer les carrés » dans les réglages ouvre l'éditeur.",
+      "FR : Rappel de Forme d'Ombre : l'icône se déplace de la même façon, Maj + glisser. Un bouton « Placer l'icône » permet de la placer même quand elle n'est pas affichée.",
+      "FR : Barre d'enchantement : une erreur silencieuse empêchait l'éclat au bout de la baguette. Corrigé.",
+      "FR : Une disposition par spécialisation : un réglage fait juste après un changement de spé était noté dans celle qu'on venait de quitter. Un prêtre Sacré pouvait ainsi retrouver son groupe tout à gauche. Corrigé, et les dispositions croisées sont réparées d'elles-mêmes.",
+      "FR : Avec la double spécialisation, la disposition suit en deux secondes au lieu de dix. Un bouton copie la disposition d'une autre spé dans celle du moment.",
+      "FR : Noms des joueurs : en donjon et en raid aussi, ils sont à la couleur de leur classe. Le jeu y interdit nos noms, mais il sait maintenant dessiner les siens en couleur : on le lui demande. Sans la guilde ; décochable dans Barres de vie.",
+      "FR : Dissiper d'un clic : les carrés restent là en présentation soigneur. Ils disparaissaient, puisque ses cartes s'allument déjà ; « En groupe, sauf en soigneur » remet l'ancien comportement.",
+      "FR : Barres de monstres : on reconnaît une élite d'un coup d'œil, même sans la cibler. Un médaillon au bout de la barre : doré pour une élite, argenté pour un rare, rouge et plus grand pour un boss. En donjon et en raid, les monstres ordinaires ont une barre plus petite. Les deux se décochent.",
+      "FR : Cartes postales : plus de photo toute seule en donjon ni en raid. L'interface ne s'efface plus après un boss. À recocher dans Confort si tu les veux.",
+      "FR : Panneau de consommables et de sorts défensifs : en combat, la recharge ne s'affichait pas. Le bouton (Écorce, par exemple) semblait prêt alors qu'il rechargeait, et appuyer ne faisait rien. Elle se voit maintenant, avec le temps de recharge global. Quand l'effet te protège, le cadre brille et les secondes défilent ; un éclair rouge dit que le jeu a refusé. Cliquer en bougeant la souris ne perd plus le clic en combat."
+     ],
+     "en": [
+      "One-click dispel: the squares move right in game, with Shift + drag on any of them, out of combat. They line up in a row or a column, with names on the right. A \"Place the squares\" button in the settings opens the editor.",
+      "Shadowform reminder: the icon moves the same way, Shift + drag. A \"Place the icon\" button lets you place it even when it is not showing.",
+      "Enchanting bar: a silent error kept the spark at the tip of the rod from showing. Fixed.",
+      "One layout per spec: a change made right after switching specs was saved to the one you had just left. A Holy priest could end up with the party on the far left. Fixed, and crossed layouts are repaired by themselves.",
+      "With dual specialization, the layout follows in two seconds instead of ten. A button copies another spec's layout to the current one.",
+      "Player names: in dungeons and raids too, they take their class color. The game forbids ours there, but it can now draw its own in color, so we ask it to. Without the guild; can be unticked in Nameplates.",
+      "One-click dispel: the squares stay with the healer presentation. They used to disappear, since its cards already light up; \"In a group, except as healer\" brings the old behavior back.",
+      "Mob bars: you can tell an elite at a glance, even without targeting it. A medallion at the end of the bar: gold for an elite, silver for a rare, red and larger for a boss. In dungeons and raids, ordinary mobs get a smaller bar. Both can be unticked.",
+      "Postcards: no more automatic picture in dungeons and raids. The interface no longer fades after a boss. Tick it back in Comfort if you want them.",
+      "Consumables and defensive spells panel: in combat, the cooldown was not shown. The button (Barkskin, for example) looked ready while recharging, and pressing did nothing. It now shows, global cooldown included. While the effect protects you, the frame glows and the seconds count down; a red flash means the game refused. Clicking while moving the mouse no longer loses the click in combat."
+     ]
+    },
     {
      "v": "0.99.60",
      "d": "30/12/2026",
@@ -2651,17 +2679,27 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.34.4",
+   "version": "12.34.5",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes, dans un vrai livre (/livre).",
    "en": "A game within the game: bestiary, achievements, albums and a card game, in a real book (/book).",
-   "file": "CarnetAventure-12.34.4.zip",
-   "size": 50336451,
-   "sha256": "67429fc9abc723597b4748f694b97079f1372c16e7d3261b26ad1bf69e4e8868",
+   "file": "CarnetAventure-12.34.5.zip",
+   "size": 50337918,
+   "sha256": "31864d8f0a4fbb399c9a9e74ac4cd88536f842af3252ce31e89b3560953cc4d3",
    "changes": [
+    {
+     "v": "12.34.5",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : Carte gagnée : le petit classeur d'avant est de retour. Réglages du Livre > « Carte gagnée » : Grand album, Petit classeur ou Aucune ; chaque clic montre le résultat à l'écran."
+     ],
+     "en": [
+      "Card you win: the earlier small binder is back. Book settings > \"Card you win\": Large album, Small binder or None; each click shows the result on screen."
+     ]
+    },
     {
      "v": "12.34.4",
      "d": "30/12/2026",
@@ -4667,17 +4705,33 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.20.8",
+   "version": "0.20.9",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.20.8.zip",
-   "size": 3802779,
-   "sha256": "30fbbc1659721374b83e21740cb0df2b60965eeee0c0775cd7f16467ebc401cb",
+   "file": "ScenicRoute-0.20.9.zip",
+   "size": 3804383,
+   "sha256": "a47553accdfe04187d6cc5147c6fa4329854eac2ed5701b09832477ea5d4e07f",
    "changes": [
+    {
+     "v": "0.20.9",
+     "d": "30/12/2026",
+     "fr": [
+      "FR : Vols en cinéma : si une autre scène traînait encore au décollage (coin du feu, immobile, absent), elle bloquait celle du vol. Elle lui laisse maintenant la place.",
+      "FR : Une invitation, un appel ou un partage de butin en vol rend l'interface quinze secondes, puis la scène reprend. Avant, elle était perdue jusqu'à l'atterrissage. Échap la ferme toujours pour tout le trajet.",
+      "FR : Si la scène casse au lancement, tout est rendu et elle est retentée. /scenic diag vol dit ce qui s'est passé.",
+      "FR : Le nom du boss ne s'affiche plus en grand en donjon ni en raid. Il reste pour les boss du monde ; une case le remet partout."
+     ],
+     "en": [
+      "Cinematic flights: if another scene was still running at takeoff (campfire, standing still, away), it blocked the flight one. It now makes way for it.",
+      "An invite, a ready check or a loot roll in flight gives the interface back for fifteen seconds, then the scene resumes. Before, it was lost until landing. Esc still closes it for the whole flight.",
+      "If the scene breaks while starting, everything is given back and it is tried again. /scenic diag flight tells what happened.",
+      "The boss's name no longer shows in large in dungeons and raids. It stays for world bosses; a checkbox brings it back everywhere."
+     ]
+    },
     {
      "v": "0.20.8",
      "d": "30/12/2026",
