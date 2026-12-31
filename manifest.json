@@ -8,17 +8,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.68",
+   "version": "0.99.69",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.68.zip",
-   "size": 11552972,
-   "sha256": "d6d474d3fc2cfebb4654ea3fe5f1e60e41481dc734a4b9de5f72734797e9af06",
+   "file": "EvinciaUI-0.99.69.zip",
+   "size": 11553348,
+   "sha256": "208bd0670fbb0b6eadd0171b25c1d299a42baa765f86a87ace6054d1547992ae",
    "changes": [
+    {
+     "v": "0.99.69",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : barres de monstres : avec DuoQuest, un monstre qui porte un objet de tes quêtes montre « ! », l'icône de l'objet et ton avancement (4/8). Avant, seuls les monstres à tuer étaient signalés."
+     ],
+     "en": [
+      "mob bars: with DuoQuest, a mob that carries an item for your quests shows \"!\", the item's icon and your progress (4/8). Before, only mobs to kill were marked."
+     ]
+    },
     {
      "v": "0.99.68",
      "d": "31/12/2026",
@@ -2121,17 +2131,29 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.44.3",
+   "version": "2.45.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.44.3.zip",
-   "size": 5753838,
-   "sha256": "ecae47db0141d2d5f183b99f82c2cf32d80270662646bb67bf300e15c6e69d74",
+   "file": "DuoQuest-2.45.0.zip",
+   "size": 5776675,
+   "sha256": "a6243d7f1e5e0c35c8efe8a64e4e5135e6aff75bd54bdca4301a94c8fa0300e0",
    "changes": [
+    {
+     "v": "2.45.0",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : les monstres qui portent un objet de tes quêtes (foie, patte, branchie…) le disent enfin : l'infobulle montre la quête, l'objet et ton avancement. Tous les monstres qui peuvent le donner sont connus. Se coupe dans les réglages du livre.",
+      "FR : avec Evincia UI, l'objet et le compte s'affichent aussi à côté de la barre de vie du monstre."
+     ],
+     "en": [
+      "mobs that carry an item for your quests (liver, paw, gill...) finally say so: the tooltip shows the quest, the item and your progress. Every mob that can drop it is known. Can be turned off in the book's settings.",
+      "with Evincia UI, the item and the count also show next to the mob's health bar."
+     ]
+    },
     {
      "v": "2.44.3",
      "d": "31/12/2026",
