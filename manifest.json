@@ -8,17 +8,37 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.62",
+   "version": "0.99.63",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.62.zip",
-   "size": 11441959,
-   "sha256": "210dc6d008a2954048b6da406ec5b52875e991765f55c0b329d5489899d77aaa",
+   "file": "EvinciaUI-0.99.63.zip",
+   "size": 11454337,
+   "sha256": "3cfb7917737783901f79d62552b4d34daae8035b32b38ee4e39a668f8c36c6dd",
    "changes": [
+    {
+     "v": "0.99.63",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : le calme en donjon et en raid, pour toute la famille Evincia : ni haut fait, ni carte gagnée, ni fête de niveau, ni nom de lieu, ni effet d'ambiance. Tout attend la sortie, et une ligne dans le chat résume ce que tu as gagné. Réglage dans Confort, ou /calme.",
+      "FR : Carte Evincia : dézoomée au maximum, elle montre le monde d'une seule feuille au lieu de trois parchemins empilés. Le passage au continent se fait en fondu, et un zoom ouvre bien celui que tu vises.",
+      "FR : Sorts défensifs (Écorce…) : un seul nombre à la fois. Les secondes de protection en doré, puis la recharge. Les deux se chevauchaient.",
+      "FR : Barres de monstres : le niveau et l'avancement de quête (« ! 3/10 ») sont de retour sur toutes les barres, plus seulement sur ta cible. En groupe, le compteur est bien le tien ; en bleu, le monstre sert à la quête d'un compagnon.",
+      "FR : Barres de monstres : nouveau style « Lisible » (Options > Barres des monstres > Style des barres). Le niveau et le nom sont à gauche, tes affaiblissements à côté de la barre au lieu d'être au-dessus, et le sort lancé a une vraie barre avec son nom : verte si tu peux le couper, rouge sinon. Hors combat, un monstre de quête est orange. En donjon, les monstres ordinaires n'ont plus qu'une petite barre nue.",
+      "FR : /eui bug garde maintenant les erreurs des quatre derniers jours, avec l'endroit où elles sont arrivées."
+     ],
+     "en": [
+      "calm in dungeons and raids, for the whole Evincia family: no achievement, no card won, no level party, no place name, no mood effect. Everything waits until you leave, and one chat line sums up what you earned. Setting in Comfort, or /calm.",
+      "Evincia map: zoomed all the way out, it shows the world on a single sheet instead of three stacked parchments. It fades into the continent, and zooming opens the one you point at.",
+      "Defensive spells (Barkskin…): one number at a time. Seconds of protection in gold, then the cooldown. The two used to overlap.",
+      "Nameplates: the level and quest progress (\"! 3/10\") are back on every bar, not just your target. In a group, the count is really yours; in blue, the mob is for a companion's quest.",
+      "Nameplates: new \"Readable\" style (Options > Mob health bars > Bar style). Level and name sit on the left, your debuffs beside the bar instead of above it, and the spell being cast gets a real bar with its name: green if you can interrupt it, red if not. Out of combat, a quest mob is orange. In dungeons, ordinary mobs only keep a small bare bar.",
+      "/eui bug now keeps the errors of the last four days, with the place where they happened."
+     ]
+    },
     {
      "v": "0.99.62",
      "d": "31/12/2026",
@@ -1490,17 +1510,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia",
-   "version": "2.15.8",
+   "version": "2.15.9",
    "icon": "evincia_s.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La bibliothèque : tous tes addons en livres et des idées pour ta soirée. Déjà incluse dans Evincia UI.",
    "en": "The library: all your addons as books, and ideas for your evening. Already included in Evincia UI.",
-   "file": "Evincia-2.15.8.zip",
-   "size": 5286976,
-   "sha256": "51fcdc4313d9743a1f68440a1c7dae4db6e9044fdd9cf6067a769b7726c96843",
+   "file": "Evincia-2.15.9.zip",
+   "size": 5288382,
+   "sha256": "45b45ebe2a18a82dfddada0fe52560f25d7d1c74b5aa94c09975ddb0148ed3e4",
    "changes": [
+    {
+     "v": "2.15.9",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : le calme en donjon et en raid : rien ne s'affiche plus qui n'aide pas à jouer. /calme pour changer d'avis."
+     ],
+     "en": [
+      "calm in dungeons and raids: nothing shows any more that does not help you play. /calm to change your mind."
+     ]
+    },
     {
      "v": "2.15.8",
      "d": "30/12/2026",
@@ -2015,17 +2045,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.43.0",
+   "version": "2.43.1",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.43.0.zip",
-   "size": 5572461,
-   "sha256": "abbd478e94e120e3813246735d652d9480644d4c8b1c0ca20f06fdf6de89bc1f",
+   "file": "DuoQuest-2.43.1.zip",
+   "size": 5574328,
+   "sha256": "92d7f9a83d13e3e0568bcc5339cddfa49f54274154f40e968ec04c635f84e6c6",
    "changes": [
+    {
+     "v": "2.43.1",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : le calme en donjon et en raid : plus d'écran rouge quand ton partenaire a peu de vie, plus de bannière, plus de fenêtre de niveau ou de rangs en plein combat. Elles t'attendent à la sortie. /calme pour changer d'avis."
+     ],
+     "en": [
+      "calm in dungeons and raids: no more red screen when your partner is low, no banner, no level or ranks window in the middle of a fight. They wait until you leave. /calm to change your mind."
+     ]
+    },
     {
      "v": "2.43.0",
      "d": "31/12/2026",
@@ -2705,17 +2745,27 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.34.5",
+   "version": "12.34.6",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes, dans un vrai livre (/livre).",
    "en": "A game within the game: bestiary, achievements, albums and a card game, in a real book (/book).",
-   "file": "CarnetAventure-12.34.5.zip",
-   "size": 50337918,
-   "sha256": "31864d8f0a4fbb399c9a9e74ac4cd88536f842af3252ce31e89b3560953cc4d3",
+   "file": "CarnetAventure-12.34.6.zip",
+   "size": 50339802,
+   "sha256": "980bf0339e2c3d2a4112492d024ac4289eee0cc02acd563e2c6d3c8ca1220373",
    "changes": [
+    {
+     "v": "12.34.6",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : en donjon et en raid, silence : hauts faits, créatures aperçues, combos et cartes gagnées sont notés sans rien afficher. Les suivis se rangent à l'entrée et ressortent à la sortie. /calme pour changer d'avis."
+     ],
+     "en": [
+      "in dungeons and raids, silence: achievements, creatures spotted, combos and cards won are recorded without showing anything. Trackers are put away when you enter and come back when you leave. /calm to change your mind."
+     ]
+    },
     {
      "v": "12.34.5",
      "d": "31/12/2026",
@@ -3074,17 +3124,27 @@
     "FarmCoach"
    ],
    "name": "Golden Touch",
-   "version": "6.7.8",
+   "version": "6.7.9",
    "icon": "farmcoach.png",
    "tagfr": "ex Farm Coach",
    "tagen": "formerly Farm Coach",
    "col": "#D8C08A",
    "fr": "Quoi récolter, fabriquer et vendre, et le meilleur équipement pour ta bourse.",
    "en": "What to gather, craft and sell, and the best gear for your purse.",
-   "file": "FarmCoach-6.7.8.zip",
-   "size": 3498546,
-   "sha256": "5a3df252d29a19b4ad7a553ad92856325271fbfe494a318e7c47dc6e88030d1b",
+   "file": "FarmCoach-6.7.9.zip",
+   "size": 3500088,
+   "sha256": "6d470535eb344756137a6056e20385cda0be3ed1507b65a80a2998c4f4a05bc3",
    "changes": [
+    {
+     "v": "6.7.9",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : en donjon et en raid, plus d'annonce de butin ni de bannière. En groupe, le compteur se range à l'entrée et revient à la sortie ; seul, il reste. /calme pour changer d'avis."
+     ],
+     "en": [
+      "in dungeons and raids, no more loot notices or banners. In a group, the counter is put away when you enter and returns when you leave; alone, it stays. /calm to change your mind."
+     ]
+    },
     {
      "v": "6.7.8",
      "d": "30/12/2026",
@@ -4095,17 +4155,27 @@
     "TightLines"
    ],
    "name": "Tight Lines",
-   "version": "0.14.3",
+   "version": "0.14.4",
    "icon": "tightlines.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La pêche en un geste, et tout un jeu par-dessus.",
    "en": "Fishing in one gesture, with a whole game on top.",
-   "file": "TightLines-0.14.3.zip",
-   "size": 7725302,
-   "sha256": "338a74f7149af9608249aa6fe184575e9545547a250d1a27d4882deff0129ec7",
+   "file": "TightLines-0.14.4.zip",
+   "size": 7726796,
+   "sha256": "5596ff260140c1f69714ff445e048efea2d46541f3701b14fbbd6082377582bd",
    "changes": [
+    {
+     "v": "0.14.4",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : en donjon et en raid, une seule annonce reste : « tu as encore ta canne à pêche ». /calme pour changer d'avis."
+     ],
+     "en": [
+      "in dungeons and raids, only one notice remains: \"you still have your fishing pole on\". /calm to change your mind."
+     ]
+    },
     {
      "v": "0.14.3",
      "d": "30/12/2026",
@@ -4354,17 +4424,27 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.16.2",
+   "version": "0.16.3",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.16.2.zip",
-   "size": 5878159,
-   "sha256": "2a2e6367d766a66a1d1277cef4fe5ab3a7e0a38f5d8404837e10c076f181c4b6",
+   "file": "CozyCamp-0.16.3.zip",
+   "size": 5879582,
+   "sha256": "95fac4e87dc769d7eb23f4abb9b59eb5b0e8fe02e157505b14bed52848a75c51",
    "changes": [
+    {
+     "v": "0.16.3",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : en donjon et en raid, le camp se range et ne dit plus rien. Il revient à la sortie. /calme pour changer d'avis."
+     ],
+     "en": [
+      "in dungeons and raids, the camp is put away and keeps quiet. It returns when you leave. /calm to change your mind."
+     ]
+    },
     {
      "v": "0.16.2",
      "d": "30/12/2026",
@@ -4731,17 +4811,27 @@
     "ScenicRoute"
    ],
    "name": "Scenic Route",
-   "version": "0.20.9",
+   "version": "0.20.10",
    "icon": "scenicroute.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le monde comme un film : vols cinéma, balades, belvédères.",
    "en": "The world like a film: cinematic flights, strolls, viewpoints.",
-   "file": "ScenicRoute-0.20.9.zip",
-   "size": 3804383,
-   "sha256": "a47553accdfe04187d6cc5147c6fa4329854eac2ed5701b09832477ea5d4e07f",
+   "file": "ScenicRoute-0.20.10.zip",
+   "size": 3806079,
+   "sha256": "34fc908e21fe0b27e213957278c2a72df884bef1a636af679622722510d07cf2",
    "changes": [
+    {
+     "v": "0.20.10",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : en donjon et en raid, plus rien ne part tout seul : ni scène d'absence ou d'immobilité (elle cachait toute l'interface après deux minutes sans bouger), ni voile rouge à la vie basse, ni écran sombre à la mort, ni titre de lieu, ni zoom sur les personnages. /calme pour les remettre."
+     ],
+     "en": [
+      "in dungeons and raids, nothing starts by itself any more: no away or idle scene (it hid the whole interface after two minutes without moving), no red veil at low health, no dark screen on death, no place title, no zoom on characters. /calm to bring them back."
+     ]
+    },
     {
      "v": "0.20.9",
      "d": "30/12/2026",
@@ -5092,17 +5182,29 @@
     "DeadEnds"
    ],
    "name": "Dead Ends",
-   "version": "0.4.0",
+   "version": "0.5.1",
    "icon": "deadends.png",
    "tagfr": "Donjons · BÊTA",
    "tagen": "Dungeons · BETA",
    "col": "#D9B36C",
    "fr": "Nouveau · Besoin de retours · La carte des donjons sur ta touche M : les vraies salles, les boss dans l'ordre, ta position et celle de tes amis.",
    "en": "New · Feedback wanted · A dungeon map on your M key: the real rooms, the bosses in order, your position and your friends'.",
-   "file": "DeadEnds-0.4.0.zip",
-   "size": 416334,
-   "sha256": "c9146c172ba549f3368ac6f2979f660d4b2692bdc0602ebf111d9acfcd5dae67",
+   "file": "DeadEnds-0.5.1.zip",
+   "size": 416428,
+   "sha256": "445580cbd02035e733ca812169814f18adaeca6e619646e2adc3c7b1982b5315",
    "changes": [
+    {
+     "v": "0.5.1",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : corrigé : dès qu'un sceau devait être posé, le dessin s'arrêtait. Ragefeu, Maraudon et tous les donjons classiques montraient des morceaux éparpillés et les boss du donjon précédent. Les 62 plans ont été revus un par un.",
+      "FR : Mortemines : la crique du bateau est dessinée, et deux boss presque au même endroit gardent leurs deux numéros lisibles."
+     ],
+     "en": [
+      "fixed: as soon as a seal had to be placed, drawing stopped. Ragefire, Maraudon and every classic dungeon showed scattered pieces and the previous dungeon's bosses. All 62 plans were checked one by one.",
+      "Deadmines: the ship's cove is drawn, and two bosses at nearly the same spot keep both numbers readable."
+     ]
+    },
     {
      "v": "0.4.0",
      "d": "31/12/2026",
@@ -5145,17 +5247,27 @@
     "TankRadar"
    ],
    "name": "Tank Radar",
-   "version": "1.15.2",
+   "version": "1.15.3",
    "icon": "tankradar.png",
    "tagfr": "Tank",
    "tagen": "Tank",
    "col": "#8FB8FF",
    "fr": "La menace sur chaque monstre, d'un coup d'œil.",
    "en": "Threat on every mob, at a glance.",
-   "file": "TankRadar-1.15.2.zip",
-   "size": 442230,
-   "sha256": "b4b13af733614109becd5bb18f3e344f3506a998575884a78fe15f69ae6b1645",
+   "file": "TankRadar-1.15.3.zip",
+   "size": 443628,
+   "sha256": "2ccee2a42b130144ba2af1d29108ddba92533d316252c539fee8a3ff0fdcf7b3",
    "changes": [
+    {
+     "v": "1.15.3",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : prêt pour le calme en donjon de la famille Evincia (/calme). Les alertes d'ici, elles, restent : elles aident à jouer."
+     ],
+     "en": [
+      "ready for the Evincia family's dungeon calm (/calm). The alerts from this addon stay: they help you play."
+     ]
+    },
     {
      "v": "1.15.2",
      "d": "30/12/2026",
@@ -5338,17 +5450,27 @@
     "ManaBreak"
    ],
    "name": "Mana Break",
-   "version": "1.10.8",
+   "version": "1.10.9",
    "icon": "manabreak.png",
    "tagfr": "Soigneur",
    "tagen": "Healer",
    "col": "#8FE0B0",
    "fr": "Un bouton : prévient le groupe et boit ta meilleure eau.",
    "en": "One button: tells the group and drinks your best water.",
-   "file": "ManaBreak-1.10.8.zip",
-   "size": 355243,
-   "sha256": "6c109485f5103c1528d2c69bcb452efd8da3a0e0d5af4c107f2c4e93f582cbd3",
+   "file": "ManaBreak-1.10.9.zip",
+   "size": 356636,
+   "sha256": "40bde38ba651d6b4a4ddab1a711cf9b257bd6e8e9c4454561d9d04622c22ca3e",
    "changes": [
+    {
+     "v": "1.10.9",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : prêt pour le calme en donjon de la famille Evincia (/calme). Les alertes d'ici, elles, restent : elles aident à jouer."
+     ],
+     "en": [
+      "ready for the Evincia family's dungeon calm (/calm). The alerts from this addon stay: they help you play."
+     ]
+    },
     {
      "v": "1.10.8",
      "d": "30/12/2026",
@@ -5489,17 +5611,27 @@
     "BeastMode"
    ],
    "name": "Beast Mode",
-   "version": "0.14.2",
+   "version": "0.14.3",
    "icon": "beastmode.png",
    "tagfr": "Chasseur",
    "tagen": "Hunter",
    "col": "#B8E07A",
    "fr": "Familier, munitions, bêtes à dompter, macros prêtes.",
    "en": "Pet, ammo, tameable beasts, ready-made macros.",
-   "file": "BeastMode-0.14.2.zip",
-   "size": 3199086,
-   "sha256": "997e237d51e11efee9bf3270ecc12b50dc7347fcdb9660b6d6444140643a6c0a",
+   "file": "BeastMode-0.14.3.zip",
+   "size": 3200545,
+   "sha256": "c1ef2d977a4b0fd573ea51da490c3d164c274197a46b59ab23ae752fc87042cc",
    "changes": [
+    {
+     "v": "0.14.3",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : en donjon et en raid, seules les alertes sur ton familier et tes munitions s'affichent. /calme pour changer d'avis."
+     ],
+     "en": [
+      "in dungeons and raids, only alerts about your pet and your ammo show. /calm to change your mind."
+     ]
+    },
     {
      "v": "0.14.2",
      "d": "30/12/2026",
@@ -5754,17 +5886,27 @@
     "StickyFingers"
    ],
    "name": "Sticky Fingers",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "icon": "stickyfingers.png",
    "tagfr": "Voleur",
    "tagen": "Rogue",
    "col": "#FFE66B",
    "fr": "Le vol à la tire devient un métier : contrats, curiosités, coffrets, et une touche pour tout.",
    "en": "Pickpocketing becomes a trade: contracts, curios, lockboxes, and a key for each.",
-   "file": "StickyFingers-1.0.1.zip",
-   "size": 3422548,
-   "sha256": "3eac9e0912399d7557751e48618f7d7f51abfe3df05f44917722acb607fadeff",
+   "file": "StickyFingers-1.0.2.zip",
+   "size": 3424002,
+   "sha256": "0ec7f9a4c0c96ae2a451c7eb075d8a5479f56d0c7a22d83d0c4364a95da1407c",
    "changes": [
+    {
+     "v": "1.0.2",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : le calme en donjon et en raid : rien ne s'affiche plus qui n'aide pas à jouer. /calme pour changer d'avis."
+     ],
+     "en": [
+      "calm in dungeons and raids: nothing shows any more that does not help you play. /calm to change your mind."
+     ]
+    },
     {
      "v": "1.0.1",
      "d": "30/12/2026",
@@ -5998,17 +6140,27 @@
     "FelPact"
    ],
    "name": "Fel Pact",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "icon": "felpact.png",
    "tagfr": "Démoniste",
    "tagen": "Warlock",
    "col": "#C4A0FF",
    "fr": "Le grimoire vivant du démoniste, et la pierre d'âme sur le soigneur en une touche.",
    "en": "The warlock's living grimoire, and the soulstone on your healer in one key.",
-   "file": "FelPact-1.0.1.zip",
-   "size": 2466273,
-   "sha256": "bcd52cbba2908b27d16f9e939616535db61dfdc300173aeeac73e847016b7f8e",
+   "file": "FelPact-1.0.2.zip",
+   "size": 2467723,
+   "sha256": "0adf15820b6efcf21f865f7db9e6c47b4fbe593bfddf465ca97790d356b2e22e",
    "changes": [
+    {
+     "v": "1.0.2",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : le calme en donjon et en raid : rien ne s'affiche plus qui n'aide pas à jouer. /calme pour changer d'avis."
+     ],
+     "en": [
+      "calm in dungeons and raids: nothing shows any more that does not help you play. /calm to change your mind."
+     ]
+    },
     {
      "v": "1.0.1",
      "d": "30/12/2026",
@@ -6409,17 +6561,27 @@
     "SavingGrace"
    ],
    "name": "Saving Grace",
-   "version": "0.1.3",
+   "version": "0.1.4",
    "icon": "savinggrace.png",
    "tagfr": "Paladin · BÊTA",
    "tagen": "Paladin · BETA",
    "col": "#F5C96B",
    "fr": "Nouveau · Le registre de tous ceux que tu as sauvés, tes runes, ton blason, et une touche pour protéger le soigneur.",
    "en": "New · A book of everyone you saved, your runes, your coat of arms, and one key to protect the healer.",
-   "file": "SavingGrace-0.1.3.zip",
-   "size": 1687140,
-   "sha256": "489d1ec07f5c2c19ece0467c903da97d038553757b7b42eecc15ca1252a69342",
+   "file": "SavingGrace-0.1.4.zip",
+   "size": 1688616,
+   "sha256": "84c3e51058d4ad609563599729ff1c6b2a0743d3bb753b35707784b5d595add2",
    "changes": [
+    {
+     "v": "0.1.4",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : le calme en donjon et en raid : rien ne s'affiche plus qui n'aide pas à jouer. /calme pour changer d'avis."
+     ],
+     "en": [
+      "calm in dungeons and raids: nothing shows any more that does not help you play. /calm to change your mind."
+     ]
+    },
     {
      "v": "0.1.3",
      "d": "30/12/2026",
@@ -6478,17 +6640,27 @@
     "SpiritTotem"
    ],
    "name": "Spirit Totem",
-   "version": "0.1.2",
+   "version": "0.1.3",
    "icon": "spirittotem.png",
    "tagfr": "Chaman · BÊTA",
    "tagen": "Shaman · BETA",
    "col": "#45C9BD",
    "fr": "Nouveau · Vingt-quatre esprits à réveiller avec tes totems, leurs visages sur tes mâts, et une touche pour sauver, couper un sort et rappeler tes totems.",
    "en": "New · Twenty-four spirits to wake with your totems, their faces on your poles, and one key each to save, cut a spell and recall your totems.",
-   "file": "SpiritTotem-0.1.2.zip",
-   "size": 3663141,
-   "sha256": "9a02e0381b0ad71d96e839ad788162590201fb9f227322e1118726fd87fb1282",
+   "file": "SpiritTotem-0.1.3.zip",
+   "size": 3664627,
+   "sha256": "8c853fb985f79012de580b2d2a974511c990719ca92dabac7ac676300d090797",
    "changes": [
+    {
+     "v": "0.1.3",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : le calme en donjon et en raid : rien ne s'affiche plus qui n'aide pas à jouer. /calme pour changer d'avis."
+     ],
+     "en": [
+      "calm in dungeons and raids: nothing shows any more that does not help you play. /calm to change your mind."
+     ]
+    },
     {
      "v": "0.1.2",
      "d": "30/12/2026",
@@ -6541,17 +6713,27 @@
     "BattleScars"
    ],
    "name": "Battle Scars",
-   "version": "0.5.6",
+   "version": "0.5.7",
    "icon": "battlescars.png",
    "tagfr": "Guerrier · BÊTA",
    "tagen": "Warrior · BETA",
    "col": "#C69B6D",
    "fr": "Besoin de retours · Chaque arme du guerrier écrit son histoire : victoires, cicatrices, némésis, rang.",
    "en": "Feedback wanted · Every warrior weapon writes its story: victories, scars, nemesis, rank.",
-   "file": "BattleScars-0.5.6.zip",
-   "size": 1475477,
-   "sha256": "22c1907c7c77afa8476180606859f693a093dfbee3cdcb1accb01f569ca4a615",
+   "file": "BattleScars-0.5.7.zip",
+   "size": 1476954,
+   "sha256": "aafa56f66044b1ae7e595b02a961fc3472af21bd52768725538f6aaaa7ffc438",
    "changes": [
+    {
+     "v": "0.5.7",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : le calme en donjon et en raid : rien ne s'affiche plus qui n'aide pas à jouer. /calme pour changer d'avis."
+     ],
+     "en": [
+      "calm in dungeons and raids: nothing shows any more that does not help you play. /calm to change your mind."
+     ]
+    },
     {
      "v": "0.5.6",
      "d": "30/12/2026",
