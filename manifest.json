@@ -8,17 +8,29 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.71",
+   "version": "0.99.72",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.71.zip",
-   "size": 11555187,
-   "sha256": "bd70a3c9a39535adf9d88d2d0933d1b94c93b5cd45dfca653d39094c96fa74cb",
+   "file": "EvinciaUI-0.99.72.zip",
+   "size": 11556943,
+   "sha256": "59261eeb3bcc3b2539dec6b0f2f49d39373d0c29cbd140b9e2eecb70f3faca87",
    "changes": [
+    {
+     "v": "0.99.72",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : sacs : le trousseau de clés du jeu a sa propre rangée, « Trousseau de clés », rangé par catégories comme à plat. Ses places ne comptent pas dans tes emplacements libres.",
+      "FR : « Sacs équipés » montre aussi le trousseau et son remplissage : glisse une clé dessus pour l'y ranger, clique pour montrer ou cacher les clés."
+     ],
+     "en": [
+      "bags: the game's keyring has its own row, \"Keyring\", both in categories and in flat view. Its slots do not count in your free slots.",
+      "\"Equipped bags\" also shows the keyring and how full it is: drag a key onto it to put it away, click to show or hide the keys."
+     ]
+    },
     {
      "v": "0.99.71",
      "d": "31/12/2026",
