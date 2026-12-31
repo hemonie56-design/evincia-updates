@@ -2091,17 +2091,33 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.44.1",
+   "version": "2.44.2",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.44.1.zip",
-   "size": 5751893,
-   "sha256": "e00e05f992eb5777c512ca4fb020415e8080cccfb9e3ec44e8f0f9661fcb9f22",
+   "file": "DuoQuest-2.44.2.zip",
+   "size": 5753428,
+   "sha256": "36e730c7468eb980bdebfbcc3b9541f217393681b813d22ff892eaad0efe35ba",
    "changes": [
+    {
+     "v": "2.44.2",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : Carte en petite fenêtre : les icônes suivent la taille de la fenêtre, environ un tiers plus petites. Carte agrandie : elles ne changent pas.",
+      "FR : Zone entière : chaque objectif ne montre que ses meilleurs coins, le plus proche de toi d'abord. Les autres restent en petits points, et tout revient en zoomant.",
+      "FR : Plusieurs quêtes au même camp : un seul repère, avec le nombre de quêtes. Le survol les nomme toutes.",
+      "FR : Une quête qui se ramasse sur des monstres (« ! » et sac) n'apparaît plus qu'une fois sur la zone entière."
+     ],
+     "en": [
+      "Small windowed map: icons follow the window size, about a third smaller. Maximized map: unchanged.",
+      "Whole zone in view: each objective only shows its best spots, the one nearest to you first. The others stay as small dots, and everything comes back when you zoom.",
+      "Several quests at the same camp: a single marker with the number of quests. Hover to see them all.",
+      "A quest looted from monsters (\"!\" and bag) only shows once when the whole zone is in view."
+     ]
+    },
     {
      "v": "2.44.1",
      "d": "31/12/2026",
@@ -5296,17 +5312,27 @@
     "DeadEnds"
    ],
    "name": "Dead Ends",
-   "version": "0.5.3",
+   "version": "0.5.4",
    "icon": "deadends.png",
    "tagfr": "Donjons · BÊTA",
    "tagen": "Dungeons · BETA",
    "col": "#D9B36C",
    "fr": "Nouveau · Besoin de retours · La carte des donjons sur ta touche M : les vraies salles, les boss dans l'ordre, ta position et celle de tes amis.",
    "en": "New · Feedback wanted · A dungeon map on your M key: the real rooms, the bosses in order, your position and your friends'.",
-   "file": "DeadEnds-0.5.3.zip",
-   "size": 418691,
-   "sha256": "27b33f583f67fbb49945d4f0790ad134a61e1eede432a3d29f4f4f234c44ea78",
+   "file": "DeadEnds-0.5.4.zip",
+   "size": 586880,
+   "sha256": "60e157f583b5033d2091d110b9eeca00f3b8f815282ca4d25427085c2a632f0c",
    "changes": [
+    {
+     "v": "0.5.4",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : Les Mortemines, étage 2 : le Cuirassé est là, avec son quai et sa passerelle. Le jeu n'a pas d'image pour lui : il est peint d'après sa vraie forme, à sa vraie place. M. Smite, Vertepeau et VanCleef sont enfin sur le bateau."
+     ],
+     "en": [
+      "The Deadmines, floor 2: the juggernaut is there, with its dock and gangway. The game holds no picture of it: it is painted from its real shape, in its real place. Mr. Smite, Greenskin and VanCleef finally stand on the ship."
+     ]
+    },
     {
      "v": "0.5.3",
      "d": "31/12/2026",
