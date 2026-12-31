@@ -5061,6 +5061,45 @@
    ]
   },
   {
+   "folder": "DeadEnds",
+   "folders": [
+    "DeadEnds"
+   ],
+   "name": "Dead Ends",
+   "version": "0.3.1",
+   "icon": "deadends.png",
+   "tagfr": "Donjons · BÊTA",
+   "tagen": "Dungeons · BETA",
+   "col": "#D9B36C",
+   "fr": "Nouveau · Besoin de retours · La carte des donjons sur ta touche M : les vraies salles, les boss dans l'ordre, ta position et celle de tes amis.",
+   "en": "New · Feedback wanted · A dungeon map on your M key: the real rooms, the bosses in order, your position and your friends'.",
+   "file": "DeadEnds-0.3.1.zip",
+   "size": 411472,
+   "sha256": "6532cb26f34443202b60c106f824edb18f711982ffee4d09bdf82cc7051b9ded",
+   "changes": [
+    {
+     "v": "0.3.1",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : Première version bêta. En donjon, ta touche de carte (M) ouvre le plan de l'étage ; Maj + M ouvre la carte du monde.",
+      "FR : Les vraies salles vues de dessus, ou le plan dessiné du jeu, au choix. Les boss dans l'ordre, barrés une fois tombés, avec tes objectifs de quête.",
+      "FR : Ta position en direct, hors combat et carte ouverte. Elle est calculée par l'addon : elle peut se tromper de quelques mètres, et c'est ce que la bêta doit vérifier.",
+      "FR : Un clic pose un repère que ton groupe voit, s'il a l'addon.",
+      "FR : 29 donjons. Dans ceux de WoW Forever, l'endroit des boss reste à poser : choisis un boss dans la liste, puis clique sur le plan.",
+      "FR : Un souci de position ? Tape /deadends diag et envoie-nous les deux lignes affichées."
+     ],
+     "en": [
+      "First beta version. In a dungeon, your map key (M) opens the floor plan; Shift + M opens the world map.",
+      "The real rooms seen from above, or the game's drawn map, as you like. Bosses in order, crossed out once they fall, with your quest objectives.",
+      "Your live position, out of combat with the map open. The addon works it out: it can be a few yards off, and that is what the beta is here to check.",
+      "One click sets a mark your group can see, if they have the addon.",
+      "29 dungeons. In the WoW Forever ones, boss places still need setting: pick a boss in the list, then click the plan.",
+      "Position looks wrong? Type /deadends diag and send us the two lines it prints."
+     ]
+    }
+   ]
+  },
+  {
    "folder": "TankRadar",
    "folders": [
     "TankRadar"
