@@ -6793,9 +6793,9 @@
   "Firsthand"
  ],
  "updater": {
-  "version": "2.3.2",
-  "file": "EvinciaUpdater.exe",
-  "sha256": "6ef2ff1ae528002131f49132c9516d5bd477d57de57fe5bc0b9b1b793490936d"
+  "version": "2.3.3",
+  "file": "EvinciaUpdater-2.3.3.exe",
+  "sha256": "dce494d80c83ad31261b121430574ba27eca138f99de03742533f88304c40348"
  },
  "published": "22/12/2026"
 }
