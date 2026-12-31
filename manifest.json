@@ -8,17 +8,29 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.63",
+   "version": "0.99.64",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.63.zip",
-   "size": 11454337,
-   "sha256": "3cfb7917737783901f79d62552b4d34daae8035b32b38ee4e39a668f8c36c6dd",
+   "file": "EvinciaUI-0.99.64.zip",
+   "size": 11455268,
+   "sha256": "2be02089cb6aade740f1b9af5a9d4a8511cb1f34ccc572afd069e9fa1086fb8e",
    "changes": [
+    {
+     "v": "0.99.64",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : Barres de monstres : le pourcentage de vie se lit enfin sur une barre jaune ou claire : contour fin et voile sombre derrière le chiffre, même avec le réglage « Ombre seule ». Le jaune des monstres neutres est moins criard.",
+      "FR : Joueur et cible : le nom, le niveau et la vie prennent un contour quand la barre est claire."
+     ],
+     "en": [
+      "Nameplates: the health percentage can finally be read on a yellow or light bar: thin outline and a dark veil behind the number, even with the \"Shadow only\" setting. The yellow of neutral mobs is less garish.",
+      "Player and target: name, level and health get an outline when the bar is light."
+     ]
+    },
     {
      "v": "0.99.63",
      "d": "31/12/2026",
@@ -2045,17 +2057,29 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.43.1",
+   "version": "2.43.2",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.43.1.zip",
-   "size": 5574328,
-   "sha256": "92d7f9a83d13e3e0568bcc5339cddfa49f54274154f40e968ec04c635f84e6c6",
+   "file": "DuoQuest-2.43.2.zip",
+   "size": 5575602,
+   "sha256": "df562a19b651b8a42e7bcec8725d79a366f16e21091ba090331a1d53c46290d5",
    "changes": [
+    {
+     "v": "2.43.2",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : Manette : « Carte et quêtes » ouvre de nouveau la carte du jeu. Depuis la 2.41, le livre prenait sa place et on ne voyait plus ni la carte ni ses quêtes. Pour que ce bouton ouvre le livre quand même : réglages du livre, « La touche du journal ouvre le livre ».",
+      "FR : Le livre à la manette : LB et RB tournent les pages, puis passent au signet suivant. Croix : se déplacer, A : choisir, B : fermer."
+     ],
+     "en": [
+      "Gamepad: \"Map & Quests\" opens the game's map again. Since 2.41 the book took its place, hiding the map and its quests. To have that button open the book anyway: the book's settings, \"The quest log key opens the book\".",
+      "The book on gamepad: LB and RB turn the pages, then move to the next bookmark. D-pad: move, A: select, B: close."
+     ]
+    },
     {
      "v": "2.43.1",
      "d": "31/12/2026",
