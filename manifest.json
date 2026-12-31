@@ -8,17 +8,31 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.70",
+   "version": "0.99.71",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.70.zip",
-   "size": 11554647,
-   "sha256": "78d9aee1a6ba6c8a1d03bb5388c0b9ddfbd96a47820ff5f6e9f619f2bcb5deee",
+   "file": "EvinciaUI-0.99.71.zip",
+   "size": 11555187,
+   "sha256": "bd70a3c9a39535adf9d88d2d0933d1b94c93b5cd45dfca653d39094c96fa74cb",
    "changes": [
+    {
+     "v": "0.99.71",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : cartes du groupe et du raid : les noms et les pourcentages ont un contour noir, lisibles même sur la carte blanche d'un prêtre. Ce blanc est aussi un peu moins éblouissant.",
+      "FR : un équipier trop loin : sa barre s'éteint toujours, mais son nom reste lisible.",
+      "FR : les noms sous les carrés de dissipation ont eux aussi un contour."
+     ],
+     "en": [
+      "party and raid cards: names and percentages have a black outline, readable even on a priest's white card. That white is also a little less dazzling.",
+      "a member out of range: their bar still dims, but the name stays readable.",
+      "names under the dispel squares are outlined too."
+     ]
+    },
     {
      "v": "0.99.70",
      "d": "31/12/2026",
