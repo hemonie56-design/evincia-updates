@@ -3230,17 +3230,29 @@
     "FarmCoach"
    ],
    "name": "Golden Touch",
-   "version": "6.8.0",
+   "version": "6.8.1",
    "icon": "farmcoach.png",
    "tagfr": "ex Farm Coach",
    "tagen": "formerly Farm Coach",
    "col": "#D8C08A",
    "fr": "Quoi récolter, fabriquer et vendre, et le meilleur équipement pour ta bourse.",
    "en": "What to gather, craft and sell, and the best gear for your purse.",
-   "file": "FarmCoach-6.8.0.zip",
-   "size": 3502198,
-   "sha256": "5d96fe4f8bf48f2f2cc8a2de1a6c41d583f4bc00f28a9b7f44c96bf63a69aaec",
+   "file": "FarmCoach-6.8.1.zip",
+   "size": 3502917,
+   "sha256": "45f9d2e37cac2a69d61ff78a9a147bfe8ffc072e29cae26dab0d32d32285a3e6",
    "changes": [
+    {
+     "v": "6.8.1",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : Ton sac de couchage et tes kits de feu de camp ne sont plus conseillés à la vente, ni proposés parmi les objets à jeter. Chez le marchand, « Tout cocher » les laisse de côté.",
+      "FR : Tes outils de métier (couteau, pioche, canne, marteau) ne figurent plus parmi les objets à jeter."
+     ],
+     "en": [
+      "Your sleeping bag and campfire kits are no longer suggested for sale, nor offered among items to throw away. At the vendor, \"Check all\" leaves them alone.",
+      "Your profession tools (knife, pickaxe, fishing rod, hammer) no longer appear among items to throw away."
+     ]
+    },
     {
      "v": "6.8.0",
      "d": "31/12/2026",
@@ -4554,17 +4566,39 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.16.3",
+   "version": "0.17.0",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.16.3.zip",
-   "size": 5879582,
-   "sha256": "95fac4e87dc769d7eb23f4abb9b59eb5b0e8fe02e157505b14bed52848a75c51",
+   "file": "CozyCamp-0.17.0.zip",
+   "size": 5882980,
+   "sha256": "bc1a4395e8c3e66d7075759f76afc066fa9013a5c94ff3a77896305c50670ed3",
    "changes": [
+    {
+     "v": "0.17.0",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : Un clic sur le couchage peint déroule ton sac, là où tu te tiens. Avant, il fallait ouvrir la rangée, cliquer l'icône, puis viser un sol caché par la peinture.",
+      "FR : Pendant les 15 secondes où il se déroule, la peinture montre une barre et le temps qui reste. C'est vrai pour tout ce que tu lances, fenêtre ouverte.",
+      "FR : Quand le jeu te demande de montrer un endroit au sol, la peinture s'efface.",
+      "FR : Couché, l'étiquette compte les secondes avant le prochain +1 %. Elle affichait « +0 % » pendant une minute.",
+      "FR : Le bonus du feu une fois pris, son heure reste affichée. Le compte de 60 secondes ne repart plus pour rien.",
+      "FR : Tes bonus : « +5 % XP » au lieu de « +5 XP », et chaque chiffre va avec sa caractéristique. Les résistances sont reconnues.",
+      "FR : Un sac en recharge dit dans combien de temps il sera prêt."
+     ],
+     "en": [
+      "One click on the painted bedroll unrolls your bag right where you stand. Before, you had to open the row, click the icon, then aim at ground hidden by the painting.",
+      "During the 15 seconds it takes to unroll, the painting shows a bar and the time left. This works for anything you cast while the window is open.",
+      "When the game asks you to point at the ground, the painting fades away.",
+      "While lying down, the label counts the seconds before the next +1%. It used to show \"+0%\" for a minute.",
+      "Once you have the fire bonus, its hour stays on display. The 60 second count no longer restarts for nothing.",
+      "Your bonuses: \"+5% XP\" instead of \"+5 XP\", and each number goes with its own stat. Resistances are recognised.",
+      "A bag on cooldown tells you when it will be ready."
+     ]
+    },
     {
      "v": "0.16.3",
      "d": "31/12/2026",
