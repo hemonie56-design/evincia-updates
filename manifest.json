@@ -8,17 +8,33 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.65",
+   "version": "0.99.66",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.65.zip",
-   "size": 11456787,
-   "sha256": "a6ea2f557d9d49e2565c1a4a1bf9e9fba86b295909cf5cac18575c89a319c64f",
+   "file": "EvinciaUI-0.99.66.zip",
+   "size": 11457511,
+   "sha256": "0107ba726e0ee10eded744290b94f3edf85a463bcafc7e58fa3e0cfa74e3f962",
    "changes": [
+    {
+     "v": "0.99.66",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : Barre de priorité : le petit mot (« énergie… », « ouverture ») passe au-dessus du grand sort. En dessous, il tombait sur les barres de coups d'arme et d'énergie.",
+      "FR : Barres de monstres : le pourcentage reste devant la zone violette de tes dégâts sur la durée, qui en cachait la moitié.",
+      "FR : Points de combo : ils descendent sous la barre d'incantation quand le monstre lance un sort.",
+      "FR : Effets déclenchés : leur nom est plus clair et cerné de noir, il se lit sur le sable et l'herbe."
+     ],
+     "en": [
+      "Priority bar: the small word (\"energy...\", \"opener\") moves above the big spell. Below it, it sat on the swing and energy bars.",
+      "Nameplates: the percentage stays in front of the purple zone of your damage over time, which hid half of it.",
+      "Combo points: they move below the cast bar when the mob is casting.",
+      "Procs: their name is brighter with a dark outline, readable on sand and grass."
+     ]
+    },
     {
      "v": "0.99.65",
      "d": "31/12/2026",
@@ -5367,17 +5383,27 @@
     "TankRadar"
    ],
    "name": "Tank Radar",
-   "version": "1.15.3",
+   "version": "1.15.4",
    "icon": "tankradar.png",
    "tagfr": "Tank",
    "tagen": "Tank",
    "col": "#8FB8FF",
    "fr": "La menace sur chaque monstre, d'un coup d'œil.",
    "en": "Threat on every mob, at a glance.",
-   "file": "TankRadar-1.15.3.zip",
-   "size": 443628,
-   "sha256": "2ccee2a42b130144ba2af1d29108ddba92533d316252c539fee8a3ff0fdcf7b3",
+   "file": "TankRadar-1.15.4.zip",
+   "size": 443822,
+   "sha256": "49e733f0383cb04f7edee8324ee3d3a327818ccb06e9d9c27350acd199230ec8",
    "changes": [
+    {
+     "v": "1.15.4",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : Avec Evincia UI, l'emblème d'aggro se place sous les points de combo du voleur et du druide. Il cachait celui du milieu."
+     ],
+     "en": [
+      "With Evincia UI, the aggro emblem sits below the rogue's and druid's combo points. It used to hide the middle one."
+     ]
+    },
     {
      "v": "1.15.3",
      "d": "31/12/2026",
