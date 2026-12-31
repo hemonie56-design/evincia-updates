@@ -2157,17 +2157,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.45.0",
+   "version": "2.46.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.45.0.zip",
-   "size": 5776675,
-   "sha256": "a6243d7f1e5e0c35c8efe8a64e4e5135e6aff75bd54bdca4301a94c8fa0300e0",
+   "file": "DuoQuest-2.46.0.zip",
+   "size": 5777271,
+   "sha256": "ebc29a1c7e275823d8ac81b513bc0d35987979d1b833cbda5d966a5d9fc3a906",
    "changes": [
+    {
+     "v": "2.46.0",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : un D à côté du niveau dit qu'une quête se fait en donjon : [18D]. Un R pour un raid. Sur la carte et la minimap en survolant une quête, dans ta liste à l'écran et dans le livre."
+     ],
+     "en": [
+      "a D next to the level tells you a quest is done in a dungeon: [18D]. An R for a raid. On the map and minimap when you hover a quest, in your on-screen list and in the book."
+     ]
+    },
     {
      "v": "2.45.0",
      "d": "31/12/2026",
