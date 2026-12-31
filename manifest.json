@@ -2075,17 +2075,35 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.44.0",
+   "version": "2.44.1",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.44.0.zip",
-   "size": 5749817,
-   "sha256": "a4302afbde3bcf254f82b809fa15c51fea37359a8c6c952906e8932f7475ac65",
+   "file": "DuoQuest-2.44.1.zip",
+   "size": 5751893,
+   "sha256": "e00e05f992eb5777c512ca4fb020415e8080cccfb9e3ec44e8f0f9661fcb9f22",
    "changes": [
+    {
+     "v": "2.44.1",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : Un clic sur une quête de ta liste à l'écran ouvre sa fiche dans le livre, plus le journal du jeu. Reclique pour refermer. Maj + clic garde le journal du jeu, pour abandonner ou partager. Si tu as décoché « La touche L ouvre le livre », rien ne change.",
+      "FR : Liste de quêtes : le compte d'un objectif au nom long (« 0/1 ») ne se coupe plus sur deux lignes.",
+      "FR : Le livre : une étape où tu rends une quête et en avances d'autres le dit (« Rends une quête, avance 2 autres »). Une compétence à atteindre n'affiche plus 1/1 avant d'être atteinte.",
+      "FR : Plus de noms d'objets anglais dans les quêtes à prendre et sur la flèche. Le nom français d'un personnage est repris du texte de la quête quand le jeu ne le donne pas. Le lieu écrit sous un personnage n'est plus deviné quand il y a un doute.",
+      "FR : Page Donjons : l'image ne passe plus sous les boutons."
+     ],
+     "en": [
+      "Clicking a quest in your on-screen list opens its page in the book, no longer the game's log. Click again to close. Shift + click keeps the game's log, to abandon or share. If you unticked \"The L key opens the book\", nothing changes.",
+      "Quest list: the count of an objective with a long name (\"0/1\") no longer breaks over two lines.",
+      "The book: a step where you turn in one quest and work on others says so (\"Turn in a quest, work on 2 more\"). A skill to reach no longer shows 1/1 before you reach it.",
+      "On non-English games, item names no longer show in English in the quests to pick up and on the arrow. A character's place is no longer guessed when in doubt.",
+      "Dungeons page: the picture no longer slides under the buttons."
+     ]
+    },
     {
      "v": "2.44.0",
      "d": "31/12/2026",
@@ -5248,17 +5266,27 @@
     "DeadEnds"
    ],
    "name": "Dead Ends",
-   "version": "0.5.2",
+   "version": "0.5.3",
    "icon": "deadends.png",
    "tagfr": "Donjons · BÊTA",
    "tagen": "Dungeons · BETA",
    "col": "#D9B36C",
    "fr": "Nouveau · Besoin de retours · La carte des donjons sur ta touche M : les vraies salles, les boss dans l'ordre, ta position et celle de tes amis.",
    "en": "New · Feedback wanted · A dungeon map on your M key: the real rooms, the bosses in order, your position and your friends'.",
-   "file": "DeadEnds-0.5.2.zip",
-   "size": 418103,
-   "sha256": "61935a00a211e6e310002053a3ca90ac9f960cadd5aa081f948bf770045e37b8",
+   "file": "DeadEnds-0.5.3.zip",
+   "size": 418691,
+   "sha256": "27b33f583f67fbb49945d4f0790ad134a61e1eede432a3d29f4f4f234c44ea78",
    "changes": [
+    {
+     "v": "0.5.3",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : Petite carte : les salles sont éclaircies et restent nettes, seul le fond devient transparent. Le mode d'emploi écrit dessous ne s'affiche plus que quand le plan est ouvert ou que tu tiens Maj."
+     ],
+     "en": [
+      "Small map: rooms are brighter and stay sharp, only the background gets transparent. The help line below it now shows only while the plan is open or while you hold Shift."
+     ]
+    },
     {
      "v": "0.5.2",
      "d": "31/12/2026",
