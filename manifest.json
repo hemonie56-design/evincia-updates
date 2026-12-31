@@ -8,17 +8,31 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.66",
+   "version": "0.99.67",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.66.zip",
-   "size": 11457511,
-   "sha256": "0107ba726e0ee10eded744290b94f3edf85a463bcafc7e58fa3e0cfa74e3f962",
+   "file": "EvinciaUI-0.99.67.zip",
+   "size": 11458353,
+   "sha256": "3a21011b6e953b1754bbc3ea1bb1a746660a38d37975474df75635670bf02414",
    "changes": [
+    {
+     "v": "0.99.67",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : Temps restant des DOT, sur les barres des monstres et sur la cible : le voile qui tourne passait par-dessus les chiffres et en grisait la moitié. Les chiffres sont maintenant devant, bien blancs.",
+      "FR : Le niveau des monstres gris se lit : le gris sombre du jeu disparaissait sur le sable et sur la barre de la cible.",
+      "FR : Les effets qui travaillent tout seuls (Connexion spirituelle, Récupération bénie, Redoute, Force sacrée) s'annoncent trois secondes, puis s'effacent. Ils restaient au milieu de l'écran jusqu'à leur fin."
+     ],
+     "en": [
+      "Time left on your DoTs, on nameplates and on the target: the turning veil was drawn over the digits and greyed half of them. Digits now sit in front, in clear white.",
+      "The level of grey monsters is readable: the game's dark grey vanished on sand and on the target bar.",
+      "Effects that work on their own (Spirit Tap, Blessed Recovery, Redoubt, Holy Strength) show for three seconds, then fade. They used to stay in the middle of the screen until they ended."
+     ]
+    },
     {
      "v": "0.99.66",
      "d": "31/12/2026",
@@ -2091,17 +2105,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.44.2",
+   "version": "2.44.3",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.44.2.zip",
-   "size": 5753428,
-   "sha256": "36e730c7468eb980bdebfbcc3b9541f217393681b813d22ff892eaad0efe35ba",
+   "file": "DuoQuest-2.44.3.zip",
+   "size": 5753838,
+   "sha256": "ecae47db0141d2d5f183b99f82c2cf32d80270662646bb67bf300e15c6e69d74",
    "changes": [
+    {
+     "v": "2.44.3",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : Rappels de buffs : la poignée « Buffs - + » ne se montre plus qu'au passage de la souris, une fois la barre placée."
+     ],
+     "en": [
+      "Buff reminders: the \"Buffs - +\" handle only shows when you hover it, once the bar has been placed."
+     ]
+    },
     {
      "v": "2.44.2",
      "d": "31/12/2026",
@@ -4287,17 +4311,31 @@
     "TightLines"
    ],
    "name": "Tight Lines",
-   "version": "0.14.5",
+   "version": "0.15.0",
    "icon": "tightlines.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La pêche en un geste, et tout un jeu par-dessus.",
    "en": "Fishing in one gesture, with a whole game on top.",
-   "file": "TightLines-0.14.5.zip",
-   "size": 7727128,
-   "sha256": "f3f31b962bc60215805b580cfd131db0c1a35925e3f1cabb144ed95a74a908cd",
+   "file": "TightLines-0.15.0.zip",
+   "size": 7728440,
+   "sha256": "7a971ac04b89647bd1d67267cad73c3141c2a7ac68e769bf7287d050e33fa59f",
    "changes": [
+    {
+     "v": "0.15.0",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : « Le poisson s'est échappé » : au deuxième, Tight Lines t'explique pourquoi. Ta pêche est trop basse pour ces eaux, avec le niveau qu'il faudrait et l'appât à poser.",
+      "FR : Les zones propres à WoW Forever (Rives Claires, île de Zéphras, Shen'dralas, Mont Hyjal) ont un niveau conseillé. C'est une estimation, marquée « ~ », qui monte toute seule si tes poissons s'échappent encore.",
+      "FR : Le livre : la rubrique « Ici » n'est plus vide quand tout va bien. L'infobulle du ponton compte les poissons échappés."
+     ],
+     "en": [
+      "\"Your fish got away\": on the second one, Tight Lines tells you why. Your fishing is too low for these waters, with the skill you would need and the lure to use.",
+      "Zones unique to WoW Forever (Rives Claires, Zephras Isle, Shen'dralas, Mount Hyjal) have an advised skill. It is an estimate, marked \"~\", which goes up by itself if your fish still get away.",
+      "The book: the \"Here\" section is no longer empty when all is well. The dock's tooltip counts the fish that got away."
+     ]
+    },
     {
      "v": "0.14.5",
      "d": "31/12/2026",
