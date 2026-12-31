@@ -8,17 +8,31 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.61",
+   "version": "0.99.62",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.61.zip",
-   "size": 11439705,
-   "sha256": "34c5efd3cb84756669f7424b379b2c6759040258264d7c516e1347a5e0fa19f7",
+   "file": "EvinciaUI-0.99.62.zip",
+   "size": 11441959,
+   "sha256": "210dc6d008a2954048b6da406ec5b52875e991765f55c0b329d5489899d77aaa",
    "changes": [
+    {
+     "v": "0.99.62",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : Carte Evincia (/eui monde) : les quêtes de DuoQuest et les entrées de donjon y sont enfin, avec les mêmes icônes, infobulles et clics que sur la carte du jeu. Un clic sur un donjon ouvre son plan si Dead Ends est installé.",
+      "FR : Carte Evincia : un bouton « Ouvrir avec M » en haut. Un clic, et M ouvre cette carte ; Maj + M garde celle du jeu.",
+      "FR : Carte Evincia : glisser est plus fluide, et tes compagnons sont plus gros, avec leur nom au survol."
+     ],
+     "en": [
+      "Evincia map (/eui world): DuoQuest quests and dungeon entrances are finally there, with the same icons, tooltips and clicks as on the game map. Clicking a dungeon opens its plan if Dead Ends is installed.",
+      "Evincia map: an \"Open with M\" button at the top. One click and M opens this map; Shift + M keeps the game's.",
+      "Evincia map: dragging is smoother, and your party members are bigger, with their name on hover."
+     ]
+    },
     {
      "v": "0.99.61",
      "d": "30/12/2026",
@@ -2001,17 +2015,29 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.42.0",
+   "version": "2.43.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.42.0.zip",
-   "size": 5571732,
-   "sha256": "ee432ed7c3dc712d872a6ebcbeefffdfcd0c593d626f469ed4ae0b51360cd324",
+   "file": "DuoQuest-2.43.0.zip",
+   "size": 5572461,
+   "sha256": "abbd478e94e120e3813246735d652d9480644d4c8b1c0ca20f06fdf6de89bc1f",
    "changes": [
+    {
+     "v": "2.43.0",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : Carte : avec Dead Ends, un clic sur le portail d'un donjon ouvre son plan. Maj + clic : la flèche vers l'entrée. Clic droit : ses quêtes, comme avant.",
+      "FR : Tes quêtes et les donjons s'affichent aussi sur la carte d'un seul tenant d'Evincia UI."
+     ],
+     "en": [
+      "Map: with Dead Ends, clicking a dungeon portal opens its plan. Shift + click: the arrow to the entrance. Right-click: its quests, as before.",
+      "Your quests and the dungeons also show on Evincia UI's seamless map."
+     ]
+    },
     {
      "v": "2.42.0",
      "d": "30/12/2026",
@@ -5066,17 +5092,31 @@
     "DeadEnds"
    ],
    "name": "Dead Ends",
-   "version": "0.3.1",
+   "version": "0.4.0",
    "icon": "deadends.png",
    "tagfr": "Donjons · BÊTA",
    "tagen": "Dungeons · BETA",
    "col": "#D9B36C",
    "fr": "Nouveau · Besoin de retours · La carte des donjons sur ta touche M : les vraies salles, les boss dans l'ordre, ta position et celle de tes amis.",
    "en": "New · Feedback wanted · A dungeon map on your M key: the real rooms, the bosses in order, your position and your friends'.",
-   "file": "DeadEnds-0.3.1.zip",
-   "size": 411472,
-   "sha256": "6532cb26f34443202b60c106f824edb18f711982ffee4d09bdf82cc7051b9ded",
+   "file": "DeadEnds-0.4.0.zip",
+   "size": 416334,
+   "sha256": "c9146c172ba549f3368ac6f2979f660d4b2692bdc0602ebf111d9acfcd5dae67",
    "changes": [
+    {
+     "v": "0.4.0",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : Un clic sur l'icône d'un donjon, sur la carte du monde, ouvre son plan : pour le regarder et préparer ta route avant d'y aller. Marche sur la carte du jeu et sur la carte Evincia, avec ou sans DuoQuest.",
+      "FR : « Tracer ma route » : chaque clic pose une étape numérotée, reliée par des pointillés dorés. Elle est gardée, donjon par donjon, et ton groupe la voit à la couleur de ta classe.",
+      "FR : Un portail qui mène à deux donjons propose l'autre (« Aussi ici »). Avec DuoQuest, « Flèche vers l'entrée » te guide jusqu'au portail."
+     ],
+     "en": [
+      "Click a dungeon's icon on the world map to open its plan: look around and prepare your route before you go. Works on the game map and on the Evincia map, with or without DuoQuest.",
+      "\"Draw my route\": each click adds a numbered step, joined by golden dots. It is kept for each dungeon, and your group sees it in your class colour.",
+      "A portal that leads to two dungeons offers the other one (\"Also here\"). With DuoQuest, \"Arrow to the entrance\" guides you to the portal."
+     ]
+    },
     {
      "v": "0.3.1",
      "d": "31/12/2026",
