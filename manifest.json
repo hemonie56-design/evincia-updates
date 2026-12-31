@@ -8,17 +8,33 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.67",
+   "version": "0.99.68",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.67.zip",
-   "size": 11458353,
-   "sha256": "3a21011b6e953b1754bbc3ea1bb1a746660a38d37975474df75635670bf02414",
+   "file": "EvinciaUI-0.99.68.zip",
+   "size": 11552972,
+   "sha256": "d6d474d3fc2cfebb4654ea3fe5f1e60e41481dc734a4b9de5f72734797e9af06",
    "changes": [
+    {
+     "v": "0.99.68",
+     "d": "31/12/2026",
+     "fr": [
+      "FR : trois styles prêts à l'emploi à la première connexion : Épuré, Soigneur, Tank. Un clic place les cadres et règle l'affichage, avec un petit dessin de chacun et celui conseillé pour ta classe.",
+      "FR : on les retrouve en haut des options (/eui), avec un bouton pour revenir à tes réglages d'avant. Rien ne change tant que tu ne choisis pas.",
+      "FR : l'interface parle maintenant allemand et espagnol.",
+      "FR : dans l'éditeur, les réglages « Catégories » des sacs et « Noms » des carrés de dissipation sont de retour."
+     ],
+     "en": [
+      "three ready-made styles at first login: Clean, Healer, Tank. One click places the frames and sets what is shown, with a small drawing of each and the one suggested for your class.",
+      "they are also at the top of the options (/eui), with a button back to your previous settings. Nothing changes until you pick one.",
+      "the interface now speaks German and Spanish.",
+      "in the editor, the bags' \"Categories\" setting and the dispel squares' \"Names\" setting are back."
+     ]
+    },
     {
      "v": "0.99.67",
      "d": "31/12/2026",
