@@ -8,17 +8,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.82",
+   "version": "0.99.83",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.82.zip",
-   "size": 11745769,
-   "sha256": "a4297a2ca5adc1b24fdb376c83d102012b8a0aed38ad2a9fdb1b7002b350f3c5",
+   "file": "EvinciaUI-0.99.83.zip",
+   "size": 11746409,
+   "sha256": "f8cd441d225b015e80d9ff28cf7a2e696df2442271479fda0af4caa10df231f1",
    "changes": [
+    {
+     "v": "0.99.83",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : fenêtre de butin : une fouille se termine toujours. Dans trois cas (butin vide, objet pas encore connu du jeu, interface cachée pendant la fouille), le jeu te croyait encore en train de fouiller : plus moyen de pêcher, de lancer un sort ni de poser un objet."
+     ],
+     "en": [
+      "loot window: looting now always ends. In three cases (empty loot, an item the game does not know yet, interface hidden while looting), the game thought you were still looting: no more fishing, casting or placing objects."
+     ]
+    },
     {
      "v": "0.99.82",
      "d": "01/01/2027",
@@ -4603,17 +4613,29 @@
     "TightLines"
    ],
    "name": "Tight Lines",
-   "version": "0.15.1",
+   "version": "0.15.2",
    "icon": "tightlines.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La pêche en un geste, et tout un jeu par-dessus.",
    "en": "Fishing in one gesture, with a whole game on top.",
-   "file": "TightLines-0.15.1.zip",
-   "size": 7728726,
-   "sha256": "71f87cba5a27a5579be101df6381640a85bb4106e5c7344c605423e7aad02d76",
+   "file": "TightLines-0.15.2.zip",
+   "size": 7729310,
+   "sha256": "3c0be3f64240c31afd82fab667a2a0d992e6e417ea4a130d35b02fad860663a8",
    "changes": [
+    {
+     "v": "0.15.2",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : une prise dont la fouille ne se finit pas ne bloque plus la pêche : elle est terminée pour toi au bout de trois secondes, ou quand tu relances ta ligne.",
+      "FR : secours : /tight debloque rend la souris, le curseur et termine une fouille restée ouverte."
+     ],
+     "en": [
+      "a catch whose looting never ends no longer blocks fishing: it is ended for you after three seconds, or when you cast again.",
+      "rescue: /tight unstuck releases the mouse, the cursor and any unfinished looting."
+     ]
+    },
     {
      "v": "0.15.1",
      "d": "01/01/2027",
