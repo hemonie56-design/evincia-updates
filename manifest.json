@@ -8,17 +8,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.80",
+   "version": "0.99.81",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.80.zip",
-   "size": 11562104,
-   "sha256": "602f76a1d686d109352a7659f5c854bdc954edeccde86f89ba88d7f26b59b1c4",
+   "file": "EvinciaUI-0.99.81.zip",
+   "size": 11562631,
+   "sha256": "defe8e4b19c396a4d5bec6a41b9aa50dff44054fe2a9f6e00034f15755a0c6da",
    "changes": [
+    {
+     "v": "0.99.81",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : le « 1 » et ses deux flèches ne se promènent plus à l'écran ni sur les boutons. Ils n'apparaissent que si tu changes de page de barre, à gauche de la barre principale"
+     ],
+     "en": [
+      "the \"1\" and its two arrows no longer float on screen or on top of buttons. They only show when you switch action bar page, left of the main bar"
+     ]
+    },
     {
      "v": "0.99.80",
      "d": "01/01/2027",
