@@ -8,17 +8,37 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.88",
+   "version": "0.99.89",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.88.zip",
-   "size": 19931821,
-   "sha256": "60608647d6438133b81c62347701c87ed67314aed29cc2ff758423e2c355bad2",
+   "file": "EvinciaUI-0.99.89.zip",
+   "size": 24021152,
+   "sha256": "3f4f054cb9a64da64c74ba02317f4780f90836952f0b258caa7d284207e42f99",
    "changes": [
+    {
+     "v": "0.99.89",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : La carte a une vraie mer. Au large, la houle ondule ; près des côtes, la lumière danse sur des eaux turquoise, et des vagues d'écume viennent mourir sur le rivage. Des baleines passent au large, et parfois quelque chose de bien plus long.",
+      "FR : Vue du terrain : la même mer remplace celle du jeu, qui était noire, par carrés. Les grands lacs bougent aussi.",
+      "FR : La météo de chaque région change toutes les huit minutes : orages et éclairs, pluie, arc-en-ciel, neige, blizzard, tempêtes de sable, brumes, cendres, feuilles qui tombent, rayons de soleil, aurores la nuit. C'est un décor : le jeu ne dit pas le temps qu'il fait ailleurs.",
+      "FR : De loin, des nuées couvrent les pays où il fait mauvais, et tu traverses les nuages en zoomant.",
+      "FR : Pour voir un temps tout de suite : /eui meteo orage (ou neige, sable, aurore...). Tout se coupe dans Options > Cartes : « La météo de chaque région » et « Carte vivante ».",
+      "FR : Corrigé : l'endroit où tu te tiens se dessine sur la carte, même si le jeu ne le compte pas comme exploré (le Bastion de Pennelune)."
+     ],
+     "en": [
+      "the map has a real sea. Offshore, the swell rolls; near the coast, light dances on turquoise water and waves of foam break on the shore. Whales swim by, and sometimes something much longer.",
+      "terrain view: the same sea replaces the game's, which was black, in squares. The big lakes move too.",
+      "each region's weather changes every eight minutes: storms with lightning, rain, rainbows, snow, blizzards, sandstorms, mist, ash, falling leaves, sunbeams, auroras at night. It is scenery: the game does not tell what the weather is elsewhere.",
+      "from afar, clouds cover the lands with bad weather, and you fly through clouds as you zoom in.",
+      "to see a weather right away: /eui weather storm (or snow, sand, aurora...). Everything can be turned off in Options > Maps: \"Each region's weather\" and \"Living map\".",
+      "fixed: the place you are standing in is drawn on the map, even when the game does not count it as explored (Feathermoon Stronghold)."
+     ]
+    },
     {
      "v": "0.99.88",
      "d": "01/01/2027",
