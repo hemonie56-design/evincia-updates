@@ -8,17 +8,31 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.74",
+   "version": "0.99.75",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.74.zip",
-   "size": 11557728,
-   "sha256": "ff60024d50b241ff64a232f5fdda280ab89381ad3e79aeda0ec97318b4e7a906",
+   "file": "EvinciaUI-0.99.75.zip",
+   "size": 11558470,
+   "sha256": "776e9a78f7563421cac9663279303cd090a8de9adba04ba790e413eddcf5f7e7",
    "changes": [
+    {
+     "v": "0.99.75",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : barres de monstres : elles se voient bien mieux au loin. Dans les dix derniers mètres, elles étaient affichées à moins de la moitié de leur opacité.",
+      "FR : la portée reste au maximum du jeu (45 mètres sur WoW Forever). Elle est vérifiée en entrant dans une zone et après chaque combat, car un autre addon peut la changer.",
+      "FR : le réglage « Distance d'affichage » (Options > Barres des monstres) marche à nouveau, de 20 mètres au maximum du jeu."
+     ],
+     "en": [
+      "mob bars: far easier to see at a distance. In the last ten yards, they were drawn at less than half their opacity.",
+      "the range stays at the game's maximum (45 yards on WoW Forever). It is checked when you enter a zone and after each fight, as another addon may change it.",
+      "the \"Display distance\" setting (Options > Mob health bars) works again, from 20 yards to the game's maximum."
+     ]
+    },
     {
      "v": "0.99.74",
      "d": "01/01/2027",
