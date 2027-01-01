@@ -8,17 +8,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.79",
+   "version": "0.99.80",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.79.zip",
-   "size": 11561643,
-   "sha256": "97ffcb03eec5a4eb3583718c05d43d3763ee245fbf8b0594de0bf88f4054dfed",
+   "file": "EvinciaUI-0.99.80.zip",
+   "size": 11562104,
+   "sha256": "602f76a1d686d109352a7659f5c854bdc954edeccde86f89ba88d7f26b59b1c4",
    "changes": [
+    {
+     "v": "0.99.80",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : barres d'action : une case affiche les secondes de recharge sur les boutons (options et éditeur)"
+     ],
+     "en": [
+      "action bars: one checkbox shows the cooldown seconds on the buttons (options and editor)"
+     ]
+    },
     {
      "v": "0.99.79",
      "d": "01/01/2027",
