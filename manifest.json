@@ -7795,5 +7795,117 @@
   "file": "EvinciaUpdater-2.3.3.exe",
   "sha256": "dce494d80c83ad31261b121430574ba27eca138f99de03742533f88304c40348"
  },
- "published": "22/12/2026"
+ "published": "22/12/2026",
+ "pack_default": "essentiel",
+ "packs": [
+  {
+   "id": "essentiel",
+   "fr": "Essentiel",
+   "en": "Essentials",
+   "dfr": "Evincia UI, DuoQuest, Scenic Route",
+   "den": "Evincia UI, DuoQuest, Scenic Route",
+   "folders": [
+    "EvinciaUI",
+    "DuoQuest",
+    "ScenicRoute"
+   ]
+  },
+  {
+   "id": "aventure",
+   "fr": "Aventure",
+   "en": "Adventure",
+   "dfr": "Carnet d'Aventure, Cozy Camp, Tight Lines",
+   "den": "Carnet d'Aventure, Cozy Camp, Tight Lines",
+   "folders": [
+    "CarnetAventure",
+    "CozyCamp",
+    "TightLines"
+   ]
+  },
+  {
+   "id": "metiers",
+   "fr": "Métiers et or",
+   "en": "Gold and crafts",
+   "dfr": "Golden Touch, Tight Lines",
+   "den": "Golden Touch, Tight Lines",
+   "folders": [
+    "FarmCoach",
+    "TightLines"
+   ]
+  }
+ ],
+ "classes": [
+  {
+   "id": "chasseur",
+   "fr": "Chasseur",
+   "en": "Hunter",
+   "folders": [
+    "BeastMode"
+   ]
+  },
+  {
+   "id": "voleur",
+   "fr": "Voleur",
+   "en": "Rogue",
+   "folders": [
+    "StickyFingers"
+   ]
+  },
+  {
+   "id": "demoniste",
+   "fr": "Démoniste",
+   "en": "Warlock",
+   "folders": [
+    "FelPact"
+   ]
+  },
+  {
+   "id": "druide",
+   "fr": "Druide",
+   "en": "Druid",
+   "folders": [
+    "WildHeart"
+   ]
+  },
+  {
+   "id": "paladin",
+   "fr": "Paladin",
+   "en": "Paladin",
+   "folders": [
+    "SavingGrace"
+   ]
+  },
+  {
+   "id": "chaman",
+   "fr": "Chaman",
+   "en": "Shaman",
+   "folders": [
+    "SpiritTotem"
+   ]
+  },
+  {
+   "id": "guerrier",
+   "fr": "Guerrier",
+   "en": "Warrior",
+   "folders": [
+    "BattleScars"
+   ]
+  },
+  {
+   "id": "tank",
+   "fr": "Tank",
+   "en": "Tank",
+   "folders": [
+    "TankRadar"
+   ]
+  },
+  {
+   "id": "soigneur",
+   "fr": "Soigneur",
+   "en": "Healer",
+   "folders": [
+    "ManaBreak"
+   ]
+  }
+ ]
 }
