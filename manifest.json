@@ -8,17 +8,33 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.89",
+   "version": "0.99.90",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.89.zip",
-   "size": 24021152,
-   "sha256": "3f4f054cb9a64da64c74ba02317f4780f90836952f0b258caa7d284207e42f99",
+   "file": "EvinciaUI-0.99.90.zip",
+   "size": 24753841,
+   "sha256": "b35666a1d5f70ee649b2549984177216c73f880b6c3a66f4066634f576fb6c68",
    "changes": [
+    {
+     "v": "0.99.90",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : La carte, vue du terrain : tous les lacs, rivières et canaux du monde ont enfin leur eau, avec des reflets plus calmes que la mer.",
+      "FR : La mer suit la vraie profondeur : lagons clairs près des plages, bleu nuit au large, et chaque petit îlot à sa place.",
+      "FR : La lave rougeoie dans les Steppes ardentes et la Gorge des Vents brûlants.",
+      "FR : Les grands blocs bruns laissés vides par le jeu (Féralas, sud de Strangleronce, Maleterres…) sont recouverts de montagnes."
+     ],
+     "en": [
+      "The map, terrain view: every lake, river and canal in the world finally has water, calmer than the sea.",
+      "The sea follows the real depth: bright lagoons near the beaches, midnight blue offshore, and every small islet in its place.",
+      "Lava glows in the Burning Steppes and Searing Gorge.",
+      "The large brown blocks the game leaves empty (Feralas, south of Stranglethorn, Plaguelands…) are now covered with mountains."
+     ]
+    },
     {
      "v": "0.99.89",
      "d": "01/01/2027",
