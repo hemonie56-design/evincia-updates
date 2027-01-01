@@ -1,11 +1,11 @@
-**📦 Update · 1 Jan · Happy new year! 🎆**
-**Evincia UI 0.99.74**: 🎨 three ready-made styles at first login (Clean, Healer, Tank), one click and it's set. Now in German and Spanish. Party names outlined and readable, 🔑 the keyring and the reagent bag in your bags, and your quest items shown on mob bars.
-**DuoQuest 2.47.0**: 📜 Share and Abandon right on the quest page. [18D] tells you a quest is done in a dungeon. 🐟 Mobs that carry an item you need say so in their tooltip. Smaller, tidier icons on the map.
-**Adventure Journal 12.34.8**: ⚔️ discreet mode now works in battlegrounds and arenas too, and the small card binder is back. Two ideas from Ohnoto, thank you!
-**Golden Touch 6.8.2**: 💰 your reagent bag (cloth, fish, meat, herbs…) is finally read, so mooncloth shows up. Items without a known price stay in the list.
-**Tight Lines 0.15.1**: 🎣 it tells you why your fish gets away, and which lure to use.
-**Cozy Camp 0.17.0**: ⛺ one click on the painted bedroll unrolls your bag.
-**Scenic Route 0.20.10**: 🦅 cinematic flights start every time again.
-**Also**: calm in dungeons and raids for the whole family (/calm): Beast Mode 0.14.4, Tank Radar 1.15.4, Mana Break 1.10.9, Sticky Fingers 1.0.2, Battle Scars 0.5.7, Fel Pact 1.0.2.
+## 🆕 Update · 1 Jan · Happy new year! 🎆
+🎨 **Evincia UI 0.99.74**: three ready-made styles at first login (Clean, Healer, Tank), now in German and Spanish. Mob bars show the level, your quest progress and quest items. One-click dispel squares, outlined party names, keyring and reagent bag in your bags
+🧭 **DuoQuest 2.47.0**: real painted signs on the map, and Share / Abandon right on the quest page. `[18D]` means the quest is done in a dungeon. Mobs that carry an item you need say so. Boat and zeppelin times near the docks, and the book works with a gamepad
+📖 **Adventure Journal 12.34.8**: discreet mode also works in battlegrounds and arenas, and the small card binder is back. Two ideas from Ohnoto, thank you!
+💰 **Golden Touch 6.8.2**: your reagent bag (cloth, fish, meat, herbs…) is finally read, so mooncloth shows up in the sale list. The Gear up tab now finishes its search
+🎣 **Tight Lines 0.15.1**: it tells you why your fish gets away, and which lure to use
+⛺ **Cozy Camp 0.17.0**: one click on the painted bedroll unrolls your bag
+🦅 **Scenic Route 0.20.10**: cinematic flights no longer get stuck behind another scene
+🤫 **All addons**: calm in dungeons and raids, everything waits until you leave. `/calm` to change it
 
-Quit the game completely, then restart: there are new files. In the Evincia Updater now, on CurseForge once approved 💛
+Quit the game completely, then restart: there are new files. In the Evincia Updater now, on CurseForge once approved. Thank you for all your feedback! 💛

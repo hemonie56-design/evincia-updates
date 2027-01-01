@@ -1,11 +1,11 @@
-**🇫🇷 Mise à jour · 1er janvier · Bonne année ! 🎆**
-**Evincia UI 0.99.74** : 🎨 trois styles prêts à l'emploi à la première connexion (Épuré, Soigneur, Tank), un clic et c'est réglé. En allemand et en espagnol aussi. Les noms du groupe ont un contour et se lisent, 🔑 le trousseau de clés et le sac à composants sont dans tes sacs, et tes objets de quête s'affichent sur les barres des monstres.
-**DuoQuest 2.47.0** : 📜 Partager et Abandonner directement sur la fiche d'une quête. [18D] dit qu'une quête se fait en donjon. 🐟 Les monstres qui portent un objet qu'il te faut le disent dans leur infobulle. Des icônes plus petites et mieux rangées sur la carte.
-**Carnet d'Aventure 12.34.8** : ⚔️ le mode discret marche aussi en champ de bataille et en arène, et le petit classeur de cartes est de retour. Deux idées d'Ohnoto, merci !
-**Golden Touch 6.8.2** : 💰 ton sac à composants (étoffes, poissons, viandes, herbes…) est enfin lu : l'étoffe lunaire apparaît. Les objets sans prix connu restent dans la liste.
-**Tight Lines 0.15.1** : 🎣 il t'explique pourquoi le poisson s'échappe, et quel appât poser.
-**Cozy Camp 0.17.0** : ⛺ un clic sur le couchage peint déroule ton sac.
-**Scenic Route 0.20.10** : 🦅 les vols en cinéma repartent à chaque fois.
-**Et aussi** : le calme en donjon et en raid pour toute la famille (/calme) : Beast Mode 0.14.4, Tank Radar 1.15.4, Mana Break 1.10.9, Sticky Fingers 1.0.2, Battle Scars 0.5.7, Fel Pact 1.0.2.
+## 🇫🇷 Mise à jour · 1er janvier · Bonne année ! 🎆
+🎨 **Evincia UI 0.99.74** : trois styles prêts à l'emploi à la première connexion (Épuré, Soigneur, Tank), en allemand et en espagnol aussi. Les barres des monstres montrent le niveau, l'avancement et les objets de tes quêtes. Dissiper d'un clic, noms du groupe bien lisibles, trousseau de clés et sac à composants dans tes sacs
+🧭 **DuoQuest 2.47.0** : de vrais signes peints sur la carte, et Partager / Abandonner directement sur la fiche d'une quête. `[18D]` veut dire que la quête se fait en donjon. Les monstres qui portent un objet qu'il te faut le disent. Horaires des bateaux et zeppelins près des quais, et le livre se lit à la manette
+📖 **Carnet d'Aventure 12.34.8** : le mode discret marche aussi en champ de bataille et en arène, et le petit classeur de cartes est de retour. Deux idées d'Ohnoto, merci !
+💰 **Golden Touch 6.8.2** : ton sac à composants (étoffes, poissons, viandes, herbes…) est enfin lu : l'étoffe lunaire apparaît à la vente. L'onglet Équiper va maintenant au bout de sa recherche
+🎣 **Tight Lines 0.15.1** : il t'explique pourquoi le poisson s'échappe, et quel appât poser
+⛺ **Cozy Camp 0.17.0** : un clic sur le couchage peint déroule ton sac
+🦅 **Scenic Route 0.20.10** : les vols en cinéma ne restent plus bloqués derrière une autre scène
+🤫 **Tous les addons** : le calme en donjon et en raid, tout attend la sortie. `/calme` pour changer d'avis
 
-Ferme complètement le jeu, puis relance-le : il y a de nouveaux fichiers. Déjà dans l'Evincia Updater, sur CurseForge après validation 💛
+Ferme complètement le jeu, puis relance-le : il y a de nouveaux fichiers. Déjà dans l'Evincia Updater, sur CurseForge après validation. Merci pour tous vos retours ! 💛
