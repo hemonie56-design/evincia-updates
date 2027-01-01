@@ -8,17 +8,29 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.73",
+   "version": "0.99.74",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.73.zip",
-   "size": 11557341,
-   "sha256": "43d48bfa2b642d7be4149399b2df25bddd86a33e0173d71b6667e099c4822fda",
+   "file": "EvinciaUI-0.99.74.zip",
+   "size": 11557728,
+   "sha256": "ff60024d50b241ff64a232f5fdda280ab89381ad3e79aeda0ec97318b4e7a906",
    "changes": [
+    {
+     "v": "0.99.74",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : sacs : le sac à composants a sa case dans la bande des sacs équipés.",
+      "FR : sacs : le nombre de places libres est le même dans la fenêtre et dans la barre du haut."
+     ],
+     "en": [
+      "bags: the reagent bag now has its slot in the equipped bags strip.",
+      "bags: the number of free slots is the same in the window and in the top bar."
+     ]
+    },
     {
      "v": "0.99.73",
      "d": "01/01/2027",
@@ -2983,17 +2995,27 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.34.7",
+   "version": "12.34.8",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes, dans un vrai livre (/livre).",
    "en": "A game within the game: bestiary, achievements, albums and a card game, in a real book (/book).",
-   "file": "CarnetAventure-12.34.7.zip",
-   "size": 50340418,
-   "sha256": "68e65b5b11dc627ccdb5f80393470138d370c32ff2c2fb6340321d5f74a1f924",
+   "file": "CarnetAventure-12.34.8.zip",
+   "size": 50340576,
+   "sha256": "c69e526224cd817a183cba0fa17c54f362dcf93fc0f61d4014f58dff180a3f2e",
    "changes": [
+    {
+     "v": "12.34.8",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : les récoltes rangées dans le sac à composants sont comptées."
+     ],
+     "en": [
+      "gathered materials kept in the reagent bag are now counted."
+     ]
+    },
     {
      "v": "12.34.7",
      "d": "01/01/2027",
@@ -3374,17 +3396,31 @@
     "FarmCoach"
    ],
    "name": "Golden Touch",
-   "version": "6.8.1",
+   "version": "6.8.2",
    "icon": "farmcoach.png",
    "tagfr": "ex Farm Coach",
    "tagen": "formerly Farm Coach",
    "col": "#D8C08A",
    "fr": "Quoi récolter, fabriquer et vendre, et le meilleur équipement pour ta bourse.",
    "en": "What to gather, craft and sell, and the best gear for your purse.",
-   "file": "FarmCoach-6.8.1.zip",
-   "size": 3502917,
-   "sha256": "45f9d2e37cac2a69d61ff78a9a147bfe8ffc072e29cae26dab0d32d32285a3e6",
+   "file": "FarmCoach-6.8.2.zip",
+   "size": 3505771,
+   "sha256": "99b684c941c65bbcbeaf78e556bfe5d382f980d9363328babccf6069165e9244",
    "changes": [
+    {
+     "v": "6.8.2",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : ce qui est rangé dans ton sac à composants (étoffes, poissons, viandes, herbes…) est enfin proposé à la vente. Il n'était pas lu du tout : l'étoffe lunaire manquait.",
+      "FR : un objet vendable sans prix connu reste dans la liste, avec « prix inconnu » ou « aucune enchère ». Un clic l'ouvre dans la page de vente.",
+      "FR : le scan des sacs refait un passage sur les objets restés sans réponse, et se lance aussi pendant le scan complet."
+     ],
+     "en": [
+      "what sits in your reagent bag (cloth, fish, meat, herbs…) is now offered for sale. It was not read at all: mooncloth was missing.",
+      "a sellable item with no known price stays in the list, marked \"no price yet\" or \"no auction\". One click opens it in the sale page.",
+      "the bag scan makes a second pass on items that got no answer, and can be started during a full scan."
+     ]
+    },
     {
      "v": "6.8.1",
      "d": "31/12/2026",
@@ -4431,17 +4467,27 @@
     "TightLines"
    ],
    "name": "Tight Lines",
-   "version": "0.15.0",
+   "version": "0.15.1",
    "icon": "tightlines.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "La pêche en un geste, et tout un jeu par-dessus.",
    "en": "Fishing in one gesture, with a whole game on top.",
-   "file": "TightLines-0.15.0.zip",
-   "size": 7728440,
-   "sha256": "7a971ac04b89647bd1d67267cad73c3141c2a7ac68e769bf7287d050e33fa59f",
+   "file": "TightLines-0.15.1.zip",
+   "size": 7728726,
+   "sha256": "71f87cba5a27a5579be101df6381640a85bb4106e5c7344c605423e7aad02d76",
    "changes": [
+    {
+     "v": "0.15.1",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : les poissons crus rangés dans le sac à composants sont comptés."
+     ],
+     "en": [
+      "raw fish kept in the reagent bag are now counted."
+     ]
+    },
     {
      "v": "0.15.0",
      "d": "31/12/2026",
@@ -5975,17 +6021,27 @@
     "BeastMode"
    ],
    "name": "Beast Mode",
-   "version": "0.14.3",
+   "version": "0.14.4",
    "icon": "beastmode.png",
    "tagfr": "Chasseur",
    "tagen": "Hunter",
    "col": "#B8E07A",
    "fr": "Familier, munitions, bêtes à dompter, macros prêtes.",
    "en": "Pet, ammo, tameable beasts, ready-made macros.",
-   "file": "BeastMode-0.14.3.zip",
-   "size": 3200545,
-   "sha256": "c1ef2d977a4b0fd573ea51da490c3d164c274197a46b59ab23ae752fc87042cc",
+   "file": "BeastMode-0.14.4.zip",
+   "size": 3201097,
+   "sha256": "e8fc8446c071bd8f383a0a392215eeae42df94d44b8a585f1ab764968c94df3e",
    "changes": [
+    {
+     "v": "0.14.4",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : la nourriture du familier rangée dans le sac à composants est reconnue."
+     ],
+     "en": [
+      "pet food kept in the reagent bag is now recognised."
+     ]
+    },
     {
      "v": "0.14.3",
      "d": "31/12/2026",
