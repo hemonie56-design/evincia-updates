@@ -8,17 +8,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.75",
+   "version": "0.99.76",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.75.zip",
-   "size": 11558470,
-   "sha256": "776e9a78f7563421cac9663279303cd090a8de9adba04ba790e413eddcf5f7e7",
+   "file": "EvinciaUI-0.99.76.zip",
+   "size": 11558899,
+   "sha256": "bf969d157da7f95d49c6181c8168f1fb7cc4bd3a21f454679d490ec3345312c3",
    "changes": [
+    {
+     "v": "0.99.76",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : carte Evincia : en gros plan, les quêtes de DuoQuest gardent leurs icônes, plus grandes. Il ne restait parfois que de minuscules points."
+     ],
+     "en": [
+      "Evincia map: up close, DuoQuest quests keep their icons, now larger. Sometimes only tiny dots were left."
+     ]
+    },
     {
      "v": "0.99.75",
      "d": "01/01/2027",
@@ -2205,17 +2215,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.47.0",
+   "version": "2.47.1",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.47.0.zip",
-   "size": 5779331,
-   "sha256": "719489626f1443c869c9a155384e53ee56290dd546b6f125a50ca63775eadf23",
+   "file": "DuoQuest-2.47.1.zip",
+   "size": 5780198,
+   "sha256": "7eb596d798ab1e95163fc4f01d0c6e2d6682b867227799212c7f1a25053bc21b",
    "changes": [
+    {
+     "v": "2.47.1",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : carte zoomée : les quêtes restent bien visibles. En gros plan, il ne restait parfois que de petits points ; chaque coin proche garde maintenant sa vraie icône, et les petits points sont plus gros."
+     ],
+     "en": [
+      "zoomed map: quests stay easy to see. Up close, sometimes only small dots were left; each nearby spot now keeps its real icon, and the small dots are bigger."
+     ]
+    },
     {
      "v": "2.47.0",
      "d": "31/12/2026",
