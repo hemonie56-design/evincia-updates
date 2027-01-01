@@ -8,17 +8,35 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.86",
+   "version": "0.99.87",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.86.zip",
-   "size": 13793074,
-   "sha256": "eccbbb6347df2183b26e5df6cc4a00ffdb9b129664f0852466b74d2875a10a5b",
+   "file": "EvinciaUI-0.99.87.zip",
+   "size": 19015125,
+   "sha256": "1af041b0f4b2c3eaf0b4fa076e77340df6d3e0ef2e4867169c08582cc4014e45",
    "changes": [
+    {
+     "v": "0.99.87",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : Carte du monde : recule jusqu'au bout et tu vois Azeroth depuis l'espace, avec le Maelström qui tourne. Redescends à la molette : la planète devient un continent vu du ciel, puis la carte dessinée de ta zone.",
+      "FR : Le jour et la nuit suivent l'heure du serveur, et les villages s'allument le soir.",
+      "FR : Une mer plus profonde, des vagues sur les côtes, des bateaux et des zeppelins sur leurs lignes. Neige, pluie, braises, sable ou lucioles selon la zone.",
+      "FR : Corrigé : zoomer à la molette depuis le monde t'envoyait en pleine mer.",
+      "FR : Chaque effet se coupe dans Options > Cartes."
+     ],
+     "en": [
+      "World map: zoom all the way out to see Azeroth from space, with the Maelstrom spinning. Scroll back in: the planet becomes a continent seen from the sky, then the drawn map of your zone.",
+      "Day and night follow server time, and villages light up in the evening.",
+      "A deeper sea, waves on the shores, boats and zeppelins on their routes. Snow, rain, embers, sand or fireflies depending on the zone.",
+      "Fixed: scrolling in from the world view sent you into the open sea.",
+      "Each effect can be turned off in Options > Maps."
+     ]
+    },
     {
      "v": "0.99.86",
      "d": "01/01/2027",
