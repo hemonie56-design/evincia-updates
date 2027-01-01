@@ -8,17 +8,39 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.81",
+   "version": "0.99.82",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.81.zip",
-   "size": 11562631,
-   "sha256": "defe8e4b19c396a4d5bec6a41b9aa50dff44054fe2a9f6e00034f15755a0c6da",
+   "file": "EvinciaUI-0.99.82.zip",
+   "size": 11745769,
+   "sha256": "a4297a2ca5adc1b24fdb376c83d102012b8a0aed38ad2a9fdb1b7002b350f3c5",
    "changes": [
+    {
+     "v": "0.99.82",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : la carte du monde est entièrement refaite. De loin, le continent dessiné. En approchant d'une zone, sa feuille apparaît entière et le reste s'assombrit : plus de morceaux de zones collés les uns sur les autres.",
+      "FR : un clic sur une zone y mène, le clic droit recule (zone, continent, monde), la molette zoome là où pointe la souris, et la carte glisse au lieu de sauter.",
+      "FR : un volet à gauche dit ce qu'il y a dans la zone : niveaux, tes quêtes ici, quêtes à prendre, donjons, récoltes. Un clic sur une ligne montre l'endroit. Les quêtes demandent DuoQuest, les récoltes Golden Touch.",
+      "FR : une recherche trouve une zone, une quête, un donjon ou un maître de vol, sans se soucier des accents.",
+      "FR : Ctrl + clic pose un fanion, avec la flèche de DuoQuest pour y aller.",
+      "FR : à droite, des boutons montrent ou cachent quêtes, donjons, maîtres de vol, niveaux, et passent à la vue du terrain.",
+      "FR : si M ouvre la carte Evincia, elle s'ouvre aussi en combat. « Voir sur la carte » l'ouvre au bon endroit."
+     ],
+     "en": [
+      "the world map is completely redone. From afar, the drawn continent. Close in on a zone and its full sheet appears while the rest darkens: no more zone pieces pasted over each other.",
+      "click a zone to go there, right click to step back (zone, continent, world), the wheel zooms where the mouse points, and the map glides instead of jumping.",
+      "a panel on the left tells what a zone holds: levels, your quests here, quests to pick up, dungeons, gathering. Click a line to see the place. Quests need DuoQuest, gathering needs Golden Touch.",
+      "a search finds a zone, quest, dungeon or flight master, whatever the accents.",
+      "Ctrl + click plants a flag, with DuoQuest's arrow to get there.",
+      "on the right, buttons show or hide quests, dungeons, flight masters and levels, and switch to the terrain view.",
+      "when M opens the Evincia map, it now opens in combat too. \"Show on map\" opens it at the right place."
+     ]
+    },
     {
      "v": "0.99.81",
      "d": "01/01/2027",
