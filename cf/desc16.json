@@ -1,0 +1,18 @@
+{
+"1890255":[
+ {"op":"liset","find":"The whole continent in one piece","html":"<strong>A living map (new)</strong>: press M. Zoom all the way out and you see Azeroth from space; scroll back in, and the planet becomes a continent, then the drawn map of your zone, down to a city's streets."},
+ {"op":"li","find":"A living map (new)","add":["<strong>Day and night</strong> follow server time, villages light up in the evening, waves roll on the shores, boats and zeppelins sail their routes, and the weather changes with the zone.","<strong>Everything in one glance</strong>: a side panel lists the zone's levels, your quests, dungeons and gathering. Search for a place, Ctrl + click to plant a flag. Quests come from DuoQuest, gathering from Golden Touch.","Every effect can be turned off, and the game's own map is one checkbox away."]},
+ {"op":"imgafterul","find":"A living map (new)","img":"living-map.gif","alt":"Evincia UI living world map"},
+ {"op":"text","find":"carte du monde entière","to":"carte du monde vivante (Azeroth vue de l'espace jusqu'aux rues de Hurlevent)"}
+],
+"1781917":[
+ {"op":"liset","find":"Dungeons and raids: a painted page each","html":"🏰 <strong>Dungeons and raids</strong>: a painted page each. Single quests and quest chains are told apart, and every chain shows all its steps: the ones behind you, where to start now, from whom, with coordinates. \"Go get them\" points the arrow from one giver to the next, and you see what your partner already has."},
+ {"op":"imgafterul","find":"Dungeons and raids: a painted page each","img":"dungeon-page.gif","alt":"DuoQuest dungeon page"},
+ {"op":"li","find":"Quest pages","add":["🎁 <strong>Readable rewards</strong>: each item on its own card, with the best one for you marked (with Evincia UI) or its vendor price."]},
+ {"op":"liset","find":"Donjons et raids : une page peinte","html":"🏰 <strong>Donjons et raids</strong> : une page peinte pour chacun. Les quêtes seules et les suites sont séparées, et chaque suite montre toutes ses étapes : celles déjà faites, où commencer maintenant, chez qui, avec les coordonnées. « Aller les chercher » mène la flèche d'un donneur à l'autre, et tu vois ce que ton partenaire a déjà."},
+ {"op":"li","find":"Fiches de quête","add":["🎁 <strong>Récompenses lisibles</strong> : chaque objet a sa carte, avec le meilleur pour toi (avec Evincia UI) ou son prix de vente."]}
+],
+"1880466":[
+ {"op":"li","find":"Day and night follow","add":["<strong>Your camp objects are in the painting</strong>: lute, grindstone, candle, fish bowl, banner… 13 drawn objects, lit by the fire. Hover one to see what it gives and who placed it."]},
+ {"op":"imgafterul","find":"Your camp objects are in the painting","img":"camp-day-night.gif","alt":"Cozy Camp from day to night"}
+]}

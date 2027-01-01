@@ -1,0 +1,11 @@
+## 🗺️ Update · 1 Jan, evening · The map comes alive
+🌍 **Evincia UI 0.99.88**: press **M** and zoom all the way out. Azeroth from space, then a continent, then your zone, down to the streets of Stormwind. Day and night, waves, boats, weather, and the relief of lands you have not explored yet. Your quests, dungeons and gathering in a side panel (with DuoQuest and Golden Touch). Prefer the game's map? One checkbox in `/eui`, Maps page
+✨ Also in Evincia UI: mob bars you can see from afar, dispel squares that change color, cooldown seconds on your buttons, a bank deposit that no longer freezes, and looting that always ends
+🧭 **DuoQuest 2.48.1**: the dungeon page tells single quests from chains, and shows where each chain starts. Quest rewards are finally readable, and quest items show their cooldown
+⛺ **Cozy Camp 0.17.1**: the objects around your fire are now in the painting, lute and candle included
+📖 **Adventure Journal 12.34.9**: you can stop tracking an achievement. Thank you Ohnoto!
+🐻 **Wild Heart 0.7.1**: the Innervate key really puts you back in Bear or Cat Form
+🎣 **Tight Lines 0.15.2**: a stuck catch no longer blocks your fishing
+🛡️ **Tank Radar 1.15.5**: the emblem no longer covers the spell name
+
+Quit the game completely, then restart: there are new files. In the Evincia Updater now, on CurseForge once approved. The map is brand new, so tell me what you think of it! 💛

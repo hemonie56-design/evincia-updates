@@ -1,0 +1,11 @@
+## 🗺️ Mise à jour · 1er janvier au soir · La carte prend vie
+🌍 **Evincia UI 0.99.88** : appuie sur **M** et recule jusqu'au bout. Azeroth vue de l'espace, puis un continent, puis ta zone, jusqu'aux rues de Hurlevent. Le jour et la nuit, les vagues, les bateaux, la météo, et le relief des terres que tu n'as pas encore explorées. Tes quêtes, donjons et récoltes dans un volet (avec DuoQuest et Golden Touch). Tu préfères la carte du jeu ? Une case dans `/eui`, page Cartes
+✨ Aussi dans Evincia UI : des barres de monstres visibles de loin, des carrés de dissipation qui changent de couleur, les secondes de recharge sur tes boutons, un dépôt en banque qui ne fige plus, et une fouille qui se termine toujours
+🧭 **DuoQuest 2.48.1** : la page des donjons sépare les quêtes seules des suites, et montre où chaque suite commence. Les récompenses sont enfin lisibles, et les objets de quête affichent leur recharge
+⛺ **Cozy Camp 0.17.1** : les objets posés autour du feu sont dans la peinture, luth et bougie compris
+📖 **Carnet d'Aventure 12.34.9** : on peut arrêter de suivre un haut fait. Merci Ohnoto !
+🐻 **Wild Heart 0.7.1** : la touche d'Innervation te remet vraiment en ours ou en félin
+🎣 **Tight Lines 0.15.2** : une prise coincée ne bloque plus la pêche
+🛡️ **Tank Radar 1.15.5** : l'emblème ne couvre plus le nom du sort
+
+Ferme complètement le jeu, puis relance-le : il y a de nouveaux fichiers. Déjà dans l'Evincia Updater, sur CurseForge après validation. La carte est toute neuve, dites-moi ce que vous en pensez ! 💛
