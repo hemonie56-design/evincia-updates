@@ -8,17 +8,33 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.87",
+   "version": "0.99.88",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.87.zip",
-   "size": 19015125,
-   "sha256": "1af041b0f4b2c3eaf0b4fa076e77340df6d3e0ef2e4867169c08582cc4014e45",
+   "file": "EvinciaUI-0.99.88.zip",
+   "size": 19931821,
+   "sha256": "60608647d6438133b81c62347701c87ed67314aed29cc2ff758423e2c355bad2",
    "changes": [
+    {
+     "v": "0.99.88",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : La carte : les pays que tu n'as pas encore explorés ne sont plus un papier brun. On y devine leur relief et leurs couleurs, net même de près : forêts vertes, neiges de Dun Morogh, rocs rouges des Mille pointes.",
+      "FR : Corrigé : une zone que tu venais de découvrir restait parfois vide (le Bastion de Pennelune, par exemple). Elle se dessine à l'ouverture suivante de la carte.",
+      "FR : Corrigé : des bandes et des taches noires longeaient certaines côtes, et sur la planète ta flèche flottait au large au lieu d'être à ta place.",
+      "FR : Les capitales : leur plan apparaît plus tôt quand tu zoomes, et leur nom n'est plus écrit deux fois. Le petit carré entre « Monde » et le nom du continent a disparu."
+     ],
+     "en": [
+      "the map: lands you have not explored yet are no longer plain brown paper. You can make out their relief and colours, sharp even up close: green forests, Dun Morogh's snow, the red rocks of Thousand Needles.",
+      "fixed: a place you had just discovered sometimes stayed blank (Feathermoon Stronghold, for instance). It is drawn the next time you open the map.",
+      "fixed: black bands and spots ran along some coasts, and on the planet your arrow floated out at sea instead of being where you are.",
+      "capitals: their plan shows up earlier as you zoom in, and their name is no longer written twice. The little square between \"World\" and the continent's name is gone."
+     ]
+    },
     {
      "v": "0.99.87",
      "d": "01/01/2027",
@@ -2367,17 +2383,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.48.0",
+   "version": "2.48.1",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.48.0.zip",
-   "size": 5792211,
-   "sha256": "c6b1bdec25eaf63740681700ce27d776bdc4508e3a2b9e18b41735dfda3435bd",
+   "file": "DuoQuest-2.48.1.zip",
+   "size": 5792612,
+   "sha256": "45cdbc4a12eeea4298811f16949420059c7c188824f73bf513b537ac034cb078",
    "changes": [
+    {
+     "v": "2.48.1",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : Page des donjons : le même compte partout. La liste à gauche, la page du donjon et ses rubriques disent toutes « 2 quêtes à prendre · 5 suites »."
+     ],
+     "en": [
+      "dungeon page: the same count everywhere. The list on the left, the dungeon's page and its sections all say \"2 quests to pick up · 5 chains\"."
+     ]
+    },
     {
      "v": "2.48.0",
      "d": "01/01/2027",
