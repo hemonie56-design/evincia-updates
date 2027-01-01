@@ -8,17 +8,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.72",
+   "version": "0.99.73",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.72.zip",
-   "size": 11556943,
-   "sha256": "59261eeb3bcc3b2539dec6b0f2f49d39373d0c29cbd140b9e2eecb70f3faca87",
+   "file": "EvinciaUI-0.99.73.zip",
+   "size": 11557341,
+   "sha256": "43d48bfa2b642d7be4149399b2df25bddd86a33e0173d71b6667e099c4822fda",
    "changes": [
+    {
+     "v": "0.99.73",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : le calme vaut aussi en champ de bataille et en arène, comme en donjon et en raid. Réglage : Confort, ou /calme."
+     ],
+     "en": [
+      "calm also applies in battlegrounds and arenas, as in dungeons and raids. Setting: Comfort, or /calm."
+     ]
+    },
     {
      "v": "0.99.72",
      "d": "31/12/2026",
@@ -2973,17 +2983,29 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.34.6",
+   "version": "12.34.7",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes, dans un vrai livre (/livre).",
    "en": "A game within the game: bestiary, achievements, albums and a card game, in a real book (/book).",
-   "file": "CarnetAventure-12.34.6.zip",
-   "size": 50339802,
-   "sha256": "980bf0339e2c3d2a4112492d024ac4289eee0cc02acd563e2c6d3c8ca1220373",
+   "file": "CarnetAventure-12.34.7.zip",
+   "size": 50340418,
+   "sha256": "68e65b5b11dc627ccdb5f80393470138d370c32ff2c2fb6340321d5f74a1f924",
    "changes": [
+    {
+     "v": "12.34.7",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : le mode discret marche aussi en champ de bataille et en arène : suivi et compagnon cachés, annonces en attente jusqu'à la sortie, puis résumées en une ligne. Merci à Ohnoto pour l'idée.",
+      "FR : il se coupe comme avant dans les réglages, et /calme règle le silence de toute la famille Evincia."
+     ],
+     "en": [
+      "discreet mode now works in battlegrounds and arenas too: tracker and companion hidden, announcements wait until you leave, then one line sums them up. Thanks to Ohnoto for the idea.",
+      "turn it off in the settings as before; /calm controls the silence of the whole Evincia family."
+     ]
+    },
     {
      "v": "12.34.6",
      "d": "31/12/2026",
