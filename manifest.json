@@ -8,17 +8,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.90",
+   "version": "0.99.91",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.90.zip",
-   "size": 24753841,
-   "sha256": "b35666a1d5f70ee649b2549984177216c73f880b6c3a66f4066634f576fb6c68",
+   "file": "EvinciaUI-0.99.91.zip",
+   "size": 24753924,
+   "sha256": "f7e591663aab8309814395702cd7e76f2b3b23f1e2c85194031793dbd8ce5fc2",
    "changes": [
+    {
+     "v": "0.99.91",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : La carte : la pluie et l'orage sont plus légers et moins sombres, pour mieux lire la carte en dessous."
+     ],
+     "en": [
+      "The map: rain and storms are lighter and less dark, so the map underneath is easier to read."
+     ]
+    },
     {
      "v": "0.99.90",
      "d": "01/01/2027",
