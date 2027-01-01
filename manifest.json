@@ -6908,17 +6908,33 @@
     "WildHeart"
    ],
    "name": "Wild Heart",
-   "version": "0.6.1",
+   "version": "0.7.0",
    "icon": "wildheart.png",
    "tagfr": "Druide · BÊTA",
    "tagen": "Druid · BETA",
    "col": "#FFB46B",
    "fr": "Besoin de retours · Innervation et Renaissance depuis l'ours, sur une touche, sans cibler.",
    "en": "Feedback wanted · Innervate and Rebirth from Bear Form, on one key, no target needed.",
-   "file": "WildHeart-0.6.1.zip",
-   "size": 554074,
-   "sha256": "95ca8d6ea358fe6b7e5c797cf554cf1f8411a1012bca1e037d38c78693deca73",
+   "file": "WildHeart-0.7.0.zip",
+   "size": 555428,
+   "sha256": "fb637091e7eb1649e2df590e1f950250b924a6144b294d76d4736d920ef73aba",
    "changes": [
+    {
+     "v": "0.7.0",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : La touche te remet enfin en ours (ou en félin) à coup sûr : elle reste sur Innervation tant qu'elle n'est pas partie, puis passe à la forme. Avant, seule Innervation partait, même en martelant la touche.",
+      "FR : Déjà sortie de forme ? La touche te ramène aussi dans ta dernière forme de combat, même si Innervation est en recharge. Pas quand tu joues soigneur.",
+      "FR : Si le sort ne peut pas partir (soigneur trop loin), la touche finit quand même par te remettre en ours.",
+      "FR : La touche n'est plus bloquée tout un combat pour une recharge presque finie, et le bouton indique « Maj + la touche » quand il faut forcer."
+     ],
+     "en": [
+      "The key now reliably puts you back in Bear (or Cat) Form: it stays on Innervate until it goes off, then moves on to the form. Before, only Innervate was cast, even when spamming the key.",
+      "Already out of form? The key also takes you back to your last combat form, even while Innervate is on cooldown. Not when you play as a healer.",
+      "If the spell cannot go off (healer too far), the key still ends up putting you back in Bear Form.",
+      "The key is no longer locked for a whole fight by a cooldown that was almost over, and the button shows \"Shift + the key\" when you need to force it."
+     ]
+    },
     {
      "v": "0.6.1",
      "d": "30/12/2026",
