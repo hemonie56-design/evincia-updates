@@ -2349,17 +2349,31 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.47.4",
+   "version": "2.48.0",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.47.4.zip",
-   "size": 5785636,
-   "sha256": "9cb583523f2f5e24069f97032d5c083fd68c3affdc39d9e85106fdb85daf7165",
+   "file": "DuoQuest-2.48.0.zip",
+   "size": 5792211,
+   "sha256": "c6b1bdec25eaf63740681700ce27d776bdc4508e3a2b9e18b41735dfda3435bd",
    "changes": [
+    {
+     "v": "2.48.0",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : Page Donjons refaite : chaque quête dit si elle est seule ou si elle fait partie d'une suite.",
+      "FR : Une suite est un bloc avec toutes ses étapes : celles déjà faites, celle du moment (« Commence ici », chez qui, dans quelle zone, avec les coordonnées), et la quête du donjon au bout.",
+      "FR : Deux quêtes de donjon au bout de la même suite ne font plus qu'un seul bloc. Un bouton « Y aller » pose la flèche."
+     ],
+     "en": [
+      "Dungeons page remade: each quest says whether it is a single quest or part of a chain.",
+      "A chain is one block with all its steps: those already done, the current one (\"Start here\", from whom, in which zone, with coordinates), and the dungeon quest at the end.",
+      "Two dungeon quests at the end of the same chain are now one single block. A \"Go there\" button sets the arrow."
+     ]
+    },
     {
      "v": "2.47.4",
      "d": "01/01/2027",
