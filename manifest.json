@@ -8,17 +8,31 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.76",
+   "version": "0.99.77",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.76.zip",
-   "size": 11558899,
-   "sha256": "bf969d157da7f95d49c6181c8168f1fb7cc4bd3a21f454679d490ec3345312c3",
+   "file": "EvinciaUI-0.99.77.zip",
+   "size": 11560005,
+   "sha256": "fab732c142f9b3b19f5b821523bda74076565fae41145d72210e57d7eff359fe",
    "changes": [
+    {
+     "v": "0.99.77",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : dissiper d'un clic : le carré change de couleur en entier quand il y a un mal à enlever : bleu (magie), orange (maladie), vert (poison), violet (malédiction). Avant, l'icône le recouvrait et la couleur n'était qu'un liseré.",
+      "FR : au repos, les carrés sont gris. La couleur de classe reste sur le nom, ou en petit trait sous le carré si les noms sont cachés.",
+      "FR : avec deux sorts, la lettre du bouton (G ou D) est en grand au milieu. Une option remet l'icône du mal (Options > Groupe > Dissiper d'un clic)."
+     ],
+     "en": [
+      "one-click dispel: the whole square changes color when there is something to remove: blue (magic), orange (disease), green (poison), purple (curse). Before, the icon covered it and the color was only a thin edge.",
+      "at rest, squares are grey. The class color stays on the name, or as a small line under the square when names are hidden.",
+      "with two spells, the button letter (L or R) is large in the middle. An option brings the debuff's icon back (Options > Group > One-click dispel)."
+     ]
+    },
     {
      "v": "0.99.76",
      "d": "01/01/2027",
