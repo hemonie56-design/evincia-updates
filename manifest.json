@@ -8,17 +8,35 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.83",
+   "version": "0.99.84",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.83.zip",
-   "size": 11746409,
-   "sha256": "f8cd441d225b015e80d9ff28cf7a2e696df2442271479fda0af4caa10df231f1",
+   "file": "EvinciaUI-0.99.84.zip",
+   "size": 13791032,
+   "sha256": "a889e343702f721b1cda0839758c4338c02e2bfa391681ea7b21b71c1751316e",
    "changes": [
+    {
+     "v": "0.99.84",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : la carte montre maintenant le monde d'un seul tenant. Toutes les zones sont dessinées à leur place, côte à côte, du continent entier jusqu'au détail d'un village : on glisse de l'une à l'autre sans coupure.",
+      "FR : la mer, les côtes, le parchemin et les montagnes entre les zones sont peints pour Evincia UI. Les zones sont celles de ton jeu, dans ta langue.",
+      "FR : les terres inexplorées restent en parchemin et se dessinent quand tu les découvres. Le bouton en forme d'œil les révèle toutes, un peu plus pâles.",
+      "FR : si la carte te ralentit, /eui, page Cartes : décoche « Monde peint d'un seul tenant ».",
+      "FR : l'addon MapWise est reconnu : s'il est actif, la carte Evincia lui laisse la place."
+     ],
+     "en": [
+      "the map now shows the world in one piece. Every zone is drawn in its place, side by side, from the whole continent down to a village: you glide from one to the next without a seam.",
+      "the sea, coasts, parchment and mountains between zones are painted for Evincia UI. The zones are your own game's, in your language.",
+      "unexplored lands stay as parchment and get drawn when you discover them. The eye button reveals them all, a little paler.",
+      "if the map slows you down, /eui, Maps page: untick \"World painted in one piece\".",
+      "the MapWise addon is recognised: when it is active, the Evincia map makes way for it."
+     ]
+    },
     {
      "v": "0.99.83",
      "d": "01/01/2027",
