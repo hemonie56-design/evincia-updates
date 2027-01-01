@@ -8,17 +8,29 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.85",
+   "version": "0.99.86",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.85.zip",
-   "size": 13792474,
-   "sha256": "e4cf7eeebf65a75c00ff0984e403c42fbbaee04795b5cf3597b1c8dc60ec1418",
+   "file": "EvinciaUI-0.99.86.zip",
+   "size": 13793074,
+   "sha256": "eccbbb6347df2183b26e5df6cc4a00ffdb9b129664f0852466b74d2875a10a5b",
    "changes": [
+    {
+     "v": "0.99.86",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : Rappel de Forme d'Ombre : il revient en combat après un soin, et un clic dessus remet la forme même en plein combat.",
+      "FR : Barre de priorité : le mot « arrête-toi » a disparu."
+     ],
+     "en": [
+      "Shadowform reminder: it is back in combat after a heal, and clicking it puts the form back on even mid-fight.",
+      "Priority bar: the \"stand still\" text is gone."
+     ]
+    },
     {
      "v": "0.99.85",
      "d": "01/01/2027",
@@ -2337,17 +2349,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.47.2",
+   "version": "2.47.3",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.47.2.zip",
-   "size": 5780706,
-   "sha256": "14409d0bcde28ad603b9ad767d881e53a544b8110bc6f466c689e3f42f9f5c3b",
+   "file": "DuoQuest-2.47.3.zip",
+   "size": 5782525,
+   "sha256": "6d2d2522e1c9e9af2e646dfbd93619283113c1892dec249a5137f1f18d547628",
    "changes": [
+    {
+     "v": "2.47.3",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : Objets de quête utilisables (à côté du suivi) : le temps de recharge s'affiche sur l'icône. Ils deviennent rouges quand ta cible est trop loin, et leur bord passe au vert quand tu es à portée ou dans la zone de l'objectif."
+     ],
+     "en": [
+      "Usable quest items (next to the tracker): the cooldown shows on the icon. They turn red when your target is too far, and their border turns green when you are in range or inside the objective area."
+     ]
+    },
     {
      "v": "2.47.2",
      "d": "01/01/2027",
