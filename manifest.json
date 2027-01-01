@@ -2349,17 +2349,31 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.47.3",
+   "version": "2.47.4",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.47.3.zip",
-   "size": 5782525,
-   "sha256": "6d2d2522e1c9e9af2e646dfbd93619283113c1892dec249a5137f1f18d547628",
+   "file": "DuoQuest-2.47.4.zip",
+   "size": 5785636,
+   "sha256": "9cb583523f2f5e24069f97032d5c083fd68c3affdc39d9e85106fdb85daf7165",
    "changes": [
+    {
+     "v": "2.47.4",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : Livre des quêtes : les récompenses sont enfin lisibles. Chaque objet a sa carte : icône, nom dans la couleur de sa rareté, type, et ce qu'il t'apporte (avec Evincia UI) ou son prix de vente.",
+      "FR : Les objets au choix sont séparés des autres, et le meilleur pour toi est sur fond vert.",
+      "FR : L'infobulle s'ouvre à côté de la carte, avec la comparaison à ce que tu portes."
+     ],
+     "en": [
+      "Quest book: rewards are finally readable. Each item has its card: icon, name in its rarity colour, type, and what it brings you (with Evincia UI) or its vendor price.",
+      "Items to choose from are split from the others, and the best one for you is on green.",
+      "The tooltip opens next to the card, with the comparison to what you wear."
+     ]
+    },
     {
      "v": "2.47.3",
      "d": "01/01/2027",
