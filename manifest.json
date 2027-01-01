@@ -8,17 +8,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.91",
+   "version": "0.99.92",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.91.zip",
-   "size": 24753924,
-   "sha256": "f7e591663aab8309814395702cd7e76f2b3b23f1e2c85194031793dbd8ce5fc2",
+   "file": "EvinciaUI-0.99.92.zip",
+   "size": 24754528,
+   "sha256": "54b275a494876fb5c8c2738219759ce1fc0ac53a8feb3be8a60f95c643de2730",
    "changes": [
+    {
+     "v": "0.99.92",
+     "d": "02/01/2027",
+     "fr": [
+      "FR : Première connexion : l'écran d'accueil propose d'ouvrir la carte vivante avec la touche M (Maj + M garde celle du jeu). Tes réglages actuels ne changent pas."
+     ],
+     "en": [
+      "First login: the welcome screen offers to open the living map with the M key (Shift + M keeps the game's own). Your current settings do not change."
+     ]
+    },
     {
      "v": "0.99.91",
      "d": "01/01/2027",
@@ -2429,17 +2439,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.48.1",
+   "version": "2.48.2",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.48.1.zip",
-   "size": 5792612,
-   "sha256": "45cdbc4a12eeea4298811f16949420059c7c188824f73bf513b537ac034cb078",
+   "file": "DuoQuest-2.48.2.zip",
+   "size": 5792792,
+   "sha256": "401794e2e12fb72109772bf9c25f0e44421bfdf1eeacfb4c0b483f86bfaf706b",
    "changes": [
+    {
+     "v": "2.48.2",
+     "d": "02/01/2027",
+     "fr": [
+      "FR : Le petit message proposé pour inviter un ami est plus simple et ne cite plus de site."
+     ],
+     "en": [
+      "The short message offered to invite a friend is simpler and no longer names a website."
+     ]
+    },
     {
      "v": "2.48.1",
      "d": "01/01/2027",
