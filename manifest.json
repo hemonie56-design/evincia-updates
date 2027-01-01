@@ -6908,17 +6908,27 @@
     "WildHeart"
    ],
    "name": "Wild Heart",
-   "version": "0.7.0",
+   "version": "0.7.1",
    "icon": "wildheart.png",
    "tagfr": "Druide · BÊTA",
    "tagen": "Druid · BETA",
    "col": "#FFB46B",
    "fr": "Besoin de retours · Innervation et Renaissance depuis l'ours, sur une touche, sans cibler.",
    "en": "Feedback wanted · Innervate and Rebirth from Bear Form, on one key, no target needed.",
-   "file": "WildHeart-0.7.0.zip",
-   "size": 555428,
-   "sha256": "fb637091e7eb1649e2df590e1f950250b924a6144b294d76d4736d920ef73aba",
+   "file": "WildHeart-0.7.1.zip",
+   "size": 555572,
+   "sha256": "54bdb89f6c1ebf1637afb443ca38a38a436165ec61147e6b8f9a7ffb7e0a4e8e",
    "changes": [
+    {
+     "v": "0.7.1",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : Écorce avant Innervation : réglée sur « Toujours », elle part en ours à la première pression, et tu quittes la forme déjà protégée. L'addon n'attend plus que tu l'aies lancée une fois à la main."
+     ],
+     "en": [
+      "Barkskin before Innervate: set to \"Always\", it goes off in Bear Form on the first press, so you leave the form already protected. The addon no longer waits for you to cast it once by hand."
+     ]
+    },
     {
      "v": "0.7.0",
      "d": "01/01/2027",
