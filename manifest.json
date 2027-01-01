@@ -2995,17 +2995,29 @@
     "CarnetAventure_Livre"
    ],
    "name": "Carnet d'Aventure",
-   "version": "12.34.8",
+   "version": "12.34.9",
    "icon": "carnet.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Un jeu dans le jeu : bestiaire, hauts faits, albums et jeu de cartes, dans un vrai livre (/livre).",
    "en": "A game within the game: bestiary, achievements, albums and a card game, in a real book (/book).",
-   "file": "CarnetAventure-12.34.8.zip",
-   "size": 50340576,
-   "sha256": "c69e526224cd817a183cba0fa17c54f362dcf93fc0f61d4014f58dff180a3f2e",
+   "file": "CarnetAventure-12.34.9.zip",
+   "size": 50341421,
+   "sha256": "7e85b5a9f65c0bce7b11653118ee89b8e9655ec969d64b486c76dbce6a987dae",
    "changes": [
+    {
+     "v": "12.34.9",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : on peut enfin arrêter de suivre un haut fait : reclique dessus dans le Livre, ou clic droit sur sa ligne dans la petite fenêtre « Hauts faits suivis ». Merci à Ohnoto.",
+      "FR : page Aujourd'hui : le bouton « Suivre » du haut fait le plus proche marche, et devient « Ne plus suivre ». « Voir sur la carte » montre bien la créature sur la carte ; il lançait le bouton du bas de la page."
+     ],
+     "en": [
+      "you can finally stop tracking an achievement: click it again in the Book, or right-click its line in the small \"Tracked achievements\" window. Thanks to Ohnoto.",
+      "Today page: the \"Track\" button of the closest achievement works, and turns into \"Untrack\". \"Show on map\" really shows the creature on the map; it used to trigger the button at the bottom of the page."
+     ]
+    },
     {
      "v": "12.34.8",
      "d": "01/01/2027",
