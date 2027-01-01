@@ -5822,17 +5822,33 @@
     "DeadEnds"
    ],
    "name": "Dead Ends",
-   "version": "0.5.4",
+   "version": "0.6.0",
    "icon": "deadends.png",
    "tagfr": "Donjons · BÊTA",
    "tagen": "Dungeons · BETA",
    "col": "#D9B36C",
    "fr": "Nouveau · Besoin de retours · La carte des donjons sur ta touche M : les vraies salles, les boss dans l'ordre, ta position et celle de tes amis.",
    "en": "New · Feedback wanted · A dungeon map on your M key: the real rooms, the bosses in order, your position and your friends'.",
-   "file": "DeadEnds-0.5.4.zip",
-   "size": 586880,
-   "sha256": "60e157f583b5033d2091d110b9eeca00f3b8f815282ca4d25427085c2a632f0c",
+   "file": "DeadEnds-0.6.0.zip",
+   "size": 612236,
+   "sha256": "282b2dcee101efc5d799792c76109291d42961279ff1b1d0bab60597c25d6b2e",
    "changes": [
+    {
+     "v": "0.6.0",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : La fiche de chaque boss. Un clic sur son nom ou sur son sceau : ses dangers (trois au plus, avec le nom et l'icône du jeu), un conseil en une ligne, et son butin. Ce qui dépend de toi est surligné : « à toi de l'interrompre », « à toi de dissiper », et si tu es tank « tourne-le dos au groupe ».",
+      "FR : Son butin est trié pour ta classe. Avec Evincia UI, chaque objet dit ce qu'il t'apporte (+18 %), le meilleur en premier. La chance d'obtention est dans sa bulle, quand elle est connue.",
+      "FR : Passe la souris sur un boss : un aperçu sur le plan, et ses dangers dans sa bulle en donjon. Jamais pendant un combat. Se coupe dans les réglages.",
+      "FR : Corrigé : des traits roses traversaient les plans en plein air."
+     ],
+     "en": [
+      "a card for every boss. Click its name or its seal: its dangers (three at most, with the game's own name and icon), one line of advice, and its loot. What is up to you is highlighted: \"interrupt it yourself\", \"yours to remove\", and if you tank \"turn him away from the group\".",
+      "its loot is sorted for your class. With Evincia UI, each item says what it brings you (+18%), best first. The drop chance is in its tooltip, when known.",
+      "hover a boss: a preview on the plan, and its dangers in its tooltip inside the dungeon. Never during a fight. Can be turned off in the settings.",
+      "fixed: pink lines ran across the open-air plans."
+     ]
+    },
     {
      "v": "0.5.4",
      "d": "31/12/2026",
