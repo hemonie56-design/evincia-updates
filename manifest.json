@@ -8,17 +8,31 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.84",
+   "version": "0.99.85",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.84.zip",
-   "size": 13791032,
-   "sha256": "a889e343702f721b1cda0839758c4338c02e2bfa391681ea7b21b71c1751316e",
+   "file": "EvinciaUI-0.99.85.zip",
+   "size": 13792474,
+   "sha256": "e4cf7eeebf65a75c00ff0984e403c42fbbaee04795b5cf3597b1c8dc60ec1418",
    "changes": [
+    {
+     "v": "0.99.85",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : Banque, « Déposer les composants » : le jeu ne se fige plus. Les piles partent par paquets, et la fenêtre n'est redessinée qu'une fois, à la fin. La progression s'affiche.",
+      "FR : Rappel de Forme d'Ombre : il ne s'affiche plus quand tu es déjà en forme d'Ombre au moment où un combat commence.",
+      "FR : Barre de priorité : marcher ne grise plus le sort. Il est grisé quand la cible est trop loin."
+     ],
+     "en": [
+      "Bank, \"Deposit materials\": the game no longer freezes. Stacks leave in batches, and the window is redrawn only once, at the end. Progress is shown.",
+      "Shadowform reminder: it no longer shows when you are already in Shadowform as a fight starts.",
+      "Priority bar: moving no longer greys the spell out. It is greyed when the target is out of range."
+     ]
+    },
     {
      "v": "0.99.84",
      "d": "01/01/2027",
@@ -4946,17 +4960,31 @@
     "CozyCamp"
    ],
    "name": "Cozy Camp",
-   "version": "0.17.0",
+   "version": "0.17.1",
    "icon": "cozycamp.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Bien nourri, sac de couchage, feu de camp : n'oublie plus tes bonus d'XP.",
    "en": "Well Fed, sleeping bag, campfire: never forget your XP bonuses.",
-   "file": "CozyCamp-0.17.0.zip",
-   "size": 5882980,
-   "sha256": "bc1a4395e8c3e66d7075759f76afc066fa9013a5c94ff3a77896305c50670ed3",
+   "file": "CozyCamp-0.17.1.zip",
+   "size": 6103281,
+   "sha256": "d7f43d35808b2ad08938e29d829b01d84c39eedb0b801f96bd54f952a123403b",
    "changes": [
+    {
+     "v": "0.17.1",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : Les objets posés autour du feu sont enfin dans la peinture : luth, meule, bougie, bocal, bannière… 13 objets dessinés, éclairés par le feu. Survole-les pour savoir ce qu'ils donnent et qui les a posés.",
+      "FR : Un feu simple n'accepte que 3 objets. Quand il est complet, la feuille le dit et ne te conseille plus un objet impossible à poser.",
+      "FR : Quand le jeu refuse un objet, sa phrase reste affichée sur la feuille."
+     ],
+     "en": [
+      "Objects placed around the fire are now in the painting: lute, wheel, candle, fish bowl, banner... 13 drawn objects, lit by the fire. Hover them to see what they give and who placed them.",
+      "A basic fire only takes 3 objects. When it is full, the sheet says so and no longer suggests an object you cannot place.",
+      "When the game refuses an object, its message stays on the sheet."
+     ]
+    },
     {
      "v": "0.17.0",
      "d": "31/12/2026",
