@@ -8,17 +8,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.77",
+   "version": "0.99.78",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.77.zip",
-   "size": 11560005,
-   "sha256": "fab732c142f9b3b19f5b821523bda74076565fae41145d72210e57d7eff359fe",
+   "file": "EvinciaUI-0.99.78.zip",
+   "size": 11560461,
+   "sha256": "e5129d6ab9aaf98fb85bb1fd59278f0571f0c3a5da62f6fa67cf1a5514b50024",
    "changes": [
+    {
+     "v": "0.99.78",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : les effets suivis du jeu ne restent plus coincés derrière les barres d'action : ils se posent au-dessus de la ligne des recharges, sauf si tu les as placés toi-même"
+     ],
+     "en": [
+      "the game's tracked effects no longer hide behind the action bars: they now sit above the cooldown line, unless you placed them yourself"
+     ]
+    },
     {
      "v": "0.99.77",
      "d": "01/01/2027",
@@ -5707,17 +5717,27 @@
     "TankRadar"
    ],
    "name": "Tank Radar",
-   "version": "1.15.4",
+   "version": "1.15.5",
    "icon": "tankradar.png",
    "tagfr": "Tank",
    "tagen": "Tank",
    "col": "#8FB8FF",
    "fr": "La menace sur chaque monstre, d'un coup d'œil.",
    "en": "Threat on every mob, at a glance.",
-   "file": "TankRadar-1.15.4.zip",
-   "size": 443822,
-   "sha256": "49e733f0383cb04f7edee8324ee3d3a327818ccb06e9d9c27350acd199230ec8",
+   "file": "TankRadar-1.15.5.zip",
+   "size": 444161,
+   "sha256": "d5b581161647f1ffda91eedf0c973773b1d88b88acd86226b8adb7edf5922baf",
    "changes": [
+    {
+     "v": "1.15.5",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : pendant une incantation, l'emblème passe sous le nom du sort au lieu de le couvrir"
+     ],
+     "en": [
+      "while an enemy is casting, the emblem now sits below the spell name instead of covering it"
+     ]
+    },
     {
      "v": "1.15.4",
      "d": "31/12/2026",
