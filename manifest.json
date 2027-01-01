@@ -2273,17 +2273,27 @@
     "DuoQuest"
    ],
    "name": "DuoQuest",
-   "version": "2.47.1",
+   "version": "2.47.2",
    "icon": "duoquest.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "Le plan de route de tes quêtes, seul ou à deux.",
    "en": "Your quest route, solo or as a duo.",
-   "file": "DuoQuest-2.47.1.zip",
-   "size": 5780198,
-   "sha256": "7eb596d798ab1e95163fc4f01d0c6e2d6682b867227799212c7f1a25053bc21b",
+   "file": "DuoQuest-2.47.2.zip",
+   "size": 5780706,
+   "sha256": "14409d0bcde28ad603b9ad767d881e53a544b8110bc6f466c689e3f42f9f5c3b",
    "changes": [
+    {
+     "v": "2.47.2",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : /duo bateaux : le signe « ~ » est expliqué sous la liste. Il dit qu'un horaire est approximatif, et comment le remettre à la seconde."
+     ],
+     "en": [
+      "/duo boats: the \"~\" sign is explained below the list. It means a timing is approximate, and says how to make it exact again."
+     ]
+    },
     {
      "v": "2.47.1",
      "d": "01/01/2027",
