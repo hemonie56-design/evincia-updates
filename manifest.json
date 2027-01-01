@@ -8,17 +8,31 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.78",
+   "version": "0.99.79",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.78.zip",
-   "size": 11560461,
-   "sha256": "e5129d6ab9aaf98fb85bb1fd59278f0571f0c3a5da62f6fa67cf1a5514b50024",
+   "file": "EvinciaUI-0.99.79.zip",
+   "size": 11561643,
+   "sha256": "97ffcb03eec5a4eb3583718c05d43d3763ee245fbf8b0594de0bf88f4054dfed",
    "changes": [
+    {
+     "v": "0.99.79",
+     "d": "01/01/2027",
+     "fr": [
+      "FR : des boutons de la rangée du haut ne répondaient pas au clic et n'avaient plus d'infobulle : le cadre invisible des barres du jeu (principale, postures, familier) passait par-dessus. Il laisse maintenant passer la souris",
+      "FR : les icônes de recharge effacées hors combat ne captent plus la souris",
+      "FR : /eui souris donne le nom de ce qui se trouve sous la souris, si un bouton ne répond pas"
+     ],
+     "en": [
+      "some buttons of the upper row ignored clicks and showed no tooltip: the invisible frame of the game's own bars (main, stances, pet) sat on top of them. It now lets the mouse through",
+      "cooldown icons hidden out of combat no longer catch the mouse",
+      "/eui mouse names whatever is under your mouse, in case a button does not respond"
+     ]
+    },
     {
      "v": "0.99.78",
      "d": "01/01/2027",
