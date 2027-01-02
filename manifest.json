@@ -5986,17 +5986,27 @@
     "LayOfTheLand"
    ],
    "name": "Lay of the Land",
-   "version": "0.17.0",
+   "version": "0.17.1",
    "icon": "layoftheland.png",
    "tagfr": "Carte du monde · ALPHA",
    "tagen": "World map · ALPHA",
    "col": "#FF9A6B",
    "fr": "Accès anticipé, bugs possibles · La carte du monde peinte à la main et vivante, avec les plans des donjons. Remplace Dead Ends et la carte d'Evincia UI. Environ 80 Mo à télécharger.",
    "en": "Early access, expect bugs · A living, hand-painted world map, with the dungeon plans. Replaces Dead Ends and Evincia UI's map. About 80 MB to download.",
-   "file": "LayOfTheLand-0.17.0.zip",
-   "size": 81700520,
-   "sha256": "ae3d3933b9511697b3c06139514d41afe49a4ea49bf7143723445bda523b340e",
+   "file": "LayOfTheLand-0.17.1.zip",
+   "size": 81677736,
+   "sha256": "e5738c419af8b6109fe3a2aecb82a88df23749f63d880a8707a3b87ca490488c",
    "changes": [
+    {
+     "v": "0.17.1",
+     "d": "02/01/2027",
+     "fr": [
+      "Hurlevent n'est plus étirée : les maisons, la cathédrale, la tour des mages, les remparts et les arbres ont retrouvé leur vraie forme. Les rues et les canaux restent à leur place exacte, ta flèche tombe toujours juste."
+     ],
+     "en": [
+      "Stormwind no longer looks stretched: houses, the cathedral, the mage tower, wall towers and trees have their proper shape again. Streets and canals stay exactly where they are, so your arrow is still spot on."
+     ]
+    },
     {
      "v": "0.17.0",
      "d": "02/01/2027",
