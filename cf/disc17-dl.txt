@@ -1,14 +1,14 @@
 ## 🆕 Evincia Updater 2.5.0 (Windows)
 Rebuilt from scratch as a real Windows program: one small file, nothing hidden running behind it.
 📦 **Pick a pack**: Essentials, Adventure, or just your class. No need to install everything
-🛟 A backup is made before each update, and it can be restored in one click
+🛟 **Back up my interface**: one button saves your addons and settings, another brings them back
 🖥️ It no longer copies itself anywhere. Want it on your desktop? There is a button for that
 👉 Already have an older one? Download it again once, from the same link: <https://github.com/hemonie56-design/evincia-updates/raw/updates/EvinciaUpdater.exe>
 It isn't signed yet, so Windows may show its blue screen the first time. If your antivirus blocks it, leave your antivirus on: tell me here what it says, and use CurseForge in the meantime.
 
 🇫🇷 **Evincia Updater 2.5.0** : refait de zéro, en vrai programme Windows. Un seul petit fichier, rien de caché derrière.
 📦 **Choisis un pack** : Essentiel, Aventure, ou juste ta classe. Pas besoin de tout installer
-🛟 Une sauvegarde avant chaque mise à jour, restaurée en un clic
+🛟 **Sauvegarder mon interface** : un bouton met de côté tes addons et tes réglages, un autre les remet
 🖥️ Il ne se copie plus nulle part. Tu le veux sur ton bureau ? Il y a un bouton pour ça
 👉 Tu as une version plus ancienne ? Retélécharge-le une fois, avec le même lien.
 Il n'est pas encore signé : Windows peut afficher son écran bleu la première fois. Si ton antivirus le bloque, laisse ton antivirus actif : dis-moi ici ce qu'il affiche, et passe par CurseForge en attendant.
