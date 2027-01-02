@@ -5998,17 +5998,33 @@
     "LayOfTheLand"
    ],
    "name": "Lay of the Land",
-   "version": "0.18.0",
+   "version": "0.18.1",
    "icon": "layoftheland.png",
    "tagfr": "Carte du monde · ALPHA",
    "tagen": "World map · ALPHA",
    "col": "#FF9A6B",
    "fr": "Accès anticipé, bugs possibles · La carte du monde peinte à la main et vivante, toutes les zones, avec les plans des donjons. Remplace Dead Ends et la carte d'Evincia UI. Environ 80 Mo ; coche aussi ses deux paquets « Cartes HD » pour la pleine finesse.",
    "en": "Early access, expect bugs · A living, hand-painted world map, every zone, with the dungeon plans. Replaces Dead Ends and Evincia UI's map. About 80 MB; also tick its two \"HD maps\" packs for full detail.",
-   "file": "LayOfTheLand-0.18.0.zip",
-   "size": 78209762,
-   "sha256": "dc4ee3d1d6c99c16cc09351a5f86de89961478a6350e7b54d0c65a8fd40a858e",
+   "file": "LayOfTheLand-0.18.1.zip",
+   "size": 78216487,
+   "sha256": "ba6073736176ddfbe60dbb9136fc11c3d20fb28515c4b9b10a468c9b360ab2f3",
    "changes": [
+    {
+     "v": "0.18.1",
+     "d": "02/01/2027",
+     "fr": [
+      "Les bateaux et les zeppelins suivent leur vrai parcours, à la vraie vitesse : le bateau de Féralas, par exemple, contourne l'île de Sardor au retour. Avant, ils allaient d'un quai à l'autre en ligne presque droite.",
+      "Quand tu es à bord, le bateau est dessiné là où tu es. La carte retient alors son horaire, même sans DuoQuest.",
+      "Au survol, un bateau dit où il va et dans combien de temps il arrive ou repart. Si son heure n'est pas encore connue, il est plus pâle.",
+      "Nouvelle ligne : Port Gentepression – Port de Poudremèche. Le bateau de Menethil passe bien par Austrivage."
+     ],
+     "en": [
+      "Boats and zeppelins follow their real route at their real speed: the Feralas boat, for example, sails around Sardor Isle on its way back. They used to go almost straight from dock to dock.",
+      "When you are on board, the boat is drawn right where you are. The map then remembers its timetable, even without DuoQuest.",
+      "Hover a boat to see where it is heading and when it arrives or leaves. If its timetable is not known yet, it looks paler.",
+      "New line: Steamwheedle Port – Powderfuse Port. The Menethil boat now stops at Southshore as it should."
+     ]
+    },
     {
      "v": "0.18.0",
      "d": "02/01/2027",
