@@ -8,17 +8,29 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.97",
+   "version": "0.99.98",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.97.zip",
-   "size": 25509375,
-   "sha256": "39acd051fa64d65545f8fc1c48a9fdc90cc76486a7ffaf16d647ccf04d1f7396",
+   "file": "EvinciaUI-0.99.98.zip",
+   "size": 25661965,
+   "sha256": "e2273d77ba412aead4016c2ee33500988bb34b1e16b0926a79cc972669a0d6ab",
    "changes": [
+    {
+     "v": "0.99.98",
+     "d": "02/01/2027",
+     "fr": [
+      "La météo de la carte est bien plus discrète : sable, poussière, cendre, blizzard, orage et brume laissent voir le dessin. Le sable passe aussi moins souvent.",
+      "Vue du monde : en passant la souris sur un continent, son halo suit maintenant exactement ses côtes. Avant, un contour jaune s'affichait à côté."
+     ],
+     "en": [
+      "Map weather is much lighter: sand, dust, ash, blizzard, storms and mist no longer hide the artwork. Sand also shows up less often.",
+      "World view: hovering a continent now lights up its exact coastline. A yellow outline used to appear next to it."
+     ]
+    },
     {
      "v": "0.99.97",
      "d": "02/01/2027",
@@ -5986,17 +5998,29 @@
     "LayOfTheLand"
    ],
    "name": "Lay of the Land",
-   "version": "0.17.1",
+   "version": "0.17.2",
    "icon": "layoftheland.png",
    "tagfr": "Carte du monde · ALPHA",
    "tagen": "World map · ALPHA",
    "col": "#FF9A6B",
    "fr": "Accès anticipé, bugs possibles · La carte du monde peinte à la main et vivante, avec les plans des donjons. Remplace Dead Ends et la carte d'Evincia UI. Environ 80 Mo à télécharger.",
    "en": "Early access, expect bugs · A living, hand-painted world map, with the dungeon plans. Replaces Dead Ends and Evincia UI's map. About 80 MB to download.",
-   "file": "LayOfTheLand-0.17.1.zip",
-   "size": 81677736,
-   "sha256": "e5738c419af8b6109fe3a2aecb82a88df23749f63d880a8707a3b87ca490488c",
+   "file": "LayOfTheLand-0.17.2.zip",
+   "size": 81830194,
+   "sha256": "71b8dc04ebf5e2b6ff299a73327ad9f4c9d8eab4da978a3dc3ed99d323af5769",
    "changes": [
+    {
+     "v": "0.17.2",
+     "d": "02/01/2027",
+     "fr": [
+      "La météo de la carte est bien plus discrète : sable, poussière, cendre, blizzard, orage et brume laissent voir le dessin. Le sable passe aussi moins souvent.",
+      "Vue du monde : en passant la souris sur un continent, son halo suit maintenant exactement ses côtes. Avant, un contour jaune s'affichait à côté."
+     ],
+     "en": [
+      "Map weather is much lighter: sand, dust, ash, blizzard, storms and mist no longer hide the artwork. Sand also shows up less often.",
+      "World view: hovering a continent now lights up its exact coastline. A yellow outline used to appear next to it."
+     ]
+    },
     {
      "v": "0.17.1",
      "d": "02/01/2027",
