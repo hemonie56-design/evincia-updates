@@ -5998,17 +5998,36 @@
     "LayOfTheLand"
    ],
    "name": "Lay of the Land",
-   "version": "0.17.2",
+   "version": "0.18.0",
    "icon": "layoftheland.png",
    "tagfr": "Carte du monde · ALPHA",
    "tagen": "World map · ALPHA",
    "col": "#FF9A6B",
-   "fr": "Accès anticipé, bugs possibles · La carte du monde peinte à la main et vivante, avec les plans des donjons. Remplace Dead Ends et la carte d'Evincia UI. Environ 80 Mo à télécharger.",
-   "en": "Early access, expect bugs · A living, hand-painted world map, with the dungeon plans. Replaces Dead Ends and Evincia UI's map. About 80 MB to download.",
-   "file": "LayOfTheLand-0.17.2.zip",
-   "size": 81830194,
-   "sha256": "71b8dc04ebf5e2b6ff299a73327ad9f4c9d8eab4da978a3dc3ed99d323af5769",
+   "fr": "Accès anticipé, bugs possibles · La carte du monde peinte à la main et vivante, toutes les zones, avec les plans des donjons. Remplace Dead Ends et la carte d'Evincia UI. Environ 80 Mo ; coche aussi ses deux paquets « Cartes HD » pour la pleine finesse.",
+   "en": "Early access, expect bugs · A living, hand-painted world map, every zone, with the dungeon plans. Replaces Dead Ends and Evincia UI's map. About 80 MB; also tick its two \"HD maps\" packs for full detail.",
+   "file": "LayOfTheLand-0.18.0.zip",
+   "size": 78209762,
+   "sha256": "dc4ee3d1d6c99c16cc09351a5f86de89961478a6350e7b54d0c65a8fd40a858e",
    "changes": [
+    {
+     "v": "0.18.0",
+     "d": "02/01/2027",
+     "fr": [
+      "Toutes les zones du monde sont peintes à la main. Vingt de plus : Désolace, Marécage d'Âprefange, Azshara, Gangrebois, Reflet-de-Lune, Silithus, Berceau-de-l'Hiver, Mont Hyjal, Shen'dralas, Montagnes d'Alterac, Hautes-terres d'Arathi, Terres ingrates, Terres foudroyées, Maleterres de l'Ouest et de l'Est, Gorge des Vents brûlants, Steppes ardentes, Défilé de Deuillevent, Marais des Chagrins et les Riverglades.",
+      "Les 23 zones déjà peintes sont refaites bien plus finement : vues de près, elles ne sont plus floues ni pixelisées. Les Tarides, Tanaris et Sombrivage y gagnent le plus.",
+      "Entre deux zones, les montagnes et les côtes sont peintes aussi : plus de relief brut du jeu qui dépasse.",
+      "Le zoom s'arrête là où le dessin reste net, quelle que soit la taille de ton écran.",
+      "Les peintures les plus fines sont dans deux paquets à part, « HD Kalimdor » et « HD Eastern Kingdoms » : coche-les dans l'Updater. Elles ne se chargent que de près, et les prochaines mises à jour de la carte ne les retéléchargent pas."
+     ],
+     "en": [
+      "Every zone in the world is now hand-painted. Twenty more: Desolace, Dustwallow Marsh, Azshara, Felwood, Moonglade, Silithus, Winterspring, Mount Hyjal, Shen'dralas, Alterac Mountains, Arathi Highlands, Badlands, Blasted Lands, Western and Eastern Plaguelands, Searing Gorge, Burning Steppes, Deadwind Pass, Swamp of Sorrows and the Riverglades.",
+      "The 23 zones already painted were redone in much finer detail: no more blur or pixels up close. The Barrens, Tanaris and Darkshore gain the most.",
+      "The mountains and coasts between zones are painted too: no more raw game terrain showing through.",
+      "Zooming now stops where the artwork is still sharp, whatever your screen size.",
+      "The finest paintings are in two separate packs, \"HD Kalimdor\" and \"HD Eastern Kingdoms\": tick them in the Updater. They only load when you zoom in, and future map updates won't download them again."
+     ],
+     "big": true
+    },
     {
      "v": "0.17.2",
      "d": "02/01/2027",
@@ -6084,6 +6103,68 @@
       "The map is alive: glints on the water, birds taking flight, campfires, lava in Ironforge, weather, day and night. Each effect has its own checkbox, and \"Lighter effects\" tones them down.",
       "To go back, untick Lay of the Land in the game's addon list, and tick Dead Ends again if you had it. It takes about 160 MB once installed."
      ]
+    }
+   ],
+   "since": "02/01/2027"
+  },
+  {
+   "folder": "LayOfTheLand_Kalimdor",
+   "folders": [
+    "LayOfTheLand_Kalimdor"
+   ],
+   "name": "Lay of the Land · HD Kalimdor",
+   "version": "1.0.0",
+   "icon": "layoftheland.png",
+   "tagfr": "Cartes HD · ALPHA",
+   "tagen": "HD maps · ALPHA",
+   "col": "#FF9A6B",
+   "fr": "Les peintures en pleine finesse : Kalimdor. À ajouter à Lay of the Land, qui s'en sert quand tu t'approches. Environ 97 Mo, à télécharger une seule fois.",
+   "en": "The full-detail paintings: Kalimdor. Add it to Lay of the Land, which uses it when you zoom in. About 97 MB, downloaded only once.",
+   "file": "LayOfTheLand_Kalimdor-1.0.0.zip",
+   "size": 95588703,
+   "sha256": "b4f6fd1356059e061eff2f789176cd1b3c1de2545e614ce3b54d43639769e5ec",
+   "changes": [
+    {
+     "v": "1.0.0",
+     "d": "02/01/2027",
+     "fr": [
+      "Les peintures en pleine finesse : Kalimdor, 20 zones. À ajouter à Lay of the Land 0.18."
+     ],
+     "en": [
+      "The full-detail paintings: Kalimdor, 20 zones. Add them to Lay of the Land 0.18."
+     ],
+     "big": true
+    }
+   ],
+   "since": "02/01/2027"
+  },
+  {
+   "folder": "LayOfTheLand_EasternKingdoms",
+   "folders": [
+    "LayOfTheLand_EasternKingdoms"
+   ],
+   "name": "Lay of the Land · HD Eastern Kingdoms",
+   "version": "1.0.0",
+   "icon": "layoftheland.png",
+   "tagfr": "Cartes HD · ALPHA",
+   "tagen": "HD maps · ALPHA",
+   "col": "#FF9A6B",
+   "fr": "Les peintures en pleine finesse : Royaumes de l'Est. À ajouter à Lay of the Land, qui s'en sert quand tu t'approches. Environ 75 Mo, à télécharger une seule fois.",
+   "en": "The full-detail paintings: Eastern Kingdoms. Add it to Lay of the Land, which uses it when you zoom in. About 75 MB, downloaded only once.",
+   "file": "LayOfTheLand_EasternKingdoms-1.0.0.zip",
+   "size": 73543502,
+   "sha256": "a29377117f19ca7252ee1180b6afed2a22532c83c6284079f9bee82795a237fb",
+   "changes": [
+    {
+     "v": "1.0.0",
+     "d": "02/01/2027",
+     "fr": [
+      "Les peintures en pleine finesse : Royaumes de l'Est, 23 zones. À ajouter à Lay of the Land 0.18."
+     ],
+     "en": [
+      "The full-detail paintings: Eastern Kingdoms, 23 zones. Add them to Lay of the Land 0.18."
+     ],
+     "big": true
     }
    ],
    "since": "02/01/2027"
