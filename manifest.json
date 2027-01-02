@@ -5981,6 +5981,45 @@
    ]
   },
   {
+   "folder": "LayOfTheLand",
+   "folders": [
+    "LayOfTheLand"
+   ],
+   "name": "Lay of the Land",
+   "version": "0.15.0",
+   "icon": "layoftheland.png",
+   "tagfr": "Carte du monde · ALPHA",
+   "tagen": "World map · ALPHA",
+   "col": "#FF9A6B",
+   "fr": "Accès anticipé, bugs possibles · La carte du monde peinte à la main et vivante, avec les plans des donjons. Remplace Dead Ends et la carte d'Evincia UI. Environ 70 Mo à télécharger.",
+   "en": "Early access, expect bugs · A living, hand-painted world map, with the dungeon plans. Replaces Dead Ends and Evincia UI's map. About 70 MB to download.",
+   "file": "LayOfTheLand-0.15.0.zip",
+   "size": 68587610,
+   "sha256": "5144f08d6a2b694b0715255156557f50bdcbb2334291da28515377159b39b6d9",
+   "changes": [
+    {
+     "v": "0.15.0",
+     "d": "02/01/2027",
+     "fr": [
+      "FR : ALPHA, accès anticipé. C'est un aperçu : il manque encore des zones peintes et il peut rester des bugs. Tes retours sont les bienvenus sur Discord.",
+      "FR : Une seule carte pour tout, sur ta touche de carte : le monde dehors, le plan et les boss en donjon. Dead Ends est inclus dedans : il se coupe tout seul et tes réglages sont repris.",
+      "FR : Les six capitales peintes à la main, avec les noms des quartiers : Hurlevent, Forgefer, Darnassus, Orgrimmar, les Pitons-du-Tonnerre et Fossoyeuse.",
+      "FR : Neuf régions peintes, qui se dévoilent avec ton exploration : Elwynn, Dun Morogh, Loch Modan, la Marche de l'Ouest, Teldrassil, Durotar, Mulgore, Tirisfal et Feralas.",
+      "FR : La carte vit : reflets sur l'eau, oiseaux qui s'envolent, feux de camp, lave à Forgefer, météo, jour et nuit. Chaque effet a sa case dans les réglages, et « Effets allégés » les réduit.",
+      "FR : Pour revenir en arrière, décoche Lay of the Land dans la liste des addons du jeu, et recoche Dead Ends si tu l'avais. Il pèse environ 160 Mo une fois installé."
+     ],
+     "en": [
+      "ALPHA, early access. This is a preview: some painted zones are still missing and there may be bugs. Your feedback is welcome on Discord.",
+      "One map for everything, on your map key: the world outside, the floor plan and bosses in dungeons. Dead Ends is included: it turns itself off and your settings carry over.",
+      "All six capitals painted by hand, with district names: Stormwind, Ironforge, Darnassus, Orgrimmar, Thunder Bluff and the Undercity.",
+      "Nine painted regions that unfold as you explore: Elwynn, Dun Morogh, Loch Modan, Westfall, Teldrassil, Durotar, Mulgore, Tirisfal and Feralas.",
+      "The map is alive: glints on the water, birds taking flight, campfires, lava in Ironforge, weather, day and night. Each effect has its own checkbox, and \"Lighter effects\" tones them down.",
+      "To go back, untick Lay of the Land in the game's addon list, and tick Dead Ends again if you had it. It takes about 160 MB once installed."
+     ]
+    }
+   ]
+  },
+  {
    "folder": "DeadEnds",
    "folders": [
     "DeadEnds"
