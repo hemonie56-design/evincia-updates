@@ -5986,17 +5986,34 @@
     "LayOfTheLand"
    ],
    "name": "Lay of the Land",
-   "version": "0.16.0",
+   "version": "0.17.0",
    "icon": "layoftheland.png",
    "tagfr": "Carte du monde · ALPHA",
    "tagen": "World map · ALPHA",
    "col": "#FF9A6B",
-   "fr": "Accès anticipé, bugs possibles · La carte du monde peinte à la main et vivante, avec les plans des donjons. Remplace Dead Ends et la carte d'Evincia UI. Environ 70 Mo à télécharger.",
-   "en": "Early access, expect bugs · A living, hand-painted world map, with the dungeon plans. Replaces Dead Ends and Evincia UI's map. About 70 MB to download.",
-   "file": "LayOfTheLand-0.16.0.zip",
-   "size": 83406598,
-   "sha256": "bfae6b21a8ccfb430f981c4fb3e01476bdfa523c3907b9736fd77c996e9446a7",
+   "fr": "Accès anticipé, bugs possibles · La carte du monde peinte à la main et vivante, avec les plans des donjons. Remplace Dead Ends et la carte d'Evincia UI. Environ 80 Mo à télécharger.",
+   "en": "Early access, expect bugs · A living, hand-painted world map, with the dungeon plans. Replaces Dead Ends and Evincia UI's map. About 80 MB to download.",
+   "file": "LayOfTheLand-0.17.0.zip",
+   "size": 81700520,
+   "sha256": "ae3d3933b9511697b3c06139514d41afe49a4ea49bf7143723445bda523b340e",
    "changes": [
+    {
+     "v": "0.17.0",
+     "d": "02/01/2027",
+     "fr": [
+      "Huit nouvelles zones peintes à la main : Orneval, les Serres-Rocheuses, Mille pointes, le cratère d'Un'Goro, les Contreforts de Hautebrande, les Paluns, la vallée de Strangleronce et les Hinterlands.",
+      "Le volcan d'Un'Goro rougeoie et fume, les fosses de goudron sont noires, la piste des mirages a son circuit, et le port de Menethil son pont.",
+      "Chaque zone peinte pèse un tiers de moins sur le disque : on ne garde que ce que la carte peut montrer. Le dessin ne change pas.",
+      "23 zones et 6 capitales peintes en tout. Toujours en ALPHA : redémarre le jeu en entier pour les voir."
+     ],
+     "en": [
+      "Eight new hand-painted zones: Ashenvale, Stonetalon Mountains, Thousand Needles, Un'Goro Crater, Hillsbrad Foothills, Wetlands, Stranglethorn Vale and The Hinterlands.",
+      "Un'Goro's volcano glows and smokes, the tar pits are black, the Mirage Raceway has its track, and Menethil Harbor its bridge.",
+      "Each painted zone takes a third less disk space: only what the map can show is kept. The artwork is unchanged.",
+      "23 zones and 6 capitals painted so far. Still ALPHA: restart the whole game to see them."
+     ],
+     "big": true
+    },
     {
      "v": "0.16.0",
      "d": "02/01/2027",
