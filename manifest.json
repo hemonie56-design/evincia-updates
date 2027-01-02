@@ -8,17 +8,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.94",
+   "version": "0.99.95",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.94.zip",
-   "size": 25500939,
-   "sha256": "dd08c838bf5fdcfd27e65543d6686fc8c6041272d45364e62f7c6793eb50e4ea",
+   "file": "EvinciaUI-0.99.95.zip",
+   "size": 25501584,
+   "sha256": "e717149f845e932ab16f808785473943003fdd7f6e8db66ba98bdfbd44f83921",
    "changes": [
+    {
+     "v": "0.99.95",
+     "d": "02/01/2027",
+     "fr": [
+      "FR : Préparation : la carte du monde va bientôt vivre dans son propre addon, avec les plans des donjons. Evincia UI sait déjà lui laisser la place s'il est installé. Sinon, ta carte reste exactement la même."
+     ],
+     "en": [
+      "Groundwork: the world map will soon live in its own addon, together with the dungeon plans. Evincia UI already knows how to make room for it when it is installed. Otherwise your map stays exactly the same."
+     ]
+    },
     {
      "v": "0.99.94",
      "d": "02/01/2027",
