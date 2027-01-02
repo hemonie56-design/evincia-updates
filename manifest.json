@@ -8,17 +8,27 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.93",
+   "version": "0.99.94",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.93.zip",
-   "size": 25498379,
-   "sha256": "c9612a83027e921bebcfe633a65b7c4f521aa230ba71f7f8e52efbc8e62e25d0",
+   "file": "EvinciaUI-0.99.94.zip",
+   "size": 25500939,
+   "sha256": "dd08c838bf5fdcfd27e65543d6686fc8c6041272d45364e62f7c6793eb50e4ea",
    "changes": [
+    {
+     "v": "0.99.94",
+     "d": "02/01/2027",
+     "fr": [
+      "FR : La carte sait maintenant afficher des zones peintes en HD, fournies par un addon à part, facultatif et encore en préparation. Sans lui, rien ne change."
+     ],
+     "en": [
+      "The map can now show zones painted in HD, provided by a separate, optional addon that is still in the works. Without it, nothing changes."
+     ]
+    },
     {
      "v": "0.99.93",
      "d": "02/01/2027",
