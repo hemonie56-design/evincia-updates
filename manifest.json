@@ -23,9 +23,9 @@
      "v": "0.99.97",
      "d": "02/01/2027",
      "fr": [
-      "FR : La carte est bien plus légère : l'eau animée n'est plus calculée que là où il y en a. En vue du terrain, environ deux fois moins de travail pour la carte graphique.",
-      "FR : Beaucoup moins de nuages et de brume, de loin comme de près. Le plan d'une capitale se lit sans pluie ni brume.",
-      "FR : Nouvelle case « Effets allégés » (page Cartes). Elle s'active aussi toute seule si le jeu reste sous 40 images par seconde, carte ouverte."
+      "La carte est bien plus légère : l'eau animée n'est plus calculée que là où il y en a. En vue du terrain, environ deux fois moins de travail pour la carte graphique.",
+      "Beaucoup moins de nuages et de brume, de loin comme de près. Le plan d'une capitale se lit sans pluie ni brume.",
+      "Nouvelle case « Effets allégés » (page Cartes). Elle s'active aussi toute seule si le jeu reste sous 40 images par seconde, carte ouverte."
      ],
      "en": [
       "The map is much lighter: animated water is only worked out where there is water. In terrain view, about half the work for your graphics card.",
@@ -37,8 +37,8 @@
      "v": "0.99.96",
      "d": "02/01/2027",
      "fr": [
-      "FR : La carte : le plan des capitales s'affiche aussi dans la vue du terrain. Avant, zoomer sur Hurlevent, Forgefer ou Fossoyeuse ne montrait que le sol vu du ciel.",
-      "FR : Sur une capitale, la molette va plus loin : son plan peut remplir toute la fenêtre, même si tu ne vises pas pile au milieu."
+      "La carte : le plan des capitales s'affiche aussi dans la vue du terrain. Avant, zoomer sur Hurlevent, Forgefer ou Fossoyeuse ne montrait que le sol vu du ciel.",
+      "Sur une capitale, la molette va plus loin : son plan peut remplir toute la fenêtre, même si tu ne vises pas pile au milieu."
      ],
      "en": [
       "The map: city plans now show in terrain view too. Before, zooming on Stormwind, Ironforge or the Undercity only showed the ground from above.",
@@ -49,7 +49,7 @@
      "v": "0.99.95",
      "d": "02/01/2027",
      "fr": [
-      "FR : Préparation : la carte du monde va bientôt vivre dans son propre addon, avec les plans des donjons. Evincia UI sait déjà lui laisser la place s'il est installé. Sinon, ta carte reste exactement la même."
+      "Préparation : la carte du monde va bientôt vivre dans son propre addon, avec les plans des donjons. Evincia UI sait déjà lui laisser la place s'il est installé. Sinon, ta carte reste exactement la même."
      ],
      "en": [
       "Groundwork: the world map will soon live in its own addon, together with the dungeon plans. Evincia UI already knows how to make room for it when it is installed. Otherwise your map stays exactly the same."
@@ -59,7 +59,7 @@
      "v": "0.99.94",
      "d": "02/01/2027",
      "fr": [
-      "FR : La carte sait maintenant afficher des zones peintes en HD, fournies par un addon à part, facultatif et encore en préparation. Sans lui, rien ne change."
+      "La carte sait maintenant afficher des zones peintes en HD, fournies par un addon à part, facultatif et encore en préparation. Sans lui, rien ne change."
      ],
      "en": [
       "The map can now show zones painted in HD, provided by a separate, optional addon that is still in the works. Without it, nothing changes."
@@ -69,9 +69,9 @@
      "v": "0.99.93",
      "d": "02/01/2027",
      "fr": [
-      "FR : La carte : l'île de Zéphras est là ! Elle flotte au-dessus des nuages, avec ses falaises, ses cascades, ses quêtes et ses villages qui s'allument la nuit. Elle apparaît aussi sur la planète et dans la liste des continents.",
-      "FR : Les bateaux célestes vers Zéphras sont indiqués en Mulgore (Horde) et près de Dalaran (Alliance) : un clic montre l'autre rive.",
-      "FR : Un joueur qui se trouve sur l'île ouvre maintenant la bonne carte, et s'y voit."
+      "La carte : l'île de Zéphras est là ! Elle flotte au-dessus des nuages, avec ses falaises, ses cascades, ses quêtes et ses villages qui s'allument la nuit. Elle apparaît aussi sur la planète et dans la liste des continents.",
+      "Les bateaux célestes vers Zéphras sont indiqués en Mulgore (Horde) et près de Dalaran (Alliance) : un clic montre l'autre rive.",
+      "Un joueur qui se trouve sur l'île ouvre maintenant la bonne carte, et s'y voit."
      ],
      "en": [
       "The map: Zephras Isle is here! It floats above the clouds, with its cliffs, waterfalls, quests and villages that light up at night. It also shows on the planet and in the list of continents.",
@@ -83,7 +83,7 @@
      "v": "0.99.92",
      "d": "02/01/2027",
      "fr": [
-      "FR : Première connexion : l'écran d'accueil propose d'ouvrir la carte vivante avec la touche M (Maj + M garde celle du jeu). Tes réglages actuels ne changent pas."
+      "Première connexion : l'écran d'accueil propose d'ouvrir la carte vivante avec la touche M (Maj + M garde celle du jeu). Tes réglages actuels ne changent pas."
      ],
      "en": [
       "First login: the welcome screen offers to open the living map with the M key (Shift + M keeps the game's own). Your current settings do not change."
@@ -93,7 +93,7 @@
      "v": "0.99.91",
      "d": "01/01/2027",
      "fr": [
-      "FR : La carte : la pluie et l'orage sont plus légers et moins sombres, pour mieux lire la carte en dessous."
+      "La carte : la pluie et l'orage sont plus légers et moins sombres, pour mieux lire la carte en dessous."
      ],
      "en": [
       "The map: rain and storms are lighter and less dark, so the map underneath is easier to read."
@@ -103,10 +103,10 @@
      "v": "0.99.90",
      "d": "01/01/2027",
      "fr": [
-      "FR : La carte, vue du terrain : tous les lacs, rivières et canaux du monde ont enfin leur eau, avec des reflets plus calmes que la mer.",
-      "FR : La mer suit la vraie profondeur : lagons clairs près des plages, bleu nuit au large, et chaque petit îlot à sa place.",
-      "FR : La lave rougeoie dans les Steppes ardentes et la Gorge des Vents brûlants.",
-      "FR : Les grands blocs bruns laissés vides par le jeu (Féralas, sud de Strangleronce, Maleterres…) sont recouverts de montagnes."
+      "La carte, vue du terrain : tous les lacs, rivières et canaux du monde ont enfin leur eau, avec des reflets plus calmes que la mer.",
+      "La mer suit la vraie profondeur : lagons clairs près des plages, bleu nuit au large, et chaque petit îlot à sa place.",
+      "La lave rougeoie dans les Steppes ardentes et la Gorge des Vents brûlants.",
+      "Les grands blocs bruns laissés vides par le jeu (Féralas, sud de Strangleronce, Maleterres…) sont recouverts de montagnes."
      ],
      "en": [
       "The map, terrain view: every lake, river and canal in the world finally has water, calmer than the sea.",
@@ -119,12 +119,12 @@
      "v": "0.99.89",
      "d": "01/01/2027",
      "fr": [
-      "FR : La carte a une vraie mer. Au large, la houle ondule ; près des côtes, la lumière danse sur des eaux turquoise, et des vagues d'écume viennent mourir sur le rivage. Des baleines passent au large, et parfois quelque chose de bien plus long.",
-      "FR : Vue du terrain : la même mer remplace celle du jeu, qui était noire, par carrés. Les grands lacs bougent aussi.",
-      "FR : La météo de chaque région change toutes les huit minutes : orages et éclairs, pluie, arc-en-ciel, neige, blizzard, tempêtes de sable, brumes, cendres, feuilles qui tombent, rayons de soleil, aurores la nuit. C'est un décor : le jeu ne dit pas le temps qu'il fait ailleurs.",
-      "FR : De loin, des nuées couvrent les pays où il fait mauvais, et tu traverses les nuages en zoomant.",
-      "FR : Pour voir un temps tout de suite : /eui meteo orage (ou neige, sable, aurore...). Tout se coupe dans Options > Cartes : « La météo de chaque région » et « Carte vivante ».",
-      "FR : Corrigé : l'endroit où tu te tiens se dessine sur la carte, même si le jeu ne le compte pas comme exploré (le Bastion de Pennelune)."
+      "La carte a une vraie mer. Au large, la houle ondule ; près des côtes, la lumière danse sur des eaux turquoise, et des vagues d'écume viennent mourir sur le rivage. Des baleines passent au large, et parfois quelque chose de bien plus long.",
+      "Vue du terrain : la même mer remplace celle du jeu, qui était noire, par carrés. Les grands lacs bougent aussi.",
+      "La météo de chaque région change toutes les huit minutes : orages et éclairs, pluie, arc-en-ciel, neige, blizzard, tempêtes de sable, brumes, cendres, feuilles qui tombent, rayons de soleil, aurores la nuit. C'est un décor : le jeu ne dit pas le temps qu'il fait ailleurs.",
+      "De loin, des nuées couvrent les pays où il fait mauvais, et tu traverses les nuages en zoomant.",
+      "Pour voir un temps tout de suite : /eui meteo orage (ou neige, sable, aurore...). Tout se coupe dans Options > Cartes : « La météo de chaque région » et « Carte vivante ».",
+      "Corrigé : l'endroit où tu te tiens se dessine sur la carte, même si le jeu ne le compte pas comme exploré (le Bastion de Pennelune)."
      ],
      "en": [
       "the map has a real sea. Offshore, the swell rolls; near the coast, light dances on turquoise water and waves of foam break on the shore. Whales swim by, and sometimes something much longer.",
@@ -139,10 +139,10 @@
      "v": "0.99.88",
      "d": "01/01/2027",
      "fr": [
-      "FR : La carte : les pays que tu n'as pas encore explorés ne sont plus un papier brun. On y devine leur relief et leurs couleurs, net même de près : forêts vertes, neiges de Dun Morogh, rocs rouges des Mille pointes.",
-      "FR : Corrigé : une zone que tu venais de découvrir restait parfois vide (le Bastion de Pennelune, par exemple). Elle se dessine à l'ouverture suivante de la carte.",
-      "FR : Corrigé : des bandes et des taches noires longeaient certaines côtes, et sur la planète ta flèche flottait au large au lieu d'être à ta place.",
-      "FR : Les capitales : leur plan apparaît plus tôt quand tu zoomes, et leur nom n'est plus écrit deux fois. Le petit carré entre « Monde » et le nom du continent a disparu."
+      "La carte : les pays que tu n'as pas encore explorés ne sont plus un papier brun. On y devine leur relief et leurs couleurs, net même de près : forêts vertes, neiges de Dun Morogh, rocs rouges des Mille pointes.",
+      "Corrigé : une zone que tu venais de découvrir restait parfois vide (le Bastion de Pennelune, par exemple). Elle se dessine à l'ouverture suivante de la carte.",
+      "Corrigé : des bandes et des taches noires longeaient certaines côtes, et sur la planète ta flèche flottait au large au lieu d'être à ta place.",
+      "Les capitales : leur plan apparaît plus tôt quand tu zoomes, et leur nom n'est plus écrit deux fois. Le petit carré entre « Monde » et le nom du continent a disparu."
      ],
      "en": [
       "the map: lands you have not explored yet are no longer plain brown paper. You can make out their relief and colours, sharp even up close: green forests, Dun Morogh's snow, the red rocks of Thousand Needles.",
@@ -155,11 +155,11 @@
      "v": "0.99.87",
      "d": "01/01/2027",
      "fr": [
-      "FR : Carte du monde : recule jusqu'au bout et tu vois Azeroth depuis l'espace, avec le Maelström qui tourne. Redescends à la molette : la planète devient un continent vu du ciel, puis la carte dessinée de ta zone.",
-      "FR : Le jour et la nuit suivent l'heure du serveur, et les villages s'allument le soir.",
-      "FR : Une mer plus profonde, des vagues sur les côtes, des bateaux et des zeppelins sur leurs lignes. Neige, pluie, braises, sable ou lucioles selon la zone.",
-      "FR : Corrigé : zoomer à la molette depuis le monde t'envoyait en pleine mer.",
-      "FR : Chaque effet se coupe dans Options > Cartes."
+      "Carte du monde : recule jusqu'au bout et tu vois Azeroth depuis l'espace, avec le Maelström qui tourne. Redescends à la molette : la planète devient un continent vu du ciel, puis la carte dessinée de ta zone.",
+      "Le jour et la nuit suivent l'heure du serveur, et les villages s'allument le soir.",
+      "Une mer plus profonde, des vagues sur les côtes, des bateaux et des zeppelins sur leurs lignes. Neige, pluie, braises, sable ou lucioles selon la zone.",
+      "Corrigé : zoomer à la molette depuis le monde t'envoyait en pleine mer.",
+      "Chaque effet se coupe dans Options > Cartes."
      ],
      "en": [
       "World map: zoom all the way out to see Azeroth from space, with the Maelstrom spinning. Scroll back in: the planet becomes a continent seen from the sky, then the drawn map of your zone.",
@@ -173,8 +173,8 @@
      "v": "0.99.86",
      "d": "01/01/2027",
      "fr": [
-      "FR : Rappel de Forme d'Ombre : il revient en combat après un soin, et un clic dessus remet la forme même en plein combat.",
-      "FR : Barre de priorité : le mot « arrête-toi » a disparu."
+      "Rappel de Forme d'Ombre : il revient en combat après un soin, et un clic dessus remet la forme même en plein combat.",
+      "Barre de priorité : le mot « arrête-toi » a disparu."
      ],
      "en": [
       "Shadowform reminder: it is back in combat after a heal, and clicking it puts the form back on even mid-fight.",
@@ -185,9 +185,9 @@
      "v": "0.99.85",
      "d": "01/01/2027",
      "fr": [
-      "FR : Banque, « Déposer les composants » : le jeu ne se fige plus. Les piles partent par paquets, et la fenêtre n'est redessinée qu'une fois, à la fin. La progression s'affiche.",
-      "FR : Rappel de Forme d'Ombre : il ne s'affiche plus quand tu es déjà en forme d'Ombre au moment où un combat commence.",
-      "FR : Barre de priorité : marcher ne grise plus le sort. Il est grisé quand la cible est trop loin."
+      "Banque, « Déposer les composants » : le jeu ne se fige plus. Les piles partent par paquets, et la fenêtre n'est redessinée qu'une fois, à la fin. La progression s'affiche.",
+      "Rappel de Forme d'Ombre : il ne s'affiche plus quand tu es déjà en forme d'Ombre au moment où un combat commence.",
+      "Barre de priorité : marcher ne grise plus le sort. Il est grisé quand la cible est trop loin."
      ],
      "en": [
       "Bank, \"Deposit materials\": the game no longer freezes. Stacks leave in batches, and the window is redrawn only once, at the end. Progress is shown.",
@@ -199,11 +199,11 @@
      "v": "0.99.84",
      "d": "01/01/2027",
      "fr": [
-      "FR : la carte montre maintenant le monde d'un seul tenant. Toutes les zones sont dessinées à leur place, côte à côte, du continent entier jusqu'au détail d'un village : on glisse de l'une à l'autre sans coupure.",
-      "FR : la mer, les côtes, le parchemin et les montagnes entre les zones sont peints pour Evincia UI. Les zones sont celles de ton jeu, dans ta langue.",
-      "FR : les terres inexplorées restent en parchemin et se dessinent quand tu les découvres. Le bouton en forme d'œil les révèle toutes, un peu plus pâles.",
-      "FR : si la carte te ralentit, /eui, page Cartes : décoche « Monde peint d'un seul tenant ».",
-      "FR : l'addon MapWise est reconnu : s'il est actif, la carte Evincia lui laisse la place."
+      "la carte montre maintenant le monde d'un seul tenant. Toutes les zones sont dessinées à leur place, côte à côte, du continent entier jusqu'au détail d'un village : on glisse de l'une à l'autre sans coupure.",
+      "la mer, les côtes, le parchemin et les montagnes entre les zones sont peints pour Evincia UI. Les zones sont celles de ton jeu, dans ta langue.",
+      "les terres inexplorées restent en parchemin et se dessinent quand tu les découvres. Le bouton en forme d'œil les révèle toutes, un peu plus pâles.",
+      "si la carte te ralentit, /eui, page Cartes : décoche « Monde peint d'un seul tenant ».",
+      "l'addon MapWise est reconnu : s'il est actif, la carte Evincia lui laisse la place."
      ],
      "en": [
       "the map now shows the world in one piece. Every zone is drawn in its place, side by side, from the whole continent down to a village: you glide from one to the next without a seam.",
@@ -217,7 +217,7 @@
      "v": "0.99.83",
      "d": "01/01/2027",
      "fr": [
-      "FR : fenêtre de butin : une fouille se termine toujours. Dans trois cas (butin vide, objet pas encore connu du jeu, interface cachée pendant la fouille), le jeu te croyait encore en train de fouiller : plus moyen de pêcher, de lancer un sort ni de poser un objet."
+      "fenêtre de butin : une fouille se termine toujours. Dans trois cas (butin vide, objet pas encore connu du jeu, interface cachée pendant la fouille), le jeu te croyait encore en train de fouiller : plus moyen de pêcher, de lancer un sort ni de poser un objet."
      ],
      "en": [
       "loot window: looting now always ends. In three cases (empty loot, an item the game does not know yet, interface hidden while looting), the game thought you were still looting: no more fishing, casting or placing objects."
@@ -227,13 +227,13 @@
      "v": "0.99.82",
      "d": "01/01/2027",
      "fr": [
-      "FR : la carte du monde est entièrement refaite. De loin, le continent dessiné. En approchant d'une zone, sa feuille apparaît entière et le reste s'assombrit : plus de morceaux de zones collés les uns sur les autres.",
-      "FR : un clic sur une zone y mène, le clic droit recule (zone, continent, monde), la molette zoome là où pointe la souris, et la carte glisse au lieu de sauter.",
-      "FR : un volet à gauche dit ce qu'il y a dans la zone : niveaux, tes quêtes ici, quêtes à prendre, donjons, récoltes. Un clic sur une ligne montre l'endroit. Les quêtes demandent DuoQuest, les récoltes Golden Touch.",
-      "FR : une recherche trouve une zone, une quête, un donjon ou un maître de vol, sans se soucier des accents.",
-      "FR : Ctrl + clic pose un fanion, avec la flèche de DuoQuest pour y aller.",
-      "FR : à droite, des boutons montrent ou cachent quêtes, donjons, maîtres de vol, niveaux, et passent à la vue du terrain.",
-      "FR : si M ouvre la carte Evincia, elle s'ouvre aussi en combat. « Voir sur la carte » l'ouvre au bon endroit."
+      "la carte du monde est entièrement refaite. De loin, le continent dessiné. En approchant d'une zone, sa feuille apparaît entière et le reste s'assombrit : plus de morceaux de zones collés les uns sur les autres.",
+      "un clic sur une zone y mène, le clic droit recule (zone, continent, monde), la molette zoome là où pointe la souris, et la carte glisse au lieu de sauter.",
+      "un volet à gauche dit ce qu'il y a dans la zone : niveaux, tes quêtes ici, quêtes à prendre, donjons, récoltes. Un clic sur une ligne montre l'endroit. Les quêtes demandent DuoQuest, les récoltes Golden Touch.",
+      "une recherche trouve une zone, une quête, un donjon ou un maître de vol, sans se soucier des accents.",
+      "Ctrl + clic pose un fanion, avec la flèche de DuoQuest pour y aller.",
+      "à droite, des boutons montrent ou cachent quêtes, donjons, maîtres de vol, niveaux, et passent à la vue du terrain.",
+      "si M ouvre la carte Evincia, elle s'ouvre aussi en combat. « Voir sur la carte » l'ouvre au bon endroit."
      ],
      "en": [
       "the world map is completely redone. From afar, the drawn continent. Close in on a zone and its full sheet appears while the rest darkens: no more zone pieces pasted over each other.",
@@ -249,7 +249,7 @@
      "v": "0.99.81",
      "d": "01/01/2027",
      "fr": [
-      "FR : le « 1 » et ses deux flèches ne se promènent plus à l'écran ni sur les boutons. Ils n'apparaissent que si tu changes de page de barre, à gauche de la barre principale"
+      "le « 1 » et ses deux flèches ne se promènent plus à l'écran ni sur les boutons. Ils n'apparaissent que si tu changes de page de barre, à gauche de la barre principale"
      ],
      "en": [
       "the \"1\" and its two arrows no longer float on screen or on top of buttons. They only show when you switch action bar page, left of the main bar"
@@ -259,7 +259,7 @@
      "v": "0.99.80",
      "d": "01/01/2027",
      "fr": [
-      "FR : barres d'action : une case affiche les secondes de recharge sur les boutons (options et éditeur)"
+      "barres d'action : une case affiche les secondes de recharge sur les boutons (options et éditeur)"
      ],
      "en": [
       "action bars: one checkbox shows the cooldown seconds on the buttons (options and editor)"
@@ -269,9 +269,9 @@
      "v": "0.99.79",
      "d": "01/01/2027",
      "fr": [
-      "FR : des boutons de la rangée du haut ne répondaient pas au clic et n'avaient plus d'infobulle : le cadre invisible des barres du jeu (principale, postures, familier) passait par-dessus. Il laisse maintenant passer la souris",
-      "FR : les icônes de recharge effacées hors combat ne captent plus la souris",
-      "FR : /eui souris donne le nom de ce qui se trouve sous la souris, si un bouton ne répond pas"
+      "des boutons de la rangée du haut ne répondaient pas au clic et n'avaient plus d'infobulle : le cadre invisible des barres du jeu (principale, postures, familier) passait par-dessus. Il laisse maintenant passer la souris",
+      "les icônes de recharge effacées hors combat ne captent plus la souris",
+      "/eui souris donne le nom de ce qui se trouve sous la souris, si un bouton ne répond pas"
      ],
      "en": [
       "some buttons of the upper row ignored clicks and showed no tooltip: the invisible frame of the game's own bars (main, stances, pet) sat on top of them. It now lets the mouse through",
@@ -283,7 +283,7 @@
      "v": "0.99.78",
      "d": "01/01/2027",
      "fr": [
-      "FR : les effets suivis du jeu ne restent plus coincés derrière les barres d'action : ils se posent au-dessus de la ligne des recharges, sauf si tu les as placés toi-même"
+      "les effets suivis du jeu ne restent plus coincés derrière les barres d'action : ils se posent au-dessus de la ligne des recharges, sauf si tu les as placés toi-même"
      ],
      "en": [
       "the game's tracked effects no longer hide behind the action bars: they now sit above the cooldown line, unless you placed them yourself"
@@ -293,9 +293,9 @@
      "v": "0.99.77",
      "d": "01/01/2027",
      "fr": [
-      "FR : dissiper d'un clic : le carré change de couleur en entier quand il y a un mal à enlever : bleu (magie), orange (maladie), vert (poison), violet (malédiction). Avant, l'icône le recouvrait et la couleur n'était qu'un liseré.",
-      "FR : au repos, les carrés sont gris. La couleur de classe reste sur le nom, ou en petit trait sous le carré si les noms sont cachés.",
-      "FR : avec deux sorts, la lettre du bouton (G ou D) est en grand au milieu. Une option remet l'icône du mal (Options > Groupe > Dissiper d'un clic)."
+      "dissiper d'un clic : le carré change de couleur en entier quand il y a un mal à enlever : bleu (magie), orange (maladie), vert (poison), violet (malédiction). Avant, l'icône le recouvrait et la couleur n'était qu'un liseré.",
+      "au repos, les carrés sont gris. La couleur de classe reste sur le nom, ou en petit trait sous le carré si les noms sont cachés.",
+      "avec deux sorts, la lettre du bouton (G ou D) est en grand au milieu. Une option remet l'icône du mal (Options > Groupe > Dissiper d'un clic)."
      ],
      "en": [
       "one-click dispel: the whole square changes color when there is something to remove: blue (magic), orange (disease), green (poison), purple (curse). Before, the icon covered it and the color was only a thin edge.",
@@ -307,7 +307,7 @@
      "v": "0.99.76",
      "d": "01/01/2027",
      "fr": [
-      "FR : carte Evincia : en gros plan, les quêtes de DuoQuest gardent leurs icônes, plus grandes. Il ne restait parfois que de minuscules points."
+      "carte Evincia : en gros plan, les quêtes de DuoQuest gardent leurs icônes, plus grandes. Il ne restait parfois que de minuscules points."
      ],
      "en": [
       "Evincia map: up close, DuoQuest quests keep their icons, now larger. Sometimes only tiny dots were left."
@@ -317,9 +317,9 @@
      "v": "0.99.75",
      "d": "01/01/2027",
      "fr": [
-      "FR : barres de monstres : elles se voient bien mieux au loin. Dans les dix derniers mètres, elles étaient affichées à moins de la moitié de leur opacité.",
-      "FR : la portée reste au maximum du jeu (45 mètres sur WoW Forever). Elle est vérifiée en entrant dans une zone et après chaque combat, car un autre addon peut la changer.",
-      "FR : le réglage « Distance d'affichage » (Options > Barres des monstres) marche à nouveau, de 20 mètres au maximum du jeu."
+      "barres de monstres : elles se voient bien mieux au loin. Dans les dix derniers mètres, elles étaient affichées à moins de la moitié de leur opacité.",
+      "la portée reste au maximum du jeu (45 mètres sur WoW Forever). Elle est vérifiée en entrant dans une zone et après chaque combat, car un autre addon peut la changer.",
+      "le réglage « Distance d'affichage » (Options > Barres des monstres) marche à nouveau, de 20 mètres au maximum du jeu."
      ],
      "en": [
       "mob bars: far easier to see at a distance. In the last ten yards, they were drawn at less than half their opacity.",
@@ -331,8 +331,8 @@
      "v": "0.99.74",
      "d": "01/01/2027",
      "fr": [
-      "FR : sacs : le sac à composants a sa case dans la bande des sacs équipés.",
-      "FR : sacs : le nombre de places libres est le même dans la fenêtre et dans la barre du haut."
+      "sacs : le sac à composants a sa case dans la bande des sacs équipés.",
+      "sacs : le nombre de places libres est le même dans la fenêtre et dans la barre du haut."
      ],
      "en": [
       "bags: the reagent bag now has its slot in the equipped bags strip.",
@@ -343,7 +343,7 @@
      "v": "0.99.73",
      "d": "01/01/2027",
      "fr": [
-      "FR : le calme vaut aussi en champ de bataille et en arène, comme en donjon et en raid. Réglage : Confort, ou /calme."
+      "le calme vaut aussi en champ de bataille et en arène, comme en donjon et en raid. Réglage : Confort, ou /calme."
      ],
      "en": [
       "calm also applies in battlegrounds and arenas, as in dungeons and raids. Setting: Comfort, or /calm."
@@ -353,8 +353,8 @@
      "v": "0.99.72",
      "d": "31/12/2026",
      "fr": [
-      "FR : sacs : le trousseau de clés du jeu a sa propre rangée, « Trousseau de clés », rangé par catégories comme à plat. Ses places ne comptent pas dans tes emplacements libres.",
-      "FR : « Sacs équipés » montre aussi le trousseau et son remplissage : glisse une clé dessus pour l'y ranger, clique pour montrer ou cacher les clés."
+      "sacs : le trousseau de clés du jeu a sa propre rangée, « Trousseau de clés », rangé par catégories comme à plat. Ses places ne comptent pas dans tes emplacements libres.",
+      "« Sacs équipés » montre aussi le trousseau et son remplissage : glisse une clé dessus pour l'y ranger, clique pour montrer ou cacher les clés."
      ],
      "en": [
       "bags: the game's keyring has its own row, \"Keyring\", both in categories and in flat view. Its slots do not count in your free slots.",
@@ -365,9 +365,9 @@
      "v": "0.99.71",
      "d": "31/12/2026",
      "fr": [
-      "FR : cartes du groupe et du raid : les noms et les pourcentages ont un contour noir, lisibles même sur la carte blanche d'un prêtre. Ce blanc est aussi un peu moins éblouissant.",
-      "FR : un équipier trop loin : sa barre s'éteint toujours, mais son nom reste lisible.",
-      "FR : les noms sous les carrés de dissipation ont eux aussi un contour."
+      "cartes du groupe et du raid : les noms et les pourcentages ont un contour noir, lisibles même sur la carte blanche d'un prêtre. Ce blanc est aussi un peu moins éblouissant.",
+      "un équipier trop loin : sa barre s'éteint toujours, mais son nom reste lisible.",
+      "les noms sous les carrés de dissipation ont eux aussi un contour."
      ],
      "en": [
       "party and raid cards: names and percentages have a black outline, readable even on a priest's white card. That white is also a little less dazzling.",
@@ -379,8 +379,8 @@
      "v": "0.99.70",
      "d": "31/12/2026",
      "fr": [
-      "FR : zone violette des DoT : elle ne disparaît plus quand un coup d'arme est raté, esquivé ou paré juste après ton DoT.",
-      "FR : elle marche dès le premier DoT après la connexion, et reste là quand la barre de ta cible sort de l'écran puis revient. Siphon de vie est compté."
+      "zone violette des DoT : elle ne disparaît plus quand un coup d'arme est raté, esquivé ou paré juste après ton DoT.",
+      "elle marche dès le premier DoT après la connexion, et reste là quand la barre de ta cible sort de l'écran puis revient. Siphon de vie est compté."
      ],
      "en": [
       "purple DoT area: it no longer vanishes when a weapon swing misses, is dodged or parried right after your DoT.",
@@ -391,7 +391,7 @@
      "v": "0.99.69",
      "d": "31/12/2026",
      "fr": [
-      "FR : barres de monstres : avec DuoQuest, un monstre qui porte un objet de tes quêtes montre « ! », l'icône de l'objet et ton avancement (4/8). Avant, seuls les monstres à tuer étaient signalés."
+      "barres de monstres : avec DuoQuest, un monstre qui porte un objet de tes quêtes montre « ! », l'icône de l'objet et ton avancement (4/8). Avant, seuls les monstres à tuer étaient signalés."
      ],
      "en": [
       "mob bars: with DuoQuest, a mob that carries an item for your quests shows \"!\", the item's icon and your progress (4/8). Before, only mobs to kill were marked."
@@ -401,10 +401,10 @@
      "v": "0.99.68",
      "d": "31/12/2026",
      "fr": [
-      "FR : trois styles prêts à l'emploi à la première connexion : Épuré, Soigneur, Tank. Un clic place les cadres et règle l'affichage, avec un petit dessin de chacun et celui conseillé pour ta classe.",
-      "FR : on les retrouve en haut des options (/eui), avec un bouton pour revenir à tes réglages d'avant. Rien ne change tant que tu ne choisis pas.",
-      "FR : l'interface parle maintenant allemand et espagnol.",
-      "FR : dans l'éditeur, les réglages « Catégories » des sacs et « Noms » des carrés de dissipation sont de retour."
+      "trois styles prêts à l'emploi à la première connexion : Épuré, Soigneur, Tank. Un clic place les cadres et règle l'affichage, avec un petit dessin de chacun et celui conseillé pour ta classe.",
+      "on les retrouve en haut des options (/eui), avec un bouton pour revenir à tes réglages d'avant. Rien ne change tant que tu ne choisis pas.",
+      "l'interface parle maintenant allemand et espagnol.",
+      "dans l'éditeur, les réglages « Catégories » des sacs et « Noms » des carrés de dissipation sont de retour."
      ],
      "en": [
       "three ready-made styles at first login: Clean, Healer, Tank. One click places the frames and sets what is shown, with a small drawing of each and the one suggested for your class.",
@@ -417,9 +417,9 @@
      "v": "0.99.67",
      "d": "31/12/2026",
      "fr": [
-      "FR : Temps restant des DOT, sur les barres des monstres et sur la cible : le voile qui tourne passait par-dessus les chiffres et en grisait la moitié. Les chiffres sont maintenant devant, bien blancs.",
-      "FR : Le niveau des monstres gris se lit : le gris sombre du jeu disparaissait sur le sable et sur la barre de la cible.",
-      "FR : Les effets qui travaillent tout seuls (Connexion spirituelle, Récupération bénie, Redoute, Force sacrée) s'annoncent trois secondes, puis s'effacent. Ils restaient au milieu de l'écran jusqu'à leur fin."
+      "Temps restant des DOT, sur les barres des monstres et sur la cible : le voile qui tourne passait par-dessus les chiffres et en grisait la moitié. Les chiffres sont maintenant devant, bien blancs.",
+      "Le niveau des monstres gris se lit : le gris sombre du jeu disparaissait sur le sable et sur la barre de la cible.",
+      "Les effets qui travaillent tout seuls (Connexion spirituelle, Récupération bénie, Redoute, Force sacrée) s'annoncent trois secondes, puis s'effacent. Ils restaient au milieu de l'écran jusqu'à leur fin."
      ],
      "en": [
       "Time left on your DoTs, on nameplates and on the target: the turning veil was drawn over the digits and greyed half of them. Digits now sit in front, in clear white.",
@@ -431,10 +431,10 @@
      "v": "0.99.66",
      "d": "31/12/2026",
      "fr": [
-      "FR : Barre de priorité : le petit mot (« énergie… », « ouverture ») passe au-dessus du grand sort. En dessous, il tombait sur les barres de coups d'arme et d'énergie.",
-      "FR : Barres de monstres : le pourcentage reste devant la zone violette de tes dégâts sur la durée, qui en cachait la moitié.",
-      "FR : Points de combo : ils descendent sous la barre d'incantation quand le monstre lance un sort.",
-      "FR : Effets déclenchés : leur nom est plus clair et cerné de noir, il se lit sur le sable et l'herbe."
+      "Barre de priorité : le petit mot (« énergie… », « ouverture ») passe au-dessus du grand sort. En dessous, il tombait sur les barres de coups d'arme et d'énergie.",
+      "Barres de monstres : le pourcentage reste devant la zone violette de tes dégâts sur la durée, qui en cachait la moitié.",
+      "Points de combo : ils descendent sous la barre d'incantation quand le monstre lance un sort.",
+      "Effets déclenchés : leur nom est plus clair et cerné de noir, il se lit sur le sable et l'herbe."
      ],
      "en": [
       "Priority bar: the small word (\"energy...\", \"opener\") moves above the big spell. Below it, it sat on the swing and energy bars.",
@@ -447,11 +447,11 @@
      "v": "0.99.65",
      "d": "31/12/2026",
      "fr": [
-      "FR : Barre d'incantation : le nom du sort et le temps restent lisibles au milieu des flammes et de la fumée.",
-      "FR : Barres de monstres : nom, niveau et quête se lisent sur la neige, et la flèche de ta cible ne touche plus le niveau.",
-      "FR : Minimap : le nom de la zone et les coordonnées ressortent sur un fond clair ou sous le tracé d'une quête.",
-      "FR : Barres d'action : une option cache les cases vides (Options > Barres d'action). Elles reviennent quand tu déplaces un sort ou un objet, et dans l'éditeur. Cochée d'office pour un nouveau profil.",
-      "FR : Panneau de consommables : il se cache tant que ton personnage n'a ni potion, ni pierre, ni bandage, ni sort défensif."
+      "Barre d'incantation : le nom du sort et le temps restent lisibles au milieu des flammes et de la fumée.",
+      "Barres de monstres : nom, niveau et quête se lisent sur la neige, et la flèche de ta cible ne touche plus le niveau.",
+      "Minimap : le nom de la zone et les coordonnées ressortent sur un fond clair ou sous le tracé d'une quête.",
+      "Barres d'action : une option cache les cases vides (Options > Barres d'action). Elles reviennent quand tu déplaces un sort ou un objet, et dans l'éditeur. Cochée d'office pour un nouveau profil.",
+      "Panneau de consommables : il se cache tant que ton personnage n'a ni potion, ni pierre, ni bandage, ni sort défensif."
      ],
      "en": [
       "Cast bar: the spell name and the time stay readable through flames and smoke.",
@@ -465,8 +465,8 @@
      "v": "0.99.64",
      "d": "31/12/2026",
      "fr": [
-      "FR : Barres de monstres : le pourcentage de vie se lit enfin sur une barre jaune ou claire : contour fin et voile sombre derrière le chiffre, même avec le réglage « Ombre seule ». Le jaune des monstres neutres est moins criard.",
-      "FR : Joueur et cible : le nom, le niveau et la vie prennent un contour quand la barre est claire."
+      "Barres de monstres : le pourcentage de vie se lit enfin sur une barre jaune ou claire : contour fin et voile sombre derrière le chiffre, même avec le réglage « Ombre seule ». Le jaune des monstres neutres est moins criard.",
+      "Joueur et cible : le nom, le niveau et la vie prennent un contour quand la barre est claire."
      ],
      "en": [
       "Nameplates: the health percentage can finally be read on a yellow or light bar: thin outline and a dark veil behind the number, even with the \"Shadow only\" setting. The yellow of neutral mobs is less garish.",
@@ -477,12 +477,12 @@
      "v": "0.99.63",
      "d": "31/12/2026",
      "fr": [
-      "FR : le calme en donjon et en raid, pour toute la famille Evincia : ni haut fait, ni carte gagnée, ni fête de niveau, ni nom de lieu, ni effet d'ambiance. Tout attend la sortie, et une ligne dans le chat résume ce que tu as gagné. Réglage dans Confort, ou /calme.",
-      "FR : Carte Evincia : dézoomée au maximum, elle montre le monde d'une seule feuille au lieu de trois parchemins empilés. Le passage au continent se fait en fondu, et un zoom ouvre bien celui que tu vises.",
-      "FR : Sorts défensifs (Écorce…) : un seul nombre à la fois. Les secondes de protection en doré, puis la recharge. Les deux se chevauchaient.",
-      "FR : Barres de monstres : le niveau et l'avancement de quête (« ! 3/10 ») sont de retour sur toutes les barres, plus seulement sur ta cible. En groupe, le compteur est bien le tien ; en bleu, le monstre sert à la quête d'un compagnon.",
-      "FR : Barres de monstres : nouveau style « Lisible » (Options > Barres des monstres > Style des barres). Le niveau et le nom sont à gauche, tes affaiblissements à côté de la barre au lieu d'être au-dessus, et le sort lancé a une vraie barre avec son nom : verte si tu peux le couper, rouge sinon. Hors combat, un monstre de quête est orange. En donjon, les monstres ordinaires n'ont plus qu'une petite barre nue.",
-      "FR : /eui bug garde maintenant les erreurs des quatre derniers jours, avec l'endroit où elles sont arrivées."
+      "le calme en donjon et en raid, pour toute la famille Evincia : ni haut fait, ni carte gagnée, ni fête de niveau, ni nom de lieu, ni effet d'ambiance. Tout attend la sortie, et une ligne dans le chat résume ce que tu as gagné. Réglage dans Confort, ou /calme.",
+      "Carte Evincia : dézoomée au maximum, elle montre le monde d'une seule feuille au lieu de trois parchemins empilés. Le passage au continent se fait en fondu, et un zoom ouvre bien celui que tu vises.",
+      "Sorts défensifs (Écorce…) : un seul nombre à la fois. Les secondes de protection en doré, puis la recharge. Les deux se chevauchaient.",
+      "Barres de monstres : le niveau et l'avancement de quête (« ! 3/10 ») sont de retour sur toutes les barres, plus seulement sur ta cible. En groupe, le compteur est bien le tien ; en bleu, le monstre sert à la quête d'un compagnon.",
+      "Barres de monstres : nouveau style « Lisible » (Options > Barres des monstres > Style des barres). Le niveau et le nom sont à gauche, tes affaiblissements à côté de la barre au lieu d'être au-dessus, et le sort lancé a une vraie barre avec son nom : verte si tu peux le couper, rouge sinon. Hors combat, un monstre de quête est orange. En donjon, les monstres ordinaires n'ont plus qu'une petite barre nue.",
+      "/eui bug garde maintenant les erreurs des quatre derniers jours, avec l'endroit où elles sont arrivées."
      ],
      "en": [
       "calm in dungeons and raids, for the whole Evincia family: no achievement, no card won, no level party, no place name, no mood effect. Everything waits until you leave, and one chat line sums up what you earned. Setting in Comfort, or /calm.",
@@ -497,9 +497,9 @@
      "v": "0.99.62",
      "d": "31/12/2026",
      "fr": [
-      "FR : Carte Evincia (/eui monde) : les quêtes de DuoQuest et les entrées de donjon y sont enfin, avec les mêmes icônes, infobulles et clics que sur la carte du jeu. Un clic sur un donjon ouvre son plan si Dead Ends est installé.",
-      "FR : Carte Evincia : un bouton « Ouvrir avec M » en haut. Un clic, et M ouvre cette carte ; Maj + M garde celle du jeu.",
-      "FR : Carte Evincia : glisser est plus fluide, et tes compagnons sont plus gros, avec leur nom au survol."
+      "Carte Evincia (/eui monde) : les quêtes de DuoQuest et les entrées de donjon y sont enfin, avec les mêmes icônes, infobulles et clics que sur la carte du jeu. Un clic sur un donjon ouvre son plan si Dead Ends est installé.",
+      "Carte Evincia : un bouton « Ouvrir avec M » en haut. Un clic, et M ouvre cette carte ; Maj + M garde celle du jeu.",
+      "Carte Evincia : glisser est plus fluide, et tes compagnons sont plus gros, avec leur nom au survol."
      ],
      "en": [
       "Evincia map (/eui world): DuoQuest quests and dungeon entrances are finally there, with the same icons, tooltips and clicks as on the game map. Clicking a dungeon opens its plan if Dead Ends is installed.",
@@ -511,16 +511,16 @@
      "v": "0.99.61",
      "d": "30/12/2026",
      "fr": [
-      "FR : Dissiper d'un clic : les carrés se déplacent directement en jeu, avec Maj + glisser sur l'un d'eux, hors combat. Ils se rangent en ligne ou en colonne, avec les noms à droite. Un bouton « Placer les carrés » dans les réglages ouvre l'éditeur.",
-      "FR : Rappel de Forme d'Ombre : l'icône se déplace de la même façon, Maj + glisser. Un bouton « Placer l'icône » permet de la placer même quand elle n'est pas affichée.",
-      "FR : Barre d'enchantement : une erreur silencieuse empêchait l'éclat au bout de la baguette. Corrigé.",
-      "FR : Une disposition par spécialisation : un réglage fait juste après un changement de spé était noté dans celle qu'on venait de quitter. Un prêtre Sacré pouvait ainsi retrouver son groupe tout à gauche. Corrigé, et les dispositions croisées sont réparées d'elles-mêmes.",
-      "FR : Avec la double spécialisation, la disposition suit en deux secondes au lieu de dix. Un bouton copie la disposition d'une autre spé dans celle du moment.",
-      "FR : Noms des joueurs : en donjon et en raid aussi, ils sont à la couleur de leur classe. Le jeu y interdit nos noms, mais il sait maintenant dessiner les siens en couleur : on le lui demande. Sans la guilde ; décochable dans Barres de vie.",
-      "FR : Dissiper d'un clic : les carrés restent là en présentation soigneur. Ils disparaissaient, puisque ses cartes s'allument déjà ; « En groupe, sauf en soigneur » remet l'ancien comportement.",
-      "FR : Barres de monstres : on reconnaît une élite d'un coup d'œil, même sans la cibler. Un médaillon au bout de la barre : doré pour une élite, argenté pour un rare, rouge et plus grand pour un boss. En donjon et en raid, les monstres ordinaires ont une barre plus petite. Les deux se décochent.",
-      "FR : Cartes postales : plus de photo toute seule en donjon ni en raid. L'interface ne s'efface plus après un boss. À recocher dans Confort si tu les veux.",
-      "FR : Panneau de consommables et de sorts défensifs : en combat, la recharge ne s'affichait pas. Le bouton (Écorce, par exemple) semblait prêt alors qu'il rechargeait, et appuyer ne faisait rien. Elle se voit maintenant, avec le temps de recharge global. Quand l'effet te protège, le cadre brille et les secondes défilent ; un éclair rouge dit que le jeu a refusé. Cliquer en bougeant la souris ne perd plus le clic en combat."
+      "Dissiper d'un clic : les carrés se déplacent directement en jeu, avec Maj + glisser sur l'un d'eux, hors combat. Ils se rangent en ligne ou en colonne, avec les noms à droite. Un bouton « Placer les carrés » dans les réglages ouvre l'éditeur.",
+      "Rappel de Forme d'Ombre : l'icône se déplace de la même façon, Maj + glisser. Un bouton « Placer l'icône » permet de la placer même quand elle n'est pas affichée.",
+      "Barre d'enchantement : une erreur silencieuse empêchait l'éclat au bout de la baguette. Corrigé.",
+      "Une disposition par spécialisation : un réglage fait juste après un changement de spé était noté dans celle qu'on venait de quitter. Un prêtre Sacré pouvait ainsi retrouver son groupe tout à gauche. Corrigé, et les dispositions croisées sont réparées d'elles-mêmes.",
+      "Avec la double spécialisation, la disposition suit en deux secondes au lieu de dix. Un bouton copie la disposition d'une autre spé dans celle du moment.",
+      "Noms des joueurs : en donjon et en raid aussi, ils sont à la couleur de leur classe. Le jeu y interdit nos noms, mais il sait maintenant dessiner les siens en couleur : on le lui demande. Sans la guilde ; décochable dans Barres de vie.",
+      "Dissiper d'un clic : les carrés restent là en présentation soigneur. Ils disparaissaient, puisque ses cartes s'allument déjà ; « En groupe, sauf en soigneur » remet l'ancien comportement.",
+      "Barres de monstres : on reconnaît une élite d'un coup d'œil, même sans la cibler. Un médaillon au bout de la barre : doré pour une élite, argenté pour un rare, rouge et plus grand pour un boss. En donjon et en raid, les monstres ordinaires ont une barre plus petite. Les deux se décochent.",
+      "Cartes postales : plus de photo toute seule en donjon ni en raid. L'interface ne s'efface plus après un boss. À recocher dans Confort si tu les veux.",
+      "Panneau de consommables et de sorts défensifs : en combat, la recharge ne s'affichait pas. Le bouton (Écorce, par exemple) semblait prêt alors qu'il rechargeait, et appuyer ne faisait rien. Elle se voit maintenant, avec le temps de recharge global. Quand l'effet te protège, le cadre brille et les secondes défilent ; un éclair rouge dit que le jeu a refusé. Cliquer en bougeant la souris ne perd plus le clic en combat."
      ],
      "en": [
       "One-click dispel: the squares move right in game, with Shift + drag on any of them, out of combat. They line up in a row or a column, with names on the right. A \"Place the squares\" button in the settings opens the editor.",
@@ -539,8 +539,8 @@
      "v": "0.99.60",
      "d": "30/12/2026",
      "fr": [
-      "FR : Barre d'expérience : une part verte montre d'avance l'expérience des quêtes prêtes à rendre. Au survol : combien de quêtes, combien d'expérience, et si elles te font passer de niveau. Réglable dans Barres d'action.",
-      "FR : Barre d'expérience : le bleu du repos n'est plus terni par le fond."
+      "Barre d'expérience : une part verte montre d'avance l'expérience des quêtes prêtes à rendre. Au survol : combien de quêtes, combien d'expérience, et si elles te font passer de niveau. Réglable dans Barres d'action.",
+      "Barre d'expérience : le bleu du repos n'est plus terni par le fond."
      ],
      "en": [
       "Experience bar: a green part shows ahead the experience of quests ready to turn in. On hover: how many quests, how much experience, and whether they get you to the next level. Can be turned off in Action bars.",
@@ -551,10 +551,10 @@
      "v": "0.99.59",
      "d": "30/12/2026",
      "fr": [
-      "FR : Barre de priorité, toutes les classes : elle ne change plus d'avis sans arrêt. Le sort proposé reste affiché tant qu'il est bon à lancer ; seuls ton lancer, un déclenchement ou un sort plus important le remplacent. Un pas de côté ou un mana au ras ne la font plus clignoter.",
-      "FR : Barre de priorité : un sort en recharge n'est plus proposé trop tôt. Les recharges sont mesurées en jouant, talents compris, et retenues.",
-      "FR : Barre de priorité : la suite ne répète plus le même sort (Jugement, Jugement, Jugement…).",
-      "FR : Paladin : la barre redemande ton sceau quand il tombe, en combat aussi."
+      "Barre de priorité, toutes les classes : elle ne change plus d'avis sans arrêt. Le sort proposé reste affiché tant qu'il est bon à lancer ; seuls ton lancer, un déclenchement ou un sort plus important le remplacent. Un pas de côté ou un mana au ras ne la font plus clignoter.",
+      "Barre de priorité : un sort en recharge n'est plus proposé trop tôt. Les recharges sont mesurées en jouant, talents compris, et retenues.",
+      "Barre de priorité : la suite ne répète plus le même sort (Jugement, Jugement, Jugement…).",
+      "Paladin : la barre redemande ton sceau quand il tombe, en combat aussi."
      ],
      "en": [
       "Priority bar, all classes: it no longer keeps changing its mind. The suggested spell stays as long as it is good to cast; only your cast, a proc or a more important spell replaces it. A side step or mana right at the limit no longer make it flicker.",
@@ -567,9 +567,9 @@
      "v": "0.99.58",
      "d": "30/12/2026",
      "fr": [
-      "FR : Dissiper d'un clic : une petite rangée de carrés, un par membre du groupe. Un carré s'allume quand son joueur a une malédiction, un poison, une maladie ou une magie que tu sais enlever ; un clic dessus lance le bon sort, sans changer de cible, en combat aussi. La lettre dit quel bouton de souris. Place, taille et affichage se règlent (Options > Groupe et soins).",
-      "FR : Deux raccourcis clavier pour dissiper la personne sous la souris (Échap > Raccourcis > AddOns).",
-      "FR : Cartes du groupe : le clic molette dissipe dans toutes les présentations, Maj + clic molette lance ton second sort."
+      "Dissiper d'un clic : une petite rangée de carrés, un par membre du groupe. Un carré s'allume quand son joueur a une malédiction, un poison, une maladie ou une magie que tu sais enlever ; un clic dessus lance le bon sort, sans changer de cible, en combat aussi. La lettre dit quel bouton de souris. Place, taille et affichage se règlent (Options > Groupe et soins).",
+      "Deux raccourcis clavier pour dissiper la personne sous la souris (Échap > Raccourcis > AddOns).",
+      "Cartes du groupe : le clic molette dissipe dans toutes les présentations, Maj + clic molette lance ton second sort."
      ],
      "en": [
       "One-click dispel: a small row of squares, one per party member. A square lights up when its player has a curse, poison, disease or magic you can remove; one click casts the right spell without changing target, in combat too. The letter tells you which mouse button. Place, size and display can be set (Options > Party and healing).",
@@ -581,7 +581,7 @@
      "v": "0.99.57",
      "d": "30/12/2026",
      "fr": [
-      "FR : Un petit crâne et une petite croix à côté du cadre de la cible : un clic pose la marque, un deuxième l'enlève, en combat aussi. Pour montrer au groupe qui taper en premier. Visibles en groupe pour les classes qui peuvent tanker ; à qui, de quel côté et leur taille se règlent."
+      "Un petit crâne et une petite croix à côté du cadre de la cible : un clic pose la marque, un deuxième l'enlève, en combat aussi. Pour montrer au groupe qui taper en premier. Visibles en groupe pour les classes qui peuvent tanker ; à qui, de quel côté et leur taille se règlent."
      ],
      "en": [
       "A small skull and cross next to the target frame: one click sets the mark, a second removes it, in combat too. To show the group who to kill first. Shown in a group for classes that can tank; who sees them, which side and their size can be set."
@@ -591,8 +591,8 @@
      "v": "0.99.56",
      "d": "30/12/2026",
      "fr": [
-      "FR : Cadres de groupe : une barre de mana sous la vie de chaque équipier qui en a. Hauteur réglable, rage et énergie en option, en raid si tu veux (Options > Groupe et soins).",
-      "FR : Prêtre Ombre : une icône te rappelle de remettre ta Forme d'Ombre quand elle est tombée, en combat aussi. Un clic la remet. Rien en ville, à cheval ou mort. Elle se déplace avec l'éditeur."
+      "Cadres de groupe : une barre de mana sous la vie de chaque équipier qui en a. Hauteur réglable, rage et énergie en option, en raid si tu veux (Options > Groupe et soins).",
+      "Prêtre Ombre : une icône te rappelle de remettre ta Forme d'Ombre quand elle est tombée, en combat aussi. Un clic la remet. Rien en ville, à cheval ou mort. Elle se déplace avec l'éditeur."
      ],
      "en": [
       "Party frames: a mana bar under the health of every member who has mana. Adjustable height, rage and energy as an option, in raids if you want (Options > Party and healing).",
@@ -603,7 +603,7 @@
      "v": "0.99.55",
      "d": "30/12/2026",
      "fr": [
-      "FR : Le suivi DuoQuest garde sa place d'un personnage à l'autre et d'une connexion à l'autre : la dernière que tu as choisie."
+      "Le suivi DuoQuest garde sa place d'un personnage à l'autre et d'une connexion à l'autre : la dernière que tu as choisie."
      ],
      "en": [
       "The DuoQuest tracker keeps its place from one character to another and from one login to the next: the last one you chose."
@@ -613,7 +613,7 @@
      "v": "0.99.54",
      "d": "30/12/2026",
      "fr": [
-      "FR : Conseiller d'équipement : l'armure d'une pièce simple est lue sur sa fiche, quelle que soit la phrase du jeu."
+      "Conseiller d'équipement : l'armure d'une pièce simple est lue sur sa fiche, quelle que soit la phrase du jeu."
      ],
      "en": [
       "Gear advisor: a plain piece's armour is read from its tooltip, whatever wording the game uses."
@@ -623,7 +623,7 @@
      "v": "0.99.53",
      "d": "30/12/2026",
      "fr": [
-      "FR : Conseiller d'équipement : une pièce simple (blanche ou grise) que tu portes ne passe plus pour un « emplacement vide »."
+      "Conseiller d'équipement : une pièce simple (blanche ou grise) que tu portes ne passe plus pour un « emplacement vide »."
      ],
      "en": [
       "Gear advisor: a plain (white or grey) piece you wear no longer counts as an \"empty slot\"."
@@ -633,7 +633,7 @@
      "v": "0.99.52",
      "d": "30/12/2026",
      "fr": [
-      "FR : Les options, l'éditeur et les sacs parlent maintenant de Golden Touch, le nouveau nom de Farm Coach. La manette et le rapport connaissent aussi Spirit Totem."
+      "Les options, l'éditeur et les sacs parlent maintenant de Golden Touch, le nouveau nom de Farm Coach. La manette et le rapport connaissent aussi Spirit Totem."
      ],
      "en": [
       "Options, editor and bags now say Golden Touch, the new name of Farm Coach. The gamepad and the report also know Spirit Totem."
@@ -643,7 +643,7 @@
      "v": "0.99.51",
      "d": "30/12/2026",
      "fr": [
-      "FR : Conseiller d'équipement : les dégâts d'une baguette comptent enfin pour les lanceurs de sorts. Une meilleure baguette a sa flèche verte."
+      "Conseiller d'équipement : les dégâts d'une baguette comptent enfin pour les lanceurs de sorts. Une meilleure baguette a sa flèche verte."
      ],
      "en": [
       "Gear advisor: a wand's damage finally counts for casters. A better wand gets its green arrow."
@@ -653,7 +653,7 @@
      "v": "0.99.50",
      "d": "30/12/2026",
      "fr": [
-      "FR : Éditeur d'interface : les minuteurs et la barre de tir de Beast Mode se déplacent aussi. Le bandeau de Beast Mode ne bouge plus en combat."
+      "Éditeur d'interface : les minuteurs et la barre de tir de Beast Mode se déplacent aussi. Le bandeau de Beast Mode ne bouge plus en combat."
      ],
      "en": [
       "Interface editor: Beast Mode's timers and shot bar can be moved too. Beast Mode's banner no longer moves in combat."
@@ -663,8 +663,8 @@
      "v": "0.99.49",
      "d": "30/12/2026",
      "fr": [
-      "FR : Cartes postales en vol avec Scenic Route : le nom de la région n'est plus écrit deux fois, et la ligne du trajet n'est plus sur la photo. Le message « Capture d'écran sauvegardée » ne passe plus par-dessus.",
-      "FR : Barres des monstres : une option coupe les textes orange du jeu (« Changement de cible ! », « Menace élevée ») qui s'écrivent sur les barres."
+      "Cartes postales en vol avec Scenic Route : le nom de la région n'est plus écrit deux fois, et la ligne du trajet n'est plus sur la photo. Le message « Capture d'écran sauvegardée » ne passe plus par-dessus.",
+      "Barres des monstres : une option coupe les textes orange du jeu (« Changement de cible ! », « Menace élevée ») qui s'écrivent sur les barres."
      ],
      "en": [
       "Postcards while flying with Scenic Route: the zone name is no longer written twice, and the flight line stays out of the picture. The \"Screen captured\" message no longer covers it.",
@@ -675,8 +675,8 @@
      "v": "0.99.48",
      "d": "30/12/2026",
      "fr": [
-      "FR : Lueur de récolte : une fois la plante ou le filon récolté, elle s'éteint net. Elle passait un instant sur le monstre d'à côté, à qui le jeu redonnait la même barre.",
-      "FR : Noms des joueurs : ils s'écartent selon la vraie taille de leur texte. Avec une police agrandie, ils se chevauchaient encore un peu."
+      "Lueur de récolte : une fois la plante ou le filon récolté, elle s'éteint net. Elle passait un instant sur le monstre d'à côté, à qui le jeu redonnait la même barre.",
+      "Noms des joueurs : ils s'écartent selon la vraie taille de leur texte. Avec une police agrandie, ils se chevauchaient encore un peu."
      ],
      "en": [
       "Gathering glow: once the herb or vein is gathered, it stops at once. It used to flash on the mob next to it, which the game gave the same bar.",
@@ -687,9 +687,9 @@
      "v": "0.99.47",
      "d": "29/12/2026",
      "fr": [
-      "FR : Barres des monstres : cliquer dessus cible enfin du premier coup. La zone cliquable suivait la barre cachée du jeu, pas la nôtre. Elle couvre maintenant toute la barre et le nom, avec un peu de marge.",
-      "FR : Le nom d'un joueur ami laisse passer le clic jusqu'au monstre derrière lui. Une option permet de cibler les joueurs par leur nom.",
-      "FR : Les barres s'empilent d'après ce qui est vraiment dessiné."
+      "Barres des monstres : cliquer dessus cible enfin du premier coup. La zone cliquable suivait la barre cachée du jeu, pas la nôtre. Elle couvre maintenant toute la barre et le nom, avec un peu de marge.",
+      "Le nom d'un joueur ami laisse passer le clic jusqu'au monstre derrière lui. Une option permet de cibler les joueurs par leur nom.",
+      "Les barres s'empilent d'après ce qui est vraiment dessiné."
      ],
      "en": [
       "Mob health bars: clicking one now targets it on the first try. The clickable area followed the game's hidden bar, not ours. It now covers the whole bar and the name, with a little margin.",
@@ -701,8 +701,8 @@
      "v": "0.99.46",
      "d": "29/12/2026",
      "fr": [
-      "FR : Noms des joueurs : quand plusieurs joueurs sont au même endroit, leurs noms s'écartent, un par ligne, au lieu de s'écrire les uns sur les autres. La guilde s'efface en combat et quand elle gênerait un voisin.",
-      "FR : Fil des gains : les réputations gagnées d'un coup tiennent sur une seule ligne (« +5 Baie-du-Butin et 5 autres »). Le fond sombre s'arrête à la fin du texte. Dans les options : une ligne par faction, ou cachées."
+      "Noms des joueurs : quand plusieurs joueurs sont au même endroit, leurs noms s'écartent, un par ligne, au lieu de s'écrire les uns sur les autres. La guilde s'efface en combat et quand elle gênerait un voisin.",
+      "Fil des gains : les réputations gagnées d'un coup tiennent sur une seule ligne (« +5 Baie-du-Butin et 5 autres »). Le fond sombre s'arrête à la fin du texte. Dans les options : une ligne par faction, ou cachées."
      ],
      "en": [
       "Player names: when several players stand in the same spot, their names move apart, one per line, instead of being written over each other. The guild fades in combat and whenever it would get in a neighbour's way.",
@@ -713,9 +713,9 @@
      "v": "0.99.45",
      "d": "29/12/2026",
      "fr": [
-      "FR : Barres des monstres : les chiffres de dégâts partent maintenant au-dessus de tes affaiblissements, au lieu de passer derrière. Hauteur et taille réglables dans les options, page « Barres des monstres ». Ton réglage d'avant revient si tu décoches.",
-      "FR : Dans la mêlée (3 monstres et plus), les autres barres rapetissent, et celle de ta cible passe devant. Leur nom ne déborde plus sur la voisine, et le compteur de quête ne s'affiche que sur ta cible ou sous la souris.",
-      "FR : Le nom de ta cible a plus de place avant d'être coupé."
+      "Barres des monstres : les chiffres de dégâts partent maintenant au-dessus de tes affaiblissements, au lieu de passer derrière. Hauteur et taille réglables dans les options, page « Barres des monstres ». Ton réglage d'avant revient si tu décoches.",
+      "Dans la mêlée (3 monstres et plus), les autres barres rapetissent, et celle de ta cible passe devant. Leur nom ne déborde plus sur la voisine, et le compteur de quête ne s'affiche que sur ta cible ou sous la souris.",
+      "Le nom de ta cible a plus de place avant d'être coupé."
      ],
      "en": [
       "Mob health bars: damage numbers now start above your debuffs instead of going behind them. Height and size can be set in the options, \"Mob health bars\" page. Your previous setting comes back if you untick it.",
@@ -727,7 +727,7 @@
      "v": "0.99.44",
      "d": "29/12/2026",
      "fr": [
-      "FR : Cartes : avec Farm Coach, les composants à ramasser dans la zone s'affichent après ses niveaux, sur la carte du jeu comme sur la carte Evincia."
+      "Cartes : avec Farm Coach, les composants à ramasser dans la zone s'affichent après ses niveaux, sur la carte du jeu comme sur la carte Evincia."
      ],
      "en": [
       "Maps: with Farm Coach, the materials to gather in the zone show after its levels, on the game map and on the Evincia map."
@@ -737,7 +737,7 @@
      "v": "0.99.43",
      "d": "29/12/2026",
      "fr": [
-      "FR : Barre de priorité : les sorts qui partagent une recharge (horions du chaman, tirs du chasseur) attendent ensemble."
+      "Barre de priorité : les sorts qui partagent une recharge (horions du chaman, tirs du chasseur) attendent ensemble."
      ],
      "en": [
       "Priority bar: spells that share a cooldown (shaman shocks, hunter shots) now wait together."
@@ -747,8 +747,8 @@
      "v": "0.99.42",
      "d": "29/12/2026",
      "fr": [
-      "FR : Barre de priorité : un sort en recharge ne reste plus allumé. Il pâlit, montre sa roue, et la suite de la file est juste (Jugement du paladin, et tous les sorts à recharge des autres classes).",
-      "FR : Postures, formes, auras et familier : quand le jeu les pose sur le cadre du joueur ou de la cible, ces petites barres se rangent à côté des barres d'action. Une barre que tu as déjà déplacée ne bouge pas."
+      "Barre de priorité : un sort en recharge ne reste plus allumé. Il pâlit, montre sa roue, et la suite de la file est juste (Jugement du paladin, et tous les sorts à recharge des autres classes).",
+      "Postures, formes, auras et familier : quand le jeu les pose sur le cadre du joueur ou de la cible, ces petites barres se rangent à côté des barres d'action. Une barre que tu as déjà déplacée ne bouge pas."
      ],
      "en": [
       "Priority bar: a spell on cooldown no longer stays lit. It dims, shows its cooldown wheel, and the rest of the queue is right (paladin Judgement, and every spell with a cooldown for the other classes).",
@@ -1979,7 +1979,7 @@
      "v": "2.15.9",
      "d": "31/12/2026",
      "fr": [
-      "FR : le calme en donjon et en raid : rien ne s'affiche plus qui n'aide pas à jouer. /calme pour changer d'avis."
+      "le calme en donjon et en raid : rien ne s'affiche plus qui n'aide pas à jouer. /calme pour changer d'avis."
      ],
      "en": [
       "calm in dungeons and raids: nothing shows any more that does not help you play. /calm to change your mind."
@@ -1989,7 +1989,7 @@
      "v": "2.15.8",
      "d": "30/12/2026",
      "fr": [
-      "FR : Bibliothèque : la corniche en haut à gauche n'a plus de raccord sombre."
+      "Bibliothèque : la corniche en haut à gauche n'a plus de raccord sombre."
      ],
      "en": [
       "Library: the cornice at the top left no longer has a dark seam."
@@ -1999,7 +1999,7 @@
      "v": "2.15.7",
      "d": "30/12/2026",
      "fr": [
-      "FR : La bibliothèque présente Golden Touch (ex Farm Coach), Sticky Fingers et Fel Pact avec ce qu'ils savent faire maintenant."
+      "La bibliothèque présente Golden Touch (ex Farm Coach), Sticky Fingers et Fel Pact avec ce qu'ils savent faire maintenant."
      ],
      "en": [
       "The library now describes Golden Touch (formerly Farm Coach), Sticky Fingers and Fel Pact with what they can do today."
@@ -2009,7 +2009,7 @@
      "v": "2.15.6",
      "d": "30/12/2026",
      "fr": [
-      "FR : Nouvelles icônes pour Golden Touch, Saving Grace et Spirit Totem."
+      "Nouvelles icônes pour Golden Touch, Saving Grace et Spirit Totem."
      ],
      "en": [
       "New icons for Golden Touch, Saving Grace and Spirit Totem."
@@ -2019,7 +2019,7 @@
      "v": "2.15.5",
      "d": "30/12/2026",
      "fr": [
-      "FR : Spirit Totem, le compagnon du chaman, rejoint la bibliothèque."
+      "Spirit Totem, le compagnon du chaman, rejoint la bibliothèque."
      ],
      "en": [
       "Spirit Totem, the shaman's companion, joins the library."
@@ -2029,7 +2029,7 @@
      "v": "2.15.4",
      "d": "30/12/2026",
      "fr": [
-      "FR : Farm Coach devient Golden Touch : son livre a son nouveau dos sur l'étagère."
+      "Farm Coach devient Golden Touch : son livre a son nouveau dos sur l'étagère."
      ],
      "en": [
       "Farm Coach becomes Golden Touch: its book has a new spine on the shelf."
@@ -2039,7 +2039,7 @@
      "v": "2.15.3",
      "d": "30/12/2026",
      "fr": [
-      "FR : Saving Grace, le compagnon du paladin, rejoint l'étagère. L'adresse de Wild Heart est à jour."
+      "Saving Grace, le compagnon du paladin, rejoint l'étagère. L'adresse de Wild Heart est à jour."
      ],
      "en": [
       "Saving Grace, the paladin's companion, joins the shelf. Wild Heart's address is up to date."
@@ -2049,7 +2049,7 @@
      "v": "2.15.2",
      "d": "29/12/2026",
      "fr": [
-      "FR : « Ce soir » : « bien reposé » ne s'affiche plus quand il ne reste que quelques points d'expérience de repos. Les titres coupés sont raccourcis."
+      "« Ce soir » : « bien reposé » ne s'affiche plus quand il ne reste que quelques points d'expérience de repos. Les titres coupés sont raccourcis."
      ],
      "en": [
       "\"Tonight\": \"well rested\" no longer shows when only a few points of rested experience are left. Titles that were cut off are now shorter."
@@ -2514,7 +2514,7 @@
      "v": "2.48.2",
      "d": "02/01/2027",
      "fr": [
-      "FR : Le petit message proposé pour inviter un ami est plus simple et ne cite plus de site."
+      "Le petit message proposé pour inviter un ami est plus simple et ne cite plus de site."
      ],
      "en": [
       "The short message offered to invite a friend is simpler and no longer names a website."
@@ -2524,7 +2524,7 @@
      "v": "2.48.1",
      "d": "01/01/2027",
      "fr": [
-      "FR : Page des donjons : le même compte partout. La liste à gauche, la page du donjon et ses rubriques disent toutes « 2 quêtes à prendre · 5 suites »."
+      "Page des donjons : le même compte partout. La liste à gauche, la page du donjon et ses rubriques disent toutes « 2 quêtes à prendre · 5 suites »."
      ],
      "en": [
       "dungeon page: the same count everywhere. The list on the left, the dungeon's page and its sections all say \"2 quests to pick up · 5 chains\"."
@@ -2534,9 +2534,9 @@
      "v": "2.48.0",
      "d": "01/01/2027",
      "fr": [
-      "FR : Page Donjons refaite : chaque quête dit si elle est seule ou si elle fait partie d'une suite.",
-      "FR : Une suite est un bloc avec toutes ses étapes : celles déjà faites, celle du moment (« Commence ici », chez qui, dans quelle zone, avec les coordonnées), et la quête du donjon au bout.",
-      "FR : Deux quêtes de donjon au bout de la même suite ne font plus qu'un seul bloc. Un bouton « Y aller » pose la flèche."
+      "Page Donjons refaite : chaque quête dit si elle est seule ou si elle fait partie d'une suite.",
+      "Une suite est un bloc avec toutes ses étapes : celles déjà faites, celle du moment (« Commence ici », chez qui, dans quelle zone, avec les coordonnées), et la quête du donjon au bout.",
+      "Deux quêtes de donjon au bout de la même suite ne font plus qu'un seul bloc. Un bouton « Y aller » pose la flèche."
      ],
      "en": [
       "Dungeons page remade: each quest says whether it is a single quest or part of a chain.",
@@ -2548,9 +2548,9 @@
      "v": "2.47.4",
      "d": "01/01/2027",
      "fr": [
-      "FR : Livre des quêtes : les récompenses sont enfin lisibles. Chaque objet a sa carte : icône, nom dans la couleur de sa rareté, type, et ce qu'il t'apporte (avec Evincia UI) ou son prix de vente.",
-      "FR : Les objets au choix sont séparés des autres, et le meilleur pour toi est sur fond vert.",
-      "FR : L'infobulle s'ouvre à côté de la carte, avec la comparaison à ce que tu portes."
+      "Livre des quêtes : les récompenses sont enfin lisibles. Chaque objet a sa carte : icône, nom dans la couleur de sa rareté, type, et ce qu'il t'apporte (avec Evincia UI) ou son prix de vente.",
+      "Les objets au choix sont séparés des autres, et le meilleur pour toi est sur fond vert.",
+      "L'infobulle s'ouvre à côté de la carte, avec la comparaison à ce que tu portes."
      ],
      "en": [
       "Quest book: rewards are finally readable. Each item has its card: icon, name in its rarity colour, type, and what it brings you (with Evincia UI) or its vendor price.",
@@ -2562,7 +2562,7 @@
      "v": "2.47.3",
      "d": "01/01/2027",
      "fr": [
-      "FR : Objets de quête utilisables (à côté du suivi) : le temps de recharge s'affiche sur l'icône. Ils deviennent rouges quand ta cible est trop loin, et leur bord passe au vert quand tu es à portée ou dans la zone de l'objectif."
+      "Objets de quête utilisables (à côté du suivi) : le temps de recharge s'affiche sur l'icône. Ils deviennent rouges quand ta cible est trop loin, et leur bord passe au vert quand tu es à portée ou dans la zone de l'objectif."
      ],
      "en": [
       "Usable quest items (next to the tracker): the cooldown shows on the icon. They turn red when your target is too far, and their border turns green when you are in range or inside the objective area."
@@ -2572,7 +2572,7 @@
      "v": "2.47.2",
      "d": "01/01/2027",
      "fr": [
-      "FR : /duo bateaux : le signe « ~ » est expliqué sous la liste. Il dit qu'un horaire est approximatif, et comment le remettre à la seconde."
+      "/duo bateaux : le signe « ~ » est expliqué sous la liste. Il dit qu'un horaire est approximatif, et comment le remettre à la seconde."
      ],
      "en": [
       "/duo boats: the \"~\" sign is explained below the list. It means a timing is approximate, and says how to make it exact again."
@@ -2582,7 +2582,7 @@
      "v": "2.47.1",
      "d": "01/01/2027",
      "fr": [
-      "FR : carte zoomée : les quêtes restent bien visibles. En gros plan, il ne restait parfois que de petits points ; chaque coin proche garde maintenant sa vraie icône, et les petits points sont plus gros."
+      "carte zoomée : les quêtes restent bien visibles. En gros plan, il ne restait parfois que de petits points ; chaque coin proche garde maintenant sa vraie icône, et les petits points sont plus gros."
      ],
      "en": [
       "zoomed map: quests stay easy to see. Up close, sometimes only small dots were left; each nearby spot now keeps its real icon, and the small dots are bigger."
@@ -2592,8 +2592,8 @@
      "v": "2.47.0",
      "d": "31/12/2026",
      "fr": [
-      "FR : fiche d'une quête : deux boutons en haut de la page, « Partager » et « Abandonner ». Abandonner demande un deuxième clic pour confirmer. Le journal du jeu reste sur Maj + L.",
-      "FR : partager une quête, d'ici comme depuis la page du groupe, passe maintenant la bonne quête au jeu sur WoW Forever."
+      "fiche d'une quête : deux boutons en haut de la page, « Partager » et « Abandonner ». Abandonner demande un deuxième clic pour confirmer. Le journal du jeu reste sur Maj + L.",
+      "partager une quête, d'ici comme depuis la page du groupe, passe maintenant la bonne quête au jeu sur WoW Forever."
      ],
      "en": [
       "quest page: two buttons at the top, \"Share\" and \"Abandon\". Abandoning asks for a second click to confirm. The game's log stays on Shift + L.",
@@ -2604,7 +2604,7 @@
      "v": "2.46.0",
      "d": "31/12/2026",
      "fr": [
-      "FR : un D à côté du niveau dit qu'une quête se fait en donjon : [18D]. Un R pour un raid. Sur la carte et la minimap en survolant une quête, dans ta liste à l'écran et dans le livre."
+      "un D à côté du niveau dit qu'une quête se fait en donjon : [18D]. Un R pour un raid. Sur la carte et la minimap en survolant une quête, dans ta liste à l'écran et dans le livre."
      ],
      "en": [
       "a D next to the level tells you a quest is done in a dungeon: [18D]. An R for a raid. On the map and minimap when you hover a quest, in your on-screen list and in the book."
@@ -2614,8 +2614,8 @@
      "v": "2.45.0",
      "d": "31/12/2026",
      "fr": [
-      "FR : les monstres qui portent un objet de tes quêtes (foie, patte, branchie…) le disent enfin : l'infobulle montre la quête, l'objet et ton avancement. Tous les monstres qui peuvent le donner sont connus. Se coupe dans les réglages du livre.",
-      "FR : avec Evincia UI, l'objet et le compte s'affichent aussi à côté de la barre de vie du monstre."
+      "les monstres qui portent un objet de tes quêtes (foie, patte, branchie…) le disent enfin : l'infobulle montre la quête, l'objet et ton avancement. Tous les monstres qui peuvent le donner sont connus. Se coupe dans les réglages du livre.",
+      "avec Evincia UI, l'objet et le compte s'affichent aussi à côté de la barre de vie du monstre."
      ],
      "en": [
       "mobs that carry an item for your quests (liver, paw, gill...) finally say so: the tooltip shows the quest, the item and your progress. Every mob that can drop it is known. Can be turned off in the book's settings.",
@@ -2626,7 +2626,7 @@
      "v": "2.44.3",
      "d": "31/12/2026",
      "fr": [
-      "FR : Rappels de buffs : la poignée « Buffs - + » ne se montre plus qu'au passage de la souris, une fois la barre placée."
+      "Rappels de buffs : la poignée « Buffs - + » ne se montre plus qu'au passage de la souris, une fois la barre placée."
      ],
      "en": [
       "Buff reminders: the \"Buffs - +\" handle only shows when you hover it, once the bar has been placed."
@@ -2636,10 +2636,10 @@
      "v": "2.44.2",
      "d": "31/12/2026",
      "fr": [
-      "FR : Carte en petite fenêtre : les icônes suivent la taille de la fenêtre, environ un tiers plus petites. Carte agrandie : elles ne changent pas.",
-      "FR : Zone entière : chaque objectif ne montre que ses meilleurs coins, le plus proche de toi d'abord. Les autres restent en petits points, et tout revient en zoomant.",
-      "FR : Plusieurs quêtes au même camp : un seul repère, avec le nombre de quêtes. Le survol les nomme toutes.",
-      "FR : Une quête qui se ramasse sur des monstres (« ! » et sac) n'apparaît plus qu'une fois sur la zone entière."
+      "Carte en petite fenêtre : les icônes suivent la taille de la fenêtre, environ un tiers plus petites. Carte agrandie : elles ne changent pas.",
+      "Zone entière : chaque objectif ne montre que ses meilleurs coins, le plus proche de toi d'abord. Les autres restent en petits points, et tout revient en zoomant.",
+      "Plusieurs quêtes au même camp : un seul repère, avec le nombre de quêtes. Le survol les nomme toutes.",
+      "Une quête qui se ramasse sur des monstres (« ! » et sac) n'apparaît plus qu'une fois sur la zone entière."
      ],
      "en": [
       "Small windowed map: icons follow the window size, about a third smaller. Maximized map: unchanged.",
@@ -2652,11 +2652,11 @@
      "v": "2.44.1",
      "d": "31/12/2026",
      "fr": [
-      "FR : Un clic sur une quête de ta liste à l'écran ouvre sa fiche dans le livre, plus le journal du jeu. Reclique pour refermer. Maj + clic garde le journal du jeu, pour abandonner ou partager. Si tu as décoché « La touche L ouvre le livre », rien ne change.",
-      "FR : Liste de quêtes : le compte d'un objectif au nom long (« 0/1 ») ne se coupe plus sur deux lignes.",
-      "FR : Le livre : une étape où tu rends une quête et en avances d'autres le dit (« Rends une quête, avance 2 autres »). Une compétence à atteindre n'affiche plus 1/1 avant d'être atteinte.",
-      "FR : Plus de noms d'objets anglais dans les quêtes à prendre et sur la flèche. Le nom français d'un personnage est repris du texte de la quête quand le jeu ne le donne pas. Le lieu écrit sous un personnage n'est plus deviné quand il y a un doute.",
-      "FR : Page Donjons : l'image ne passe plus sous les boutons."
+      "Un clic sur une quête de ta liste à l'écran ouvre sa fiche dans le livre, plus le journal du jeu. Reclique pour refermer. Maj + clic garde le journal du jeu, pour abandonner ou partager. Si tu as décoché « La touche L ouvre le livre », rien ne change.",
+      "Liste de quêtes : le compte d'un objectif au nom long (« 0/1 ») ne se coupe plus sur deux lignes.",
+      "Le livre : une étape où tu rends une quête et en avances d'autres le dit (« Rends une quête, avance 2 autres »). Une compétence à atteindre n'affiche plus 1/1 avant d'être atteinte.",
+      "Plus de noms d'objets anglais dans les quêtes à prendre et sur la flèche. Le nom français d'un personnage est repris du texte de la quête quand le jeu ne le donne pas. Le lieu écrit sous un personnage n'est plus deviné quand il y a un doute.",
+      "Page Donjons : l'image ne passe plus sous les boutons."
      ],
      "en": [
       "Clicking a quest in your on-screen list opens its page in the book, no longer the game's log. Click again to close. Shift + click keeps the game's log, to abandon or share. If you unticked \"The L key opens the book\", nothing changes.",
@@ -2670,9 +2670,9 @@
      "v": "2.44.0",
      "d": "31/12/2026",
      "fr": [
-      "FR : Carte et minimap : de vrais signes peints. Épées, bourse, gantelet, engrenage et étendard sur un anneau de métal à la couleur de la quête ; « ! », « ? », portails, crânes, coffres, livres, bateaux et zeppelins repeints eux aussi. Ils sont un peu plus grands sur la minimap. Les pastilles d'avant restent dans les réglages de la carte : « Pastilles simples ».",
-      "FR : Barre de buffs : la touche et le temps restant ne se chevauchent plus, et un bouton de manette ne s'affiche plus quand tu joues au clavier.",
-      "FR : Une manette branchée mais inutilisée ne change plus le rôle de la touche L."
+      "Carte et minimap : de vrais signes peints. Épées, bourse, gantelet, engrenage et étendard sur un anneau de métal à la couleur de la quête ; « ! », « ? », portails, crânes, coffres, livres, bateaux et zeppelins repeints eux aussi. Ils sont un peu plus grands sur la minimap. Les pastilles d'avant restent dans les réglages de la carte : « Pastilles simples ».",
+      "Barre de buffs : la touche et le temps restant ne se chevauchent plus, et un bouton de manette ne s'affiche plus quand tu joues au clavier.",
+      "Une manette branchée mais inutilisée ne change plus le rôle de la touche L."
      ],
      "en": [
       "Map and minimap: real painted signs. Swords, pouch, gauntlet, gear and banner on a metal ring in the quest's color; \"!\", \"?\", portals, skulls, chests, books, boats and zeppelins repainted too. They are a little bigger on the minimap. The former dots stay in the map settings: \"Simple flat icons\".",
@@ -2684,8 +2684,8 @@
      "v": "2.43.2",
      "d": "31/12/2026",
      "fr": [
-      "FR : Manette : « Carte et quêtes » ouvre de nouveau la carte du jeu. Depuis la 2.41, le livre prenait sa place et on ne voyait plus ni la carte ni ses quêtes. Pour que ce bouton ouvre le livre quand même : réglages du livre, « La touche du journal ouvre le livre ».",
-      "FR : Le livre à la manette : LB et RB tournent les pages, puis passent au signet suivant. Croix : se déplacer, A : choisir, B : fermer."
+      "Manette : « Carte et quêtes » ouvre de nouveau la carte du jeu. Depuis la 2.41, le livre prenait sa place et on ne voyait plus ni la carte ni ses quêtes. Pour que ce bouton ouvre le livre quand même : réglages du livre, « La touche du journal ouvre le livre ».",
+      "Le livre à la manette : LB et RB tournent les pages, puis passent au signet suivant. Croix : se déplacer, A : choisir, B : fermer."
      ],
      "en": [
       "Gamepad: \"Map & Quests\" opens the game's map again. Since 2.41 the book took its place, hiding the map and its quests. To have that button open the book anyway: the book's settings, \"The quest log key opens the book\".",
@@ -2696,7 +2696,7 @@
      "v": "2.43.1",
      "d": "31/12/2026",
      "fr": [
-      "FR : le calme en donjon et en raid : plus d'écran rouge quand ton partenaire a peu de vie, plus de bannière, plus de fenêtre de niveau ou de rangs en plein combat. Elles t'attendent à la sortie. /calme pour changer d'avis."
+      "le calme en donjon et en raid : plus d'écran rouge quand ton partenaire a peu de vie, plus de bannière, plus de fenêtre de niveau ou de rangs en plein combat. Elles t'attendent à la sortie. /calme pour changer d'avis."
      ],
      "en": [
       "calm in dungeons and raids: no more red screen when your partner is low, no banner, no level or ranks window in the middle of a fight. They wait until you leave. /calm to change your mind."
@@ -2706,8 +2706,8 @@
      "v": "2.43.0",
      "d": "31/12/2026",
      "fr": [
-      "FR : Carte : avec Dead Ends, un clic sur le portail d'un donjon ouvre son plan. Maj + clic : la flèche vers l'entrée. Clic droit : ses quêtes, comme avant.",
-      "FR : Tes quêtes et les donjons s'affichent aussi sur la carte d'un seul tenant d'Evincia UI."
+      "Carte : avec Dead Ends, un clic sur le portail d'un donjon ouvre son plan. Maj + clic : la flèche vers l'entrée. Clic droit : ses quêtes, comme avant.",
+      "Tes quêtes et les donjons s'affichent aussi sur la carte d'un seul tenant d'Evincia UI."
      ],
      "en": [
       "Map: with Dead Ends, clicking a dungeon portal opens its plan. Shift + click: the arrow to the entrance. Right-click: its quests, as before.",
@@ -2718,11 +2718,11 @@
      "v": "2.42.0",
      "d": "30/12/2026",
      "fr": [
-      "FR : Voyages : près d'un quai, une petite carte dit quand arrive le bateau ou le zeppelin, et quand il repart. Un seul passage suffit pour connaître tous les suivants : il se relève tout seul quand tu montes à bord, ou d'un clic sur « Il part ! ». À bord, elle donne l'arrivée. La cloche du quai sonne 30 secondes avant.",
-      "FR : En vol, la même carte montre le temps qui reste. Le premier vol d'un trajet est chronométré, les suivants sont à la seconde.",
-      "FR : Les horaires se partagent en silence avec ton groupe et ta guilde (réglable). Les quais sont sur la carte du monde, avec le prochain passage. /duo bateaux donne la liste, /duo voyage test montre la carte pour la placer.",
-      "FR : Avant de jeter un objet, DuoQuest te prévient s'il sert encore à une de tes quêtes, ou à celles de ton partenaire.",
-      "FR : Durées des trajets : mesures de CMaNGOS et de Shortest Path Forever (Cillian Berragan), reprises par Polestar, sous licence GPL-3.0 comme DuoQuest."
+      "Voyages : près d'un quai, une petite carte dit quand arrive le bateau ou le zeppelin, et quand il repart. Un seul passage suffit pour connaître tous les suivants : il se relève tout seul quand tu montes à bord, ou d'un clic sur « Il part ! ». À bord, elle donne l'arrivée. La cloche du quai sonne 30 secondes avant.",
+      "En vol, la même carte montre le temps qui reste. Le premier vol d'un trajet est chronométré, les suivants sont à la seconde.",
+      "Les horaires se partagent en silence avec ton groupe et ta guilde (réglable). Les quais sont sur la carte du monde, avec le prochain passage. /duo bateaux donne la liste, /duo voyage test montre la carte pour la placer.",
+      "Avant de jeter un objet, DuoQuest te prévient s'il sert encore à une de tes quêtes, ou à celles de ton partenaire.",
+      "Durées des trajets : mesures de CMaNGOS et de Shortest Path Forever (Cillian Berragan), reprises par Polestar, sous licence GPL-3.0 comme DuoQuest."
      ],
      "en": [
       "Travel: near a dock, a small card tells when the boat or zeppelin arrives, and when it leaves. One passage is enough to know every later one: it is timed by itself when you ride, or with one click on \"It's leaving!\". Aboard, it gives the arrival. The dock bell rings 30 seconds ahead.",
@@ -2736,7 +2736,7 @@
      "v": "2.41.6",
      "d": "30/12/2026",
      "fr": [
-      "FR : Prêtre : la barre de buffs ne rappelle plus la Forme d'Ombre quand Evincia UI s'en charge déjà."
+      "Prêtre : la barre de buffs ne rappelle plus la Forme d'Ombre quand Evincia UI s'en charge déjà."
      ],
      "en": [
       "Priest: the buff bar no longer reminds you of Shadowform when Evincia UI already does."
@@ -2746,8 +2746,8 @@
      "v": "2.41.5",
      "d": "30/12/2026",
      "fr": [
-      "FR : Le suivi des quêtes garde sa place : une seule, la même pour tous tes personnages, retenue par son coin haut-gauche. Avant, avec Evincia UI, chaque profil gardait la sienne, et l'ancienne revenait à la connexion.",
-      "FR : Le suivi et le plan épinglé : la première ligne ne bouge plus quand tu as plus ou moins de quêtes."
+      "Le suivi des quêtes garde sa place : une seule, la même pour tous tes personnages, retenue par son coin haut-gauche. Avant, avec Evincia UI, chaque profil gardait la sienne, et l'ancienne revenait à la connexion.",
+      "Le suivi et le plan épinglé : la première ligne ne bouge plus quand tu as plus ou moins de quêtes."
      ],
      "en": [
       "The quest tracker keeps its place: a single one, the same for all your characters, held by its top left corner. With Evincia UI, each profile used to keep its own, and the old one came back at login.",
@@ -2758,8 +2758,8 @@
      "v": "2.41.4",
      "d": "30/12/2026",
      "fr": [
-      "FR : Voleur et chaman : le rappel de poison ou d'arme enchantée est lu avec la nouvelle commande de WoW Forever. Selon un réglage du jeu, il pouvait ne jamais s'afficher.",
-      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+      "Voleur et chaman : le rappel de poison ou d'arme enchantée est lu avec la nouvelle commande de WoW Forever. Selon un réglage du jeu, il pouvait ne jamais s'afficher.",
+      "L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
      ],
      "en": [
       "Rogue and shaman: the poison and weapon imbue reminder is read with WoW Forever's new command. Depending on a game setting, it could never show.",
@@ -2770,7 +2770,7 @@
      "v": "2.41.3",
      "d": "30/12/2026",
      "fr": [
-      "FR : l'addon est maintenant entièrement en allemand et en espagnol (il restait des textes en anglais)."
+      "l'addon est maintenant entièrement en allemand et en espagnol (il restait des textes en anglais)."
      ],
      "en": [
       "the addon is now fully in German and Spanish (some texts were still in English)."
@@ -2780,7 +2780,7 @@
      "v": "2.41.2",
      "d": "30/12/2026",
      "fr": [
-      "FR : Druide : plus de rappel pour Augure de clarté. Sur WoW Forever, c'est devenu un passif, il n'y a plus rien à lancer."
+      "Druide : plus de rappel pour Augure de clarté. Sur WoW Forever, c'est devenu un passif, il n'y a plus rien à lancer."
      ],
      "en": [
       "Druid: no more reminder for Omen of Clarity. It is a passive on WoW Forever, there is nothing left to cast."
@@ -2790,7 +2790,7 @@
      "v": "2.41.1",
      "d": "30/12/2026",
      "fr": [
-      "FR : Carte : les découvertes liées à un métier tiennent compte des métiers que tu as vraiment."
+      "Carte : les découvertes liées à un métier tiennent compte des métiers que tu as vraiment."
      ],
      "en": [
       "Map: discoveries tied to a profession follow the professions you actually have."
@@ -2800,8 +2800,8 @@
      "v": "2.41.0",
      "d": "30/12/2026",
      "fr": [
-      "FR : La touche du journal des quêtes (L) et le bouton des quêtes du menu ouvrent le livre de DuoQuest, à la page Quêtes. Un deuxième appui le ferme. Le journal du jeu reste sur Maj + L. Pour revenir comme avant : réglages du livre.",
-      "FR : Fiche d'une quête : un lien « journal du jeu » en haut à droite, pour abandonner la quête ou la partager."
+      "La touche du journal des quêtes (L) et le bouton des quêtes du menu ouvrent le livre de DuoQuest, à la page Quêtes. Un deuxième appui le ferme. Le journal du jeu reste sur Maj + L. Pour revenir comme avant : réglages du livre.",
+      "Fiche d'une quête : un lien « journal du jeu » en haut à droite, pour abandonner la quête ou la partager."
      ],
      "en": [
       "The quest log key (L) and the menu's quest button open DuoQuest's book on the Quests page. Press it again to close. The game's own log stays on Shift + L. To go back: the book's settings.",
@@ -2812,10 +2812,10 @@
      "v": "2.40.0",
      "d": "29/12/2026",
      "fr": [
-      "FR : Carte : chaque quête n'a plus qu'une icône. Celle du jeu s'efface quand DuoQuest montre déjà la même quête. Une quête que DuoQuest ne place pas garde celle du jeu.",
-      "FR : Carte : les icônes d'un même genre trop serrées (marchands de recettes, quêtes à rendre d'une ville) n'en font plus qu'une, avec leur nombre. Survole-la pour la liste, zoome pour les séparer. Les découvertes ne passent plus sous les icônes de quête.",
-      "FR : Carte : dans le choix des icônes, « Même carte que ton partenaire » reprend ses réglages en un clic.",
-      "FR : Carte : ton partenaire a un portrait rond, cerclé à la couleur de sa classe."
+      "Carte : chaque quête n'a plus qu'une icône. Celle du jeu s'efface quand DuoQuest montre déjà la même quête. Une quête que DuoQuest ne place pas garde celle du jeu.",
+      "Carte : les icônes d'un même genre trop serrées (marchands de recettes, quêtes à rendre d'une ville) n'en font plus qu'une, avec leur nombre. Survole-la pour la liste, zoome pour les séparer. Les découvertes ne passent plus sous les icônes de quête.",
+      "Carte : dans le choix des icônes, « Même carte que ton partenaire » reprend ses réglages en un clic.",
+      "Carte : ton partenaire a un portrait rond, cerclé à la couleur de sa classe."
      ],
      "en": [
       "Map: each quest now has a single icon. The game's own icon fades out when DuoQuest already shows the same quest. A quest DuoQuest cannot place keeps the game's icon.",
@@ -2828,10 +2828,10 @@
      "v": "2.39.4",
      "d": "29/12/2026",
      "fr": [
-      "FR : Suivre la flèche marche toujours : elle s'affiche même si la boussole du partenaire est coupée dans les options.",
-      "FR : Plan : la première distance part de toi, les suivantes disent « puis 379 m », depuis l'étape d'avant. Les durées se lisent mieux.",
-      "FR : Suivi : un objectif trop long se raccourcit et garde son compte sur la même ligne. Les barres d'expérience sont plus sombres : leur texte se lit.",
-      "FR : Livre : la page Donjons s'ouvre sur un donjon qui a des quêtes pour toi ; sur la page Route, le bouton ne cache plus la fin de la liste."
+      "Suivre la flèche marche toujours : elle s'affiche même si la boussole du partenaire est coupée dans les options.",
+      "Plan : la première distance part de toi, les suivantes disent « puis 379 m », depuis l'étape d'avant. Les durées se lisent mieux.",
+      "Suivi : un objectif trop long se raccourcit et garde son compte sur la même ligne. Les barres d'expérience sont plus sombres : leur texte se lit.",
+      "Livre : la page Donjons s'ouvre sur un donjon qui a des quêtes pour toi ; sur la page Route, le bouton ne cache plus la fin de la liste."
      ],
      "en": [
       "Following the arrow always works: it shows even when the partner compass is off in the options.",
@@ -3396,8 +3396,8 @@
      "v": "12.34.9",
      "d": "01/01/2027",
      "fr": [
-      "FR : on peut enfin arrêter de suivre un haut fait : reclique dessus dans le Livre, ou clic droit sur sa ligne dans la petite fenêtre « Hauts faits suivis ». Merci à Ohnoto.",
-      "FR : page Aujourd'hui : le bouton « Suivre » du haut fait le plus proche marche, et devient « Ne plus suivre ». « Voir sur la carte » montre bien la créature sur la carte ; il lançait le bouton du bas de la page."
+      "on peut enfin arrêter de suivre un haut fait : reclique dessus dans le Livre, ou clic droit sur sa ligne dans la petite fenêtre « Hauts faits suivis ». Merci à Ohnoto.",
+      "page Aujourd'hui : le bouton « Suivre » du haut fait le plus proche marche, et devient « Ne plus suivre ». « Voir sur la carte » montre bien la créature sur la carte ; il lançait le bouton du bas de la page."
      ],
      "en": [
       "you can finally stop tracking an achievement: click it again in the Book, or right-click its line in the small \"Tracked achievements\" window. Thanks to Ohnoto.",
@@ -3408,7 +3408,7 @@
      "v": "12.34.8",
      "d": "01/01/2027",
      "fr": [
-      "FR : les récoltes rangées dans le sac à composants sont comptées."
+      "les récoltes rangées dans le sac à composants sont comptées."
      ],
      "en": [
       "gathered materials kept in the reagent bag are now counted."
@@ -3418,8 +3418,8 @@
      "v": "12.34.7",
      "d": "01/01/2027",
      "fr": [
-      "FR : le mode discret marche aussi en champ de bataille et en arène : suivi et compagnon cachés, annonces en attente jusqu'à la sortie, puis résumées en une ligne. Merci à Ohnoto pour l'idée.",
-      "FR : il se coupe comme avant dans les réglages, et /calme règle le silence de toute la famille Evincia."
+      "le mode discret marche aussi en champ de bataille et en arène : suivi et compagnon cachés, annonces en attente jusqu'à la sortie, puis résumées en une ligne. Merci à Ohnoto pour l'idée.",
+      "il se coupe comme avant dans les réglages, et /calme règle le silence de toute la famille Evincia."
      ],
      "en": [
       "discreet mode now works in battlegrounds and arenas too: tracker and companion hidden, announcements wait until you leave, then one line sums them up. Thanks to Ohnoto for the idea.",
@@ -3430,7 +3430,7 @@
      "v": "12.34.6",
      "d": "31/12/2026",
      "fr": [
-      "FR : en donjon et en raid, silence : hauts faits, créatures aperçues, combos et cartes gagnées sont notés sans rien afficher. Les suivis se rangent à l'entrée et ressortent à la sortie. /calme pour changer d'avis."
+      "en donjon et en raid, silence : hauts faits, créatures aperçues, combos et cartes gagnées sont notés sans rien afficher. Les suivis se rangent à l'entrée et ressortent à la sortie. /calme pour changer d'avis."
      ],
      "en": [
       "in dungeons and raids, silence: achievements, creatures spotted, combos and cards won are recorded without showing anything. Trackers are put away when you enter and come back when you leave. /calm to change your mind."
@@ -3440,7 +3440,7 @@
      "v": "12.34.5",
      "d": "31/12/2026",
      "fr": [
-      "FR : Carte gagnée : le petit classeur d'avant est de retour. Réglages du Livre > « Carte gagnée » : Grand album, Petit classeur ou Aucune ; chaque clic montre le résultat à l'écran."
+      "Carte gagnée : le petit classeur d'avant est de retour. Réglages du Livre > « Carte gagnée » : Grand album, Petit classeur ou Aucune ; chaque clic montre le résultat à l'écran."
      ],
      "en": [
       "Card you win: the earlier small binder is back. Book settings > \"Card you win\": Large album, Small binder or None; each click shows the result on screen."
@@ -3450,8 +3450,8 @@
      "v": "12.34.4",
      "d": "30/12/2026",
      "fr": [
-      "FR : Le Carnet parle maintenant de Golden Touch, le nouveau nom de Farm Coach.",
-      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+      "Le Carnet parle maintenant de Golden Touch, le nouveau nom de Farm Coach.",
+      "L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
      ],
      "en": [
       "The Journal now says Golden Touch, the new name of Farm Coach.",
@@ -3462,8 +3462,8 @@
      "v": "12.34.3",
      "d": "30/12/2026",
      "fr": [
-      "FR : Objectifs du jour : les récoltes de ton métier (plantes, minerais, cuirs) sont de nouveau proposées sur WoW Forever.",
-      "FR : Page de pêche : tes niveaux de pêche et de cuisine s'affichent."
+      "Objectifs du jour : les récoltes de ton métier (plantes, minerais, cuirs) sont de nouveau proposées sur WoW Forever.",
+      "Page de pêche : tes niveaux de pêche et de cuisine s'affichent."
      ],
      "en": [
       "Daily goals: gathering for your own profession (herbs, ore, leather) is offered again on WoW Forever.",
@@ -3474,7 +3474,7 @@
      "v": "12.34.2",
      "d": "30/12/2026",
      "fr": [
-      "FR : Hauts faits de métier : ton niveau est de nouveau lu dans le jeu sur WoW Forever."
+      "Hauts faits de métier : ton niveau est de nouveau lu dans le jeu sur WoW Forever."
      ],
      "en": [
       "Profession achievements: your skill level is read from the game again on WoW Forever."
@@ -3484,8 +3484,8 @@
      "v": "12.34.1",
      "d": "30/12/2026",
      "fr": [
-      "FR : Expéditions du Livre : le compagnon qui rentre est de nouveau choisi pour le départ suivant, sur la bonne page. Avant, le Livre restait sur le deuxième de la liste.",
-      "FR : Expéditions du Livre : une recherche par nom à côté de « Qui envoyer ? », sans se soucier des accents. Entrée choisit le premier trouvé, Échap efface."
+      "Expéditions du Livre : le compagnon qui rentre est de nouveau choisi pour le départ suivant, sur la bonne page. Avant, le Livre restait sur le deuxième de la liste.",
+      "Expéditions du Livre : une recherche par nom à côté de « Qui envoyer ? », sans se soucier des accents. Entrée choisit le premier trouvé, Échap efface."
      ],
      "en": [
       "Expeditions in the Book: the companion that just came back is selected again for the next trip, on the right page. The Book used to stay on the second one in the list.",
@@ -3496,10 +3496,10 @@
      "v": "12.34.0",
      "d": "29/12/2026",
      "fr": [
-      "FR : Le Livre : toutes les anciennes fenêtres deviennent de vraies pages. Objectifs, coffres, chasse, régions, collections, donjons et raids, compagnon, badges, auberges, classement, calendrier, voyage, boutique, épreuves de la semaine, fêtes, guilde, retours d'expédition et fiche complète s'ouvrent dans le Livre, avec un lien en bas de page pour revenir en arrière.",
-      "FR : Le coffre est relié de cuir et de laiton, et s'ouvre directement dans la page des objectifs. Un bouton « Ouvrir mes coffres » apparaît sur Aujourd'hui quand il y en a.",
-      "FR : La carte gagnée ne passe plus sous le Carnet : elle attend la fin de l'ouverture du coffre, puis se range au-dessus de tout, à côté du coffre.",
-      "FR : Les petites fenêtres qui restent à part (options, apparence, faveur du jour, bilan…) prennent la même reliure de cuir."
+      "Le Livre : toutes les anciennes fenêtres deviennent de vraies pages. Objectifs, coffres, chasse, régions, collections, donjons et raids, compagnon, badges, auberges, classement, calendrier, voyage, boutique, épreuves de la semaine, fêtes, guilde, retours d'expédition et fiche complète s'ouvrent dans le Livre, avec un lien en bas de page pour revenir en arrière.",
+      "Le coffre est relié de cuir et de laiton, et s'ouvre directement dans la page des objectifs. Un bouton « Ouvrir mes coffres » apparaît sur Aujourd'hui quand il y en a.",
+      "La carte gagnée ne passe plus sous le Carnet : elle attend la fin de l'ouverture du coffre, puis se range au-dessus de tout, à côté du coffre.",
+      "Les petites fenêtres qui restent à part (options, apparence, faveur du jour, bilan…) prennent la même reliure de cuir."
      ],
      "en": [
       "The Book: every old window is now a real page. Objectives, chests, hunt, regions, collections, dungeons and raids, companion, badges, inns, ranking, calendar, travel, shop, weekly trials, holidays, guild, expedition reports and full entries open inside the Book, with a link at the bottom of the page to go back.",
@@ -3512,10 +3512,10 @@
      "v": "12.33.1",
      "d": "29/12/2026",
      "fr": [
-      "FR : Le Livre : dans le butin, un objet que le jeu n'a pas encore chargé affiche « … », puis son nom dès qu'il arrive (avant : « #4865 »).",
-      "FR : Le Livre, Expéditions : les flèches du bas, qui faisaient défiler les compagnons, sont enlevées. Elles restent à côté de « Qui envoyer ? », et la molette marche aussi.",
-      "FR : Zones : « Marche de l'Ouest » au lieu de « Marche de l'Ouest (Westfall) » dans les hauts faits et les cartes.",
-      "FR : Suivi en parchemin : toutes les lignes ont presque la même taille."
+      "Le Livre : dans le butin, un objet que le jeu n'a pas encore chargé affiche « … », puis son nom dès qu'il arrive (avant : « #4865 »).",
+      "Le Livre, Expéditions : les flèches du bas, qui faisaient défiler les compagnons, sont enlevées. Elles restent à côté de « Qui envoyer ? », et la molette marche aussi.",
+      "Zones : « Marche de l'Ouest » au lieu de « Marche de l'Ouest (Westfall) » dans les hauts faits et les cartes.",
+      "Suivi en parchemin : toutes les lignes ont presque la même taille."
      ],
      "en": [
       "The Book: in the loot list, an item the game has not loaded yet shows \"…\", then its name as soon as it arrives (it used to show \"#4865\").",
@@ -3809,8 +3809,8 @@
      "v": "6.8.3",
      "d": "02/01/2027",
      "fr": [
-      "FR : Nouvelle installation : le petit cadre de farm ne s'affiche que pendant un farm (clic droit sur l'icône de la minicarte pour le lancer). Rien ne change si tu l'as déjà.",
-      "FR : Options plus simples : la liste des autres addons est retirée."
+      "Nouvelle installation : le petit cadre de farm ne s'affiche que pendant un farm (clic droit sur l'icône de la minicarte pour le lancer). Rien ne change si tu l'as déjà.",
+      "Options plus simples : la liste des autres addons est retirée."
      ],
      "en": [
       "New installs: the small farming frame only shows while you farm (right-click the minimap icon to start). Nothing changes if you already have it.",
@@ -3821,9 +3821,9 @@
      "v": "6.8.2",
      "d": "01/01/2027",
      "fr": [
-      "FR : ce qui est rangé dans ton sac à composants (étoffes, poissons, viandes, herbes…) est enfin proposé à la vente. Il n'était pas lu du tout : l'étoffe lunaire manquait.",
-      "FR : un objet vendable sans prix connu reste dans la liste, avec « prix inconnu » ou « aucune enchère ». Un clic l'ouvre dans la page de vente.",
-      "FR : le scan des sacs refait un passage sur les objets restés sans réponse, et se lance aussi pendant le scan complet."
+      "ce qui est rangé dans ton sac à composants (étoffes, poissons, viandes, herbes…) est enfin proposé à la vente. Il n'était pas lu du tout : l'étoffe lunaire manquait.",
+      "un objet vendable sans prix connu reste dans la liste, avec « prix inconnu » ou « aucune enchère ». Un clic l'ouvre dans la page de vente.",
+      "le scan des sacs refait un passage sur les objets restés sans réponse, et se lance aussi pendant le scan complet."
      ],
      "en": [
       "what sits in your reagent bag (cloth, fish, meat, herbs…) is now offered for sale. It was not read at all: mooncloth was missing.",
@@ -3835,8 +3835,8 @@
      "v": "6.8.1",
      "d": "31/12/2026",
      "fr": [
-      "FR : Ton sac de couchage et tes kits de feu de camp ne sont plus conseillés à la vente, ni proposés parmi les objets à jeter. Chez le marchand, « Tout cocher » les laisse de côté.",
-      "FR : Tes outils de métier (couteau, pioche, canne, marteau) ne figurent plus parmi les objets à jeter."
+      "Ton sac de couchage et tes kits de feu de camp ne sont plus conseillés à la vente, ni proposés parmi les objets à jeter. Chez le marchand, « Tout cocher » les laisse de côté.",
+      "Tes outils de métier (couteau, pioche, canne, marteau) ne figurent plus parmi les objets à jeter."
      ],
      "en": [
       "Your sleeping bag and campfire kits are no longer suggested for sale, nor offered among items to throw away. At the vendor, \"Check all\" leaves them alone.",
@@ -3847,9 +3847,9 @@
      "v": "6.8.0",
      "d": "31/12/2026",
      "fr": [
-      "FR : Onglet « Équiper » : la comparaison va enfin au bout. En lisant des milliers d'objets, le jeu oubliait par moments le nom de tes propres pièces ; l'addon croyait que ta tenue avait changé et repartait de zéro, encore et encore.",
-      "FR : Onglet « Équiper » : les meilleures pièces s'affichent dès qu'elles sont trouvées, le pourcentage ne recule plus, et rouvrir l'onglet ou ranger tes sacs ne relance plus le calcul.",
-      "FR : Onglet « Vendre » : tes outils de métier (couteau à dépecer, canne à pêche, pioche…) ne sont plus proposés. Un deuxième exemplaire l'est toujours."
+      "Onglet « Équiper » : la comparaison va enfin au bout. En lisant des milliers d'objets, le jeu oubliait par moments le nom de tes propres pièces ; l'addon croyait que ta tenue avait changé et repartait de zéro, encore et encore.",
+      "Onglet « Équiper » : les meilleures pièces s'affichent dès qu'elles sont trouvées, le pourcentage ne recule plus, et rouvrir l'onglet ou ranger tes sacs ne relance plus le calcul.",
+      "Onglet « Vendre » : tes outils de métier (couteau à dépecer, canne à pêche, pioche…) ne sont plus proposés. Un deuxième exemplaire l'est toujours."
      ],
      "en": [
       "\"Gear up\" tab: the comparison finally reaches the end. While reading thousands of items, the game would briefly forget the names of your own pieces; the addon thought your gear had changed and started over, again and again.",
@@ -3861,7 +3861,7 @@
      "v": "6.7.9",
      "d": "31/12/2026",
      "fr": [
-      "FR : en donjon et en raid, plus d'annonce de butin ni de bannière. En groupe, le compteur se range à l'entrée et revient à la sortie ; seul, il reste. /calme pour changer d'avis."
+      "en donjon et en raid, plus d'annonce de butin ni de bannière. En groupe, le compteur se range à l'entrée et revient à la sortie ; seul, il reste. /calme pour changer d'avis."
      ],
      "en": [
       "in dungeons and raids, no more loot notices or banners. In a group, the counter is put away when you enter and returns when you leave; alone, it stays. /calm to change your mind."
@@ -3871,9 +3871,9 @@
      "v": "6.7.8",
      "d": "30/12/2026",
      "fr": [
-      "FR : Marchand : tout ce que le marchand accepte est maintenant dans la liste. Les objets épiques, les outils de métier, les munitions, les ensembles d'équipement et les objets de quête liés n'y étaient pas, sans explication. Ils ne sont jamais cochés d'avance, ni par « Tout cocher ».",
-      "FR : Marchand : un clic droit ne fait plus disparaître un objet. Il passe tout en bas, dans « Mis de côté par toi », et un autre clic droit le remet en vente. Les objets écartés par erreur y sont revenus.",
-      "FR : Marchand : un objet retiré de ta liste de l'HV reste proposé chez le marchand. Une petite barre à droite montre qu'il y a une suite, et le bas du panneau dit combien d'objets n'ont pas de prix de vente."
+      "Marchand : tout ce que le marchand accepte est maintenant dans la liste. Les objets épiques, les outils de métier, les munitions, les ensembles d'équipement et les objets de quête liés n'y étaient pas, sans explication. Ils ne sont jamais cochés d'avance, ni par « Tout cocher ».",
+      "Marchand : un clic droit ne fait plus disparaître un objet. Il passe tout en bas, dans « Mis de côté par toi », et un autre clic droit le remet en vente. Les objets écartés par erreur y sont revenus.",
+      "Marchand : un objet retiré de ta liste de l'HV reste proposé chez le marchand. Une petite barre à droite montre qu'il y a une suite, et le bas du panneau dit combien d'objets n'ont pas de prix de vente."
      ],
      "en": [
       "Vendor: everything the vendor accepts is now in the list. Epic items, profession tools, ammunition, equipment sets and bound quest items were missing, with no explanation. They are never ticked for you, nor by \"Tick all\".",
@@ -3885,9 +3885,9 @@
      "v": "6.7.7",
      "d": "30/12/2026",
      "fr": [
-      "FR : Infobulle : sur une pile, les prix sont ceux de la pile entière, comme « Prix de vente » du jeu, avec l'unité écrite en dessous. Avant, c'était le prix d'un seul objet, sans que ce soit dit.",
-      "FR : Un objet à peine mieux payé à l'HV n'est plus annoncé « plus rentable à l'HV » : la règle du panneau du marchand vaut maintenant dans les infobulles et pour les objets de quête. Ces derniers ne sont jamais cochés d'avance.",
-      "FR : Marchand : la quantité d'une page de livre s'affiche avant le titre, elle n'est plus coupée."
+      "Infobulle : sur une pile, les prix sont ceux de la pile entière, comme « Prix de vente » du jeu, avec l'unité écrite en dessous. Avant, c'était le prix d'un seul objet, sans que ce soit dit.",
+      "Un objet à peine mieux payé à l'HV n'est plus annoncé « plus rentable à l'HV » : la règle du panneau du marchand vaut maintenant dans les infobulles et pour les objets de quête. Ces derniers ne sont jamais cochés d'avance.",
+      "Marchand : la quantité d'une page de livre s'affiche avant le titre, elle n'est plus coupée."
      ],
      "en": [
       "Tooltip: on a stack, prices are for the whole stack, like the game's \"Sell Price\", with the price of each written below. Before, it was the price of a single item, without saying so.",
@@ -3899,7 +3899,7 @@
      "v": "6.7.6",
      "d": "30/12/2026",
      "fr": [
-      "FR : Bibliothèque et livre : quand un seul objet vaut le coup à l'HV, son nom est affiché."
+      "Bibliothèque et livre : quand un seul objet vaut le coup à l'HV, son nom est affiché."
      ],
      "en": [
       "Library and book: when a single item is worth selling at the AH, its name is shown."
@@ -3909,7 +3909,7 @@
      "v": "6.7.5",
      "d": "30/12/2026",
      "fr": [
-      "FR : Vendre : la liste suit vraiment tes ventes, même pendant le scan des sacs. Un ordre de mise à jour se perdait en route : l'objet vendu et la quantité choisie pouvaient rester à l'ancien état."
+      "Vendre : la liste suit vraiment tes ventes, même pendant le scan des sacs. Un ordre de mise à jour se perdait en route : l'objet vendu et la quantité choisie pouvaient rester à l'ancien état."
      ],
      "en": [
       "Sell: the list now really follows your sales, even during the bag scan. A refresh order got lost on the way: the sold item and the chosen quantity could stay in their old state."
@@ -3919,7 +3919,7 @@
      "v": "6.7.4",
      "d": "30/12/2026",
      "fr": [
-      "FR : Vendre : un objet vendu disparaît tout de suite de la liste. Pendant le scan des sacs, surtout quand il est en pause parce que ta souris est sur une ligne, il restait affiché."
+      "Vendre : un objet vendu disparaît tout de suite de la liste. Pendant le scan des sacs, surtout quand il est en pause parce que ta souris est sur une ligne, il restait affiché."
      ],
      "en": [
       "Sell: a sold item leaves the list right away. During the bag scan, above all when paused because your mouse is on a row, it used to stay."
@@ -3929,7 +3929,7 @@
      "v": "6.7.3",
      "d": "30/12/2026",
      "fr": [
-      "FR : Chez le marchand : les objets de quête qui s'échangent (les pages des Vertes collines de Strangleronce, par exemple) apparaissent dans « Vaut plus à l'HV », avec leur prix. Ceux que ta quête en cours demande sont signalés. Ils ne sont jamais cochés tout seuls."
+      "Chez le marchand : les objets de quête qui s'échangent (les pages des Vertes collines de Strangleronce, par exemple) apparaissent dans « Vaut plus à l'HV », avec leur prix. Ceux que ta quête en cours demande sont signalés. Ils ne sont jamais cochés tout seuls."
      ],
      "en": [
       "At the vendor: quest items you can trade (the Green Hills of Stranglethorn pages, for example) now show under \"Worth more at the AH\", with their price. The ones your current quest needs are marked. They are never ticked on their own."
@@ -3939,10 +3939,10 @@
      "v": "6.7.2",
      "d": "30/12/2026",
      "fr": [
-      "FR : Équiper : les pourcentages sont justes. Juste après la connexion, le jeu donne tes pièces sans leur nom ni leurs caractéristiques : elles comptaient pour rien. J'attends maintenant que ta tenue soit chargée, et je refais le calcul dès qu'elle change.",
-      "FR : Équiper : le % est le même que dans l'infobulle d'Evincia UI : face à la pièce que tu portes. L'infobulle ne le répète plus deux fois.",
-      "FR : Équiper : une pièce que le jeu n'arrive pas à décrire affiche « ? » au lieu d'un faux pourcentage.",
-      "FR : Équiper : si tu manies deux armes et que ta main gauche est vide, une arme y est proposée."
+      "Équiper : les pourcentages sont justes. Juste après la connexion, le jeu donne tes pièces sans leur nom ni leurs caractéristiques : elles comptaient pour rien. J'attends maintenant que ta tenue soit chargée, et je refais le calcul dès qu'elle change.",
+      "Équiper : le % est le même que dans l'infobulle d'Evincia UI : face à la pièce que tu portes. L'infobulle ne le répète plus deux fois.",
+      "Équiper : une pièce que le jeu n'arrive pas à décrire affiche « ? » au lieu d'un faux pourcentage.",
+      "Équiper : si tu manies deux armes et que ta main gauche est vide, une arme y est proposée."
      ],
      "en": [
       "Gear up: the percentages are right. Just after login, the game gives your pieces without their name or stats: they counted for nothing. I now wait until your gear is loaded, and work it out again as soon as it changes.",
@@ -3955,9 +3955,9 @@
      "v": "6.7.1",
      "d": "30/12/2026",
      "fr": [
-      "FR : Équiper : le gain est écrit en %, en face de chaque pièce : ce qu'elle ajoute à toute ta tenue. Les lignes se comparent donc entre elles, et le bas du panneau donne le gain total.",
-      "FR : Équiper : l'infobulle garde le gain face à la pièce remplacée.",
-      "FR : Équiper : l'armure d'une pièce simple est lue sur sa fiche, quelle que soit la phrase du jeu."
+      "Équiper : le gain est écrit en %, en face de chaque pièce : ce qu'elle ajoute à toute ta tenue. Les lignes se comparent donc entre elles, et le bas du panneau donne le gain total.",
+      "Équiper : l'infobulle garde le gain face à la pièce remplacée.",
+      "Équiper : l'armure d'une pièce simple est lue sur sa fiche, quelle que soit la phrase du jeu."
      ],
      "en": [
       "Gear up: the gain is written in %, facing each piece: what it adds to your whole outfit. Rows can now be compared with each other, and the foot of the panel gives the total gain.",
@@ -3969,10 +3969,10 @@
      "v": "6.7.0",
      "d": "30/12/2026",
      "fr": [
-      "FR : Équiper : une pièce simple (blanche ou grise) que tu portes ne passe plus pour un « emplacement vide ». Son armure et ses dégâts sont lus sur sa fiche quand le jeu ne les donne pas.",
-      "FR : Équiper : le budget est maintenant ce que tu acceptes de dépenser en tout, affiché en pièces. La liste le remplit avec les achats les plus utiles ; le reste est en gris en bas. Le bas du panneau dit ce qu'il te restera.",
-      "FR : Équiper : « bien mieux » quand le gain dépasse 100 %, et « choix 1/6 » pour les autres choix (clic droit).",
-      "FR : /fc sante montre ce que l'addon lit de ta tenue."
+      "Équiper : une pièce simple (blanche ou grise) que tu portes ne passe plus pour un « emplacement vide ». Son armure et ses dégâts sont lus sur sa fiche quand le jeu ne les donne pas.",
+      "Équiper : le budget est maintenant ce que tu acceptes de dépenser en tout, affiché en pièces. La liste le remplit avec les achats les plus utiles ; le reste est en gris en bas. Le bas du panneau dit ce qu'il te restera.",
+      "Équiper : « bien mieux » quand le gain dépasse 100 %, et « choix 1/6 » pour les autres choix (clic droit).",
+      "/fc sante montre ce que l'addon lit de ta tenue."
      ],
      "en": [
       "Gear up: a plain (white or grey) piece you wear no longer counts as an \"empty slot\". Its armour and damage are read from its tooltip when the game does not give them.",
@@ -3985,7 +3985,7 @@
      "v": "6.6.2",
      "d": "30/12/2026",
      "fr": [
-      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+      "L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
      ],
      "en": [
       "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
@@ -3995,7 +3995,7 @@
      "v": "6.6.1",
      "d": "30/12/2026",
      "fr": [
-      "FR : Golden Touch a sa nouvelle icône : la main qui change la plante en or."
+      "Golden Touch a sa nouvelle icône : la main qui change la plante en or."
      ],
      "en": [
       "Golden Touch gets its new icon: the hand that turns a plant into gold."
@@ -4005,8 +4005,8 @@
      "v": "6.6.0",
      "d": "30/12/2026",
      "fr": [
-      "FR : Farm Coach s'appelle maintenant Golden Touch. Rien n'est perdu : réglages, historique et /fc sont les mêmes.",
-      "FR : Hôtel des ventes : les sept onglets ont plus de place."
+      "Farm Coach s'appelle maintenant Golden Touch. Rien n'est perdu : réglages, historique et /fc sont les mêmes.",
+      "Hôtel des ventes : les sept onglets ont plus de place."
      ],
      "en": [
       "Farm Coach is now called Golden Touch. Nothing is lost: settings, history and /fc stay the same.",
@@ -4017,7 +4017,7 @@
      "v": "6.5.2",
      "d": "30/12/2026",
      "fr": [
-      "FR : Onglet Équiper : la spé affichée et les conseils changent ensemble dès que tu changes de talents."
+      "Onglet Équiper : la spé affichée et les conseils changent ensemble dès que tu changes de talents."
      ],
      "en": [
       "Gear up tab: the displayed spec and the advice change together as soon as you change talents."
@@ -4027,8 +4027,8 @@
      "v": "6.5.1",
      "d": "30/12/2026",
      "fr": [
-      "FR : Onglet Équiper : trois boutons pour choisir la spé. Tu peux jouer Ombre et chercher une tenue de soin. L'étoile montre celle que tu joues.",
-      "FR : Il compare avec ta meilleure pièce pour cette spé : portée, dans tes sacs ou à la banque (ouvre ta banque une fois)."
+      "Onglet Équiper : trois boutons pour choisir la spé. Tu peux jouer Ombre et chercher une tenue de soin. L'étoile montre celle que tu joues.",
+      "Il compare avec ta meilleure pièce pour cette spé : portée, dans tes sacs ou à la banque (ouvre ta banque une fois)."
      ],
      "en": [
       "Gear up tab: three buttons to choose the spec. You can play Shadow and look for a healing set. The star marks the one you play.",
@@ -4039,10 +4039,10 @@
      "v": "6.5.0",
      "d": "30/12/2026",
      "fr": [
-      "FR : Nouvel onglet « Équiper » à l'hôtel des ventes : emplacement par emplacement, ce qui t'améliore pour ta spé sans te ruiner. Un clic ouvre la page de l'objet, tu achètes si tu veux.",
-      "FR : Trois façons de choisir : meilleur rapport, le moins cher, le plus fort. Le budget par pièce suit ta bourse (10, 25, 50 ou 100 %).",
-      "FR : Il tient compte de ce que tu portes, de ce que tu as déjà dans tes sacs et de ce que tu viens d'acheter. Les objets « de l'Aigle », « du Singe »… sont lus avec leurs vraies caractéristiques.",
-      "FR : Les prix du dernier scan complet servent aussi à tes autres personnages du même royaume et de la même faction. Commande : /fc equiper."
+      "Nouvel onglet « Équiper » à l'hôtel des ventes : emplacement par emplacement, ce qui t'améliore pour ta spé sans te ruiner. Un clic ouvre la page de l'objet, tu achètes si tu veux.",
+      "Trois façons de choisir : meilleur rapport, le moins cher, le plus fort. Le budget par pièce suit ta bourse (10, 25, 50 ou 100 %).",
+      "Il tient compte de ce que tu portes, de ce que tu as déjà dans tes sacs et de ce que tu viens d'acheter. Les objets « de l'Aigle », « du Singe »… sont lus avec leurs vraies caractéristiques.",
+      "Les prix du dernier scan complet servent aussi à tes autres personnages du même royaume et de la même faction. Commande : /fc equiper."
      ],
      "en": [
       "New \"Gear up\" tab at the auction house: slot by slot, what improves you for your spec without ruining you. One click opens the item's page, you buy if you want.",
@@ -4055,7 +4055,7 @@
      "v": "6.4.5",
      "d": "30/12/2026",
      "fr": [
-      "FR : l'addon est maintenant entièrement en allemand et en espagnol (il restait des textes en anglais)."
+      "l'addon est maintenant entièrement en allemand et en espagnol (il restait des textes en anglais)."
      ],
      "en": [
       "the addon is now fully in German and Spanish (some texts were still in English)."
@@ -4065,7 +4065,7 @@
      "v": "6.4.4",
      "d": "30/12/2026",
      "fr": [
-      "FR : Objectifs de récolte : ce que tu as déjà dans tes sacs est bien compté."
+      "Objectifs de récolte : ce que tu as déjà dans tes sacs est bien compté."
      ],
      "en": [
       "Gathering goals: what you already have in your bags is counted."
@@ -4075,10 +4075,10 @@
      "v": "6.4.3",
      "d": "30/12/2026",
      "fr": [
-      "FR : Hôtel des ventes : vendre redevient possible pendant la lecture des prix. Elle se met en pause dès que la souris passe sur un objet à vendre, et reprend ensuite.",
-      "FR : La lecture complète ne repart plus à chaque visite : deux fois par jour au plus, même si tu fermes avant la fin. Le bouton « Scan complet » reste disponible quand tu veux.",
-      "FR : Tes sacs : seuls les prix lus il y a plus de 30 minutes sont redemandés. Avant, tout était relu à chaque ouverture.",
-      "FR : Ta propre recherche dans l'hôtel des ventes arrête la lecture complète, au lieu d'être mélangée avec elle."
+      "Hôtel des ventes : vendre redevient possible pendant la lecture des prix. Elle se met en pause dès que la souris passe sur un objet à vendre, et reprend ensuite.",
+      "La lecture complète ne repart plus à chaque visite : deux fois par jour au plus, même si tu fermes avant la fin. Le bouton « Scan complet » reste disponible quand tu veux.",
+      "Tes sacs : seuls les prix lus il y a plus de 30 minutes sont redemandés. Avant, tout était relu à chaque ouverture.",
+      "Ta propre recherche dans l'hôtel des ventes arrête la lecture complète, au lieu d'être mélangée avec elle."
      ],
      "en": [
       "Auction house: you can sell again while prices are being read. The reading pauses as soon as you hover an item to sell, then carries on.",
@@ -4091,8 +4091,8 @@
      "v": "6.4.2",
      "d": "30/12/2026",
      "fr": [
-      "FR : Vendre : les objets de quête échangeables, comme les pages de Strangleronce, sont enfin proposés à la vente quand l'HV rapporte plus que le marchand. Seuls ceux que le jeu lie à toi restent écartés.",
-      "FR : Si une de tes quêtes en cours demande l'objet, il passe en bas avec la mention « ta quête en cours », et un clic ne le vend pas (Alt + clic pour le vendre quand même)."
+      "Vendre : les objets de quête échangeables, comme les pages de Strangleronce, sont enfin proposés à la vente quand l'HV rapporte plus que le marchand. Seuls ceux que le jeu lie à toi restent écartés.",
+      "Si une de tes quêtes en cours demande l'objet, il passe en bas avec la mention « ta quête en cours », et un clic ne le vend pas (Alt + clic pour le vendre quand même)."
      ],
      "en": [
       "Sell: tradable quest items, such as the Stranglethorn pages, are now suggested when the AH pays more than the vendor. Only those the game binds to you stay out.",
@@ -4103,7 +4103,7 @@
      "v": "6.4.1",
      "d": "30/12/2026",
      "fr": [
-      "FR : Hôtel des ventes : après une vente, l'infobulle suit l'objet qui est maintenant sous ta souris, avec ses prix. Elle restait sur celui que tu venais de vendre. Pareil pour les onglets Courses, Affaires, Métiers, et chez le marchand."
+      "Hôtel des ventes : après une vente, l'infobulle suit l'objet qui est maintenant sous ta souris, avec ses prix. Elle restait sur celui que tu venais de vendre. Pareil pour les onglets Courses, Affaires, Métiers, et chez le marchand."
      ],
      "en": [
       "Auction house: after a sale, the tooltip follows the item now under your mouse, with its prices. It used to stay on the one you had just sold. Same for the Shopping, Deals and Professions tabs, and at the vendor."
@@ -4113,10 +4113,10 @@
      "v": "6.4.0",
      "d": "29/12/2026",
      "fr": [
-      "FR : Carte du monde : ce qui se ramasse dans la zone s'affiche en icônes, juste après ses niveaux : plantes, minerais, cuirs et étoffes.",
-      "FR : Seulement ce que tes métiers ramassent (les étoffes, pour tout le monde). Ce qui demande plus de compétence que tu n'en as est grisé. Clic droit : tous les métiers.",
-      "FR : Survol : compétence demandée, abondance et prix à l'HV. Clic sur une plante ou un minerai : la boucle de récolte de la zone.",
-      "FR : Sur un continent, la zone sous la souris montre ses composants. Tout se masque dans les options, « Récolte »."
+      "Carte du monde : ce qui se ramasse dans la zone s'affiche en icônes, juste après ses niveaux : plantes, minerais, cuirs et étoffes.",
+      "Seulement ce que tes métiers ramassent (les étoffes, pour tout le monde). Ce qui demande plus de compétence que tu n'en as est grisé. Clic droit : tous les métiers.",
+      "Survol : compétence demandée, abondance et prix à l'HV. Clic sur une plante ou un minerai : la boucle de récolte de la zone.",
+      "Sur un continent, la zone sous la souris montre ses composants. Tout se masque dans les options, « Récolte »."
      ],
      "en": [
       "World map: what can be gathered in the zone now shows as icons, right after its levels: herbs, ores, leathers and cloths.",
@@ -4129,7 +4129,7 @@
      "v": "6.3.2",
      "d": "29/12/2026",
      "fr": [
-      "FR : « 1 tué » s'écrit enfin sans « s »."
+      "« 1 tué » s'écrit enfin sans « s »."
      ],
      "en": [
       "Small French wording fix."
@@ -4892,8 +4892,8 @@
      "v": "0.15.2",
      "d": "01/01/2027",
      "fr": [
-      "FR : une prise dont la fouille ne se finit pas ne bloque plus la pêche : elle est terminée pour toi au bout de trois secondes, ou quand tu relances ta ligne.",
-      "FR : secours : /tight debloque rend la souris, le curseur et termine une fouille restée ouverte."
+      "une prise dont la fouille ne se finit pas ne bloque plus la pêche : elle est terminée pour toi au bout de trois secondes, ou quand tu relances ta ligne.",
+      "secours : /tight debloque rend la souris, le curseur et termine une fouille restée ouverte."
      ],
      "en": [
       "a catch whose looting never ends no longer blocks fishing: it is ended for you after three seconds, or when you cast again.",
@@ -4904,7 +4904,7 @@
      "v": "0.15.1",
      "d": "01/01/2027",
      "fr": [
-      "FR : les poissons crus rangés dans le sac à composants sont comptés."
+      "les poissons crus rangés dans le sac à composants sont comptés."
      ],
      "en": [
       "raw fish kept in the reagent bag are now counted."
@@ -4914,9 +4914,9 @@
      "v": "0.15.0",
      "d": "31/12/2026",
      "fr": [
-      "FR : « Le poisson s'est échappé » : au deuxième, Tight Lines t'explique pourquoi. Ta pêche est trop basse pour ces eaux, avec le niveau qu'il faudrait et l'appât à poser.",
-      "FR : Les zones propres à WoW Forever (Rives Claires, île de Zéphras, Shen'dralas, Mont Hyjal) ont un niveau conseillé. C'est une estimation, marquée « ~ », qui monte toute seule si tes poissons s'échappent encore.",
-      "FR : Le livre : la rubrique « Ici » n'est plus vide quand tout va bien. L'infobulle du ponton compte les poissons échappés."
+      "« Le poisson s'est échappé » : au deuxième, Tight Lines t'explique pourquoi. Ta pêche est trop basse pour ces eaux, avec le niveau qu'il faudrait et l'appât à poser.",
+      "Les zones propres à WoW Forever (Rives Claires, île de Zéphras, Shen'dralas, Mont Hyjal) ont un niveau conseillé. C'est une estimation, marquée « ~ », qui monte toute seule si tes poissons s'échappent encore.",
+      "Le livre : la rubrique « Ici » n'est plus vide quand tout va bien. L'infobulle du ponton compte les poissons échappés."
      ],
      "en": [
       "\"Your fish got away\": on the second one, Tight Lines tells you why. Your fishing is too low for these waters, with the skill you would need and the lure to use.",
@@ -4928,7 +4928,7 @@
      "v": "0.14.5",
      "d": "31/12/2026",
      "fr": [
-      "FR : Le médaillon de pêche ne s'affiche plus pour un personnage qui n'a pas appris la pêche."
+      "Le médaillon de pêche ne s'affiche plus pour un personnage qui n'a pas appris la pêche."
      ],
      "en": [
       "The fishing medallion no longer shows for a character who has not learned fishing."
@@ -4938,7 +4938,7 @@
      "v": "0.14.4",
      "d": "31/12/2026",
      "fr": [
-      "FR : en donjon et en raid, une seule annonce reste : « tu as encore ta canne à pêche ». /calme pour changer d'avis."
+      "en donjon et en raid, une seule annonce reste : « tu as encore ta canne à pêche ». /calme pour changer d'avis."
      ],
      "en": [
       "in dungeons and raids, only one notice remains: \"you still have your fishing pole on\". /calm to change your mind."
@@ -4948,8 +4948,8 @@
      "v": "0.14.3",
      "d": "30/12/2026",
      "fr": [
-      "FR : Le temps restant de l'appât est lu avec la nouvelle commande de WoW Forever : selon un réglage du jeu, il pouvait rester à zéro.",
-      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+      "Le temps restant de l'appât est lu avec la nouvelle commande de WoW Forever : selon un réglage du jeu, il pouvait rester à zéro.",
+      "L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
      ],
      "en": [
       "The time left on your lure is read with WoW Forever's new command: depending on a game setting, it could stay at zero.",
@@ -4960,7 +4960,7 @@
      "v": "0.14.2",
      "d": "30/12/2026",
      "fr": [
-      "FR : Le livre d'Expert déjà dans tes sacs est reconnu, et les images des poissons s'affichent partout."
+      "Le livre d'Expert déjà dans tes sacs est reconnu, et les images des poissons s'affichent partout."
      ],
      "en": [
       "The Expert book already in your bags is recognised, and fish icons show everywhere."
@@ -5207,9 +5207,9 @@
      "v": "0.17.1",
      "d": "01/01/2027",
      "fr": [
-      "FR : Les objets posés autour du feu sont enfin dans la peinture : luth, meule, bougie, bocal, bannière… 13 objets dessinés, éclairés par le feu. Survole-les pour savoir ce qu'ils donnent et qui les a posés.",
-      "FR : Un feu simple n'accepte que 3 objets. Quand il est complet, la feuille le dit et ne te conseille plus un objet impossible à poser.",
-      "FR : Quand le jeu refuse un objet, sa phrase reste affichée sur la feuille."
+      "Les objets posés autour du feu sont enfin dans la peinture : luth, meule, bougie, bocal, bannière… 13 objets dessinés, éclairés par le feu. Survole-les pour savoir ce qu'ils donnent et qui les a posés.",
+      "Un feu simple n'accepte que 3 objets. Quand il est complet, la feuille le dit et ne te conseille plus un objet impossible à poser.",
+      "Quand le jeu refuse un objet, sa phrase reste affichée sur la feuille."
      ],
      "en": [
       "Objects placed around the fire are now in the painting: lute, wheel, candle, fish bowl, banner... 13 drawn objects, lit by the fire. Hover them to see what they give and who placed them.",
@@ -5221,13 +5221,13 @@
      "v": "0.17.0",
      "d": "31/12/2026",
      "fr": [
-      "FR : Un clic sur le couchage peint déroule ton sac, là où tu te tiens. Avant, il fallait ouvrir la rangée, cliquer l'icône, puis viser un sol caché par la peinture.",
-      "FR : Pendant les 15 secondes où il se déroule, la peinture montre une barre et le temps qui reste. C'est vrai pour tout ce que tu lances, fenêtre ouverte.",
-      "FR : Quand le jeu te demande de montrer un endroit au sol, la peinture s'efface.",
-      "FR : Couché, l'étiquette compte les secondes avant le prochain +1 %. Elle affichait « +0 % » pendant une minute.",
-      "FR : Le bonus du feu une fois pris, son heure reste affichée. Le compte de 60 secondes ne repart plus pour rien.",
-      "FR : Tes bonus : « +5 % XP » au lieu de « +5 XP », et chaque chiffre va avec sa caractéristique. Les résistances sont reconnues.",
-      "FR : Un sac en recharge dit dans combien de temps il sera prêt."
+      "Un clic sur le couchage peint déroule ton sac, là où tu te tiens. Avant, il fallait ouvrir la rangée, cliquer l'icône, puis viser un sol caché par la peinture.",
+      "Pendant les 15 secondes où il se déroule, la peinture montre une barre et le temps qui reste. C'est vrai pour tout ce que tu lances, fenêtre ouverte.",
+      "Quand le jeu te demande de montrer un endroit au sol, la peinture s'efface.",
+      "Couché, l'étiquette compte les secondes avant le prochain +1 %. Elle affichait « +0 % » pendant une minute.",
+      "Le bonus du feu une fois pris, son heure reste affichée. Le compte de 60 secondes ne repart plus pour rien.",
+      "Tes bonus : « +5 % XP » au lieu de « +5 XP », et chaque chiffre va avec sa caractéristique. Les résistances sont reconnues.",
+      "Un sac en recharge dit dans combien de temps il sera prêt."
      ],
      "en": [
       "One click on the painted bedroll unrolls your bag right where you stand. Before, you had to open the row, click the icon, then aim at ground hidden by the painting.",
@@ -5243,7 +5243,7 @@
      "v": "0.16.3",
      "d": "31/12/2026",
      "fr": [
-      "FR : en donjon et en raid, le camp se range et ne dit plus rien. Il revient à la sortie. /calme pour changer d'avis."
+      "en donjon et en raid, le camp se range et ne dit plus rien. Il revient à la sortie. /calme pour changer d'avis."
      ],
      "en": [
       "in dungeons and raids, the camp is put away and keeps quiet. It returns when you leave. /calm to change your mind."
@@ -5253,8 +5253,8 @@
      "v": "0.16.2",
      "d": "30/12/2026",
      "fr": [
-      "FR : Tes bonus : plus de « augmentée de 0 » quand le jeu ne donne pas le vrai chiffre. La feuille n'a plus d'entailles coupées net ni de pli sous le texte.",
-      "FR : Le chat qui traverse le camp a la taille d'un chat. Il ressemblait à un tigre."
+      "Tes bonus : plus de « augmentée de 0 » quand le jeu ne donne pas le vrai chiffre. La feuille n'a plus d'entailles coupées net ni de pli sous le texte.",
+      "Le chat qui traverse le camp a la taille d'un chat. Il ressemblait à un tigre."
      ],
      "en": [
       "Your bonuses: no more \"increased by 0\" when the game does not give the real number. The sheet no longer has cut-off notches nor a fold under the text.",
@@ -5265,7 +5265,7 @@
      "v": "0.16.1",
      "d": "30/12/2026",
      "fr": [
-      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+      "L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
      ],
      "en": [
       "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
@@ -5275,10 +5275,10 @@
      "v": "0.16.0",
      "d": "29/12/2026",
      "fr": [
-      "FR : Une feuille à côté du campement montre ce que tu as gagné : ce que donne ton repas, ton couchage, et chaque bonus pris au feu, avec le temps qui reste. La croix la replie.",
-      "FR : Autour du feu : les objets déjà posés, qui les a posés, et lequel des tiens est le plus utile à poser. Un objet du camp que tu survoles est noté aussi.",
-      "FR : Dans ta rangée d'objets, une coche marque ceux qui sont déjà posés, et le conseillé brille.",
-      "FR : S'allonger dans le sac d'un ami est reconnu, et un ami couché apparaît dans le deuxième couchage au lieu d'être assis au feu."
+      "Une feuille à côté du campement montre ce que tu as gagné : ce que donne ton repas, ton couchage, et chaque bonus pris au feu, avec le temps qui reste. La croix la replie.",
+      "Autour du feu : les objets déjà posés, qui les a posés, et lequel des tiens est le plus utile à poser. Un objet du camp que tu survoles est noté aussi.",
+      "Dans ta rangée d'objets, une coche marque ceux qui sont déjà posés, et le conseillé brille.",
+      "S'allonger dans le sac d'un ami est reconnu, et un ami couché apparaît dans le deuxième couchage au lieu d'être assis au feu."
      ],
      "en": [
       "A note beside the camp shows what you earned: what your meal gives, your bedroll, and each bonus from the fire, with the time left. The cross folds it.",
@@ -5291,7 +5291,7 @@
      "v": "0.15.4",
      "d": "29/12/2026",
      "fr": [
-      "FR : Le campement peint : le soir tombe entre 18 h et 20 h, comme dans le jeu."
+      "Le campement peint : le soir tombe entre 18 h et 20 h, comme dans le jeu."
      ],
      "en": [
       "The painted camp: dusk now falls between 6 and 8 pm, like in the game."
@@ -5630,7 +5630,7 @@
      "v": "0.20.10",
      "d": "31/12/2026",
      "fr": [
-      "FR : en donjon et en raid, plus rien ne part tout seul : ni scène d'absence ou d'immobilité (elle cachait toute l'interface après deux minutes sans bouger), ni voile rouge à la vie basse, ni écran sombre à la mort, ni titre de lieu, ni zoom sur les personnages. /calme pour les remettre."
+      "en donjon et en raid, plus rien ne part tout seul : ni scène d'absence ou d'immobilité (elle cachait toute l'interface après deux minutes sans bouger), ni voile rouge à la vie basse, ni écran sombre à la mort, ni titre de lieu, ni zoom sur les personnages. /calme pour les remettre."
      ],
      "en": [
       "in dungeons and raids, nothing starts by itself any more: no away or idle scene (it hid the whole interface after two minutes without moving), no red veil at low health, no dark screen on death, no place title, no zoom on characters. /calm to bring them back."
@@ -5640,10 +5640,10 @@
      "v": "0.20.9",
      "d": "30/12/2026",
      "fr": [
-      "FR : Vols en cinéma : si une autre scène traînait encore au décollage (coin du feu, immobile, absent), elle bloquait celle du vol. Elle lui laisse maintenant la place.",
-      "FR : Une invitation, un appel ou un partage de butin en vol rend l'interface quinze secondes, puis la scène reprend. Avant, elle était perdue jusqu'à l'atterrissage. Échap la ferme toujours pour tout le trajet.",
-      "FR : Si la scène casse au lancement, tout est rendu et elle est retentée. /scenic diag vol dit ce qui s'est passé.",
-      "FR : Le nom du boss ne s'affiche plus en grand en donjon ni en raid. Il reste pour les boss du monde ; une case le remet partout."
+      "Vols en cinéma : si une autre scène traînait encore au décollage (coin du feu, immobile, absent), elle bloquait celle du vol. Elle lui laisse maintenant la place.",
+      "Une invitation, un appel ou un partage de butin en vol rend l'interface quinze secondes, puis la scène reprend. Avant, elle était perdue jusqu'à l'atterrissage. Échap la ferme toujours pour tout le trajet.",
+      "Si la scène casse au lancement, tout est rendu et elle est retentée. /scenic diag vol dit ce qui s'est passé.",
+      "Le nom du boss ne s'affiche plus en grand en donjon ni en raid. Il reste pour les boss du monde ; une case le remet partout."
      ],
      "en": [
       "Cinematic flights: if another scene was still running at takeoff (campfire, standing still, away), it blocked the flight one. It now makes way for it.",
@@ -5656,7 +5656,7 @@
      "v": "0.20.8",
      "d": "30/12/2026",
      "fr": [
-      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+      "L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
      ],
      "en": [
       "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
@@ -5986,27 +5986,44 @@
     "LayOfTheLand"
    ],
    "name": "Lay of the Land",
-   "version": "0.15.0",
+   "version": "0.16.0",
    "icon": "layoftheland.png",
    "tagfr": "Carte du monde · ALPHA",
    "tagen": "World map · ALPHA",
    "col": "#FF9A6B",
    "fr": "Accès anticipé, bugs possibles · La carte du monde peinte à la main et vivante, avec les plans des donjons. Remplace Dead Ends et la carte d'Evincia UI. Environ 70 Mo à télécharger.",
    "en": "Early access, expect bugs · A living, hand-painted world map, with the dungeon plans. Replaces Dead Ends and Evincia UI's map. About 70 MB to download.",
-   "file": "LayOfTheLand-0.15.0.zip",
-   "size": 68587610,
-   "sha256": "5144f08d6a2b694b0715255156557f50bdcbb2334291da28515377159b39b6d9",
+   "file": "LayOfTheLand-0.16.0.zip",
+   "size": 83406598,
+   "sha256": "bfae6b21a8ccfb430f981c4fb3e01476bdfa523c3907b9736fd77c996e9446a7",
    "changes": [
+    {
+     "v": "0.16.0",
+     "d": "02/01/2027",
+     "fr": [
+      "Six nouvelles zones peintes à la main : les Tarides, la Forêt des Pins-Argentés, le Bois de la Pénombre, les Carmines, Sombrivage et Tanaris. Les routes, les villages et les noms des lieux sont à leur vraie place.",
+      "De la vie dans chacune : feux de camp et fenêtres la nuit, feux follets dans les cimetières du Bois de la Pénombre, mouettes sur les côtes, l'eau du lac Placide qui bouge.",
+      "Les Tarides, Durotar et la Marche de l'Ouest prennent deux fois moins de place sur le disque, sans perdre en netteté.",
+      "Toujours en ALPHA : redémarre le jeu en entier pour voir les nouvelles zones."
+     ],
+     "en": [
+      "Six new hand-painted zones: The Barrens, Silverpine Forest, Duskwood, Redridge Mountains, Darkshore and Tanaris. Roads, towns and place names are where they really are.",
+      "Each one is alive: campfires at night, will-o'-the-wisps in Duskwood's graveyards, gulls along the coasts, moving water on Lake Everstill.",
+      "The Barrens, Durotar and Westfall take half the disk space, with no loss of sharpness.",
+      "Still ALPHA: restart the whole game to see the new zones."
+     ],
+     "big": true
+    },
     {
      "v": "0.15.0",
      "d": "02/01/2027",
      "fr": [
-      "FR : ALPHA, accès anticipé. C'est un aperçu : il manque encore des zones peintes et il peut rester des bugs. Tes retours sont les bienvenus sur Discord.",
-      "FR : Une seule carte pour tout, sur ta touche de carte : le monde dehors, le plan et les boss en donjon. Dead Ends est inclus dedans : il se coupe tout seul et tes réglages sont repris.",
-      "FR : Les six capitales peintes à la main, avec les noms des quartiers : Hurlevent, Forgefer, Darnassus, Orgrimmar, les Pitons-du-Tonnerre et Fossoyeuse.",
-      "FR : Neuf régions peintes, qui se dévoilent avec ton exploration : Elwynn, Dun Morogh, Loch Modan, la Marche de l'Ouest, Teldrassil, Durotar, Mulgore, Tirisfal et Feralas.",
-      "FR : La carte vit : reflets sur l'eau, oiseaux qui s'envolent, feux de camp, lave à Forgefer, météo, jour et nuit. Chaque effet a sa case dans les réglages, et « Effets allégés » les réduit.",
-      "FR : Pour revenir en arrière, décoche Lay of the Land dans la liste des addons du jeu, et recoche Dead Ends si tu l'avais. Il pèse environ 160 Mo une fois installé."
+      "ALPHA, accès anticipé. C'est un aperçu : il manque encore des zones peintes et il peut rester des bugs. Tes retours sont les bienvenus sur Discord.",
+      "Une seule carte pour tout, sur ta touche de carte : le monde dehors, le plan et les boss en donjon. Dead Ends est inclus dedans : il se coupe tout seul et tes réglages sont repris.",
+      "Les six capitales peintes à la main, avec les noms des quartiers : Hurlevent, Forgefer, Darnassus, Orgrimmar, les Pitons-du-Tonnerre et Fossoyeuse.",
+      "Neuf régions peintes, qui se dévoilent avec ton exploration : Elwynn, Dun Morogh, Loch Modan, la Marche de l'Ouest, Teldrassil, Durotar, Mulgore, Tirisfal et Feralas.",
+      "La carte vit : reflets sur l'eau, oiseaux qui s'envolent, feux de camp, lave à Forgefer, météo, jour et nuit. Chaque effet a sa case dans les réglages, et « Effets allégés » les réduit.",
+      "Pour revenir en arrière, décoche Lay of the Land dans la liste des addons du jeu, et recoche Dead Ends si tu l'avais. Il pèse environ 160 Mo une fois installé."
      ],
      "en": [
       "ALPHA, early access. This is a preview: some painted zones are still missing and there may be bugs. Your feedback is welcome on Discord.",
@@ -6017,7 +6034,8 @@
       "To go back, untick Lay of the Land in the game's addon list, and tick Dead Ends again if you had it. It takes about 160 MB once installed."
      ]
     }
-   ]
+   ],
+   "since": "02/01/2027"
   },
   {
    "folder": "DeadEnds",
@@ -6040,10 +6058,10 @@
      "v": "0.6.0",
      "d": "01/01/2027",
      "fr": [
-      "FR : La fiche de chaque boss. Un clic sur son nom ou sur son sceau : ses dangers (trois au plus, avec le nom et l'icône du jeu), un conseil en une ligne, et son butin. Ce qui dépend de toi est surligné : « à toi de l'interrompre », « à toi de dissiper », et si tu es tank « tourne-le dos au groupe ».",
-      "FR : Son butin est trié pour ta classe. Avec Evincia UI, chaque objet dit ce qu'il t'apporte (+18 %), le meilleur en premier. La chance d'obtention est dans sa bulle, quand elle est connue.",
-      "FR : Passe la souris sur un boss : un aperçu sur le plan, et ses dangers dans sa bulle en donjon. Jamais pendant un combat. Se coupe dans les réglages.",
-      "FR : Corrigé : des traits roses traversaient les plans en plein air."
+      "La fiche de chaque boss. Un clic sur son nom ou sur son sceau : ses dangers (trois au plus, avec le nom et l'icône du jeu), un conseil en une ligne, et son butin. Ce qui dépend de toi est surligné : « à toi de l'interrompre », « à toi de dissiper », et si tu es tank « tourne-le dos au groupe ».",
+      "Son butin est trié pour ta classe. Avec Evincia UI, chaque objet dit ce qu'il t'apporte (+18 %), le meilleur en premier. La chance d'obtention est dans sa bulle, quand elle est connue.",
+      "Passe la souris sur un boss : un aperçu sur le plan, et ses dangers dans sa bulle en donjon. Jamais pendant un combat. Se coupe dans les réglages.",
+      "Corrigé : des traits roses traversaient les plans en plein air."
      ],
      "en": [
       "a card for every boss. Click its name or its seal: its dangers (three at most, with the game's own name and icon), one line of advice, and its loot. What is up to you is highlighted: \"interrupt it yourself\", \"yours to remove\", and if you tank \"turn him away from the group\".",
@@ -6056,7 +6074,7 @@
      "v": "0.5.4",
      "d": "31/12/2026",
      "fr": [
-      "FR : Les Mortemines, étage 2 : le Cuirassé est là, avec son quai et sa passerelle. Le jeu n'a pas d'image pour lui : il est peint d'après sa vraie forme, à sa vraie place. M. Smite, Vertepeau et VanCleef sont enfin sur le bateau."
+      "Les Mortemines, étage 2 : le Cuirassé est là, avec son quai et sa passerelle. Le jeu n'a pas d'image pour lui : il est peint d'après sa vraie forme, à sa vraie place. M. Smite, Vertepeau et VanCleef sont enfin sur le bateau."
      ],
      "en": [
       "The Deadmines, floor 2: the juggernaut is there, with its dock and gangway. The game holds no picture of it: it is painted from its real shape, in its real place. Mr. Smite, Greenskin and VanCleef finally stand on the ship."
@@ -6066,7 +6084,7 @@
      "v": "0.5.3",
      "d": "31/12/2026",
      "fr": [
-      "FR : Petite carte : les salles sont éclaircies et restent nettes, seul le fond devient transparent. Le mode d'emploi écrit dessous ne s'affiche plus que quand le plan est ouvert ou que tu tiens Maj."
+      "Petite carte : les salles sont éclaircies et restent nettes, seul le fond devient transparent. Le mode d'emploi écrit dessous ne s'affiche plus que quand le plan est ouvert ou que tu tiens Maj."
      ],
      "en": [
       "Small map: rooms are brighter and stay sharp, only the background gets transparent. The help line below it now shows only while the plan is open or while you hold Shift."
@@ -6076,8 +6094,8 @@
      "v": "0.5.2",
      "d": "31/12/2026",
      "fr": [
-      "FR : Petite carte transparente : elle apparaît dès que tu coches l'option, même hors d'un donjon. Un bouton « Montrer / Cacher la petite carte » arrive sous le plan. Maj + glisser la déplace, Maj + molette change sa taille, et sa transparence se règle.",
-      "FR : Les réglages s'ouvrent maintenant devant le plan, plus derrière."
+      "Petite carte transparente : elle apparaît dès que tu coches l'option, même hors d'un donjon. Un bouton « Montrer / Cacher la petite carte » arrive sous le plan. Maj + glisser la déplace, Maj + molette change sa taille, et sa transparence se règle.",
+      "Les réglages s'ouvrent maintenant devant le plan, plus derrière."
      ],
      "en": [
       "Small see-through map: it shows as soon as you tick the option, even outside a dungeon. A \"Show / Hide the small map\" button appears under the plan. Shift + drag moves it, Shift + wheel resizes it, and its transparency can be set.",
@@ -6088,8 +6106,8 @@
      "v": "0.5.1",
      "d": "31/12/2026",
      "fr": [
-      "FR : corrigé : dès qu'un sceau devait être posé, le dessin s'arrêtait. Ragefeu, Maraudon et tous les donjons classiques montraient des morceaux éparpillés et les boss du donjon précédent. Les 62 plans ont été revus un par un.",
-      "FR : Mortemines : la crique du bateau est dessinée, et deux boss presque au même endroit gardent leurs deux numéros lisibles."
+      "corrigé : dès qu'un sceau devait être posé, le dessin s'arrêtait. Ragefeu, Maraudon et tous les donjons classiques montraient des morceaux éparpillés et les boss du donjon précédent. Les 62 plans ont été revus un par un.",
+      "Mortemines : la crique du bateau est dessinée, et deux boss presque au même endroit gardent leurs deux numéros lisibles."
      ],
      "en": [
       "fixed: as soon as a seal had to be placed, drawing stopped. Ragefire, Maraudon and every classic dungeon showed scattered pieces and the previous dungeon's bosses. All 62 plans were checked one by one.",
@@ -6100,9 +6118,9 @@
      "v": "0.4.0",
      "d": "31/12/2026",
      "fr": [
-      "FR : Un clic sur l'icône d'un donjon, sur la carte du monde, ouvre son plan : pour le regarder et préparer ta route avant d'y aller. Marche sur la carte du jeu et sur la carte Evincia, avec ou sans DuoQuest.",
-      "FR : « Tracer ma route » : chaque clic pose une étape numérotée, reliée par des pointillés dorés. Elle est gardée, donjon par donjon, et ton groupe la voit à la couleur de ta classe.",
-      "FR : Un portail qui mène à deux donjons propose l'autre (« Aussi ici »). Avec DuoQuest, « Flèche vers l'entrée » te guide jusqu'au portail."
+      "Un clic sur l'icône d'un donjon, sur la carte du monde, ouvre son plan : pour le regarder et préparer ta route avant d'y aller. Marche sur la carte du jeu et sur la carte Evincia, avec ou sans DuoQuest.",
+      "« Tracer ma route » : chaque clic pose une étape numérotée, reliée par des pointillés dorés. Elle est gardée, donjon par donjon, et ton groupe la voit à la couleur de ta classe.",
+      "Un portail qui mène à deux donjons propose l'autre (« Aussi ici »). Avec DuoQuest, « Flèche vers l'entrée » te guide jusqu'au portail."
      ],
      "en": [
       "Click a dungeon's icon on the world map to open its plan: look around and prepare your route before you go. Works on the game map and on the Evincia map, with or without DuoQuest.",
@@ -6114,12 +6132,12 @@
      "v": "0.3.1",
      "d": "31/12/2026",
      "fr": [
-      "FR : Première version bêta. En donjon, ta touche de carte (M) ouvre le plan de l'étage ; Maj + M ouvre la carte du monde.",
-      "FR : Les vraies salles vues de dessus, ou le plan dessiné du jeu, au choix. Les boss dans l'ordre, barrés une fois tombés, avec tes objectifs de quête.",
-      "FR : Ta position en direct, hors combat et carte ouverte. Elle est calculée par l'addon : elle peut se tromper de quelques mètres, et c'est ce que la bêta doit vérifier.",
-      "FR : Un clic pose un repère que ton groupe voit, s'il a l'addon.",
-      "FR : 29 donjons. Dans ceux de WoW Forever, l'endroit des boss reste à poser : choisis un boss dans la liste, puis clique sur le plan.",
-      "FR : Un souci de position ? Tape /deadends diag et envoie-nous les deux lignes affichées."
+      "Première version bêta. En donjon, ta touche de carte (M) ouvre le plan de l'étage ; Maj + M ouvre la carte du monde.",
+      "Les vraies salles vues de dessus, ou le plan dessiné du jeu, au choix. Les boss dans l'ordre, barrés une fois tombés, avec tes objectifs de quête.",
+      "Ta position en direct, hors combat et carte ouverte. Elle est calculée par l'addon : elle peut se tromper de quelques mètres, et c'est ce que la bêta doit vérifier.",
+      "Un clic pose un repère que ton groupe voit, s'il a l'addon.",
+      "29 donjons. Dans ceux de WoW Forever, l'endroit des boss reste à poser : choisis un boss dans la liste, puis clique sur le plan.",
+      "Un souci de position ? Tape /deadends diag et envoie-nous les deux lignes affichées."
      ],
      "en": [
       "First beta version. In a dungeon, your map key (M) opens the floor plan; Shift + M opens the world map.",
@@ -6153,7 +6171,7 @@
      "v": "1.15.5",
      "d": "01/01/2027",
      "fr": [
-      "FR : pendant une incantation, l'emblème passe sous le nom du sort au lieu de le couvrir"
+      "pendant une incantation, l'emblème passe sous le nom du sort au lieu de le couvrir"
      ],
      "en": [
       "while an enemy is casting, the emblem now sits below the spell name instead of covering it"
@@ -6163,7 +6181,7 @@
      "v": "1.15.4",
      "d": "31/12/2026",
      "fr": [
-      "FR : Avec Evincia UI, l'emblème d'aggro se place sous les points de combo du voleur et du druide. Il cachait celui du milieu."
+      "Avec Evincia UI, l'emblème d'aggro se place sous les points de combo du voleur et du druide. Il cachait celui du milieu."
      ],
      "en": [
       "With Evincia UI, the aggro emblem sits below the rogue's and druid's combo points. It used to hide the middle one."
@@ -6173,7 +6191,7 @@
      "v": "1.15.3",
      "d": "31/12/2026",
      "fr": [
-      "FR : prêt pour le calme en donjon de la famille Evincia (/calme). Les alertes d'ici, elles, restent : elles aident à jouer."
+      "prêt pour le calme en donjon de la famille Evincia (/calme). Les alertes d'ici, elles, restent : elles aident à jouer."
      ],
      "en": [
       "ready for the Evincia family's dungeon calm (/calm). The alerts from this addon stay: they help you play."
@@ -6183,7 +6201,7 @@
      "v": "1.15.2",
      "d": "30/12/2026",
      "fr": [
-      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+      "L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
      ],
      "en": [
       "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
@@ -6193,7 +6211,7 @@
      "v": "1.15.1",
      "d": "30/12/2026",
      "fr": [
-      "FR : l'addon est maintenant entièrement en allemand et en espagnol (il restait des textes en anglais)."
+      "l'addon est maintenant entièrement en allemand et en espagnol (il restait des textes en anglais)."
      ],
      "en": [
       "the addon is now fully in German and Spanish (some texts were still in English)."
@@ -6203,8 +6221,8 @@
      "v": "1.15.0",
      "d": "30/12/2026",
      "fr": [
-      "FR : À trois monstres et plus, le texte (« SOIGNEUR > … ») ne reste que sur ta cible. Les autres barres gardent leur emblème, plus petit. Option pour revenir comme avant.",
-      "FR : Soigneur : « SUR TOI ! » au lieu de ton propre nom."
+      "À trois monstres et plus, le texte (« SOIGNEUR > … ») ne reste que sur ta cible. Les autres barres gardent leur emblème, plus petit. Option pour revenir comme avant.",
+      "Soigneur : « SUR TOI ! » au lieu de ton propre nom."
      ],
      "en": [
       "With three mobs or more, the text (\"HEALER > …\") only stays on your target. The other bars keep their emblem, smaller. An option brings the old display back.",
@@ -6376,7 +6394,7 @@
      "v": "1.10.9",
      "d": "31/12/2026",
      "fr": [
-      "FR : prêt pour le calme en donjon de la famille Evincia (/calme). Les alertes d'ici, elles, restent : elles aident à jouer."
+      "prêt pour le calme en donjon de la famille Evincia (/calme). Les alertes d'ici, elles, restent : elles aident à jouer."
      ],
      "en": [
       "ready for the Evincia family's dungeon calm (/calm). The alerts from this addon stay: they help you play."
@@ -6386,7 +6404,7 @@
      "v": "1.10.8",
      "d": "30/12/2026",
      "fr": [
-      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+      "L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
      ],
      "en": [
       "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
@@ -6396,7 +6414,7 @@
      "v": "1.10.7",
      "d": "30/12/2026",
      "fr": [
-      "FR : l'addon est maintenant entièrement en allemand et en espagnol (il restait des textes en anglais)."
+      "l'addon est maintenant entièrement en allemand et en espagnol (il restait des textes en anglais)."
      ],
      "en": [
       "the addon is now fully in German and Spanish (some texts were still in English)."
@@ -6537,7 +6555,7 @@
      "v": "0.14.5",
      "d": "02/01/2027",
      "fr": [
-      "FR : Options plus simples : la liste des autres addons est retirée."
+      "Options plus simples : la liste des autres addons est retirée."
      ],
      "en": [
       "Simpler options: the list of other addons is gone."
@@ -6547,7 +6565,7 @@
      "v": "0.14.4",
      "d": "01/01/2027",
      "fr": [
-      "FR : la nourriture du familier rangée dans le sac à composants est reconnue."
+      "la nourriture du familier rangée dans le sac à composants est reconnue."
      ],
      "en": [
       "pet food kept in the reagent bag is now recognised."
@@ -6557,7 +6575,7 @@
      "v": "0.14.3",
      "d": "31/12/2026",
      "fr": [
-      "FR : en donjon et en raid, seules les alertes sur ton familier et tes munitions s'affichent. /calme pour changer d'avis."
+      "en donjon et en raid, seules les alertes sur ton familier et tes munitions s'affichent. /calme pour changer d'avis."
      ],
      "en": [
       "in dungeons and raids, only alerts about your pet and your ammo show. /calm to change your mind."
@@ -6567,7 +6585,7 @@
      "v": "0.14.2",
      "d": "30/12/2026",
      "fr": [
-      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+      "L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
      ],
      "en": [
       "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
@@ -6577,8 +6595,8 @@
      "v": "0.14.1",
      "d": "30/12/2026",
      "fr": [
-      "FR : l'addon est maintenant entièrement en allemand et en espagnol (il restait des textes en anglais).",
-      "FR : le carnet dit « rare » quand la bête que tu regardes est une bête rare notée par les guides."
+      "l'addon est maintenant entièrement en allemand et en espagnol (il restait des textes en anglais).",
+      "le carnet dit « rare » quand la bête que tu regardes est une bête rare notée par les guides."
      ],
      "en": [
       "the addon is now fully in German and Spanish (some texts were still in English).",
@@ -6589,10 +6607,10 @@
      "v": "0.14.0",
      "d": "30/12/2026",
      "fr": [
-      "FR : Page Sur la piste : les bêtes secrètes, celles qui ne viennent que si on les appelle (Ta'shkal au Mont Hyjal et trois autres), étape par étape, avec les flèches.",
-      "FR : 88 bêtes de légende au lieu de 18 : les rares et les nommées de WoW Forever, leur vitesse, leur allure et ce qu'elles apprennent, classées selon ton niveau.",
-      "FR : Survole une bête rapide : l'infobulle donne sa vitesse d'attaque.",
-      "FR : Le renard a son dessin. Quelques familles du guide sont corrigées."
+      "Page Sur la piste : les bêtes secrètes, celles qui ne viennent que si on les appelle (Ta'shkal au Mont Hyjal et trois autres), étape par étape, avec les flèches.",
+      "88 bêtes de légende au lieu de 18 : les rares et les nommées de WoW Forever, leur vitesse, leur allure et ce qu'elles apprennent, classées selon ton niveau.",
+      "Survole une bête rapide : l'infobulle donne sa vitesse d'attaque.",
+      "Le renard a son dessin. Quelques familles du guide sont corrigées."
      ],
      "en": [
       "On the trail page: the secret beasts, the ones that only come when called (Ta'shkal in Mount Hyjal and three others), step by step, with arrows.",
@@ -6605,12 +6623,12 @@
      "v": "0.13.0",
      "d": "30/12/2026",
      "fr": [
-      "FR : Minuteurs : tes piqûres sur chaque cible, tes pièges (posés, puis déclenchés) et tes faucons. Une ligne n'apparaît que quand elle sert. Shift + glisser pour les déplacer, /bm minuteurs pour un aperçu.",
-      "FR : Nouvelle page « Guide » dans le livre : les 100 rangs de techniques, les bêtes qui les connaissent, leur zone et leur niveau. Un clic pose une flèche.",
-      "FR : Page Dressage : le meilleur rang que ton familier peut apprendre maintenant, et la bête la plus simple à aller chercher.",
-      "FR : Survole une bête : l'infobulle dit ce que tu apprendrais en la domptant.",
-      "FR : Familles à jour pour WoW Forever : le renard, les oiseaux de proie et les nouvelles techniques de chaque famille.",
-      "FR : Les bêtes élites ne sont plus notées « pas domptables »."
+      "Minuteurs : tes piqûres sur chaque cible, tes pièges (posés, puis déclenchés) et tes faucons. Une ligne n'apparaît que quand elle sert. Shift + glisser pour les déplacer, /bm minuteurs pour un aperçu.",
+      "Nouvelle page « Guide » dans le livre : les 100 rangs de techniques, les bêtes qui les connaissent, leur zone et leur niveau. Un clic pose une flèche.",
+      "Page Dressage : le meilleur rang que ton familier peut apprendre maintenant, et la bête la plus simple à aller chercher.",
+      "Survole une bête : l'infobulle dit ce que tu apprendrais en la domptant.",
+      "Familles à jour pour WoW Forever : le renard, les oiseaux de proie et les nouvelles techniques de chaque famille.",
+      "Les bêtes élites ne sont plus notées « pas domptables »."
      ],
      "en": [
       "Timers: your stings on each target, your traps (set, then sprung) and your hawks. A line only shows when it is useful. Shift + drag to move them, /bm timers for a preview.",
@@ -6625,12 +6643,12 @@
      "v": "0.12.0",
      "d": "30/12/2026",
      "fr": [
-      "FR : Grande révision pour WoW Forever. Le jeu a retiré beaucoup de fonctions de Classic : l'humeur était estimée, les boutons Nourrir, Appeler et Ranimer ne connaissaient plus le nom des sorts, la portée, les achats chez le marchand, le dressage, l'écurie et les infobulles des bêtes ne répondaient plus. Tout parle maintenant au jeu directement.",
-      "FR : Un seul bouton pour le familier, même en combat : il le nourrit, le soigne en combat, l'appelle ou le ranime. Clic droit : le soigner. Deux touches à régler dans Échap > Options > Raccourcis > AddOns.",
-      "FR : L'humeur exacte, qui descend petit à petit, avec le temps qu'il lui reste à être heureux.",
-      "FR : Le bon repas : celui qui le nourrit vraiment à son niveau, et parmi eux le moins cher. L'infobulle prévient quand il est trop faible, ou quand le familier est presque repu.",
-      "FR : Barre du Tir automatique calée sur le minuteur du jeu, et vraie détection du contact, de la zone morte et de la portée.",
-      "FR : La vie du familier, en une ligne fine sous le bouton. Nouvelle macro : Grondement automatique, activé ou coupé d'un clic."
+      "Grande révision pour WoW Forever. Le jeu a retiré beaucoup de fonctions de Classic : l'humeur était estimée, les boutons Nourrir, Appeler et Ranimer ne connaissaient plus le nom des sorts, la portée, les achats chez le marchand, le dressage, l'écurie et les infobulles des bêtes ne répondaient plus. Tout parle maintenant au jeu directement.",
+      "Un seul bouton pour le familier, même en combat : il le nourrit, le soigne en combat, l'appelle ou le ranime. Clic droit : le soigner. Deux touches à régler dans Échap > Options > Raccourcis > AddOns.",
+      "L'humeur exacte, qui descend petit à petit, avec le temps qu'il lui reste à être heureux.",
+      "Le bon repas : celui qui le nourrit vraiment à son niveau, et parmi eux le moins cher. L'infobulle prévient quand il est trop faible, ou quand le familier est presque repu.",
+      "Barre du Tir automatique calée sur le minuteur du jeu, et vraie détection du contact, de la zone morte et de la portée.",
+      "La vie du familier, en une ligne fine sous le bouton. Nouvelle macro : Grondement automatique, activé ou coupé d'un clic."
      ],
      "en": [
       "Big overhaul for WoW Forever. The game removed many Classic functions: happiness was only estimated, the Feed, Call and Revive buttons no longer knew the spell names, and range, vendor shopping, training, stable and beast tooltips had stopped answering. Everything now talks to the game directly.",
@@ -6645,10 +6663,10 @@
      "v": "0.11.0",
      "d": "30/12/2026",
      "fr": [
-      "FR : Les boutons d'ordre du familier (Attaquer, Suivre, Passif…) au-dessus de la barre du chasseur peuvent être retirés : /bm options, « Ordres du familier au-dessus de la barre ».",
-      "FR : Barre du chasseur : les textes ne se chevauchent plus et les munitions restent toujours lisibles. La barre prend la hauteur de son texte.",
-      "FR : Barre redimensionnable : passe la souris dans son coin en bas à droite. Glisser change la largeur, la molette change la taille.",
-      "FR : Le panneau d'options dans les options du jeu défile : les réglages du bas étaient hors d'atteinte."
+      "Les boutons d'ordre du familier (Attaquer, Suivre, Passif…) au-dessus de la barre du chasseur peuvent être retirés : /bm options, « Ordres du familier au-dessus de la barre ».",
+      "Barre du chasseur : les textes ne se chevauchent plus et les munitions restent toujours lisibles. La barre prend la hauteur de son texte.",
+      "Barre redimensionnable : passe la souris dans son coin en bas à droite. Glisser change la largeur, la molette change la taille.",
+      "Le panneau d'options dans les options du jeu défile : les réglages du bas étaient hors d'atteinte."
      ],
      "en": [
       "The pet order buttons (Attack, Follow, Passive…) above the hunter bar can now be removed: /bm options, \"Pet orders above the bar\".",
@@ -6832,7 +6850,7 @@
      "v": "1.0.2",
      "d": "31/12/2026",
      "fr": [
-      "FR : le calme en donjon et en raid : rien ne s'affiche plus qui n'aide pas à jouer. /calme pour changer d'avis."
+      "le calme en donjon et en raid : rien ne s'affiche plus qui n'aide pas à jouer. /calme pour changer d'avis."
      ],
      "en": [
       "calm in dungeons and raids: nothing shows any more that does not help you play. /calm to change your mind."
@@ -6842,7 +6860,7 @@
      "v": "1.0.1",
      "d": "30/12/2026",
      "fr": [
-      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+      "L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
      ],
      "en": [
       "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
@@ -6852,15 +6870,15 @@
      "v": "1.0.0",
      "d": "30/12/2026",
      "fr": [
-      "FR : Sortie de bêta !",
-      "FR : Une deuxième vitrine : 26 nouvelles curiosités peintes, dans les poches des pirates, des ogres, des trolls et de la Croisade écarlate, plus un gant et une clé légendaire. En donjon, le lieu suffit pour savoir à qui étaient les poches.",
-      "FR : Nouvelle touche : vider la poche puis attaquer, d'un seul appui. Tu choisis l'attaque (ou la meilleure que tu connais).",
-      "FR : Nouvelle touche : crocheter les coffrets de tes sacs, un appui par coffret, dans l'ordre de ce que ton niveau permet.",
-      "FR : Le carnet et le suivi te disent quand des coffrets fermés attendent dans tes sacs, et si ton crochetage est encore trop bas.",
-      "FR : Les annonces ont leur plaque de cuir cousue, et elles attendent la fin du combat.",
-      "FR : En donjon, le jeu cache le nom des monstres : la poche compte quand même, au nom d'« un inconnu ».",
-      "FR : Corrigé : un coffre ouvert en camouflage pouvait compter comme une poche ; le mauvais monstre pouvait être marqué « déjà vidé » ; l'oubli de poison n'était pas toujours vu.",
-      "FR : Traduit en allemand et en espagnol."
+      "Sortie de bêta !",
+      "Une deuxième vitrine : 26 nouvelles curiosités peintes, dans les poches des pirates, des ogres, des trolls et de la Croisade écarlate, plus un gant et une clé légendaire. En donjon, le lieu suffit pour savoir à qui étaient les poches.",
+      "Nouvelle touche : vider la poche puis attaquer, d'un seul appui. Tu choisis l'attaque (ou la meilleure que tu connais).",
+      "Nouvelle touche : crocheter les coffrets de tes sacs, un appui par coffret, dans l'ordre de ce que ton niveau permet.",
+      "Le carnet et le suivi te disent quand des coffrets fermés attendent dans tes sacs, et si ton crochetage est encore trop bas.",
+      "Les annonces ont leur plaque de cuir cousue, et elles attendent la fin du combat.",
+      "En donjon, le jeu cache le nom des monstres : la poche compte quand même, au nom d'« un inconnu ».",
+      "Corrigé : un coffre ouvert en camouflage pouvait compter comme une poche ; le mauvais monstre pouvait être marqué « déjà vidé » ; l'oubli de poison n'était pas toujours vu.",
+      "Traduit en allemand et en espagnol."
      ],
      "en": [
       "Out of beta!",
@@ -7086,7 +7104,7 @@
      "v": "1.0.2",
      "d": "31/12/2026",
      "fr": [
-      "FR : le calme en donjon et en raid : rien ne s'affiche plus qui n'aide pas à jouer. /calme pour changer d'avis."
+      "le calme en donjon et en raid : rien ne s'affiche plus qui n'aide pas à jouer. /calme pour changer d'avis."
      ],
      "en": [
       "calm in dungeons and raids: nothing shows any more that does not help you play. /calm to change your mind."
@@ -7096,7 +7114,7 @@
      "v": "1.0.1",
      "d": "30/12/2026",
      "fr": [
-      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+      "L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
      ],
      "en": [
       "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
@@ -7106,16 +7124,16 @@
      "v": "1.0.0",
      "d": "30/12/2026",
      "fr": [
-      "FR : Sortie de bêta !",
-      "FR : Nouvelle touche : la pierre d'âme sur ton soigneur, sans le cibler. Celui que tu survoles passe en premier.",
-      "FR : Nouvelle touche : bannir l'ennemi survolé, ta focalisation ou ta cible, sans changer de cible.",
-      "FR : Nouvelle touche : la pierre de soins, avec un bouton qui s'illumine quand ta vie est basse. Sans pierre dans le sac, la touche en crée une.",
-      "FR : L'incube entre au grimoire, avec ses trois pages.",
-      "FR : Nouvelle page « Asservis » : chaque démon que tu arraches à son maître y laisse son nom.",
-      "FR : Le suivi montre tes fragments, et si tu as ta pierre de soins et ta pierre d'âme.",
-      "FR : En donjon, le jeu cache le nom des monstres : l'âme compte quand même, et les boss gardent leur nom.",
-      "FR : Les annonces ont leur parchemin brûlé, et elles attendent la fin du combat.",
-      "FR : Traduit en allemand et en espagnol."
+      "Sortie de bêta !",
+      "Nouvelle touche : la pierre d'âme sur ton soigneur, sans le cibler. Celui que tu survoles passe en premier.",
+      "Nouvelle touche : bannir l'ennemi survolé, ta focalisation ou ta cible, sans changer de cible.",
+      "Nouvelle touche : la pierre de soins, avec un bouton qui s'illumine quand ta vie est basse. Sans pierre dans le sac, la touche en crée une.",
+      "L'incube entre au grimoire, avec ses trois pages.",
+      "Nouvelle page « Asservis » : chaque démon que tu arraches à son maître y laisse son nom.",
+      "Le suivi montre tes fragments, et si tu as ta pierre de soins et ta pierre d'âme.",
+      "En donjon, le jeu cache le nom des monstres : l'âme compte quand même, et les boss gardent leur nom.",
+      "Les annonces ont leur parchemin brûlé, et elles attendent la fin du combat.",
+      "Traduit en allemand et en espagnol."
      ],
      "en": [
       "Out of beta!",
@@ -7134,7 +7152,7 @@
      "v": "0.3.7",
      "d": "30/12/2026",
      "fr": [
-      "FR : Le compte des fragments d'âme fonctionne sur WoW Forever (il restait à zéro)."
+      "Le compte des fragments d'âme fonctionne sur WoW Forever (il restait à zéro)."
      ],
      "en": [
       "The soul shard count works on WoW Forever (it stayed at zero)."
@@ -7320,7 +7338,7 @@
      "v": "0.7.1",
      "d": "01/01/2027",
      "fr": [
-      "FR : Écorce avant Innervation : réglée sur « Toujours », elle part en ours à la première pression, et tu quittes la forme déjà protégée. L'addon n'attend plus que tu l'aies lancée une fois à la main."
+      "Écorce avant Innervation : réglée sur « Toujours », elle part en ours à la première pression, et tu quittes la forme déjà protégée. L'addon n'attend plus que tu l'aies lancée une fois à la main."
      ],
      "en": [
       "Barkskin before Innervate: set to \"Always\", it goes off in Bear Form on the first press, so you leave the form already protected. The addon no longer waits for you to cast it once by hand."
@@ -7330,10 +7348,10 @@
      "v": "0.7.0",
      "d": "01/01/2027",
      "fr": [
-      "FR : La touche te remet enfin en ours (ou en félin) à coup sûr : elle reste sur Innervation tant qu'elle n'est pas partie, puis passe à la forme. Avant, seule Innervation partait, même en martelant la touche.",
-      "FR : Déjà sortie de forme ? La touche te ramène aussi dans ta dernière forme de combat, même si Innervation est en recharge. Pas quand tu joues soigneur.",
-      "FR : Si le sort ne peut pas partir (soigneur trop loin), la touche finit quand même par te remettre en ours.",
-      "FR : La touche n'est plus bloquée tout un combat pour une recharge presque finie, et le bouton indique « Maj + la touche » quand il faut forcer."
+      "La touche te remet enfin en ours (ou en félin) à coup sûr : elle reste sur Innervation tant qu'elle n'est pas partie, puis passe à la forme. Avant, seule Innervation partait, même en martelant la touche.",
+      "Déjà sortie de forme ? La touche te ramène aussi dans ta dernière forme de combat, même si Innervation est en recharge. Pas quand tu joues soigneur.",
+      "Si le sort ne peut pas partir (soigneur trop loin), la touche finit quand même par te remettre en ours.",
+      "La touche n'est plus bloquée tout un combat pour une recharge presque finie, et le bouton indique « Maj + la touche » quand il faut forcer."
      ],
      "en": [
       "The key now reliably puts you back in Bear (or Cat) Form: it stays on Innervate until it goes off, then moves on to the form. Before, only Innervate was cast, even when spamming the key.",
@@ -7346,7 +7364,7 @@
      "v": "0.6.1",
      "d": "30/12/2026",
      "fr": [
-      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+      "L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
      ],
      "en": [
       "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
@@ -7356,16 +7374,16 @@
      "v": "0.6.0",
      "d": "30/12/2026",
      "fr": [
-      "FR : Hors combat, la touche de Renaissance lance Ranimer : sans graine et sans attendre une demi-heure. En combat, c'est toujours Renaissance.",
-      "FR : Nouvelle touche « Se libérer » : appuie, tu quittes ta forme et les racines avec ; relâche, tu la reprends.",
-      "FR : Le mana du soigneur se lit sous Innervation, et le médaillon s'illumine quand il est bas.",
-      "FR : En ours et en félin : ton mana, et le nombre de changements de forme qu'il permet encore. Les deux barres ont leur icône peinte.",
-      "FR : Renaissance choisit d'abord le mort que tu survoles, puis ta cible, puis les soigneurs.",
-      "FR : Les boutons ne se montrent qu'en groupe ou en combat, et seulement pour les sorts que tu connais. Réglable. Une touche marche même bouton caché.",
-      "FR : Les touches se choisissent dans la fenêtre de réglages (/coeur) : clique, puis appuie.",
-      "FR : Un médaillon prévient quand le mana manquerait pour revenir en forme.",
-      "FR : Deux petits rappels : Marque du fauve et Épines hors combat, et Idées claires. Coupés d'office si DuoQuest ou Evincia UI le font déjà.",
-      "FR : La recharge vraie est relue hors combat. Option pour prévenir le groupe. En allemand et en espagnol aussi."
+      "Hors combat, la touche de Renaissance lance Ranimer : sans graine et sans attendre une demi-heure. En combat, c'est toujours Renaissance.",
+      "Nouvelle touche « Se libérer » : appuie, tu quittes ta forme et les racines avec ; relâche, tu la reprends.",
+      "Le mana du soigneur se lit sous Innervation, et le médaillon s'illumine quand il est bas.",
+      "En ours et en félin : ton mana, et le nombre de changements de forme qu'il permet encore. Les deux barres ont leur icône peinte.",
+      "Renaissance choisit d'abord le mort que tu survoles, puis ta cible, puis les soigneurs.",
+      "Les boutons ne se montrent qu'en groupe ou en combat, et seulement pour les sorts que tu connais. Réglable. Une touche marche même bouton caché.",
+      "Les touches se choisissent dans la fenêtre de réglages (/coeur) : clique, puis appuie.",
+      "Un médaillon prévient quand le mana manquerait pour revenir en forme.",
+      "Deux petits rappels : Marque du fauve et Épines hors combat, et Idées claires. Coupés d'office si DuoQuest ou Evincia UI le font déjà.",
+      "La recharge vraie est relue hors combat. Option pour prévenir le groupe. En allemand et en espagnol aussi."
      ],
      "en": [
       "Out of combat, the Rebirth key casts Revive: no seed, no half-hour wait. In combat it is still Rebirth.",
@@ -7384,9 +7402,9 @@
      "v": "0.5.0",
      "d": "29/12/2026",
      "fr": [
-      "FR : Le retour en ours marche toujours. Si le combat se terminait juste après Innervation ou Renaissance, la touche oubliait de te remettre en forme.",
-      "FR : Moins de pressions pour rien : juste après la sortie de forme, la touche relance le sort jusqu'à ce qu'il parte, puis reprend la forme. Écorce n'est plus lancée d'avance si elle coûte une pression de plus.",
-      "FR : Un message dit où tu en es : sort parti ou non, encore une pression pour l'ours, ou pas assez de mana pour reprendre la forme."
+      "Le retour en ours marche toujours. Si le combat se terminait juste après Innervation ou Renaissance, la touche oubliait de te remettre en forme.",
+      "Moins de pressions pour rien : juste après la sortie de forme, la touche relance le sort jusqu'à ce qu'il parte, puis reprend la forme. Écorce n'est plus lancée d'avance si elle coûte une pression de plus.",
+      "Un message dit où tu en es : sort parti ou non, encore une pression pour l'ours, ou pas assez de mana pour reprendre la forme."
      ],
      "en": [
       "Going back to Bear Form always works. If combat ended right after Innervate or Rebirth, the key forgot to put you back in form.",
@@ -7533,7 +7551,7 @@
      "v": "0.1.4",
      "d": "31/12/2026",
      "fr": [
-      "FR : le calme en donjon et en raid : rien ne s'affiche plus qui n'aide pas à jouer. /calme pour changer d'avis."
+      "le calme en donjon et en raid : rien ne s'affiche plus qui n'aide pas à jouer. /calme pour changer d'avis."
      ],
      "en": [
       "calm in dungeons and raids: nothing shows any more that does not help you play. /calm to change your mind."
@@ -7543,7 +7561,7 @@
      "v": "0.1.3",
      "d": "30/12/2026",
      "fr": [
-      "FR : Runes : sans bouclier (ou sans arme), la page montre la niche qui l'attend et ses six runes éteintes. Avant, elle était vide."
+      "Runes : sans bouclier (ou sans arme), la page montre la niche qui l'attend et ses six runes éteintes. Avant, elle était vide."
      ],
      "en": [
       "Runes: with no shield (or no weapon), the page shows the alcove waiting for it and its six unlit runes. It used to be empty."
@@ -7553,7 +7571,7 @@
      "v": "0.1.2",
      "d": "30/12/2026",
      "fr": [
-      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+      "L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
      ],
      "en": [
       "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
@@ -7563,7 +7581,7 @@
      "v": "0.1.1",
      "d": "30/12/2026",
      "fr": [
-      "FR : Nouvelle icône : le gantelet qui porte la lumière."
+      "Nouvelle icône : le gantelet qui porte la lumière."
      ],
      "en": [
       "New icon: the gauntlet that carries the light."
@@ -7573,12 +7591,12 @@
      "v": "0.1.0",
      "d": "30/12/2026",
      "fr": [
-      "FR : Première version, réservée aux paladins. Le livre s'ouvre avec /grace.",
-      "FR : Le registre des sauvés : chaque Imposition des mains, protection, sacrifice ou Rédemption sur quelqu'un écrit son nom, le jour et le lieu. Les poisons, maladies et entraves ôtés comptent aussi, à part.",
-      "FR : Les runes : six par arme, allumées par les morts-vivants et les démons abattus ; six par bouclier, allumées par les vies sauvées en le portant.",
-      "FR : Le blason : six figures gagnées par tes actes, en bronze, argent puis or, une devise, des lauriers, une couronne. Deux couleurs à choisir. Il s'affiche en petit sur ta fiche de personnage.",
-      "FR : Trois touches, sans cible à prendre : protéger le soigneur, Imposition des mains, Libérer. Celui que tu survoles passe toujours en premier. Le bouton s'enflamme quand sa vie est basse.",
-      "FR : Français, anglais, allemand, espagnol."
+      "Première version, réservée aux paladins. Le livre s'ouvre avec /grace.",
+      "Le registre des sauvés : chaque Imposition des mains, protection, sacrifice ou Rédemption sur quelqu'un écrit son nom, le jour et le lieu. Les poisons, maladies et entraves ôtés comptent aussi, à part.",
+      "Les runes : six par arme, allumées par les morts-vivants et les démons abattus ; six par bouclier, allumées par les vies sauvées en le portant.",
+      "Le blason : six figures gagnées par tes actes, en bronze, argent puis or, une devise, des lauriers, une couronne. Deux couleurs à choisir. Il s'affiche en petit sur ta fiche de personnage.",
+      "Trois touches, sans cible à prendre : protéger le soigneur, Imposition des mains, Libérer. Celui que tu survoles passe toujours en premier. Le bouton s'enflamme quand sa vie est basse.",
+      "Français, anglais, allemand, espagnol."
      ],
      "en": [
       "First version, for paladins only. The book opens with /grace.",
@@ -7612,7 +7630,7 @@
      "v": "0.1.3",
      "d": "31/12/2026",
      "fr": [
-      "FR : le calme en donjon et en raid : rien ne s'affiche plus qui n'aide pas à jouer. /calme pour changer d'avis."
+      "le calme en donjon et en raid : rien ne s'affiche plus qui n'aide pas à jouer. /calme pour changer d'avis."
      ],
      "en": [
       "calm in dungeons and raids: nothing shows any more that does not help you play. /calm to change your mind."
@@ -7622,7 +7640,7 @@
      "v": "0.1.2",
      "d": "30/12/2026",
      "fr": [
-      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+      "L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
      ],
      "en": [
       "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
@@ -7632,8 +7650,8 @@
      "v": "0.1.1",
      "d": "30/12/2026",
      "fr": [
-      "FR : Les vingt-quatre esprits ont maintenant leur vrai visage : des animaux de pierre, de flamme, d'eau et de vent, debout dans la clairière du livre et à l'écran quand ils s'éveillent.",
-      "FR : Nouvelle icône."
+      "Les vingt-quatre esprits ont maintenant leur vrai visage : des animaux de pierre, de flamme, d'eau et de vent, debout dans la clairière du livre et à l'écran quand ils s'éveillent.",
+      "Nouvelle icône."
      ],
      "en": [
       "The twenty-four spirits now have their true shape: animals of stone, flame, water and wind, standing in the book's glade and on screen when they awaken.",
@@ -7644,13 +7662,13 @@
      "v": "0.1.0",
      "d": "30/12/2026",
      "fr": [
-      "FR : Première version, réservée aux chamans. Le livre s'ouvre avec /totem.",
-      "FR : Vingt-quatre esprits dorment en Azeroth, six par élément. Plante un totem du bon élément là où l'un d'eux dort, et il s'éveille. Le livre donne la région, le niveau et une énigme ; « Dis-moi où » donne le nom exact du lieu.",
-      "FR : Quatre mâts à sculpter : chaque esprit éveillé y pose son visage. Un petit message te prévient, une seule fois, quand quelque chose dort là où tu passes.",
-      "FR : L'esprit-guide : choisis-en un, il s'affiche sur ta fiche de personnage et apparaît quand tu te relèves par Réincarnation.",
-      "FR : Trois touches, sans cible à prendre : sauver (Rapidité de la nature et ton plus gros soin), couper un sort au rang 1 d'Horion de terre, rappeler tes totems. Celui que tu survoles passe toujours en premier.",
-      "FR : Totems oubliés : si tu pars en les laissant loin derrière, un bouton propose de les rappeler et de reprendre une part de leur mana.",
-      "FR : Français, anglais, allemand, espagnol."
+      "Première version, réservée aux chamans. Le livre s'ouvre avec /totem.",
+      "Vingt-quatre esprits dorment en Azeroth, six par élément. Plante un totem du bon élément là où l'un d'eux dort, et il s'éveille. Le livre donne la région, le niveau et une énigme ; « Dis-moi où » donne le nom exact du lieu.",
+      "Quatre mâts à sculpter : chaque esprit éveillé y pose son visage. Un petit message te prévient, une seule fois, quand quelque chose dort là où tu passes.",
+      "L'esprit-guide : choisis-en un, il s'affiche sur ta fiche de personnage et apparaît quand tu te relèves par Réincarnation.",
+      "Trois touches, sans cible à prendre : sauver (Rapidité de la nature et ton plus gros soin), couper un sort au rang 1 d'Horion de terre, rappeler tes totems. Celui que tu survoles passe toujours en premier.",
+      "Totems oubliés : si tu pars en les laissant loin derrière, un bouton propose de les rappeler et de reprendre une part de leur mana.",
+      "Français, anglais, allemand, espagnol."
      ],
      "en": [
       "First version, for shamans only. Open the book with /totem.",
@@ -7685,7 +7703,7 @@
      "v": "0.5.7",
      "d": "31/12/2026",
      "fr": [
-      "FR : le calme en donjon et en raid : rien ne s'affiche plus qui n'aide pas à jouer. /calme pour changer d'avis."
+      "le calme en donjon et en raid : rien ne s'affiche plus qui n'aide pas à jouer. /calme pour changer d'avis."
      ],
      "en": [
       "calm in dungeons and raids: nothing shows any more that does not help you play. /calm to change your mind."
@@ -7695,7 +7713,7 @@
      "v": "0.5.6",
      "d": "30/12/2026",
      "fr": [
-      "FR : L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
+      "L'étagère de la famille Evincia (/famille) connaît les derniers addons : Golden Touch (ex Farm Coach), Fel Pact, Saving Grace et Spirit Totem."
      ],
      "en": [
       "The Evincia family shelf (/evfamily) knows the latest addons: Golden Touch (formerly Farm Coach), Fel Pact, Saving Grace and Spirit Totem."
@@ -7936,7 +7954,7 @@
   "file": "EvinciaUpdater-2.5.0.exe",
   "sha256": "50de403c2e9af1dd3250d73c48b729cbb7f3d53172cd07bc43af88422ca8e89b"
  },
- "published": "22/12/2026",
+ "published": "02/01/2027",
  "pack_default": "essentiel",
  "packs": [
   {
