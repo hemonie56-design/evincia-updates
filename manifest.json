@@ -3734,17 +3734,29 @@
     "FarmCoach"
    ],
    "name": "Golden Touch",
-   "version": "6.8.2",
+   "version": "6.8.3",
    "icon": "farmcoach.png",
    "tagfr": "ex Farm Coach",
    "tagen": "formerly Farm Coach",
    "col": "#D8C08A",
    "fr": "Quoi récolter, fabriquer et vendre, et le meilleur équipement pour ta bourse.",
    "en": "What to gather, craft and sell, and the best gear for your purse.",
-   "file": "FarmCoach-6.8.2.zip",
-   "size": 3505771,
-   "sha256": "99b684c941c65bbcbeaf78e556bfe5d382f980d9363328babccf6069165e9244",
+   "file": "FarmCoach-6.8.3.zip",
+   "size": 3505640,
+   "sha256": "96d75eadbb2cbb6e431214f0be10ba848b67f29afb58a1fec696669ce2aa8111",
    "changes": [
+    {
+     "v": "6.8.3",
+     "d": "02/01/2027",
+     "fr": [
+      "FR : Nouvelle installation : le petit cadre de farm ne s'affiche que pendant un farm (clic droit sur l'icône de la minicarte pour le lancer). Rien ne change si tu l'as déjà.",
+      "FR : Options plus simples : la liste des autres addons est retirée."
+     ],
+     "en": [
+      "New installs: the small farming frame only shows while you farm (right-click the minimap icon to start). Nothing changes if you already have it.",
+      "Simpler options: the list of other addons is gone."
+     ]
+    },
     {
      "v": "6.8.2",
      "d": "01/01/2027",
@@ -6411,17 +6423,27 @@
     "BeastMode"
    ],
    "name": "Beast Mode",
-   "version": "0.14.4",
+   "version": "0.14.5",
    "icon": "beastmode.png",
    "tagfr": "Chasseur",
    "tagen": "Hunter",
    "col": "#B8E07A",
    "fr": "Familier, munitions, bêtes à dompter, macros prêtes.",
    "en": "Pet, ammo, tameable beasts, ready-made macros.",
-   "file": "BeastMode-0.14.4.zip",
-   "size": 3201097,
-   "sha256": "e8fc8446c071bd8f383a0a392215eeae42df94d44b8a585f1ab764968c94df3e",
+   "file": "BeastMode-0.14.5.zip",
+   "size": 3200702,
+   "sha256": "9bc466ad6d9cc0dabc93e8d10a21f5d8a09a746f4efd3614082a4c6e5ca81d8f",
    "changes": [
+    {
+     "v": "0.14.5",
+     "d": "02/01/2027",
+     "fr": [
+      "FR : Options plus simples : la liste des autres addons est retirée."
+     ],
+     "en": [
+      "Simpler options: the list of other addons is gone."
+     ]
+    },
     {
      "v": "0.14.4",
      "d": "01/01/2027",
@@ -7822,35 +7844,25 @@
    "id": "essentiel",
    "fr": "Essentiel",
    "en": "Essentials",
-   "dfr": "Evincia UI, DuoQuest, Scenic Route",
-   "den": "Evincia UI, DuoQuest, Scenic Route",
+   "dfr": "Evincia UI, DuoQuest, Scenic Route, Cozy Camp, Golden Touch, Tight Lines",
+   "den": "Evincia UI, DuoQuest, Scenic Route, Cozy Camp, Golden Touch, Tight Lines",
    "folders": [
     "EvinciaUI",
     "DuoQuest",
-    "ScenicRoute"
+    "ScenicRoute",
+    "CozyCamp",
+    "FarmCoach",
+    "TightLines"
    ]
   },
   {
    "id": "aventure",
    "fr": "Aventure",
    "en": "Adventure",
-   "dfr": "Carnet d'Aventure, Cozy Camp, Tight Lines",
-   "den": "Carnet d'Aventure, Cozy Camp, Tight Lines",
+   "dfr": "Le Carnet d'Aventure : cartes, badges, bestiaire",
+   "den": "Carnet d'Aventure, the adventure log: cards, badges, bestiary",
    "folders": [
-    "CarnetAventure",
-    "CozyCamp",
-    "TightLines"
-   ]
-  },
-  {
-   "id": "metiers",
-   "fr": "Métiers et or",
-   "en": "Gold and crafts",
-   "dfr": "Golden Touch, Tight Lines",
-   "den": "Golden Touch, Tight Lines",
-   "folders": [
-    "FarmCoach",
-    "TightLines"
+    "CarnetAventure"
    ]
   }
  ],
