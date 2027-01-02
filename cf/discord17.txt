@@ -1,0 +1,9 @@
+## 🌊 Update · 2 Jan · The sea, the rain, and an island in the sky
+🗺️ **Evincia UI 0.99.95**: the living map (**M**) has a real sea, with waves on the beaches, and every lake and river finally has water. Each region gets its own weather: storms, snow, sandstorms, auroras. Look offshore long enough and you may spot a whale 🐋
+🏝️ **Zephras Isle** is on the map too, floating above the clouds, with its quests and the skyboats that take you there
+🧭 **DuoQuest 2.48.2**: a simpler message to invite a friend
+💰 **Golden Touch 6.8.3**: on a new install, the small farming frame only shows while you farm
+🏹 **Beast Mode 0.14.5**: simpler options
+📦 **Evincia Updater 2.5.0**: new version, see <#1584308852852260865>
+
+Quit the game completely, then restart: there are new files. In the Evincia Updater now, on CurseForge once approved. Which zone should get the next storm? ⛈️

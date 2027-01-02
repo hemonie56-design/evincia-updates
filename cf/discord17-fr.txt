@@ -1,0 +1,9 @@
+## 🌊 Mise à jour · 2 janvier · La mer, la pluie, et une île dans le ciel
+🗺️ **Evincia UI 0.99.95** : la carte vivante (**M**) a une vraie mer, avec des vagues sur les plages, et tous les lacs et rivières ont enfin de l'eau. Chaque région a sa météo : orages, neige, tempêtes de sable, aurores. Regarde le large assez longtemps et tu verras peut-être une baleine 🐋
+🏝️ **L'île de Zephras** est aussi sur la carte, au-dessus des nuages, avec ses quêtes et les navires volants qui y mènent
+🧭 **DuoQuest 2.48.2** : un message plus simple pour inviter un ami
+💰 **Golden Touch 6.8.3** : sur une nouvelle installation, le petit cadre de récolte ne s'affiche que pendant que tu récoltes
+🏹 **Beast Mode 0.14.5** : des options plus simples
+📦 **Evincia Updater 2.5.0** : nouvelle version, voir <#1584308852852260865>
+
+Ferme complètement le jeu, puis relance-le : il y a de nouveaux fichiers. Déjà dans l'Evincia Updater, sur CurseForge après validation. Quelle zone mérite le prochain orage ? ⛈️
