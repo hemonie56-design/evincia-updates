@@ -1,0 +1,29 @@
+# notes CurseForge du 02/01/2027, depuis la dernière version publiée sur CurseForge. On ne parle ni de Dead Ends ni de Lay of the Land.
+import json,re
+exec(open('/home/claude/evincia-updates/cf/make12.py',encoding='utf8').read().split("E=N(")[0])
+src=open('/home/claude/evincia-updates/cf/make15.py',encoding='utf8').read()
+V={a['folder']:a['version'] for a in m['addons']}; v=lambda s:tuple(int(x) for x in s.split('.'))
+exec(src[src.index('def log('):src.index('out={}')])
+out={'EvinciaUI':N('0.99.88',[
+('The living map gets water and weather',["A real sea: swell offshore, turquoise water and foam near the beaches, following the real depth. Whales swim by, and sometimes something much longer.","Every lake, river and canal in the world finally has water, and lava glows in the Burning Steppes and Searing Gorge.","Each region has its own weather: storms, rain, rainbows, snow, sandstorms, mist, auroras at night. It is scenery: the game does not tell what the weather is elsewhere. Rain stays light, so the map is easy to read.","The large brown blocks the game leaves empty (Feralas, south of Stranglethorn, Plaguelands...) are now covered with mountains."]),
+('Zephras Isle',["The isle floats above the clouds, with its cliffs, waterfalls, quests and villages that light up at night. It also shows on the planet and in the list of continents.","The skyboats to Zephras are shown in Mulgore (Horde) and near Dalaran (Alliance): one click shows the other side."]),
+('Good to know',["First login: the welcome card offers to open the living map with M (Shift + M keeps the game's own). Your current settings do not change.","Fixed: the place you are standing in is drawn on the map, even when the game does not count it as explored.","Every effect can be turned off: /eui, Maps page."])],
+[("La carte vivante a de l'eau et une météo",["Une vraie mer : la houle au large, l'eau turquoise et l'écume près des plages, selon la vraie profondeur. Des baleines passent, et parfois quelque chose de bien plus long.","Tous les lacs, rivières et canaux du monde ont enfin de l'eau, et la lave rougeoie dans les Steppes ardentes et la Gorge des Vents brûlants.","Chaque région a sa météo : orages, pluie, arcs-en-ciel, neige, tempêtes de sable, brume, aurores la nuit. C'est un décor : le jeu ne dit pas le temps qu'il fait ailleurs. La pluie reste légère, la carte se lit bien.","Les grands blocs bruns que le jeu laisse vides (Féralas, sud de Strangleronce, Maleterres...) sont maintenant couverts de montagnes."]),
+("L'île de Zephras",["L'île flotte au-dessus des nuages, avec ses falaises, ses cascades, ses quêtes et ses villages qui s'allument la nuit. Elle apparaît aussi sur la planète et dans la liste des continents.","Les navires volants vers Zephras sont indiqués en Mulgore (Horde) et près de Dalaran (Alliance) : un clic montre l'autre côté."]),
+('Bon à savoir',["Première connexion : la carte de bienvenue propose d'ouvrir la carte vivante avec M (Maj + M garde celle du jeu). Tes réglages actuels ne changent pas.","Corrigé : l'endroit où tu te trouves est dessiné sur la carte, même quand le jeu ne le compte pas comme exploré.","Chaque effet se coupe : /eui, page Cartes."])])}
+for a,last in {'DuoQuest':'2.48.1','FarmCoach':'6.8.2','BeastMode':'0.14.4'}.items():
+    L=log(a,last); assert L,a
+    f=lambda i:ul([t for k in L for t in L[k][i]])
+    out[a]=f"<h3>English</h3><p>What's new since {last}. After updating, quit the game completely and start it again.</p>{f(0)}<h3>Français</h3><p>Nouveautés depuis la {last}. Après la mise à jour, quitte complètement le jeu puis relance-le.</p>{f(1)}"
+for a in out: assert 'Dead Ends' not in out[a] and 'Lay of' not in out[a]; print(a,V[a],len(out[a]))
+json.dump({'v':{a:V[a] for a in out},'notes':out},open('/home/claude/evincia-updates/cf/notes17.json','w'),ensure_ascii=False)
+D={'1890255':[
+ {'op':'liset','find':'A living map (new)','html':"<strong>A living map (new)</strong>: press M. Zoom all the way out and you see Azeroth from space; scroll back in, and the planet becomes a continent, then the map of your zone, down to a city's streets."},
+ {'op':'liset','find':'follow server time','html':"<strong>Day and night</strong> follow server time, villages light up in the evening, boats and zeppelins sail their routes."},
+ {'op':'li','find':'follow server time','add':["<strong>Sea, lakes and rivers</strong>: swell offshore, foam on the beaches, water in every river, glowing lava in the Burning Steppes. Keep an eye out for whales.","<strong>Weather in every region</strong>: storms, rain, snow, sandstorms, mist, auroras. It is scenery, changing every few minutes.","<strong>Zephras Isle</strong> floats above the clouds, with its quests and the skyboats that lead there."]},
+ {'op':'imgafterul','find':'Every effect can be turned off','img':'map-weather.gif','alt':'Sea, rain and clouds on the Evincia UI world map'},
+ {'op':'text','find':"carte du monde vivante (Azeroth vue de l'espace jusqu'aux rues de Hurlevent)",'to':"carte du monde vivante (d'Azeroth vue de l'espace jusqu'aux rues de Hurlevent, avec la mer, les rivières, la météo de chaque région et l'île de Zephras)"}],
+'1781917':[
+ {'op':'liset','find':'Quest pages','html':"📜 <strong>Quest pages</strong>: the story on the left, its map on the right. Click a coloured name to see where it is. The L key and a click on a tracked quest open the page, with Share and Abandon at the top. The game's own log stays on Shift + L."},
+ {'op':'liset','find':'Fiches de quête','html':"📜 <strong>Fiches de quête</strong> : l'histoire à gauche, sa carte à droite. Clique sur un nom en couleur pour voir où il est. La touche L et un clic sur une quête suivie ouvrent la fiche, avec Partager et Abandonner en haut. Le journal du jeu reste sur Maj + L."}]}
+json.dump(D,open('/home/claude/evincia-updates/cf/desc17.json','w'),ensure_ascii=False)
