@@ -8,17 +8,31 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.92",
+   "version": "0.99.93",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.92.zip",
-   "size": 24754528,
-   "sha256": "54b275a494876fb5c8c2738219759ce1fc0ac53a8feb3be8a60f95c643de2730",
+   "file": "EvinciaUI-0.99.93.zip",
+   "size": 25498379,
+   "sha256": "c9612a83027e921bebcfe633a65b7c4f521aa230ba71f7f8e52efbc8e62e25d0",
    "changes": [
+    {
+     "v": "0.99.93",
+     "d": "02/01/2027",
+     "fr": [
+      "FR : La carte : l'île de Zéphras est là ! Elle flotte au-dessus des nuages, avec ses falaises, ses cascades, ses quêtes et ses villages qui s'allument la nuit. Elle apparaît aussi sur la planète et dans la liste des continents.",
+      "FR : Les bateaux célestes vers Zéphras sont indiqués en Mulgore (Horde) et près de Dalaran (Alliance) : un clic montre l'autre rive.",
+      "FR : Un joueur qui se trouve sur l'île ouvre maintenant la bonne carte, et s'y voit."
+     ],
+     "en": [
+      "The map: Zephras Isle is here! It floats above the clouds, with its cliffs, waterfalls, quests and villages that light up at night. It also shows on the planet and in the list of continents.",
+      "The skyboats to Zephras are shown in Mulgore (Horde) and near Dalaran (Alliance): one click shows the other side.",
+      "A player standing on the isle now opens the right map, and sees themselves on it."
+     ]
+    },
     {
      "v": "0.99.92",
      "d": "02/01/2027",
