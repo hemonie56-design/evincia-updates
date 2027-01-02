@@ -8,17 +8,31 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.96",
+   "version": "0.99.97",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.96.zip",
-   "size": 25502291,
-   "sha256": "8cc395049b10abf6e58fc08228c589d2e8c27d4412221150e7827b8aedd6ef59",
+   "file": "EvinciaUI-0.99.97.zip",
+   "size": 25509375,
+   "sha256": "39acd051fa64d65545f8fc1c48a9fdc90cc76486a7ffaf16d647ccf04d1f7396",
    "changes": [
+    {
+     "v": "0.99.97",
+     "d": "02/01/2027",
+     "fr": [
+      "FR : La carte est bien plus légère : l'eau animée n'est plus calculée que là où il y en a. En vue du terrain, environ deux fois moins de travail pour la carte graphique.",
+      "FR : Beaucoup moins de nuages et de brume, de loin comme de près. Le plan d'une capitale se lit sans pluie ni brume.",
+      "FR : Nouvelle case « Effets allégés » (page Cartes). Elle s'active aussi toute seule si le jeu reste sous 40 images par seconde, carte ouverte."
+     ],
+     "en": [
+      "The map is much lighter: animated water is only worked out where there is water. In terrain view, about half the work for your graphics card.",
+      "Far fewer clouds and less mist, near and far. City plans are free of rain and mist.",
+      "New \"Lighter effects\" checkbox (Maps page). It also turns on by itself if the game stays under 40 frames per second with the map open."
+     ]
+    },
     {
      "v": "0.99.96",
      "d": "02/01/2027",
