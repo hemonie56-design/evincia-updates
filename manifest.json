@@ -7967,11 +7967,11 @@
   "Firsthand"
  ],
  "updater": {
-  "version": "2.5.0",
-  "file": "EvinciaUpdater-2.5.0.exe",
-  "sha256": "50de403c2e9af1dd3250d73c48b729cbb7f3d53172cd07bc43af88422ca8e89b"
+  "version": "2.6.0 (Discord)",
+  "file": "EvinciaUpdater-2.6.0.exe",
+  "sha256": "3611cef41e68b869bcfbc9e18ce9097844a4c5879f116d742eeb2775610b1062"
  },
- "published": "02/01/2027",
+ "published": "02/01/2027 · Updater bloqué / stuck: Discord",
  "pack_default": "essentiel",
  "packs": [
   {
