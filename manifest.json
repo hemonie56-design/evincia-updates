@@ -8,17 +8,29 @@
     "Evincia_Bibliotheque"
    ],
    "name": "Evincia UI",
-   "version": "0.99.95",
+   "version": "0.99.96",
    "icon": "evinciaui.png",
    "tagfr": "",
    "tagen": "",
    "col": "#D8C08A",
    "fr": "L'interface complète, avec sa bibliothèque : cadres, minimap, barre d'infos, deux thèmes, éditeur pour tout déplacer.",
    "en": "The complete interface, with its library: frames, minimap, info bar, two themes, an editor to move everything.",
-   "file": "EvinciaUI-0.99.95.zip",
-   "size": 25501584,
-   "sha256": "e717149f845e932ab16f808785473943003fdd7f6e8db66ba98bdfbd44f83921",
+   "file": "EvinciaUI-0.99.96.zip",
+   "size": 25502291,
+   "sha256": "8cc395049b10abf6e58fc08228c589d2e8c27d4412221150e7827b8aedd6ef59",
    "changes": [
+    {
+     "v": "0.99.96",
+     "d": "02/01/2027",
+     "fr": [
+      "FR : La carte : le plan des capitales s'affiche aussi dans la vue du terrain. Avant, zoomer sur Hurlevent, Forgefer ou Fossoyeuse ne montrait que le sol vu du ciel.",
+      "FR : Sur une capitale, la molette va plus loin : son plan peut remplir toute la fenêtre, même si tu ne vises pas pile au milieu."
+     ],
+     "en": [
+      "The map: city plans now show in terrain view too. Before, zooming on Stormwind, Ironforge or the Undercity only showed the ground from above.",
+      "On a capital, the wheel goes further: its plan can fill the whole window, even if you don't aim exactly at the middle."
+     ]
+    },
     {
      "v": "0.99.95",
      "d": "02/01/2027",
