@@ -21,7 +21,7 @@ D={'1890255':[
  {'op':'liset','find':'A living map (new)','html':"<strong>A living map (new)</strong>: press M. Zoom all the way out and you see Azeroth from space; scroll back in, and the planet becomes a continent, then the map of your zone, down to a city's streets."},
  {'op':'liset','find':'follow server time','html':"<strong>Day and night</strong> follow server time, villages light up in the evening, boats and zeppelins sail their routes."},
  {'op':'li','find':'follow server time','add':["<strong>Sea, lakes and rivers</strong>: swell offshore, foam on the beaches, water in every river, glowing lava in the Burning Steppes. Keep an eye out for whales.","<strong>Weather in every region</strong>: storms, rain, snow, sandstorms, mist, auroras. It is scenery, changing every few minutes.","<strong>Zephras Isle</strong> floats above the clouds, with its quests and the skyboats that lead there."]},
- {'op':'imgafterul','find':'Every effect can be turned off','img':'map-weather.gif','alt':'Sea, rain and clouds on the Evincia UI world map'},
+ {'op':'imgafterul','find':'Every effect can be turned off','img':'map-weather.gif','alt':'Sea and rain on the Evincia UI world map'},
  {'op':'text','find':"carte du monde vivante (Azeroth vue de l'espace jusqu'aux rues de Hurlevent)",'to':"carte du monde vivante (d'Azeroth vue de l'espace jusqu'aux rues de Hurlevent, avec la mer, les rivières, la météo de chaque région et l'île de Zephras)"}],
 '1781917':[
  {'op':'liset','find':'Quest pages','html':"📜 <strong>Quest pages</strong>: the story on the left, its map on the right. Click a coloured name to see where it is. The L key and a click on a tracked quest open the page, with Share and Abandon at the top. The game's own log stays on Shift + L."},
